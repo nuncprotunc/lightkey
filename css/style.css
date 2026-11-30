@@ -327,13 +327,20 @@ a:hover { color: var(--stone-dark); }
 }
 .lk-mobile-overlay.active { opacity: 1; visibility: visible; }
 
-@media (max-width: 640px) {
+@media (max-width: 700px) {
   .lk-mobile-btn { display: flex; }
   .lk-desktop-nav { display: none; }
   .lk-a11y-toggle span:not(.toggle-icon) { display: none; }
   .lk-nav-inner { padding: 0 20px; }
 }
-@media (min-width: 641px) {
+/* Tablet widths: the full menu only fits if it is tightened */
+@media (min-width: 701px) and (max-width: 900px) {
+  .lk-nav-inner { padding: 0 20px; }
+  .lk-nav-right { gap: 14px; }
+  .lk-desktop-nav { gap: 14px; }
+  .lk-a11y-toggle span:not(.toggle-icon) { display: none; }
+}
+@media (min-width: 701px) {
   .lk-mobile-btn { display: none; }
   .lk-mobile-menu, .lk-mobile-overlay { display: none !important; }
 }
