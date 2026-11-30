@@ -113,7 +113,8 @@ a {
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
-a:hover { color: var(--text); text-decoration-color: var(--copper); }
+/* Hover changes only the underline; a link keeps its own colour */
+a:hover { text-decoration-color: var(--copper); }
 
 :focus-visible {
   outline: 3px solid var(--focus);
