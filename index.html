@@ -112,395 +112,88 @@
 <link rel="apple-touch-icon" sizes="128x128" href="/favicon-128.png" />
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/fonts.css?v=20261130">
-<link rel="stylesheet" href="/css/style.css?v=2026-11-30">
-<style>
-  /* ═══════════════════════════════════════════════════════
-     Page-specific styles — index.html only
-     Shared tokens, nav, and footer live in /css/style.css
-     ═══════════════════════════════════════════════════════ */
+<link rel="preload" href="/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
+<link rel="stylesheet" href="/css/style.css?v=2026-11-30b">
 
-  /* ── Hero ── */
-  .hero {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 80px 28px 64px;
-    text-align: center;
-  }
-  .hero h1 {
-    font-family: 'Literata', Georgia, serif;
-    font-size: clamp(32px, 5vw, 46px);
-    font-weight: 700;
-    line-height: 1.2;
-    color: var(--text);
-    margin-bottom: 20px;
-    max-width: 680px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  .hero h1 em { font-style: italic; color: var(--copper); }
-
-  .hero-sub {
-    font-size: 18px;
-    color: var(--text-soft);
-    max-width: 560px;
-    margin: 0 auto 12px;
-    line-height: 1.8;
-  }
-  .hero-institutional {
-    font-size: 14px;
-    color: var(--text-muted);
-    max-width: 480px;
-    margin: 0 auto 36px;
-    line-height: 1.7;
-  }
-  .hero-institutional a {
-    color: var(--teal);
-    border-bottom: 1px solid var(--teal-border);
-  }
-  .hero-institutional a:hover { color: var(--stone-dark); }
-
-  .cta-primary {
-    font-family: 'Lexend Deca', sans-serif;
-    font-size: 15px;
-    font-weight: 500;
-    background: var(--copper);
-    color: white;
-    padding: 14px 32px;
-    border-radius: 8px;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    transition: background 0.2s ease;
-  }
-  .cta-primary:hover { background: var(--copper-hover); color: white; }
-  .cta-primary:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
-
-  .arch-visual {
-    max-width: 320px;
-    margin: 48px auto 0;
-    height: 200px;
-  }
-  .arch-svg { width: 100%; height: 100%; }
-
-  /* ── Sections ── */
-  .section {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 64px 28px;
-    border-top: 1px solid var(--border);
-  }
-
-  /* ── Strand legend ── */
-  .strand-legend {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin-bottom: 24px;
-    padding: 14px 18px;
-    background: var(--surface);
-    border-radius: 8px;
-    border: 1px solid var(--border);
-  }
-  .strand-legend-item {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--text-soft);
-    letter-spacing: 0.02em;
-  }
-  .strand-indicator {
-    width: 12px;
-    height: 12px;
-    border-radius: 3px;
-    flex-shrink: 0;
-  }
-  .strand-indicator.s-right    { background: var(--strand-right); }
-  .strand-indicator.s-timeline { background: var(--strand-timeline); }
-  .strand-indicator.s-decision { background: var(--strand-decision); }
-  .strand-indicator.s-keystone { background: var(--strand-keystone); }
-
-  /* ── FOI pathway preview ──
-     Shared step component with /pathways/making-an-foi-request/.
-     Keep the .foi-step* rules here in sync with the pathway page. ── */
-  .foi-timeline {
-    list-style: none;
-    margin-top: 20px;
-  }
-  .foi-step {
-    display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 18px;
-    position: relative;
-    padding-bottom: 26px;
-  }
-  .foi-step:not(:last-child)::before {
-    content: "";
-    position: absolute;
-    left: 23px;
-    top: 52px;
-    bottom: 0;
-    width: 2px;
-    background: var(--border);
-  }
-  .foi-step-num {
-    width: 48px;
-    height: 48px;
-    border-radius: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Literata', Georgia, serif;
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--text-muted);
-    position: relative;
-    z-index: 1;
-  }
-  .foi-step--keystone .foi-step-num {
-    background: var(--strand-keystone);
-    color: #fff;
-    border-color: var(--strand-keystone);
-  }
-  .foi-step-content { padding-top: 2px; }
-  .foi-step-head {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 6px;
-    flex-wrap: wrap;
-  }
-  .foi-step-icon { width: 30px; height: 30px; flex-shrink: 0; }
-  .foi-step-icon svg { width: 100%; height: 100%; display: block; }
-  .foi-step-title {
-    font-family: 'Literata', Georgia, serif;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--text);
-    line-height: 1.25;
-  }
-  .foi-step-sentence {
-    color: var(--text-soft);
-    font-size: 16px;
-    line-height: 1.7;
-    margin-bottom: 12px;
-  }
-  .foi-step-detail {
-    background: var(--bg);
-    border-left: 3px solid var(--border);
-    border-radius: 0 8px 8px 0;
-    padding: 14px 18px;
-    font-size: 15px;
-    line-height: 1.7;
-    color: var(--text-soft);
-  }
-  .foi-step-tag {
-    font-family: 'Lexend Deca', sans-serif;
-    font-size: 10px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    font-weight: 500;
-    padding: 3px 10px;
-    border-radius: 4px;
-  }
-
-  /* Semantic colouring — 4-colour master key */
-  .foi-step--right    .foi-step-icon { color: var(--strand-right); }
-  .foi-step--right    .foi-step-tag  { background: var(--strand-right-bg); color: var(--strand-right); }
-  .foi-step--right    .foi-step-detail { border-left-color: var(--strand-right); }
-
-  .foi-step--decision .foi-step-icon { color: var(--strand-decision); }
-  .foi-step--decision .foi-step-tag  { background: var(--strand-decision-bg); color: var(--strand-decision); }
-  .foi-step--decision .foi-step-detail { border-left-color: var(--strand-decision); }
-
-  /* Neutral process steps — no semantic colour, no tag */
-  .foi-step--process  .foi-step-icon { color: var(--text-muted); }
-
-  .foi-preview-cta { margin-top: 14px; }
-
-  /* ── Values grid ── */
-  .values {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 40px;
-  }
-  .value-card {
-    background: var(--surface-raised);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 28px;
-    transition: transform 0.15s ease, box-shadow 0.2s ease;
-  }
-  .value-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
-  }
-  .value-card h3 {
-    font-family: 'Literata', Georgia, serif;
-    font-size: 17px;
-    font-weight: 500;
-    margin-bottom: 8px;
-    color: var(--text);
-  }
-  .value-card p {
-    font-size: 15px;
-    color: var(--text-soft);
-    line-height: 1.75;
-  }
-  .value-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
-    margin-bottom: 14px;
-    font-size: 18px;
-  }
-  .value-icon.vi-teal   { background: var(--teal-light);              color: var(--teal); }
-  .value-icon.vi-copper { background: var(--copper-bg);               color: var(--copper); }
-  .value-icon.vi-stone  { background: rgba(139,115,85,0.08);          color: var(--stone); }
-
-  /* ── Founder ── */
-  .founder-intro {
-    display: flex;
-    gap: 24px;
-    align-items: center;
-    margin-top: 8px;
-  }
-  .founder-portrait {
-    flex: 0 0 auto;
-    width: clamp(100px, 14vw, 140px);
-    aspect-ratio: 1 / 1;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 2px solid var(--border);
-    background: var(--surface);
-    box-shadow: 0 8px 24px rgba(90,78,64,0.12);
-  }
-  .founder-portrait img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-  .founder-bio { flex: 1 1 auto; min-width: 0; }
-  .founder-bio p {
-    font-size: 16px;
-    color: var(--text-soft);
-    line-height: 1.85;
-  }
-  .founder-bio .founder-meta {
-    margin-top: 10px;
-    font-size: 14px;
-    color: var(--text-muted);
-  }
-
-  /* ── Responsive ── */
-  @media (max-width: 768px) {
-    .hero h1 { font-size: 32px; }
-    .hero { padding: 48px 24px 32px; }
-    .values { grid-template-columns: 1fr; }
-    .strand-legend { gap: 12px; }
-  }
-  @media (max-width: 640px) {
-    .founder-intro { flex-direction: column; gap: 16px; align-items: flex-start; }
-    .founder-portrait { width: 120px; }
-    .section { padding: 48px 20px; }
-  }
-</style>
 </head>
 <body>
 
 <div id="lk-nav"></div>
-<div id="lk-mobile-menu"></div>
 
 <main id="main">
 
-  <!-- ─── Hero ─── -->
-  <section class="hero">
-    <h1>See the path through <em>your legal process</em></h1>
-    <p class="hero-sub">LightKey breaks down legal steps so you can follow them. Built for everyone — especially people who process information differently.</p>
-    <p class="hero-institutional">An accessibility project of <a href="https://glasscase.org">GlassCase®</a>, the civic-legal lab that maps how law works in Australia.</p>
-    <a href="#explainer" class="cta-primary">Enter the archway →</a>
-
-    <div class="arch-visual" role="img" aria-label="Keystone arch representing structural support for legal navigation">
-      <svg class="arch-svg" viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M40 190 L40 100 Q40 30 160 30 Q280 30 280 100 L280 190" stroke="#8B7355" stroke-width="2" fill="none"/>
-        <path d="M145 30 L148 16 L172 16 L175 30" stroke="#9A5530" stroke-width="2" fill="rgba(154,85,48,0.08)"/>
-        <circle cx="160" cy="22" r="2.5" stroke="#9A5530" stroke-width="1" fill="none"/>
-        <line x1="160" y1="24.5" x2="160" y2="28" stroke="#9A5530" stroke-width="1"/>
-        <line x1="80"  y1="56"  x2="68"  y2="72"  stroke="#8B7355" stroke-width="0.8" opacity="0.3"/>
-        <line x1="240" y1="56"  x2="252" y2="72"  stroke="#8B7355" stroke-width="0.8" opacity="0.3"/>
-        <line x1="56"  y1="82"  x2="48"  y2="104" stroke="#8B7355" stroke-width="0.8" opacity="0.3"/>
-        <line x1="264" y1="82"  x2="272" y2="104" stroke="#8B7355" stroke-width="0.8" opacity="0.3"/>
-        <line x1="30"  y1="190" x2="290" y2="190" stroke="#8B7355" stroke-width="1.5"/>
-        <ellipse cx="160" cy="188" rx="60" ry="6" fill="rgba(154,85,48,0.06)"/>
-        <line x1="80"  y1="188" x2="240" y2="188" stroke="#3D7A8A" stroke-width="0.8" opacity="0.35"/>
-      </svg>
+  <!-- Hero -->
+  <section class="home-hero">
+    <div class="home-hero__text">
+      <h1><span class="visually-hidden">LightKey</span><span aria-hidden="true">Light<br><i>Key</i></span></h1>
+      <p class="tagline-tags"><span class="t-see">See the path through</span> <span class="t-yours">your legal process</span></p>
+      <p class="home-hero__lede">LightKey breaks down legal steps so you can follow them. Built for everyone — especially people who process information differently.</p>
+      <p class="home-hero__note">An accessibility project of <a href="https://glasscase.org">GlassCase®</a>, the civic-legal lab that maps how law works in Australia.</p>
+      <div class="home-hero__actions">
+        <a href="#explainer" class="btn btn-primary">Enter the archway</a>
+        <a href="/pathways/making-an-foi-request/" class="btn btn-secondary">See the full pathway</a>
+      </div>
     </div>
+    <svg class="mark" viewBox="6 2 88 94" role="img" aria-label="The LightKey mark: an arch with a copper keystone, and a teal threshold to step over">
+      <path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="#8B7355" stroke-width="9"/>
+      <g fill="none" stroke="#F5F0E8" stroke-width="1.5">
+        <path d="M17 73 H27 M17 60 H27 M73 73 H83 M73 60 H83"/>
+        <path d="M20.3 31.3 L29.8 35.6 M31.7 18.9 L36.7 28 M79.7 31.3 L70.2 35.6 M68.3 18.9 L63.3 28"/>
+      </g>
+      <path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="#9A5530"/>
+      <circle cx="50" cy="14.4" r="2.5" fill="#F5F0E8"/>
+      <path d="M50 14.4 V20.5" fill="none" stroke="#F5F0E8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M35 76 H65" fill="none" stroke="#3D7A8A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M12 88 H88" fill="none" stroke="#5C4D3A" stroke-width="7" stroke-linecap="round"/>
+    </svg>
   </section>
 
-  <!-- ─── Legal Pathway Explainer ─── -->
-  <section class="section" id="explainer">
-    <div class="lk-section-label">Legal Pathway Visual Explainer</div>
-    <h2>Making an FOI Request</h2>
-    <p class="lk-lead">Each step is colour-coded by what kind of step it is. Here are the first three &mdash; open the full pathway for all eight.</p>
+  <!-- Legal pathway explainer -->
+  <section class="pathway" id="explainer" aria-labelledby="explainer-title">
+    <div class="wrap">
+      <div class="pathway__head">
+        <div>
+          <p class="pathway__kicker">Legal pathway visual explainer</p>
+          <h2 class="section-title" id="explainer-title">Making an FOI Request</h2>
+          <p class="section-lead">Each step is colour-coded by what kind of step it is. Here are the first three &mdash; open the full pathway for all eight.</p>
+        </div>
+        <div class="legend" role="img" aria-label="Legend: teal marks a right, stone marks a decision, copper marks a timeline, red marks the keystone step">
+          <span class="legend__label">Reading the pathway</span>
+          <span class="legend__keys">
+            <span class="key k-right"><i></i><b>Right</b></span>
+            <span class="key k-decision"><i></i><b>Decision</b></span>
+            <span class="key k-timeline"><i></i><b>Timeline</b></span>
+            <span class="key k-keystone"><i></i><b>Keystone</b></span>
+          </span>
+        </div>
+      </div>
 
-    <div class="lk-section-label">Reading the pathway</div>
-    <div class="strand-legend" role="img" aria-label="Legend: teal indicates rights, copper indicates timelines, stone indicates decision points">
-      <div class="strand-legend-item">
-        <div class="strand-indicator s-right"></div>
-        <span>Right</span>
-      </div>
-      <div class="strand-legend-item">
-        <div class="strand-indicator s-decision"></div>
-        <span>Decision</span>
-      </div>
-      <div class="strand-legend-item">
-        <div class="strand-indicator s-timeline"></div>
-        <span>Timeline</span>
-      </div>
-      <div class="strand-legend-item">
-        <div class="strand-indicator s-keystone"></div>
-        <span>Keystone</span>
-      </div>
-    </div>
+      <h3 class="steps-label">The first three steps</h3>
+      <ol class="steps">
 
-    <div class="lk-section-label">The first three steps</div>
-    <ol class="foi-timeline">
-
-      <li class="foi-step foi-step--right">
-        <div class="foi-step-num">01</div>
-        <div class="foi-step-content">
-          <div class="foi-step-head">
-            <div class="foi-step-icon" aria-hidden="true">
+        <li class="step step--right">
+          <div class="step__top">
+            <span class="step__num">01</span>
+            <span class="step__icon" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="24" cy="22" r="7"/>
                 <path d="M11 50 C11 38 17 34 24 34 C31 34 37 38 37 50"/>
                 <path d="M44 18 C44 13 48 11 51 11 C55 11 58 14 58 18 C58 22 54 23 51 26 L51 30"/>
                 <circle cx="51" cy="36" r="1.5" fill="currentColor" stroke="none"/>
               </svg>
-            </div>
-            <h3 class="foi-step-title">Name the concern</h3>
-            <span class="foi-step-tag">Right</span>
+            </span>
+            <span class="key k-right"><i></i><b>Right</b></span>
           </div>
-          <p class="foi-step-sentence">What happened? What record would show it?</p>
-          <div class="foi-step-detail">FOI is for documents &mdash; not questions, complaints or appeals. Work out what you want to know, then ask for the records that would show it.</div>
-        </div>
-      </li>
+          <h4 class="step__title">Name the concern</h4>
+          <p class="step__sentence">What happened? What record would show it?</p>
+          <p class="step__detail">FOI is for documents &mdash; not questions, complaints or appeals. Work out what you want to know, then ask for the records that would show it.</p>
+        </li>
 
-      <li class="foi-step foi-step--decision">
-        <div class="foi-step-num">02</div>
-        <div class="foi-step-content">
-          <div class="foi-step-head">
-            <div class="foi-step-icon" aria-hidden="true">
+        <li class="step step--decision">
+          <div class="step__top">
+            <span class="step__num">02</span>
+            <span class="step__icon" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M32 56 L32 38"/>
                 <path d="M32 38 L18 18"/>
@@ -509,20 +202,18 @@
                 <circle cx="46" cy="18" r="3" fill="currentColor" stroke="none"/>
                 <circle cx="32" cy="56" r="3" fill="currentColor" stroke="none"/>
               </svg>
-            </div>
-            <h3 class="foi-step-title">Choose pathway</h3>
-            <span class="foi-step-tag">Decision</span>
+            </span>
+            <span class="key k-decision"><i></i><b>Decision</b></span>
           </div>
-          <p class="foi-step-sentence">FOI gets documents. Review challenges decisions. Correction fixes records.</p>
-          <div class="foi-step-detail">Documents you don&rsquo;t have &rarr; FOI. A record that&rsquo;s wrong about you &rarr; correction. Disagree with a decision &rarr; review. The wrong pathway wastes time.</div>
-        </div>
-      </li>
+          <h4 class="step__title">Choose pathway</h4>
+          <p class="step__sentence">FOI gets documents. Review challenges decisions. Correction fixes records.</p>
+          <p class="step__detail">Documents you don&rsquo;t have &rarr; FOI. A record that&rsquo;s wrong about you &rarr; correction. Disagree with a decision &rarr; review. The wrong pathway wastes time.</p>
+        </li>
 
-      <li class="foi-step foi-step--process">
-        <div class="foi-step-num">03</div>
-        <div class="foi-step-content">
-          <div class="foi-step-head">
-            <div class="foi-step-icon" aria-hidden="true">
+        <li class="step step--process">
+          <div class="step__top">
+            <span class="step__num">03</span>
+            <span class="step__icon" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M6 54 L58 54"/>
                 <path d="M8 22 L32 8 L56 22"/>
@@ -533,71 +224,92 @@
                 <line x1="36" y1="26" x2="36" y2="50"/>
                 <line x1="44" y1="26" x2="44" y2="50"/>
               </svg>
-            </div>
-            <h3 class="foi-step-title">Find the agency</h3>
+            </span>
           </div>
-          <p class="foi-step-sentence">Send it to the body most likely to hold the documents.</p>
-          <div class="foi-step-detail">Pick the most likely record-holder &mdash; department, regulator, public authority or minister&rsquo;s office. Don&rsquo;t send the same broad request to everyone.</div>
-        </div>
-      </li>
+          <h4 class="step__title">Find the agency</h4>
+          <p class="step__sentence">Send it to the body most likely to hold the documents.</p>
+          <p class="step__detail">Pick the most likely record-holder &mdash; department, regulator, public authority or minister&rsquo;s office. Don&rsquo;t send the same broad request to everyone.</p>
+        </li>
 
-    </ol>
+      </ol>
 
-    <div class="foi-preview-cta">
-      <a href="/pathways/making-an-foi-request/" class="cta-primary">See the full pathway &rarr;</a>
+      <h3 class="steps-label">The next five, in the full pathway</h3>
+      <ol class="steps-more" start="4">
+        <li><span class="steps-more__num">04</span><span class="steps-more__title">Frame request</span><span class="key k-keystone"><i></i><b>Keystone</b></span></li>
+        <li><span class="steps-more__num">05</span><span class="steps-more__title">Send request</span><span class="key"></span></li>
+        <li><span class="steps-more__num">06</span><span class="steps-more__title">Wait or respond</span><span class="key k-timeline"><i></i><b>Timeline</b></span></li>
+        <li><span class="steps-more__num">07</span><span class="steps-more__title">Read decision</span><span class="key k-decision"><i></i><b>Decision</b></span></li>
+        <li><span class="steps-more__num">08</span><span class="steps-more__title">Choose next step</span><span class="key k-decision"><i></i><b>Decision</b></span></li>
+      </ol>
+
+      <div class="pathway__cta">
+        <a href="/pathways/making-an-foi-request/" class="btn btn-primary">See the full pathway</a>
+      </div>
     </div>
   </section>
 
-  <!-- ─── Values ─── -->
-  <section class="section">
-    <div class="lk-section-label">What holds us up</div>
-    <h2>Why this design?</h2>
-    <p class="lk-lead">Clear layout. Wide spacing. Still pages. You control the pace. Our aim is to test and refine every guide with accessibility advocates, neurodivergent people and legal practitioners.</p>
-
-    <div class="values">
-      <div class="value-card">
-        <div class="value-icon vi-teal" aria-hidden="true">◇</div>
+  <!-- Values -->
+  <section class="section" aria-labelledby="values-title">
+    <div class="wrap">
+      <h2 class="section-title" id="values-title">Why this design?</h2>
+      <p class="section-lead">Clear layout. Wide spacing. Still pages. You control the pace. Our aim is to test and refine every guide with accessibility advocates, neurodivergent people and legal practitioners.</p>
+    </div>
+    <div class="values-band">
+      <div>
         <h3>Grounded design</h3>
         <p>Warm colours. Clear layout. Wide spacing and fonts chosen for easy reading. How you feel matters as much as what you read.</p>
       </div>
-      <div class="value-card">
-        <div class="value-icon vi-copper" aria-hidden="true">◎</div>
+      <div>
         <h3>Strand-coded clarity</h3>
         <p>Each step is colour-coded. Rights are teal. Timelines are copper. Decisions are stone. You can always tell what kind of step you are on.</p>
       </div>
-      <div class="value-card">
-        <div class="value-icon vi-stone" aria-hidden="true">△</div>
+      <div>
         <h3>Built to last</h3>
         <p>No animations. No moving parts. The page stays still so you can read it at your own pace. Stability is an accessibility feature.</p>
       </div>
     </div>
   </section>
 
-  <!-- ─── Founder ─── -->
-  <section class="section">
-    <div class="lk-section-label">About the founder</div>
-    <h2>Jay Spudvilas</h2>
-    <div class="founder-intro">
-      <div class="founder-portrait">
-        <img src="/portrait.png" alt="Jay Spudvilas (Jayden Spudvilas-Powell), public-sector governance and legal-design practitioner" title="Jay Spudvilas — Governance Practitioner & University of Melbourne JD Candidate" width="320" height="426" loading="lazy" decoding="async" />
-      </div>
-      <div class="founder-bio">
+  <!-- Founder -->
+  <section class="section wrap" aria-labelledby="founder-title">
+    <p class="pathway__kicker">About the founder</p>
+    <h2 class="section-title" id="founder-title">Jay Spudvilas</h2>
+    <div class="founder">
+      <span class="portrait"><img src="/portrait.png" alt="Jay Spudvilas (Jayden Spudvilas-Powell), public-sector governance and legal-design practitioner" title="Jay Spudvilas — Governance Practitioner &amp; University of Melbourne JD Candidate" width="320" height="426" loading="lazy" decoding="async"></span>
+      <div class="founder__bio">
         <p>Jay Spudvilas is an education leader and researcher who is studying for a Juris Doctor at the University of Melbourne. He has twelve years of experience in public schools: building evidence systems, meeting legal requirements, and designing records that hold up under review.</p>
-        <p class="founder-meta">
-          LightKey is a <a href="https://glasscase.org">GlassCase</a> initiative. Research identity: <a href="https://orcid.org/0009-0000-0945-0380" target="_blank" rel="noopener">ORCID 0009-0000-0945-0380</a>
-        </p>
-        <p class="founder-meta">We aim to develop LightKey in consultation with accessibility advocates, neurodivergent people and legal practitioners. If you would like to help, contact <a href="mailto:research@glasscase.org">research@glasscase.org</a>.</p>
+        <p>LightKey is a <a href="https://glasscase.org">GlassCase</a> initiative. Research identity: <a href="https://orcid.org/0009-0000-0945-0380" target="_blank" rel="noopener">ORCID 0009-0000-0945-0380</a></p>
+        <p>We aim to develop LightKey in consultation with accessibility advocates, neurodivergent people and legal practitioners. If you would like to help, contact <a href="mailto:research@glasscase.org">research@glasscase.org</a>.</p>
       </div>
     </div>
+  </section>
+
+  <!-- GlassCase -->
+  <section class="section wrap" aria-labelledby="glasscase-title">
+    <a class="sibling sibling--glasscase" href="https://glasscase.org">
+      <span class="sibling__text">
+        <span class="sibling__kicker">LightKey is a GlassCase initiative</span>
+        <span class="sibling__name" id="glasscase-title">Glass<i>/</i>Case</span>
+        <span class="sibling__desc">The civic-legal lab that maps how law works in Australia.</span>
+        <span class="sibling__go">Visit GlassCase<svg width="11" height="11" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 8 L8 2 M3.5 2 H8 V6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </span>
+      <svg class="sibling__mark" viewBox="0 6 140 88" aria-hidden="true" focusable="false">
+        <path d="M9 50 H33" fill="none" stroke="#E8F4F8" stroke-width="12" stroke-linecap="round"/>
+        <path d="M45 10 L79 50 L45 50 Z" fill="#E8F4F8"/>
+        <path d="M45 50 L79 50 L45 90 Z" fill="#8FB4D6"/>
+        <path d="M96.4 38.3 L125.4 18.7" fill="none" stroke="#4A9FD8" stroke-width="12" stroke-linecap="round"/>
+        <path d="M100 50 H131" fill="none" stroke="#3ABEF9" stroke-width="12" stroke-linecap="round"/>
+        <path d="M96.4 61.7 L125.4 81.3" fill="none" stroke="#F4C430" stroke-width="12" stroke-linecap="round"/>
+      </svg>
+    </a>
   </section>
 
 </main>
 
 <div id="lk-footer"></div>
 
-
-<script src="/js/main.js?v=20260228"></script>
-<script src="/js/components.js?v=20260520"></script>
+<script src="/js/main.js?v=20261130"></script>
+<script src="/js/components.js?v=20261130"></script>
 
 </body>
 </html>
