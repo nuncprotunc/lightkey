@@ -1,89 +1,152 @@
 /**
- * LightKey — Shared Component System
+ * LightKey — shared component system
  *
- * Injects nav and footer into every page automatically.
- * New pages only need:
+ * Injects the header and footer into every page. A page only needs:
  *   <div id="lk-nav"></div>
  *   <div id="lk-footer"></div>
  *   <script src="/js/components.js"></script>
  *
- * Nav links, footer text, and branding are maintained here — one place only.
+ * Nav links, footer text and the marks are maintained here, in one place.
+ * Styles are in /css/style.css.
  */
+
+/* The LightKey mark: an arch, its keystone, and the threshold you step over.
+   On the dark footer it switches to the light versions of the same colours. */
+function lkMark(onDark) {
+  const arch = onDark ? '#F5F0E8' : '#5C4D3A';
+  const keystone = onDark ? '#C4956A' : '#9A5530';
+  const threshold = onDark ? '#9ECFDA' : '#3D7A8A';
+  const keyhole = onDark ? '#2A2118' : '#F5F0E8';
+  return `<svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="${arch}" stroke-width="9"/>
+    <path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="${keystone}"/>
+    <circle cx="50" cy="14.4" r="2.5" fill="${keyhole}"/>
+    <path d="M50 14.4 V20.5" fill="none" stroke="${keyhole}" stroke-width="2" stroke-linecap="round"/>
+    <path d="M35 76 H65" fill="none" stroke="${threshold}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M12 88 H88" fill="none" stroke="${arch}" stroke-width="7" stroke-linecap="round"/>
+  </svg>`;
+}
+
+/* The three sites as badges, each on its own ground colour */
+const LK_FAMILY = {
+  jay: `<svg viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle cx="30" cy="30" r="30" fill="#F6F6F2"/>
+    <g transform="translate(30 30) scale(0.98)">
+      <rect x="-5.5" y="-21" width="11" height="42" rx="5.5" fill="#2F5DF5"/>
+      <rect x="-5.5" y="-21" width="11" height="42" rx="5.5" fill="#FFC933" transform="rotate(60)"/>
+      <rect x="-5.5" y="-21" width="11" height="42" rx="5.5" fill="#F9477E" transform="rotate(120)"/>
+      <path d="M11 0 L5.5 3.175 L5.5 -3.175 Z M-11 0 L-5.5 3.175 L-5.5 -3.175 Z" fill="#FF7A2F"/>
+      <path d="M5.5 9.526 L5.5 3.175 L0 6.351 Z M-5.5 -9.526 L-5.5 -3.175 L0 -6.351 Z" fill="#8B3DEB"/>
+      <path d="M-5.5 9.526 L0 6.351 L-5.5 3.175 Z M5.5 -9.526 L0 -6.351 L5.5 -3.175 Z" fill="#1DB86A"/>
+      <path d="M5.5 3.175 L0 6.351 L-5.5 3.175 L-5.5 -3.175 L0 -6.351 L5.5 -3.175 Z" fill="#2E1418"/>
+    </g>
+  </svg>`,
+  glasscase: `<svg viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle cx="30" cy="30" r="28.5" fill="#0F1730" stroke="#4A9FD8" stroke-width="3"/>
+    <g transform="translate(9 9) scale(0.42)">
+      <path d="M6 50 H25" fill="none" stroke="#E8F4F8" stroke-width="9" stroke-linecap="round"/>
+      <path d="M34 16 L62 50 L34 50 Z" fill="#E8F4F8"/>
+      <path d="M34 50 L62 50 L34 84 Z" fill="#8FB4D6"/>
+      <path d="M74.4 41.6 L92.7 29.3" fill="none" stroke="#4A9FD8" stroke-width="8" stroke-linecap="round"/>
+      <path d="M77 50 H95" fill="none" stroke="#3ABEF9" stroke-width="8" stroke-linecap="round"/>
+      <path d="M74.4 58.4 L92.7 70.7" fill="none" stroke="#F4C430" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </svg>`,
+  lightkey: `<svg viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle cx="30" cy="30" r="30" fill="#F5F0E8"/>
+    <g transform="translate(10.5 8.5) scale(0.39)">
+      <path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="#5C4D3A" stroke-width="9"/>
+      <path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="#9A5530"/>
+      <path d="M35 76 H65" fill="none" stroke="#3D7A8A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M12 88 H88" fill="none" stroke="#5C4D3A" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </svg>`
+};
+
+const LK_EXT_ICON = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 8 L8 2 M3.5 2 H8 V6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
 
 const LK = {
 
   nav: `
-    <nav class="lk-nav" role="navigation" aria-label="Site navigation">
-      <div class="lk-nav-inner">
-        <div class="lk-brand-wrap">
-        <a href="/" class="lk-brand" aria-label="LightKey home">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M6 32 L6 18 Q6 6 18 6 Q30 6 30 18 L30 32" stroke="#5C4D3A" stroke-width="1.5" fill="none"/>
-            <path d="M14 6 L15 2 L21 2 L22 6" stroke="#9A5530" stroke-width="1.5" fill="rgba(154,85,48,0.08)"/>
-            <circle cx="18" cy="3.5" r="0.8" fill="#9A5530"/>
-            <line x1="18" y1="4.3" x2="18" y2="5.5" stroke="#9A5530" stroke-width="0.8"/>
-            <line x1="10" y1="12" x2="8" y2="16" stroke="#5C4D3A" stroke-width="0.6" opacity="0.3"/>
-            <line x1="26" y1="12" x2="28" y2="16" stroke="#5C4D3A" stroke-width="0.6" opacity="0.3"/>
-            <line x1="6" y1="32" x2="30" y2="32" stroke="#5C4D3A" stroke-width="1.5"/>
-            <line x1="10" y1="31" x2="26" y2="31" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/>
-          </svg>
-          <span class="lk-brand-name">LightKey</span>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header lk-nav" id="top">
+      <div class="site-header__inner">
+        <a href="/" class="brand" aria-label="LightKey home">
+          ${lkMark(false)}
+          <span class="brand__name">Light<i>Key</i></span>
         </a>
-        </div>
-        <div class="lk-nav-right">
-          <nav class="lk-desktop-nav" aria-label="Main links">
-            <a href="/position/" data-nav="position">Position Paper</a>
-            <a href="/pathways/" data-nav="pathways">Pathways</a>
-            <span class="lk-nav-future">Guides <span class="lk-nav-badge">Building</span></span>
-            <span class="lk-nav-future">About <span class="lk-nav-badge">Building</span></span>
-            <a href="/legal/" data-nav="legal">Use &amp; Privacy</a>
-          </nav>
-          <button class="lk-a11y-toggle" id="lkReadingToggle"
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <a href="/position/" data-nav="position">Position Paper</a>
+          <a href="/pathways/" data-nav="pathways">Pathways</a>
+          <span class="site-nav__soon">Guides <span class="soon">Building</span></span>
+          <span class="site-nav__soon">About <span class="soon">Building</span></span>
+          <span class="site-nav__rule" aria-hidden="true"></span>
+          <a class="ext" href="https://glasscase.org" target="_blank" rel="noopener">GlassCase${LK_EXT_ICON}</a>
+        </nav>
+        <div class="site-header__tools">
+          <button type="button" class="toggle" id="lkReadingToggle"
                   aria-pressed="false"
-                  aria-label="Toggle relaxed reading spacing"
+                  aria-label="Relaxed reading"
                   title="Wider line spacing for easier reading">
-            <span class="toggle-icon" aria-hidden="true">Aa</span>
-            <span>Relaxed reading</span>
+            <b aria-hidden="true">Aa</b><span class="toggle__label">Relaxed reading</span>
           </button>
-          <button class="lk-mobile-btn" id="lkMobileBtn"
-                  aria-label="Toggle menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-          </button>
+          <button type="button" class="toggle menu-button" id="lkMenuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
         </div>
       </div>
-    </nav>
-  `,
-
-  mobileMenu: `
-    <div class="lk-mobile-menu" id="lkMobileMenu" aria-hidden="true">
-      <div class="lk-mobile-menu-header">
-        <div class="lk-mobile-menu-title">LightKey</div>
-      </div>
-      <nav aria-label="Mobile navigation">
-        <a href="/" data-nav="home">Home</a>
-        <a href="/position/" data-nav="position">Position Paper</a>
-        <a href="/pathways/" data-nav="pathways">Pathways</a>
-        <span class="lk-mobile-future">Guides <span class="lk-nav-badge">Building</span></span>
-        <span class="lk-mobile-future">About <span class="lk-nav-badge">Building</span></span>
-        <a href="/legal/" data-nav="legal">Use &amp; Privacy</a>
-      </nav>
-    </div>
-    <div class="lk-mobile-overlay" id="lkMobileOverlay"></div>
+    </header>
   `,
 
   footer: `
-    <footer class="lk-footer">
-      <div class="lk-footer-bottom">
-        <div class="lk-footer-copyright">
-          &copy; 2026 LightKey &middot; A <a href="https://glasscase.org">GlassCase</a> Initiative &middot; <a href="/position/">Position Paper</a> &middot; <a href="/legal/">Use &amp; Privacy</a>
+    <footer class="site-footer lk-footer" id="contact">
+      <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="site-footer__inner">
+        <div class="site-footer__top">
+          <div>
+            ${lkMark(true)}
+            <p class="site-footer__title">Get in touch</p>
+            <a class="site-footer__email" href="mailto:research@glasscase.org">research@glasscase.org</a>
+            <p class="site-footer__tagline">LightKey. Making law accessible.</p>
+          </div>
+          <nav class="site-footer__cols" aria-label="Site and project links">
+            <div class="site-footer__col">
+              <h2>Site</h2>
+              <a href="/">Home</a>
+              <a href="/pathways/">Pathways</a>
+              <a href="/position/">Position Paper</a>
+              <a href="/legal/">Use &amp; Privacy</a>
+              <a href="#" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</a>
+            </div>
+            <div class="site-footer__col">
+              <h2>Pathways</h2>
+              <a href="/pathways/making-an-foi-request/">Making an FOI Request</a>
+            </div>
+          </nav>
         </div>
-        <p class="lk-footer-disclaimer">Led by Jay Spudvilas. Built in Australia. Made for everyone who believes fairness should be visible.</p>
-        <p class="lk-footer-disclaimer">Information only, not legal advice. See <a href="/legal/">Use &amp; Privacy</a> for full terms. &middot; <a href="#" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</a></p>
-        <p class="lk-footer-disclaimer">GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499" target="_blank" rel="noopener">registered trade mark</a> of Jayden Spudvilas-Powell.</p>
+        <div class="family">
+          <span class="family__label">The three sites</span>
+          <a href="https://jayspudvilas.com/">${LK_FAMILY.jay}<span>Jay Spudvilas</span></a>
+          <a href="https://glasscase.org/">${LK_FAMILY.glasscase}<span>GlassCase</span></a>
+          <a href="/" aria-current="true">${LK_FAMILY.lightkey}<span>LightKey</span></a>
+          <a class="site-footer__totop" href="#top">Back to top<svg width="11" height="11" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M5 9 V1.5 M1.5 5 L5 1.5 L8.5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        </div>
+        <div class="site-footer__bottom">
+          <p class="site-footer__copyright">&copy; 2026 LightKey. A <a href="https://glasscase.org">GlassCase</a> initiative.</p>
+          <p>Led by Jay Spudvilas. Built in Australia. Made for everyone who believes fairness should be visible.</p>
+          <p>Information only, not legal advice. See <a href="/legal/">Use &amp; Privacy</a> for full terms.</p>
+          <p>GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499" target="_blank" rel="noopener">registered trade mark</a> of Jayden Spudvilas-Powell.</p>
+        </div>
       </div>
     </footer>
   `
 };
+
+function lkStore(key, value) {
+  try {
+    if (value === undefined) return localStorage.getItem(key);
+    localStorage.setItem(key, value);
+  } catch (e) { /* storage blocked: preferences just won't persist */ }
+  return null;
+}
 
 function lkInjectComponents() {
   const navEl    = document.getElementById('lk-nav');
@@ -91,65 +154,65 @@ function lkInjectComponents() {
   const footerEl = document.getElementById('lk-footer');
 
   if (navEl)    navEl.outerHTML    = LK.nav;
-  if (menuEl)   menuEl.outerHTML   = LK.mobileMenu;
+  if (menuEl)   menuEl.remove();   // the menu now opens inside the header
   if (footerEl) footerEl.outerHTML = LK.footer;
 
   lkSetActiveNav();
-  lkInitMobileMenu();
+  lkInitMenu();
   lkInitReadingToggle();
 }
 
 function lkSetActiveNav() {
   const path = window.location.pathname;
-  let key = 'home';
+  let key = '';
   if (path.startsWith('/pathways'))  key = 'pathways';
   else if (path.startsWith('/guides'))    key = 'guides';
   else if (path.startsWith('/about'))     key = 'about';
-  else if (path.startsWith('/resources')) key = 'resources';
   else if (path.startsWith('/position'))  key = 'position';
-  else if (path.startsWith('/legal'))     key = 'legal';
+  if (!key) return;
 
-  document.querySelectorAll('[data-nav="' + key + '"]').forEach(function(el) {
-    el.classList.add('active');
+  document.querySelectorAll('.site-nav [data-nav="' + key + '"]').forEach(function(el) {
+    el.setAttribute('aria-current', 'page');
   });
 }
 
-function lkInitMobileMenu() {
-  const btn     = document.getElementById('lkMobileBtn');
-  const menu    = document.getElementById('lkMobileMenu');
-  const overlay = document.getElementById('lkMobileOverlay');
-  if (!btn || !menu || !overlay) return;
+function lkInitMenu() {
+  const btn = document.getElementById('lkMenuButton');
+  const nav = document.getElementById('siteNav');
+  if (!btn || !nav) return;
 
-  function open() {
-    menu.classList.add('active');
-    overlay.classList.add('active');
-    btn.setAttribute('aria-expanded', 'true');
-    menu.setAttribute('aria-hidden', 'false');
-  }
-  function close() {
-    menu.classList.remove('active');
-    overlay.classList.remove('active');
-    btn.setAttribute('aria-expanded', 'false');
-    menu.setAttribute('aria-hidden', 'true');
+  function set(open) {
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'Close' : 'Menu';
   }
 
   btn.addEventListener('click', function() {
-    menu.classList.contains('active') ? close() : open();
+    set(!nav.classList.contains('is-open'));
   });
-  overlay.addEventListener('click', close);
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') close();
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) set(false);
   });
 }
 
 function lkInitReadingToggle() {
   const btn = document.getElementById('lkReadingToggle');
   if (!btn) return;
+
+  function apply(on) {
+    btn.setAttribute('aria-pressed', String(on));
+    document.body.classList.toggle('reading-relaxed', on);
+  }
+
+  apply(lkStore('lightkey-reading') === 'relaxed');
   btn.addEventListener('click', function() {
-    const pressed = btn.getAttribute('aria-pressed') === 'true';
-    btn.setAttribute('aria-pressed', String(!pressed));
-    document.body.classList.toggle('reading-relaxed', !pressed);
+    const on = btn.getAttribute('aria-pressed') !== 'true';
+    apply(on);
+    lkStore('lightkey-reading', on ? 'relaxed' : 'standard');
   });
 }
 
-document.addEventListener('DOMContentLoaded', lkInjectComponents);
+// On every page this script sits at the end of <body>, so the placeholders
+// already exist: build the header straight away to avoid a layout jump.
+if (document.getElementById('lk-nav') || document.readyState !== 'loading') lkInjectComponents();
+else document.addEventListener('DOMContentLoaded', lkInjectComponents);

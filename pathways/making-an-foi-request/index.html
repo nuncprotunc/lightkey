@@ -96,8 +96,8 @@
 <link rel="apple-touch-icon" sizes="128x128" href="/favicon-128.png" />
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/fonts.css?v=20261130">
-<link rel="stylesheet" href="/css/style.css?v=2026-11-30">
+<link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
+<link rel="stylesheet" href="/css/style.css?v=2026-11-30b">
 <style>
   /* ═══════════════════════════════════════════════════════
      Page-specific styles — pathways/making-an-foi-request only
@@ -975,6 +975,115 @@
     }
     p, li { orphans: 2; widows: 2; }
   }
+
+  /* ─── Shared design layer (December 2026) ─────────────────────────────
+     Brings the pathway into the design shared by lightkey.org,
+     glasscase.org and jayspudvilas.com: display headings, square panels,
+     pill controls, arch-shaped step numbers. Presentation only: no
+     element, script or wording on this page changes. Screen only, so the
+     one-page printed pathway is exactly as before. */
+  @media screen {
+    .foi-hero, .foi-scope, .foi-section { max-width: var(--max); padding-left: var(--gutter); padding-right: var(--gutter); }
+    .foi-hero { padding-top: 40px; }
+    .foi-status {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 12px;
+      border-radius: 999px;
+      background: var(--copper);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      text-transform: none;
+    }
+    .foi-hero h1 {
+      margin-top: 16px;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(44px, 7vw, 100px);
+      line-height: 0.92;
+      letter-spacing: -0.035em;
+      word-spacing: normal;
+    }
+    .foi-lead { margin-top: 18px; max-width: 62ch; font-size: clamp(18px, 1.5vw, 20px); color: var(--text); }
+    .foi-scope-inner { border-radius: 0; border: 0; border-left: 6px solid var(--copper); }
+    .foi-section { padding-top: clamp(40px, 5vw, 56px); }
+    .foi-section-label {
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .foi-section h2 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(28px, 3.2vw, 40px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      word-spacing: normal;
+    }
+    /* Legend: the same square keys as the homepage */
+    .foi-legend { border: 0; border-top: 2px solid var(--line); border-radius: 0; background: transparent; padding: 16px 0 0; gap: 10px 24px; }
+    .foi-legend-item { font-size: 15px; color: var(--text); letter-spacing: 0; }
+    .foi-legend-swatch { width: 14px; height: 14px; border-radius: 0; }
+    /* Controls: pills */
+    .foi-view-switch-label { font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--text-soft); }
+    .foi-view-switch { border: 2px solid var(--line); border-radius: 999px; background: transparent; }
+    .foi-view-switch label { border-radius: 999px; font-size: 15px; padding: 8px 18px; }
+    .foi-print-btn, .foi-mail-btn {
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .foi-print-btn { border: 2px solid var(--line); background: transparent; color: var(--text); }
+    .foi-print-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
+    .foi-mail-btn { display: inline-flex; align-items: center; }
+    /* Tiles and steps: square panels; the strand colour stays on the left edge */
+    .foi-tile, .foi-step-detail, .foi-formula, .foi-step-option, .foi-keystone-card, .foi-mini-card,
+    .foi-notes-card, .foi-how-card, .foi-feedback, .foi-rationale, .foi-doc-chip, .foi-ph { border-radius: 0; }
+    .foi-tag, .foi-step-tag {
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      text-transform: none;
+    }
+    /* Step numbers sit in a small arch, as on the homepage */
+    .foi-tile-num {
+      padding: 6px 10px 3px;
+      border-radius: 18px 18px 0 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .foi-tile.s-keystone .foi-tile-num { background: var(--strand-keystone); color: #FFFFFF; }
+    .foi-step-num {
+      height: 54px;
+      padding-top: 6px;
+      border: 0;
+      border-radius: 24px 24px 0 0;
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--display);
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .foi-step:not(:last-child)::before { top: 54px; }
+    .foi-mc-label, .foi-rationale-label, .foi-version-grid dt {
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .foi-kc-title, .foi-feedback h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.015em; word-spacing: normal; }
+  }
 </style>
 </head>
 <body>
@@ -1613,8 +1722,8 @@
 })();
 </script>
 
-<script src="/js/main.js?v=20260228"></script>
-<script src="/js/components.js?v=20260520"></script>
+<script src="/js/main.js?v=20261130"></script>
+<script src="/js/components.js?v=20261130"></script>
 
 </body>
 </html>
