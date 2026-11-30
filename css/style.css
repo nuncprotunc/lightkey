@@ -850,3 +850,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   .site-footer { margin-top: 32px; background: none; color: #000; --text: #000; --text-soft: #333; }
   a { text-decoration-thickness: 1px; }
 }
+
+/* Phones: the header already carries the mark, so the hero drops its large copy */
+@media (max-width: 760px) {
+  .home-hero .mark, .nf-main .mark { display: none; }
+}
