@@ -59,7 +59,7 @@
       "description": "Australian law gives you rights. But if you cannot see the path to use them, do you really have them? A position paper on legibility as accountability infrastructure.",
       "url": "https://lightkey.org/position/",
       "datePublished": "2026-02-28",
-      "dateModified": "2026-02-28",
+      "dateModified": "2026-12-01",
       "inLanguage": "en-AU",
       "identifier": {
         "@type": "PropertyValue",
@@ -792,6 +792,93 @@
       padding: 0;
     }
   }
+
+  /* ===== Shared design layer (December 2026) =====================================
+     Bricolage headings, square cards, sentence-case labels, arch-shaped markers.
+     Warm and quiet, like the rest of LightKey. Applies on screen and in the PDF. */
+  :root .spread { min-height: 0; padding: 72px var(--gutter); }
+  :root .spread-inner { max-width: 720px; }
+  :root .spread h1 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(44px, 6.8vw, 96px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--text);
+    margin: 18px 0 0;
+    text-wrap: balance;
+  }
+  :root .spread h1 em { font-style: normal; color: var(--copper); }
+  :root .spread h2 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(28px, 3.8vw, 42px);
+    line-height: 1.05;
+    letter-spacing: -0.028em;
+    color: var(--text);
+    text-wrap: balance;
+  }
+  :root .section-label { font: 600 14.5px/1.3 var(--body); letter-spacing: 0; text-transform: none; }
+  :root .spread p { color: var(--text); }
+  :root .lead { color: var(--text); }
+  :root .pull-quote { border-top: 3px solid var(--line); border-bottom: 1px solid var(--rule); }
+
+  /* Cover */
+  :root .pos-cover { max-width: var(--max); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 64px; align-items: start; text-align: left; }
+  :root .pos-cover > * { grid-column: 1; }
+  :root .pos-cover .pos-mark { grid-column: 2; grid-row: 1 / span 8; align-self: center; width: 100%; max-width: 400px; height: auto; }
+  :root #cover { padding-top: 40px; }
+  :root .pos-cover__kicker { margin: 0; font: 600 15px/1.3 var(--body); color: var(--teal); }
+  :root .pos-cover .lead { max-width: 560px; margin: 26px 0 0; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; }
+  :root .pos-cover .strand-legend-paper { justify-content: flex-start; margin: 26px 0 0; gap: 8px 18px; }
+  :root .pos-cover .pdf-downloads { justify-content: flex-start; flex-wrap: wrap; margin: 28px 0 0; gap: 10px; }
+  :root .pos-cover__meta { margin: 24px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+  :root .pos-cover__meta a { color: inherit; }
+  :root .pos-cover__doi { margin: 12px 0 0; }
+  @media (max-width: 860px) {
+    :root .pos-cover { grid-template-columns: minmax(0, 1fr); }
+    :root .pos-cover .pos-mark { grid-column: 1; grid-row: auto; order: -1; max-width: 200px; margin: 0 0 18px; }
+  }
+  :root .legend-item { font: 600 14px/1.3 var(--body); color: var(--text); }
+  :root .legend-swatch { border-radius: 0; }
+  :root .pdf-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 46px;
+    padding: 10px 22px;
+    border: 2px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text);
+    font: 600 15px/1.2 var(--body);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  :root .pdf-btn:first-child { background: var(--copper); border-color: var(--copper); color: #FFFFFF; }
+  :root .pdf-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
+  :root .pdf-btn:first-child:hover { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
+
+  /* Cards: square, one firm line on top */
+  :root :is(.scenario, .poc-box, .objection-card, .cta-card, .comparison-box) { border-radius: 2px; box-shadow: none; }
+  :root :is(.scenario, .objection-card, .cta-card) { border: 1px solid var(--border); border-top: 3px solid var(--line); background: var(--surface-raised); }
+  :root .poc-box { border: 2px solid var(--copper); background: var(--surface-raised); }
+  :root .evidence-content { border-radius: 2px; background: var(--surface-raised); color: var(--text); font-size: 0.86rem; }
+  :root .evidence-content p { font-size: 0.86rem; }
+  :root .evidence-content cite { font-size: 0.8rem; color: var(--text-soft); }
+  :root .evidence-toggle { min-height: 38px; padding: 6px 16px; border: 2px solid var(--line); border-radius: 999px; font: 600 14px/1.2 var(--body); letter-spacing: 0; text-transform: none; color: var(--text); }
+  :root .evidence-toggle:hover { background: var(--line); color: var(--bg); }
+  :root :is(.scenario-label, .poc-label, .cta-card h3, .comparison-box h3) { font: 600 14.5px/1.3 var(--body); letter-spacing: 0; text-transform: none; }
+  :root .cta-card h3 { color: var(--teal); }
+  :root .timeline-track, :root .scattered-chip, :root .pw-step, :root .eco-icon, :root .pw-tag { border-radius: 2px; }
+  :root .timeline-segment, :root .timeline-labels { font-size: 0.8rem; }
+  :root .scattered-chip { font-size: 0.8rem; white-space: normal; max-width: 100%; }
+  /* Numbered markers take the arch shape used on the FOI pathway */
+  :root .change-icon, :root .q-icon { border-radius: 999px 999px 2px 2px; }
+  :root .objection-q { background: transparent; font-family: var(--display); font-weight: 600; font-size: 1.12rem; letter-spacing: -0.01em; }
+  :root :is(.change-row strong, .eco-card strong) { font-family: var(--display); font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em; }
+  :root .eco-card p, :root .cta-card p, :root .objection-a p, :root .change-row p { color: var(--text); }
+  :root .progress-dot { border-radius: 0; }
+  :root .pre-footer-meta .meta-text { color: var(--text-soft); }
 </style>
 </head>
 <body>
@@ -801,45 +888,38 @@
 
 <!-- COVER -->
 <section class="spread" id="cover" data-index="0">
-  <div class="spread-inner" style="text-align:center;padding-top:2rem;">
-    <div class="section-label label-teal" style="margin-bottom:1.5rem;">A position paper from LightKey.org</div>
-    <h1 style="max-width:520px;margin:0 auto 1.5rem;"><strong>When the Pathway <em>Is</em> the Barrier</strong></h1>
-    <p class="lead" style="max-width:480px;margin:0 auto 2.5rem;text-align:center;">
-      Australian law gives you rights.<br>But if you cannot see the path to use them,<br>do you really have them?
-    </p>
-    <svg width="220" height="160" viewBox="0 0 220 160" style="margin:0 auto 2rem;display:block;" aria-label="LightKey archway">
-      <path d="M 40 150 L 40 70 Q 40 20, 110 16 Q 180 20, 180 70 L 180 150" stroke="#5C4D3A" stroke-width="2.5" fill="none"/>
-      <line x1="62" y1="46" x2="54" y2="62" stroke="#5C4D3A" stroke-width="0.8" opacity="0.25"/>
-      <line x1="158" y1="46" x2="166" y2="62" stroke="#5C4D3A" stroke-width="0.8" opacity="0.25"/>
-      <path d="M 98 16 L 100 6 L 120 6 L 122 16" stroke="#9A5530" stroke-width="2" fill="rgba(154,85,48,0.12)"/>
-      <circle cx="110" cy="9" r="1.5" fill="#9A5530"/>
-      <line x1="110" y1="10.5" x2="110" y2="14" stroke="#9A5530" stroke-width="1.2"/>
-      <line x1="40" y1="150" x2="180" y2="150" stroke="#5C4D3A" stroke-width="2.5"/>
-      <line x1="56" y1="148" x2="164" y2="148" stroke="#3D7A8A" stroke-width="1" opacity="0.45"/>
+  <div class="spread-inner pos-cover">
+    <p class="pos-cover__kicker">A position paper from LightKey.org</p>
+    <h1>When the Pathway <em>Is</em> the Barrier</h1>
+    <p class="lead">Australian law gives you rights. But if you cannot see the path to use them, do you really have them?</p>
+    <svg class="mark pos-mark" viewBox="6 2 88 94" role="img" aria-label="The LightKey mark: an arch with a copper keystone, and a teal threshold to step over">
+      <path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="#8B7355" stroke-width="9"/>
+      <g fill="none" stroke="#F5F0E8" stroke-width="1.5">
+        <path d="M17 73 H27 M17 60 H27 M73 73 H83 M73 60 H83"/>
+        <path d="M20.3 31.3 L29.8 35.6 M31.7 18.9 L36.7 28 M79.7 31.3 L70.2 35.6 M68.3 18.9 L63.3 28"/>
+      </g>
+      <path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="#9A5530"/>
+      <circle cx="50" cy="14.4" r="2.5" fill="#F5F0E8"/>
+      <path d="M50 14.4 V20.5" fill="none" stroke="#F5F0E8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M35 76 H65" fill="none" stroke="#3D7A8A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M12 88 H88" fill="none" stroke="#5C4D3A" stroke-width="7" stroke-linecap="round"/>
     </svg>
-    <div class="strand-legend-paper" style="justify-content:center;margin-bottom:2rem;">
+    <div class="strand-legend-paper">
       <div class="legend-item"><div class="legend-swatch" style="background:var(--teal);"></div> Right</div>
       <div class="legend-item"><div class="legend-swatch" style="background:var(--stone);"></div> Decision</div>
       <div class="legend-item"><div class="legend-swatch" style="background:var(--copper);"></div> Timeline</div>
       <div class="legend-item"><div class="legend-swatch" style="background:var(--strand-keystone);"></div> Keystone</div>
     </div>
-    <p style="font-size:0.85rem;color:var(--text-muted);text-align:center;max-width:400px;margin:0 auto;">
-      LightKey · A <a href="https://glasscase.org" style="color:var(--teal);text-decoration:none;">GlassCase®</a> initiative<br>
-      February 2026 · Version 1.0
-    </p>
-
     <div class="pdf-downloads" aria-label="Download position paper PDF">
       <a class="pdf-btn" href="/position/LightKey_Position_Paper.pdf" download>Download PDF (Light)</a>
       <a class="pdf-btn" href="/position/LightKey_Position_Paper_Dark.pdf" download>Download PDF (Dark)</a>
     </div>
-    
-    <div style="margin: 1.5rem auto 0; text-align: center; display: block;">
+    <p class="pos-cover__meta">Jay Spudvilas · LightKey · A <a href="https://glasscase.org">GlassCase®</a> initiative<br>December 2026 · Version 1.1</p>
+    <div class="pos-cover__doi">
       <a href="https://doi.org/10.5281/zenodo.18814594" target="_blank" rel="noopener">
-        <img src="/badges/doi-18814594.svg" width="194" height="20" alt="DOI: 10.5281/zenodo.18814594" style="display: inline-block;">
+        <img src="/badges/doi-18814594.svg" width="194" height="20" alt="DOI: 10.5281/zenodo.18814594">
       </a>
     </div>
-
-    <div class="nav-hint" style="text-align:center;">Scroll to read ↓</div>
   </div>
 </section>
 
@@ -1029,15 +1109,15 @@
     <div class="section-label label-teal">The bigger picture · Where LightKey sits</div>
     <h2><strong>LightKey sits within GlassCase as its public accessibility layer.</strong></h2>
     <div class="eco-card">
-      <div class="eco-icon" style="background:#1A1F2E;border-radius:10px;padding:6px;">
-        <svg width="36" height="36" viewBox="0 0 80 80" fill="none"><defs><linearGradient id="gp" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E8F4F8" stop-opacity="0.9"/><stop offset="50%" stop-color="#4A9FD8" stop-opacity="0.7"/><stop offset="100%" stop-color="#3ABEF9" stop-opacity="0.9"/></linearGradient></defs><g transform="translate(-7,0)"><line x1="8" y1="40" x2="30" y2="40" stroke="rgba(255,255,255,0.5)" stroke-width="2" opacity="0.6"/><path d="M 30 20 L 45 40 L 30 60 Z" fill="url(#gp)" stroke="#4A9FD8" stroke-width="1"/><line x1="45" y1="40" x2="72" y2="28" stroke="#4A9FD8" stroke-width="2" opacity="0.85"/><line x1="45" y1="40" x2="72" y2="40" stroke="#3ABEF9" stroke-width="2.5" opacity="0.9"/><line x1="45" y1="40" x2="72" y2="52" stroke="#F4C430" stroke-width="2" opacity="0.85"/></g></svg>
+      <div class="eco-icon" style="background:transparent;padding:0;">
+        <svg width="38" height="38" viewBox="0 0 60 60" aria-hidden="true" focusable="false"><circle cx="30" cy="30" r="28.5" fill="#0F1730" stroke="#4A9FD8" stroke-width="3"/><g transform="translate(9 9) scale(0.42)"><path d="M6 50 H25" fill="none" stroke="#E8F4F8" stroke-width="9" stroke-linecap="round"/><path d="M34 16 L62 50 L34 50 Z" fill="#E8F4F8"/><path d="M34 50 L62 50 L34 84 Z" fill="#8FB4D6"/><path d="M74.4 41.6 L92.7 29.3" fill="none" stroke="#4A9FD8" stroke-width="8" stroke-linecap="round"/><path d="M77 50 H95" fill="none" stroke="#3ABEF9" stroke-width="8" stroke-linecap="round"/><path d="M74.4 58.4 L92.7 70.7" fill="none" stroke="#F4C430" stroke-width="8" stroke-linecap="round"/></g></svg>
       </div>
       <div><strong><a href="https://glasscase.org">GlassCase.org</a> · The diagnostic layer</strong><p>Open tools that map how administrative decisions are made — where discretion lives, where delays cluster, where redactions are applied. For researchers and oversight bodies.</p></div>
     </div>
     <div class="eco-connector"></div>
     <div class="eco-card">
-      <div class="eco-icon" style="background:var(--bg);border-radius:10px;padding:4px;">
-        <svg width="38" height="38" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" fill="none"/><path d="M6 32 L6 18 Q6 6 18 6 Q30 6 30 18 L30 32" stroke="#5C4D3A" stroke-width="1.5" fill="none"/><path d="M14 6 L15 2 L21 2 L22 6" stroke="#9A5530" stroke-width="1.5" fill="rgba(154,85,48,0.15)"/><circle cx="18" cy="3.5" r="0.8" fill="#9A5530"/><line x1="18" y1="4.3" x2="18" y2="5.5" stroke="#9A5530" stroke-width="0.8"/><line x1="6" y1="32" x2="30" y2="32" stroke="#5C4D3A" stroke-width="1.5"/><line x1="10" y1="31" x2="26" y2="31" stroke="#3D7A8A" stroke-width="0.6" opacity="0.5"/></svg>
+      <div class="eco-icon" style="background:transparent;padding:0;">
+        <svg width="38" height="38" viewBox="0 0 60 60" aria-hidden="true" focusable="false"><circle cx="30" cy="30" r="29" fill="#F5F0E8" stroke="#5C4D3A" stroke-width="2"/><g transform="translate(10.5 8.5) scale(0.39)"><path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="#5C4D3A" stroke-width="9"/><path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="#9A5530"/><path d="M35 76 H65" fill="none" stroke="#3D7A8A" stroke-width="6" stroke-linecap="round"/><path d="M12 88 H88" fill="none" stroke="#5C4D3A" stroke-width="7" stroke-linecap="round"/></g></svg>
       </div>
       <div><strong><a href="https://lightkey.org">LightKey.org</a> · The public layer</strong><p>Step-by-step pathway guides for people who deal with government processes. Designed to be clear and easy to follow. Especially for people who process information differently.</p></div>
     </div>
@@ -1070,7 +1150,7 @@
   </div>
   <p style="text-align:center;font-size:1.05rem;color:var(--text);margin-top:2rem;max-width:680px;margin-left:auto;margin-right:auto;"><strong>Making the path visible. Making fairness possible.</strong></p>
   <section class="pre-footer-meta" aria-label="Citation and licence">
-    <p class="meta-text"><strong>Cite as:</strong> Jay Spudvilas, &lsquo;When the Pathway Is the Barrier: A Position Paper from LightKey&rsquo;, <em>LightKey</em> (Web Page, Version 1.0, February 2026) &lt;https://lightkey.org/position/&gt;.</p>
+    <p class="meta-text"><strong>Cite as:</strong> Jay Spudvilas, &lsquo;When the Pathway Is the Barrier: A Position Paper from LightKey&rsquo;, <em>LightKey</em> (Web Page, Version 1.1, December 2026) &lt;https://lightkey.org/position/&gt;.</p>
     <p class="meta-text"><strong>Licence:</strong> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Not legal advice.</p>
   </section>
 </section>
