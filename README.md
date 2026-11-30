@@ -1,6 +1,6 @@
 # LightKey
 
-**Making Law Accessible.** A GlassCase™ initiative.
+**Making Law Accessible.** A GlassCase® initiative.
 
 LightKey breaks legal processes into colour-coded steps you can follow. Built for everyone — especially people who process information differently. This repository contains the source for [lightkey.org](https://lightkey.org).
 
