@@ -830,22 +830,25 @@
   :root #cover { padding-top: 40px; }
   :root .pos-cover__kicker { margin: 0; font: 600 15px/1.3 var(--body); color: var(--teal); }
   :root .pos-cover .lead { max-width: 560px; margin: 26px 0 0; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; }
-  :root .pos-cover .strand-legend-paper { justify-content: flex-start; margin: 26px 0 0; gap: 8px 18px; }
-  :root .pos-cover .pdf-downloads { justify-content: flex-start; flex-wrap: wrap; margin: 28px 0 0; gap: 10px; }
+  /* Legend: one quiet row under a firm rule */
+  :root .pos-cover .strand-legend-paper { display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 0 12px; width: 100%; max-width: 480px; margin: 30px 0 0; padding-top: 12px; border-top: 3px solid var(--line); }
+  :root .pos-cover .legend-item { white-space: nowrap; font-size: clamp(12.5px, 3.6vw, 15px); }
+  :root .pos-cover .pdf-downloads { display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; margin: 26px 0 0; gap: 10px; }
+  :root .pdf-label { margin-right: 6px; font: 600 15px/1.3 var(--body); color: var(--text); }
   :root .pos-cover__meta { margin: 24px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
   :root .pos-cover__meta a { color: inherit; }
   :root .pos-cover__doi { margin: 12px 0 0; }
   @media (max-width: 860px) {
     :root .pos-cover { grid-template-columns: minmax(0, 1fr); }
-    :root .pos-cover .pos-mark { grid-column: 1; grid-row: auto; order: -1; max-width: 200px; margin: 0 0 18px; }
+    :root .pos-cover .pos-mark { grid-column: 1; grid-row: auto; order: -1; width: 120px; max-width: 120px; margin: 0 0 20px; }
   }
   :root .legend-item { font: 600 14px/1.3 var(--body); color: var(--text); }
   :root .legend-swatch { border-radius: 0; }
   :root .pdf-btn {
     display: inline-flex;
     align-items: center;
-    min-height: 46px;
-    padding: 10px 22px;
+    min-height: 42px;
+    padding: 8px 22px;
     border: 2px solid var(--line);
     border-radius: 999px;
     background: transparent;
@@ -854,9 +857,9 @@
     letter-spacing: 0;
     text-transform: none;
   }
-  :root .pdf-btn:first-child { background: var(--copper); border-color: var(--copper); color: #FFFFFF; }
+  :root .pdf-label + .pdf-btn { background: var(--copper); border-color: var(--copper); color: #FFFFFF; }
   :root .pdf-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
-  :root .pdf-btn:first-child:hover { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
+  :root .pdf-label + .pdf-btn:hover { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
 
   /* Cards: square, one firm line on top */
   :root :is(.scenario, .poc-box, .objection-card, .cta-card, .comparison-box) { border-radius: 2px; box-shadow: none; }
@@ -910,9 +913,10 @@
       <div class="legend-item"><div class="legend-swatch" style="background:var(--copper);"></div> Timeline</div>
       <div class="legend-item"><div class="legend-swatch" style="background:var(--strand-keystone);"></div> Keystone</div>
     </div>
-    <div class="pdf-downloads" aria-label="Download position paper PDF">
-      <a class="pdf-btn" href="/position/LightKey_Position_Paper.pdf" download>Download PDF (Light)</a>
-      <a class="pdf-btn" href="/position/LightKey_Position_Paper_Dark.pdf" download>Download PDF (Dark)</a>
+    <div class="pdf-downloads" role="group" aria-labelledby="pdf-label">
+      <span class="pdf-label" id="pdf-label">Download the PDF</span>
+      <a class="pdf-btn" href="/position/LightKey_Position_Paper.pdf" download aria-label="Download the PDF, light version">Light</a>
+      <a class="pdf-btn" href="/position/LightKey_Position_Paper_Dark.pdf" download aria-label="Download the PDF, dark version">Dark</a>
     </div>
     <p class="pos-cover__meta">Jay Spudvilas · LightKey · A <a href="https://glasscase.org">GlassCase®</a> initiative<br>December 2026 · Version 1.1</p>
     <div class="pos-cover__doi">
