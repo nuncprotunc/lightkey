@@ -49,8 +49,9 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261201v">
+<link rel="stylesheet" href="/css/style.css?v=20261201w">
 <link rel="stylesheet" href="/css/jurisdictions.css?v=20261201">
+<link rel="stylesheet" href="/css/pathway-print.css?v=20261201" media="print">
 <style>
   /* ═══ Challenging an FOI decision: page styles ═══ */
   .rv-wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
@@ -194,6 +195,10 @@
 </style>
 </head>
 <body>
+<div class="lk-print-head" aria-hidden="true">
+  <span class="lk-print-head__brand"><svg viewBox="0 0 100 100" focusable="false"><path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="#5C4D3A" stroke-width="9"/><path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="#9A5530"/><circle cx="50" cy="14.4" r="2.5" fill="#F5F0E8"/><path d="M50 14.4 V20.5" fill="none" stroke="#F5F0E8" stroke-width="2" stroke-linecap="round"/><path d="M35 76 H65" fill="none" stroke="#3D7A8A" stroke-width="6" stroke-linecap="round"/><path d="M12 88 H88" fill="none" stroke="#5C4D3A" stroke-width="7" stroke-linecap="round"/></svg><b>LightKey</b>Making law accessible &middot; A GlassCase&reg; initiative</span>
+  <span class="lk-print-head__where"><span class="lk-print-head__url">lightkey.org</span></span>
+</div>
 <div id="lk-nav"></div>
 <div id="lk-mobile-menu"></div>
 
@@ -204,6 +209,7 @@
       <h1 id="rv-title">Challenging an FOI Decision</h1>
       <p class="rv-lead">Refused, partly refused or still waiting? How to have an FOI decision looked at again, for every Australian government.</p>
       <p class="rv-scope"><b>General information, not legal advice.</b> Review deadlines are short and strict. Count them from your decision letter, and follow what it says. Checked 1 December 2026. <a href="/legal/#before-you-rely">Read before you rely on this</a>.</p>
+      <p class="lk-print-row"><button type="button" class="lk-print-btn" data-lk-print>Print this pathway</button></p>
     </section>
   </div>
 
@@ -503,5 +509,6 @@
 </script>
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/components.js?v=20261201c"></script>
+<script src="/js/pathway-print.js?v=20261201" defer></script>
 </body>
 </html>
