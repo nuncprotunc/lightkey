@@ -24,7 +24,7 @@
 /* Site chrome, controls and the sections that do not go on paper */
 :root :is(#lk-nav, #lk-mobile-menu, #lk-footer, .site-header, .site-footer, .lk-nav, .lk-footer, .lk-mobile-menu, .lk-mobile-overlay,
   .skip-link, #cg-banner, .lk-print-btn, .foi-print-btn,
-  .jx-intro, .jx-states, .trb-states, .jx-map, .trb-map, .jx-glance__map,
+  .jx-intro, .jx-states, .trb-states,
   .trb-legend, .rv-legend, .trb-sub, .rv-sub, .trb-step__note, .rv-step__note,
   .trb-icon, .rv-icon, .foi-doi, .foi-print-hide, .foi-print-identity, .foi-view-timeline,
   #apply-for, #hearing, #sources, #review-or-complaint, .trb-end, .rv-end) { display: none !important; }
@@ -77,10 +77,19 @@
   font-size: 7.3pt; line-height: 1.4; color: #2A2118;
 }
 
-/* The chosen tribunal or reviewer */
+/* The chosen tribunal or reviewer, with the map of Australia showing which state */
 :root :is(.trb-id, .rv-id) {
-  padding: 2.4mm 3mm; border: 0.5pt solid #D4C8B8; border-top: 1.5pt solid #5C4D3A; background: #FFFFFF;
+  display: grid; grid-template-columns: 24mm minmax(0, 1fr); column-gap: 3.4mm; align-items: start;
+  padding: 2.6mm 3mm; border: 0.5pt solid #D4C8B8; border-top: 1.5pt solid #5C4D3A; background: #FFFFFF;
 }
+/* Chrome works out a print's media queries at its default paper width (about
+   800px), so the page's phone and tablet rules can apply on paper. Every
+   property they change is set again here. */
+:root :is(.trb-id, .rv-id) { position: static; }
+:root :is(.trb-id, .rv-id) > :is(svg, .jx-map) { position: static; grid-column: 1; grid-row: 1; width: 100%; max-width: none; height: auto; margin: 0.6mm 0 0; }
+:root :is(.trb-id__abbr, .rv-id__abbr, .trb-id__name, .rv-id__name, .trb-id__state, .rv-id__state) { margin-right: 0; }
+:root :is(.trb-id, .rv-id) > :not(svg, .jx-map) { grid-column: 2; grid-row: 1; }
+:root :is(.trb-map, .jx-map) path { stroke-width: 1.4; }
 :root :is(.trb-id__abbr, .rv-id__abbr) { margin: 0; font: 600 17pt/1 var(--display); letter-spacing: -0.03em; color: #9A5530; }
 :root :is(.trb-id__name, .rv-id__name) { margin: 1mm 0 0; font: 600 9pt/1.25 var(--reading); color: #2A2118; }
 :root :is(.trb-id__state, .rv-id__state) { margin: 0.4mm 0 0; font-size: 7.5pt; color: #5A4E40; }
@@ -91,18 +100,19 @@
 :root :is(.trb-id__quick, .rv-id__quick) li:has(a[href^="#"]),
 :root :is(.trb-id__quick, .rv-id__quick) li:has(a[href*="austlii"]),
 :root :is(.trb-id__quick, .rv-id__quick) li:has(a[href*="legislation"]) { display: none; }
-:root :is(.trb-id__quick, .rv-id__quick) li a[href^="http"]::after { content: " " attr(href); font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 6.8pt; color: #5A4E40; }
+:root .trb-id__quick li a[href^="http"]::after { content: " " attr(href); font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 6.8pt; color: #5A4E40; }
+/* A reviewer's "how to apply" link is a long address: the printed page address leads back to it */
+:root .rv-id__quick li:has(a[href^="http"]) { display: none; }
 
 /* --- The steps: a 4-column grid of cards ----------------------------------- */
 :root :is(.trb-h2, .rv-h2) { margin: 0 0 2mm; padding: 0; border: 0; font: 600 12pt/1.1 var(--display); letter-spacing: -0.02em; color: #2A2118; }
-:root :is(.trb-flow, .rv-flow) {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.4mm; align-items: start; margin: 0; padding: 0;
-}
-/* Going to a Tribunal: "Agreed?" sits under step 4, the step it follows */
-:root .trb-flow > .trb-branch { grid-column: 4; grid-row: 2; }
+/* The steps run down four balanced columns, in order: a long step takes the
+   height it needs without stretching the steps beside it */
+:root :is(.trb-flow, .rv-flow) { display: block; column-count: 4; column-gap: 2.6mm; margin: 0; padding: 0; }
+:root :is(.trb-flow, .rv-flow) > li { margin: 0 0 2.4mm; }
 :root :is(.trb-step, .rv-step) {
   display: grid; grid-template-columns: 6.2mm minmax(0, 1fr); column-gap: 1.6mm;
-  padding: 0; break-inside: avoid;
+  padding: 0; break-inside: avoid; page-break-inside: avoid;
 }
 :root :is(.trb-step, .rv-step, .trb-branch, .rv-branch)::before { display: none; }
 :root :is(.trb-step__num, .rv-step__num) {
@@ -124,7 +134,7 @@
 :root :is(.trb-more, .rv-more, .jx-more) { display: none; }
 
 /* The off-ramp ("Agreed?") as one more card in the grid */
-:root :is(.trb-branch, .rv-branch) { display: block; padding: 0; break-inside: avoid; }
+:root :is(.trb-branch, .rv-branch) { display: block; padding: 0; break-inside: avoid; page-break-inside: avoid; break-before: avoid-column; }
 :root :is(.trb-branch__card, .rv-branch__card) { margin: 0 0 0 7.8mm; padding: 1.8mm 2.2mm; border-width: 1pt; font-size: 7.6pt; line-height: 1.38; }
 :root :is(.trb-branch__card, .rv-branch__card)::before { display: none; }
 
@@ -150,7 +160,12 @@
 :root main.jx > .foi-scope { grid-column: 1; grid-row: 2; margin-top: 2.2mm; }
 :root .foi-scope-inner { padding: 1.4mm 2.4mm; border: 0; border-left: 1.5pt solid #9A5530; border-radius: 0; background: #F3ECE2; font-size: 7.3pt; line-height: 1.4; }
 :root main.jx > .foi-section:has(.jx-glance) { grid-column: 2; grid-row: 1 / span 2; }
-:root .jx-glance { display: block; padding: 2.4mm 3mm; border: 0.5pt solid #D4C8B8; border-top: 1.5pt solid #5C4D3A; background: #FFFFFF; }
+:root .jx-glance {
+  display: grid; grid-template-columns: 24mm minmax(0, 1fr); column-gap: 3.4mm; align-items: start;
+  padding: 2.6mm 3mm; border: 0.5pt solid #D4C8B8; border-top: 1.5pt solid #5C4D3A; background: #FFFFFF;
+}
+:root .jx-glance__map { margin-top: 0.6mm; }
+:root .jx-glance__map .jx-map { width: 100%; max-width: none; }
 :root .jx-glance__name { margin: 0; font: 600 15pt/1 var(--display); letter-spacing: -0.025em; color: #9A5530; }
 :root .jx-glance__law { margin: 1mm 0 0; font: 400 8pt/1.3 var(--reading); }
 :root .jx-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2mm; margin: 1.8mm 0 0; }
