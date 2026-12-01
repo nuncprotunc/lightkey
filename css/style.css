@@ -891,5 +891,9 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
     /* Buttons centre their own content */
     :root :is(.toggle, .foi-print-btn, .legal-cookie-btn) { text-box: trim-both cap alphabetic; }
     :root .legal-cookie-btn { min-height: calc(1lh + 9px); padding-block: 0; }
+
+    /* Number markers with a set size: centre the numeral on its cap height.
+       In an arch the top padding still sets the numeral low. */
+    :root :is(.legal-toc b, .legal-section-num) { display: block; text-align: center; align-content: center; text-box: trim-both cap alphabetic; }
   }
 }
