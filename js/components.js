@@ -112,7 +112,7 @@ const LK = {
               <a href="/">Home</a>
               <a href="/pathways/">Pathways</a>
               <a href="/position/">Position Paper</a>
-              <a href="/legal/">Use &amp; Privacy</a>
+              <a href="/legal/">Use, Privacy &amp; Legal</a>
               <a href="#" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</a>
             </div>
             <div class="site-footer__col">
@@ -133,7 +133,7 @@ const LK = {
         <div class="site-footer__bottom">
           <p class="site-footer__copyright">&copy; 2026 LightKey. A <a href="https://glasscase.org">GlassCase</a> initiative.</p>
           <p>Led by Jay Spudvilas. Built in Australia. Made for everyone who believes fairness should be visible.</p>
-          <p>Information only, not legal advice. See <a href="/legal/">Use &amp; Privacy</a> for full terms.</p>
+          <p>Information only, not legal advice. See <a href="/legal/">Use, Privacy &amp; Legal</a> for full terms.</p>
           <p>GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499" target="_blank" rel="noopener">registered trade mark</a> of Jayden Spudvilas-Powell.</p>
         </div>
       </div>
