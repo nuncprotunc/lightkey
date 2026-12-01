@@ -317,8 +317,12 @@ a:hover { text-decoration-color: var(--copper); }
 .menu-button { display: none; }
 
 @media (max-width: 1020px) {
-  .menu-button { display: inline-block; }
-  .site-header__tools { margin-left: auto; }
+  /* The menu button comes straight before the menu in the page, so Tab goes
+     from the button into the open menu (WCAG 2.4.3). It shows left of Aa. */
+  .site-header__inner { column-gap: 8px; }
+  .brand { margin-right: auto; }
+  .menu-button { display: inline-block; order: 1; }
+  .site-header__tools { order: 2; }
   .site-nav {
     display: none;
     order: 3;
@@ -950,6 +954,9 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 :root .s-right .foi-tag.foi-tag { color: var(--teal-ink); }
 :root .s-timeline .foi-tag.foi-tag { color: var(--copper-ink); }
 :root .s-decision .foi-tag.foi-tag { color: var(--stone-ink); }
+/* White numerals on the stone strand use the stone ink, so they keep 4.5:1
+   at every size (the stone fill itself measures 4.49:1) */
+:root .s-decision :is(.trb-step__num, .rv-step__num) { background: var(--stone-ink); }
 :root .s-keystone .foi-tag.foi-tag { color: var(--keystone-ink); }
 
 /* Source lists: each link is a 24px target (WCAG 2.2, 2.5.8) */

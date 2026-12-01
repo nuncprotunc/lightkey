@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<script src="/js/consent-gate.js?v=20261201" defer></script>
+<script src="/js/consent-gate.js?v=20261201b" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Going to a Tribunal | LightKey</title>
@@ -50,7 +50,7 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261201w">
+<link rel="stylesheet" href="/css/style.css?v=20261201y">
 <link rel="stylesheet" href="/css/pathway-print.css?v=20261201b" media="print">
 <style>
   /* ═══ Going to a tribunal: page styles ═══ */
@@ -218,6 +218,8 @@
   .trb-contact__item li { padding: 3px 0; }
   .trb-contact__item li span { display: block; font-size: 13.5px; color: var(--text-soft); }
   .trb-contact__item p { margin: 0; }
+  /* Contact links stacked line by line: at least 24px tall each (WCAG 2.5.8) */
+  .trb-contact__item p a { display: inline-block; padding-block: 3px; }
   .trb-contact__item:first-child li a { font-family: var(--display); font-size: 19px; font-weight: 600; }
   @media (max-width: 960px) { .trb-contact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 520px) { .trb-contact { grid-template-columns: minmax(0, 1fr); } }
@@ -278,35 +280,35 @@
       <label class="trb-state" for="st-vic">
         <input type="radio" name="trb-state" id="st-vic" value="vic" checked>
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M2.0 26.7 L2.0 8.5 L4.0 9.3 L6.8 9.3 L8.4 12.0 L9.2 11.1 L11.5 12.0 L11.8 13.7 L16.8 17.8 L17.8 17.9 L18.2 16.9 L19.9 16.7 L23.1 17.7 L29.9 17.5 L31.0 20.2 L30.7 20.9 L38.0 24.1 L36.1 25.3 L29.7 26.1 L25.6 29.3 L23.1 29.6 L23.5 30.3 L24.1 30.1 L23.8 31.5 L22.8 30.2 L21.9 30.4 L21.3 29.3 L19.8 28.7 L20.4 28.1 L20.1 27.4 L18.0 28.6 L17.0 27.9 L17.8 27.9 L18.7 26.8 L17.7 25.9 L15.8 27.0 L16.8 27.3 L12.3 30.0 L8.0 28.1 L5.0 27.6 L3.8 28.0 L2.0 26.7 Z"/></svg>
-        <span class="trb-state__abbr">VIC</span><span class="visually-hidden">Victoria</span>
+        <span class="trb-state__abbr">VIC</span><span class="visually-hidden"> Victoria</span>
       </label><label class="trb-state" for="st-nsw">
         <input type="radio" name="trb-state" id="st-nsw" value="nsw">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M2.1 23.9 L2.0 7.9 L24.8 7.9 L26.3 6.5 L28.1 6.5 L30.5 6.9 L31.7 8.3 L33.5 7.5 L33.3 6.4 L34.8 5.5 L37.9 5.5 L38.0 7.4 L37.2 8.8 L36.1 15.6 L34.7 18.8 L31.4 22.4 L30.0 27.0 L28.2 29.6 L27.5 34.9 L22.3 32.6 L21.8 30.1 L16.9 30.3 L14.6 29.6 L13.4 29.7 L12.8 30.5 L8.9 27.4 L8.6 26.2 L7.1 25.6 L6.5 26.2 L5.3 24.3 L2.1 23.9 Z"/></svg>
-        <span class="trb-state__abbr">NSW</span><span class="visually-hidden">New South Wales</span>
+        <span class="trb-state__abbr">NSW</span><span class="visually-hidden"> New South Wales</span>
       </label><label class="trb-state" for="st-qld">
         <input type="radio" name="trb-state" id="st-qld" value="qld">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M6.4 31.9 L6.4 13.4 L10.0 15.7 L11.3 15.1 L12.7 10.5 L12.5 8.0 L13.3 6.0 L12.9 5.2 L13.7 2.5 L14.4 2.0 L16.5 9.1 L17.7 8.9 L19.2 10.3 L19.4 13.1 L20.3 14.1 L20.9 17.9 L25.3 20.7 L26.9 24.9 L27.4 25.1 L27.6 24.4 L28.6 24.9 L28.9 26.9 L32.6 30.8 L33.6 36.1 L31.8 36.3 L29.9 38.0 L29.2 37.2 L27.7 36.9 L25.6 37.7 L11.7 37.7 L11.7 31.9 L6.4 31.9 Z"/></svg>
-        <span class="trb-state__abbr">QLD</span><span class="visually-hidden">Queensland</span>
+        <span class="trb-state__abbr">QLD</span><span class="visually-hidden"> Queensland</span>
       </label><label class="trb-state" for="st-wa">
         <input type="radio" name="trb-state" id="st-wa" value="wa">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M32.0 22.7 L32.0 32.3 L27.3 33.3 L24.8 34.5 L23.7 36.0 L18.1 36.1 L15.1 37.9 L13.1 37.8 L10.8 36.6 L10.8 35.3 L11.3 35.5 L11.8 34.8 L11.8 32.3 L10.6 28.0 L8.0 23.0 L9.0 23.5 L8.4 22.0 L9.6 23.2 L8.4 20.0 L9.2 15.8 L9.5 16.7 L13.4 13.6 L19.9 11.9 L21.9 9.4 L21.8 7.7 L22.8 6.5 L23.7 8.4 L24.2 7.4 L23.8 6.2 L25.6 6.5 L25.0 6.3 L25.1 4.9 L26.0 4.9 L25.7 4.4 L26.5 4.3 L26.2 3.6 L26.9 2.9 L27.5 3.3 L27.5 2.4 L28.3 2.7 L28.8 2.0 L29.6 2.5 L30.8 3.7 L30.6 4.7 L31.2 3.8 L32.0 3.9 L32.0 22.7 Z"/></svg>
-        <span class="trb-state__abbr">WA</span><span class="visually-hidden">Western Australia</span>
+        <span class="trb-state__abbr">WA</span><span class="visually-hidden"> Western Australia</span>
       </label><label class="trb-state" for="st-sa">
         <input type="radio" name="trb-state" id="st-sa" value="sa">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M3.9 19.0 L3.9 2.0 L36.0 2.0 L36.0 38.0 L34.4 37.5 L32.8 35.5 L32.6 32.9 L30.6 30.6 L31.5 30.7 L31.4 30.0 L28.5 30.7 L29.4 28.9 L28.2 26.4 L27.2 29.3 L25.0 29.6 L25.4 28.6 L26.4 28.6 L26.6 26.3 L27.8 24.6 L27.4 21.6 L26.0 24.8 L23.8 25.9 L22.4 27.8 L22.6 28.8 L20.3 27.6 L21.2 27.6 L20.5 25.7 L19.2 23.6 L18.1 23.4 L17.6 22.1 L17.9 21.5 L16.4 20.5 L12.5 19.9 L9.6 18.4 L3.9 19.0 Z M27.8 31.0 L28.2 31.5 L26.5 32.0 L24.1 31.5 L26.2 30.6 L27.8 31.0 Z"/></svg>
-        <span class="trb-state__abbr">SA</span><span class="visually-hidden">South Australia</span>
+        <span class="trb-state__abbr">SA</span><span class="visually-hidden"> South Australia</span>
       </label><label class="trb-state" for="st-tas">
         <input type="radio" name="trb-state" id="st-tas" value="tas">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M38.0 19.6 L37.9 21.3 L37.5 21.2 L37.4 19.9 L36.4 19.1 L37.0 18.7 L36.7 18.1 L34.9 21.2 L33.8 25.6 L34.1 31.2 L32.6 31.6 L31.7 30.6 L31.2 29.5 L32.5 29.3 L32.7 28.5 L30.5 27.6 L30.2 29.2 L29.3 29.6 L27.8 27.0 L28.3 28.5 L27.3 31.6 L26.6 32.0 L24.9 31.0 L24.8 31.6 L25.7 32.2 L23.7 35.9 L22.0 35.8 L20.5 34.8 L15.6 35.2 L15.1 33.3 L17.4 33.1 L17.2 32.7 L13.3 31.9 L10.2 28.5 L8.1 24.3 L7.4 20.9 L9.1 22.1 L10.0 23.8 L10.6 22.6 L8.7 20.0 L7.7 20.6 L7.8 18.6 L3.3 12.1 L2.0 7.4 L2.7 4.0 L5.9 5.3 L8.2 5.1 L13.4 7.9 L18.3 9.4 L22.2 8.4 L23.4 9.4 L23.5 8.2 L24.8 7.5 L28.0 7.1 L29.4 7.6 L31.0 5.9 L33.4 6.2 L35.0 5.2 L37.5 7.0 L38.0 19.6 Z"/></svg>
-        <span class="trb-state__abbr">TAS</span><span class="visually-hidden">Tasmania</span>
+        <span class="trb-state__abbr">TAS</span><span class="visually-hidden"> Tasmania</span>
       </label><label class="trb-state" for="st-act">
         <input type="radio" name="trb-state" id="st-act" value="act">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M33.4 10.6 L31.8 11.8 L28.1 11.4 L24.1 13.1 L22.3 15.8 L22.6 19.0 L21.7 22.5 L20.0 23.8 L20.8 34.0 L18.5 38.0 L14.2 36.7 L12.1 33.6 L11.7 30.0 L10.0 30.3 L7.6 28.4 L6.8 25.0 L6.6 18.3 L9.1 9.7 L20.8 2.0 L24.3 3.5 L24.5 5.3 L27.1 7.9 L33.4 10.6 Z"/></svg>
-        <span class="trb-state__abbr">ACT</span><span class="visually-hidden">Australian Capital Territory</span>
+        <span class="trb-state__abbr">ACT</span><span class="visually-hidden"> Australian Capital Territory</span>
       </label><label class="trb-state" for="st-nt">
         <input type="radio" name="trb-state" id="st-nt" value="nt">
         <svg class="trb-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M10.2 38.0 L10.2 11.0 L10.6 11.7 L10.8 11.0 L11.6 11.6 L12.0 10.9 L11.0 9.8 L13.7 5.0 L14.2 5.3 L15.2 4.2 L15.5 4.7 L18.3 4.3 L18.2 3.1 L16.9 2.7 L16.6 2.0 L23.3 4.5 L25.3 3.6 L24.8 4.5 L25.6 5.0 L26.6 3.9 L27.5 4.8 L26.5 7.0 L25.3 7.2 L25.2 9.2 L24.2 10.7 L29.8 15.1 L29.8 38.0 L10.2 38.0 Z M15.6 2.5 L14.4 3.8 L13.2 2.1 L15.6 2.5 Z"/></svg>
-        <span class="trb-state__abbr">NT</span><span class="visually-hidden">Northern Territory</span>
+        <span class="trb-state__abbr">NT</span><span class="visually-hidden"> Northern Territory</span>
       </label>
       </div>
     </fieldset>
@@ -611,7 +613,7 @@
 })();
 </script>
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261201c"></script>
+<script src="/js/components.js?v=20261201e"></script>
 <script src="/js/pathway-print.js?v=20261201b" defer></script>
 </body>
 </html>
