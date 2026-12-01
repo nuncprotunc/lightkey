@@ -105,6 +105,7 @@ const LK = {
             <p class="site-footer__title">Get in touch</p>
             <a class="site-footer__email" href="mailto:research@glasscase.org">research@glasscase.org</a>
             <p class="site-footer__tagline">LightKey. Making law accessible.</p>
+            <p class="site-footer__wcag"><a class="site-footer__wcag-badge" href="https://www.w3.org/WAI/WCAG2AA-Conformance" title="Explanation of WCAG 2 Level AA conformance"><img src="/badges/wcag2.2AA.svg" width="88" height="31" alt="Level AA conformance, W3C Web Content Accessibility Guidelines 2.2"></a><a href="/legal/#conformance">Accessibility statement</a></p>
           </div>
           <nav class="site-footer__cols" aria-label="Site and project links">
             <div class="site-footer__col">
