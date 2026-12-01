@@ -15,6 +15,7 @@
    5. Layout utilities, page heads and index rows for the inner pages
    6. Home
    7. Relaxed reading, motion, print
+   8. Pill labels: optical centring
    ========================================================================== */
 
 /* 1. Tokens --------------------------------------------------------------- */
@@ -283,6 +284,9 @@ a:hover { text-decoration-color: var(--copper); }
 
 /* Sections that are not written yet */
 .site-nav__soon { display: inline-flex; align-items: center; gap: 7px; padding: 12px 0; color: var(--text-muted); cursor: default; }
+/* Status pills. New pills use .pill (same look; .pill--live is filled).
+   See WORKFLOW.md. */
+.pill,
 .soon {
   display: inline-flex;
   align-items: center;
@@ -296,9 +300,7 @@ a:hover { text-decoration-color: var(--copper); }
 }
 
 .toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
+  display: inline-block;
   min-height: 44px;
   padding: 0 16px;
   border: 2px solid var(--line);
@@ -309,12 +311,13 @@ a:hover { text-decoration-color: var(--copper); }
   cursor: pointer;
 }
 .toggle b { font-weight: 600; }
+.toggle b + .toggle__label { margin-left: 6px; }
 .toggle[aria-pressed="true"] { background: var(--line); color: var(--bg); }
 
 .menu-button { display: none; }
 
 @media (max-width: 1020px) {
-  .menu-button { display: inline-flex; }
+  .menu-button { display: inline-block; }
   .site-header__tools { margin-left: auto; }
   .site-nav {
     display: none;
@@ -536,7 +539,7 @@ a:hover { text-decoration-color: var(--copper); }
 }
 a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 .index__item--soon .index__main h2, .index__item--soon .index__main h3 { color: var(--text-soft); }
-.soon--live { border-color: var(--copper); background: var(--copper); color: #FFFFFF; }
+.pill--live, .soon--live { border-color: var(--copper); background: var(--copper); color: #FFFFFF; }
 @media (max-width: 760px) {
   .index__item { grid-template-columns: minmax(0, 1fr); }
   .index__meta { padding-top: 0; }
@@ -854,4 +857,39 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 /* Phones: the header already carries the mark, so the hero drops its large copy */
 @media (max-width: 760px) {
   .home-hero .mark, .nf-main .mark { display: none; }
+}
+
+/* 8. Pill labels: optical centring ---------------------------------------- */
+/* Browsers round font metrics and round down the space above a line, so a
+   short label can sit up to 1.5px high in its pill. text-box trims each label
+   to its cap height and baseline, and the pill centres what is left. Every
+   pill keeps its height. :root lifts these rules above page styles.
+   A new pill class must be added here: see WORKFLOW.md. Arches are not
+   pills: their numbers sit low on purpose. */
+@media screen {
+  @supports (text-box: trim-both cap alphabetic) {
+    /* Pills with a set height: centre the trimmed line in it */
+    :root :is(a.btn, .pdf-btn, .notice-switch a, .foi-mail-btn) {
+      display: inline-block;
+      align-content: center;
+      text-align: center;
+      text-box: trim-both cap alphabetic;
+    }
+
+    /* Pills sized by padding: half the trimmed space goes back into the padding */
+    :root :is(.pill, .soon, .skip-link, .legal-tag, .pw-tag, .scattered-chip, .foi-tag, .foi-status, .foi-view-switch label, .trb-tag, .rv-tag) { text-box: trim-both cap alphabetic; }
+    :root :is(.pill, .soon, .foi-status) { display: inline-block; }
+    :root :is(.pill, .soon, .legal-tag) { padding-block: calc(1px + (1lh - 1cap) / 2); }
+    :root .skip-link { padding-block: calc(12px + (1lh - 1cap) / 2); }
+    :root .pw-tag { padding-block: calc(2.4px + (1lh - 1cap) / 2); }
+    :root .scattered-chip { padding-block: calc(6.4px + (1lh - 1cap) / 2); }
+    :root .foi-tag { padding-block: calc(3px + (1lh - 1cap) / 2); }
+    :root .foi-status { padding-block: calc(2px + (1lh - 1cap) / 2); }
+    :root .foi-view-switch label { padding-block: calc(8px + (1lh - 1cap) / 2); }
+    :root :is(.trb-tag, .rv-tag) { padding-block: calc(2.5px + (1lh - 1cap) / 2); }
+
+    /* Buttons centre their own content */
+    :root :is(.toggle, .foi-print-btn, .legal-cookie-btn) { text-box: trim-both cap alphabetic; }
+    :root .legal-cookie-btn { min-height: calc(1lh + 9px); padding-block: 0; }
+  }
 }
