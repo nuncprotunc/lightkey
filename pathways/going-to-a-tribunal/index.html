@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<script src="/js/consent-gate.js?v=20261201b" defer></script>
+<script src="/js/consent-gate.js?v=20261201c" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Going to a Tribunal | LightKey</title>
@@ -82,7 +82,8 @@
   }
   .trb-sub { margin: 0 0 20px; max-width: 60ch; font-size: 16px; color: var(--text-soft); }
   .trb-small { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-soft); }
-  .trb-more { font-weight: 600; white-space: nowrap; }
+  /* A link label moves to the next line in one piece; only a label wider than the column wraps */
+  .trb-more { display: inline-block; max-width: 100%; font-weight: 600; }
 
   /* State toggle: a silhouette of each state */
   .trb-states { position: sticky; top: 0; z-index: 20; margin: 36px calc(var(--gutter) * -1) 0; padding: 10px var(--gutter); border: 0; background: var(--bg); border-bottom: 1px solid var(--rule); }

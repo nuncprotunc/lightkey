@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<script src="/js/consent-gate.js?v=20261201b" defer></script>
+<script src="/js/consent-gate.js?v=20261201c" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Position Paper | LightKey</title>
@@ -270,17 +270,21 @@
   
   /* Timeline */
   .timeline-visual { max-width: 600px; margin: 2rem 0; }
-  .timeline-track { 
-    display: flex; 
-    height: 56px; 
-    border-radius: 6px; 
-    overflow: hidden; 
-    border: 1px solid var(--border); 
+  .timeline-track {
+    display: flex;
+    min-height: 56px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--border);
   }
+  /* When the words don't fit side by side, the label moves under its number and the bar grows taller */
   .timeline-segment {
-    display: flex; 
-    align-items: center; 
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
     justify-content: center;
+    padding: 6px 0;
     font-family: 'Lexend Deca', sans-serif; 
     font-size: 0.72rem; 
     font-weight: 600; 
@@ -353,12 +357,13 @@
   }
   
   /* Pathway diagram */
-  .pathway-row { 
-    display: flex; 
-    align-items: center; 
-    margin: 2rem 0; 
+  .pathway-row {
+    display: flex;
+    align-items: center;
+    margin: 2rem 0;
     max-width: 600px;
     overflow-x: auto;
+    padding-bottom: 22px; /* room for the 30-day tag under the key step */
   }
   .pw-step {
     flex: 1; 
@@ -831,10 +836,12 @@
   :root .pos-cover__kicker { margin: 0; font: 600 15px/1.3 var(--body); color: var(--teal); }
   :root .pos-cover .lead { max-width: 560px; margin: 26px 0 0; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; }
   /* Legend: one quiet row under a firm rule */
-  :root .pos-cover .strand-legend-paper { display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 0 12px; width: 100%; max-width: 480px; margin: 30px 0 0; padding-top: 12px; border-top: 3px solid var(--line); }
+  :root .pos-cover .strand-legend-paper { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; width: 100%; max-width: 480px; margin: 30px 0 0; padding-top: 12px; border-top: 3px solid var(--line); }
   :root .pos-cover .legend-item { white-space: nowrap; font-size: clamp(12.5px, 3.6vw, 15px); }
   /* Very narrow screens: the four keys wrap into two rows rather than run off the page */
   @media (max-width: 380px) { :root .pos-cover .strand-legend-paper { flex-wrap: wrap; justify-content: flex-start; gap: 6px 18px; } }
+  /* Relaxed reading spaces the letters out, so the keys need the two rows sooner */
+  @media (max-width: 479px) { body.reading-relaxed .pos-cover .strand-legend-paper { justify-content: flex-start; gap: 6px 18px; } }
   :root .pos-cover .pdf-downloads { display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; margin: 26px 0 0; gap: 10px; }
   :root .pdf-label { margin-right: 6px; font: 600 15px/1.3 var(--body); color: var(--text); }
   :root .pos-cover__meta { margin: 24px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
@@ -876,6 +883,16 @@
   :root .cta-card h3 { color: var(--teal); }
   :root .timeline-track, :root .scattered-chip, :root .pw-step, :root .eco-icon, :root .pw-tag { border-radius: 2px; }
   :root .timeline-segment, :root .timeline-labels { font-size: 0.8rem; }
+  /* Narrow screens: the pathway runs down the page, so every step has room for its words */
+  @media (max-width: 560px) {
+    :root .pathway-row { flex-direction: column; align-items: stretch; max-width: 420px; }
+    :root .pw-step, :root .pw-keystone { flex: none; height: auto; min-height: 52px; padding: 10px 14px; }
+    :root .pw-keystone { flex-direction: column; gap: 6px; }
+    :root .pw-label { font-size: 0.95rem; line-height: 1.35; }
+    :root .pw-label br { display: none; }
+    :root .pw-arrow { flex: none; align-self: center; width: 26px; height: 26px; line-height: 26px; font-size: 1rem; transform: rotate(90deg); }
+    :root .pw-tag { position: static; transform: none; font-size: 0.8rem; }
+  }
   :root .scattered-chip { font-size: 0.8rem; white-space: normal; max-width: 100%; }
   /* Numbered markers take the arch shape used on the FOI pathway */
   :root .change-icon, :root .q-icon { border-radius: 999px 999px 2px 2px; }
@@ -1053,26 +1070,26 @@
     <div class="section-label label-teal">How LightKey works · Design</div>
     <h2><strong>Complexity stays. Overwhelm doesn't.</strong></h2>
     <p class="lead">Government processes are genuinely complex. Multiple pathways. Deadlines that shift. Decisions that depend on someone's judgement. LightKey does not hide this complexity. It makes it navigable.</p>
-    <div class="pathway-row" style="margin-bottom:3rem;" tabindex="0" role="region" aria-label="The pathway, step by step (scrolls sideways)">
+    <div class="pathway-row" style="margin-bottom:calc(3rem - 22px);" tabindex="0" role="region" aria-label="The pathway, step by step">
       <div class="pw-step pw-teal">
-        <span class="pw-label">Identify<br>your right</span>
+        <span class="pw-label">Identify <br>your right</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-stone">
-        <span class="pw-label">Prepare<br>request</span>
+        <span class="pw-label">Prepare <br>request</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-key pw-keystone">
-        <span class="pw-label">Lodge with<br>agency</span>
+        <span class="pw-label">Lodge with <br>agency</span>
         <span class="pw-tag">⬥ 30 days</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-copper">
-        <span class="pw-label">Agency<br>decision</span>
+        <span class="pw-label">Agency <br>decision</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-stone">
-        <span class="pw-label">Review<br>options</span>
+        <span class="pw-label">Review <br>options</span>
       </div>
     </div>
     <p style="font-size:0.88rem;color:var(--text-soft);margin-bottom:2rem;">
