@@ -1888,12 +1888,24 @@
     if (!r) return;
     r.checked = true;
     try { localStorage.setItem('lightkey-state', v); } catch (e) {}
-    if (history.replaceState) history.replaceState(null, '', '#' + v);
+    keep(v);
     if (announce && live) live.textContent = 'Showing ' + names[v];
   }
+  // Keep the choice in the address as ?s=, so a shared link to a section opens on the same government
+  function keep(v) {
+    if (!history.replaceState) return;
+    var h = (location.hash || '').replace('#', '');
+    try {
+      var u = new URL(location.href); u.searchParams.set('s', v);
+      history.replaceState(null, '', u.pathname + u.search + (h && !names[h] ? '#' + h : ''));
+    } catch (e) {}
+  }
   var start = (location.hash || '').replace('#', '');
+  if (!names[start]) { var m = /[?&]s=([a-z]+)/.exec(location.search); start = m ? m[1] : ''; }
   if (!names[start]) { try { start = localStorage.getItem('lightkey-state') || ''; } catch (e) { start = ''; } }
   if (names[start]) { var r0 = document.getElementById('jx-' + start); if (r0) r0.checked = true; }
+  var cur = document.querySelector('input[name="jx"]:checked');
+  if (cur) keep(cur.value);
   var map = document.querySelector('.jx-map');
   if (map) {
     map.classList.add('jx-map--live');
