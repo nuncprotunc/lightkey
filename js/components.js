@@ -75,6 +75,7 @@ const LK = {
           ${lkMark(false)}
           <span class="brand__name">Light<i>Key</i></span>
         </a>
+        <button type="button" class="toggle menu-button" id="lkMenuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
         <nav class="site-nav" id="siteNav" aria-label="Primary">
           <a href="/position/" data-nav="position">Position Paper</a>
           <a href="/pathways/" data-nav="pathways">Pathways</a>
@@ -89,7 +90,6 @@ const LK = {
                   title="Wider line spacing for easier reading">
             <b aria-hidden="true">Aa</b><span class="toggle__label">Relaxed reading</span>
           </button>
-          <button type="button" class="toggle menu-button" id="lkMenuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
         </div>
       </div>
     </header>
@@ -192,7 +192,11 @@ function lkInitMenu() {
     set(!nav.classList.contains('is-open'));
   });
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && nav.classList.contains('is-open')) set(false);
+    if (e.key !== 'Escape' || !nav.classList.contains('is-open')) return;
+    const hadFocus = nav.contains(document.activeElement);
+    set(false);
+    // Focus would otherwise stay on a link that is now hidden (WCAG 2.4.3)
+    if (hadFocus) btn.focus();
   });
 }
 
