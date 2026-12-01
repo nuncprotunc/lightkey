@@ -302,6 +302,9 @@
   :root .legal-glance li p { max-width: 72ch; }
   :root .legal-a11y-callout { border: 0; border-left: 6px solid var(--teal); border-radius: 0; background: var(--teal-light); }
   :root .legal-a11y-callout p { color: var(--text); }
+  :root #before-you-rely { margin: 1rem 0 1.1rem; border-left-color: var(--strand-keystone); background: var(--strand-keystone-bg); }
+  #before-you-rely ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
+  #before-you-rely li { margin: 0.4rem 0; font-size: 15px; line-height: 1.6; color: var(--text); }
   :root .legal-tag, :root .legal-cookie-btn { border-width: 2px; }
   @media (max-width: 640px) { :root .legal-card { padding: 1.5rem 0 0; } }
 </style>
@@ -315,7 +318,7 @@
   <p class="legal-hero-label">lightkey.org</p>
   <h1>Use, Privacy &amp; Legal</h1>
   <p class="legal-hero-sub">Plain-English notes on how this site works. What the content is (and isn't), how we handle your information, and the basics on copyright and law.</p>
-  <p class="legal-updated">Last updated: 30 November 2026</p>
+  <p class="legal-updated">Last updated: 1 December 2026</p>
   <nav class="notice-switch" aria-label="Legal notices for each site"><span>Legal notices</span><a href="https://jayspudvilas.com/legal/">jayspudvilas.com</a><a href="https://glasscase.org/legal">GlassCase</a><a href="https://lightkey.org/legal/" aria-current="page">LightKey</a></nav>
 </div>
 
@@ -324,7 +327,7 @@
 <section class="legal-glance" aria-labelledby="glance-title">
 <h2 id="glance-title">At a glance</h2>
 <ul>
-<li><p>The guides explain how a process generally works. They are not legal advice about your situation.</p><a href="#s1">Section 1</a></li>
+<li><p>The pathways explain how a process generally works. They are not legal advice. Check the official source and your own deadlines before you act.</p><a href="#s1">Section 1</a></li>
 <li><p>Our writing is free to reuse with credit, under CC BY 4.0. The LightKey and GlassCase&reg; names and logos and other people&rsquo;s material are not included.</p><a href="#s4">Section 4</a></li>
 <li><p>Analytics are off unless you accept them, and you can change your mind at any time.</p><a href="#choice">Your choice</a></li>
 <li><p>Whatever you choose on the banner, GitHub (the host) receives your IP address when pages load. Fonts and site scripts are self-hosted. External analytics scripts load only if you accept analytics.</p><a href="#hosting">Hosting</a></li>
@@ -353,16 +356,26 @@
       <p class="legal-section-num">Section 1</p>
       <h2 id="s1">Information only &mdash; not legal advice</h2>
       <p>
-        LightKey is an accessibility initiative of <a href="https://glasscase.org" target="_blank" rel="noopener">GlassCase®</a>. It publishes pathway guides that break down legal processes into plain-language steps, and position papers on legal accessibility and governance.
+        LightKey is an accessibility initiative of <a href="https://glasscase.org" target="_blank" rel="noopener">GlassCase®</a>. It publishes pathway guides that break legal processes into plain-language steps, and position papers on legal accessibility and governance.
       </p>
       <p>
-        These materials are educational resources. They are not legal, financial or professional advice. Pathway guides describe how processes generally work under Commonwealth legislation. Position papers analyse legal and governance issues. Neither tell you what to do in your situation, and they cannot account for the specific facts of your case, changes in the law, or agency-specific practices that may affect your experience.
+        These are educational resources, not legal, financial or professional advice. A pathway describes how a process generally works under Commonwealth, state or territory law. It cannot take account of your facts, the type of case you have, recent changes to the law, or how a particular agency, tribunal or court works in practice.
+      </p>
+      <div class="legal-a11y-callout" id="before-you-rely">
+        <p><strong>Before you rely on a pathway</strong></p>
+        <ul>
+          <li><strong>Check the date.</strong> Each pathway says when it was last checked. Laws, fees, time limits, forms and contact details can change after that date.</li>
+          <li><strong>Check the official source.</strong> Confirm each step with the agency, tribunal, regulator or court, or with the current legislation, before you act.</li>
+          <li><strong>Follow your paperwork.</strong> If a notice, decision letter or official website says something different from LightKey, follow the official document.</li>
+          <li><strong>Work out your own deadlines.</strong> Count time limits from your own paperwork, not from LightKey. Some cannot be extended. If a deadline is close, act now.</li>
+          <li><strong>Get advice about your situation</strong> from Legal Aid, a community legal centre or a lawyer.</li>
+        </ul>
+      </div>
+      <p>
+        Using this site does not create a lawyer&ndash;client or other advisory relationship. LightKey is independent. It is not part of, or endorsed by, any government agency, tribunal, court or regulator.
       </p>
       <p>
-        Using this site does not create a solicitor-client or advisory relationship. If you need advice about your situation, please seek independent advice from a qualified professional in your jurisdiction. For authoritative FOI guidance, see the <a href="https://www.oaic.gov.au/freedom-of-information/foi-guidelines" target="_blank" rel="noopener">OAIC FOI Guidelines</a>.
-      </p>
-      <p>
-        Materials on this site reference legislation (including the <a href="https://www.legislation.gov.au/Series/C2004A02562" target="_blank" rel="noopener">Freedom of Information Act 1982 (Cth)</a>) for educational context. Statutory references may be simplified, incomplete, or superseded by amendment. Always verify against <a href="https://www.legislation.gov.au" target="_blank" rel="noopener">current legislation</a>.
+        Pathways refer to legislation for context and link to it on AustLII and official sites. References may be simplified, incomplete or superseded by amendment. Always check the current version of the law.
       </p>
       <p>
         Unless clearly stated otherwise, all views are those of the project lead (<a href="https://jayspudvilas.com" target="_blank" rel="noopener">Jay Spudvilas</a>) and do not represent any current or past employer, agency or organisation.
@@ -384,16 +397,16 @@
       <p class="legal-section-num">Section 3</p>
       <h2 id="s3">Accuracy &amp; liability</h2>
       <p>
-        We aim to keep content accurate and up to date, but we cannot guarantee completeness or that everything remains current. Law changes. Legislation is amended. Agency practices evolve. Content on this site may not reflect the most recent developments.
+        We check each pathway against official sources and correct errors when we find them. We cannot guarantee that everything is complete, accurate or current.
       </p>
       <p>
         All content on this site is provided as it is. To the extent the law allows, we give no warranty or guarantee about it, express or implied, including that it is accurate, complete, current or suited to a particular purpose.
       </p>
       <p>
-        Use of this site is at your discretion. To the extent permitted by law, LightKey is not liable for any loss, damage or costs arising from your use of, or reliance on, this site or any linked resources. Nothing in this notice excludes, restricts or modifies any consumer guarantee or other right that cannot be excluded under <a href="https://www.legislation.gov.au/Series/C2004A00109" target="_blank" rel="noopener">Australian law</a>.
+        Use of this site is at your discretion. To the extent permitted by law, LightKey and Jayden Spudvilas-Powell are not liable for any loss, damage or costs arising from your use of, or reliance on, this site or any linked resource. That includes loss from a missed deadline, from a fee, time limit, form or contact detail that has changed or is wrong, or from a step that does not apply to your case. Nothing in this notice excludes, restricts or modifies any consumer guarantee or other right that cannot be excluded under <a href="https://www.legislation.gov.au/Series/C2004A00109" target="_blank" rel="noopener">Australian law</a>.
       </p>
       <p>
-        Content on this site describes general processes and principles. It is not a substitute for reading the legislation itself, checking current agency procedures, or getting professional advice. Your experience may differ from what is described.
+        Found something wrong or out of date? Tell us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>. We fix errors as soon as we can.
       </p>
     </section>
 
@@ -493,7 +506,7 @@
       <p class="legal-section-num">Section 7</p>
       <h2 id="s7">External links</h2>
       <p>
-        This site links to external resources including <a href="https://www.legislation.gov.au" target="_blank" rel="noopener">legislation.gov.au</a>, the <a href="https://www.oaic.gov.au/freedom-of-information/foi-guidelines" target="_blank" rel="noopener">OAIC FOI Guidelines</a>, and <a href="https://glasscase.org" target="_blank" rel="noopener">GlassCase.org</a>. We are not responsible for the content or practices of external sites.
+        This site links to official sources, including legislation on <a href="https://www.austlii.edu.au" target="_blank" rel="noopener">AustLII</a> and <a href="https://www.legislation.gov.au" target="_blank" rel="noopener">legislation.gov.au</a>, and the websites of agencies, regulators, tribunals and courts, as well as <a href="https://glasscase.org" target="_blank" rel="noopener">GlassCase.org</a>. We do not control those sites and are not responsible for their content or practices. Contact details on LightKey are copied from them and can change.
       </p>
     </section>
 
@@ -504,7 +517,7 @@
         This site is operated from <a href="https://www.vic.gov.au/" target="_blank" rel="noopener">Victoria</a>, Australia. The law of Victoria governs any disputes or issues arising out of or in connection with this site. Any disputes will be subject to the non-exclusive jurisdiction of the courts of Victoria. We encourage informal resolution of any concerns before formal proceedings.
       </p>
       <p>
-        Pathway guides analyse Commonwealth legislation, including the <a href="https://www.legislation.gov.au/Series/C2004A02562" target="_blank" rel="noopener">Freedom of Information Act 1982 (Cth)</a>. Legislation is quoted here to explain it. These extracts are not authorised versions and are not official guidance. Always check the current authorised version.
+        Pathway guides refer to Commonwealth, state and territory legislation, such as the <a href="https://www.legislation.gov.au/Series/C2004A02562" target="_blank" rel="noopener">Freedom of Information Act 1982 (Cth)</a>. Where legislation is quoted, it is to explain it. These extracts are not authorised versions and are not official guidance. Always check the current authorised version.
       </p>
       <p>
         If you have questions or concerns about this notice, you can contact us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>.
@@ -526,7 +539,7 @@
 <div id="lk-footer"></div>
 
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261201"></script>
+<script src="/js/components.js?v=20261201b"></script>
 
 </body>
 </html>

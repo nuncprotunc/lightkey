@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Making an FOI Request | LightKey</title>
-<meta name="description" content="An interactive, plain-language legal pathway for Commonwealth freedom of information (FOI) requests, with step-by-step tiles. LightKey Alpha 0.1.">
-<meta name="keywords" content="LightKey, FOI, freedom of information, FOI request, FOI Act 1982, Commonwealth FOI, legal pathway, plain language law, legal accessibility, OAIC, administrative law, neurodivergent">
+<meta name="description" content="An interactive, plain-language pathway for making a freedom of information (FOI) request to any Australian government, federal, state or territory, with the fee, time limit and help for each. LightKey Alpha 0.2.">
+<meta name="keywords" content="LightKey, FOI, freedom of information, FOI request, FOI Act 1982, Commonwealth FOI, legal pathway, plain language law, legal accessibility, OAIC, administrative law, neurodivergent, GIPA, right to information, OVIC, state FOI">
 <meta name="author" content="LightKey — Jay Spudvilas">
 <link rel="canonical" href="https://lightkey.org/pathways/making-an-foi-request/">
 <meta name="robots" content="index,follow">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://lightkey.org/pathways/making-an-foi-request/">
 <meta property="og:title" content="Making an FOI Request — LightKey Legal Pathway">
-<meta property="og:description" content="A step-by-step legal pathway for Commonwealth freedom of information (FOI) requests, from your concern to the records and what to do next.">
+<meta property="og:description" content="A step-by-step pathway for FOI requests to any Australian government, from your concern to the records and what to do next.">
 <meta property="og:site_name" content="LightKey">
 <meta property="og:locale" content="en_AU">
 <meta property="og:image" content="https://lightkey.org/og-image.png">
@@ -29,7 +29,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://lightkey.org/pathways/making-an-foi-request/">
 <meta name="twitter:title" content="Making an FOI Request — LightKey Legal Pathway">
-<meta name="twitter:description" content="A step-by-step legal pathway for Commonwealth freedom of information (FOI) requests.">
+<meta name="twitter:description" content="A step-by-step pathway for FOI requests to any Australian government.">
 <meta name="twitter:image" content="https://lightkey.org/og-image.png">
 <meta name="twitter:image:alt" content="LightKey | Making Law Accessible">
 
@@ -42,7 +42,7 @@
       "@type": "HowTo",
       "@id": "https://lightkey.org/pathways/making-an-foi-request/#howto",
       "name": "Making an FOI Request",
-      "description": "An interactive, step-by-step legal pathway for making a Commonwealth freedom of information (FOI) request, from naming the concern to choosing the next step.",
+      "description": "An interactive, step-by-step legal pathway for making a freedom of information (FOI) request to any Australian government, from naming the concern to choosing the next step.",
       "url": "https://lightkey.org/pathways/making-an-foi-request/",
       "inLanguage": "en-AU",
       "totalTime": "P30D",
@@ -98,6 +98,7 @@
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
 <link rel="stylesheet" href="/css/style.css?v=2026-11-30b">
+<link rel="stylesheet" href="/css/jurisdictions.css?v=20261201">
 <style>
   /* ═══════════════════════════════════════════════════════
      Page-specific styles — pathways/making-an-foi-request only
@@ -1085,6 +1086,24 @@
     .foi-kc-title, .foi-feedback h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.015em; word-spacing: normal; }
   }
 </style>
+<style>
+  /* At a glance: the chosen government's key facts beside the map */
+  .jx-glance { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; align-items: center; padding: 22px 24px; border: 1px solid var(--border); border-top: 3px solid var(--line); background: var(--surface-raised); }
+  .jx-glance__name { margin: 0; font-family: var(--display); font-size: clamp(28px, 3vw, 36px); font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; color: var(--copper); }
+  .jx-glance__law { margin: 6px 0 0; font-family: var(--reading); font-size: 16px; line-height: 1.4; }
+  .jx-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 16px 0 0; }
+  .jx-facts > div { padding: 12px 14px; background: var(--surface); }
+  .jx-facts dt { font-size: 13.5px; font-weight: 600; color: var(--text-soft); }
+  .jx-facts dd { margin: 4px 0 0; font-family: var(--display); font-size: 21px; font-weight: 600; line-height: 1.2; color: var(--text); }
+  .jx-facts dd small { display: block; margin-top: 2px; font-family: var(--body); font-size: 14.5px; font-weight: 500; }
+  .jx-checked { max-width: 72ch; font-size: 14.5px; color: var(--text-soft); }
+  @media (max-width: 1000px) { .jx-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .jx-glance { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 18px; }
+    .jx-glance__map .jx-map { max-width: 150px; }
+  }
+  @media print { .jx-glance { grid-template-columns: 150px minmax(0, 1fr); } }
+</style>
 </head>
 <body>
 
@@ -1110,11 +1129,11 @@
 <div id="lk-nav"></div>
 <div id="lk-mobile-menu"></div>
 
-<main id="main">
+<main id="main" class="jx">
 
   <!-- ─── Hero ─── -->
   <section class="foi-hero">
-    <p class="foi-status">Legal Pathway · Alpha 0.1</p>
+    <p class="foi-status">Legal Pathway · Alpha 0.2</p>
     <h1>Making an FOI Request</h1>
     <p class="foi-lead">Step by step, from your concern to the records and what to do next.</p>
     <div class="foi-doi">
@@ -1127,7 +1146,135 @@
   <!-- ─── Scope banner ─── -->
   <section class="foi-scope" aria-label="Scope and disclaimer">
     <div class="foi-scope-inner">
-      <strong>Commonwealth FOI example.</strong> State and Territory pathways will differ. This Alpha tests the design pattern. Information only, not legal advice.
+      <strong>General information, not legal advice.</strong> Each government has its own FOI law. Checked 1 December 2026, but fees, time limits and contacts change, so check the official site before you act. <a href="/legal/#before-you-rely">Read before you rely on this</a>.
+    </div>
+  </section>
+
+  <!-- ─── Jurisdiction toggle ─── -->
+<div class="jx-intro">
+  <h2 class="jx-title" id="jx-title">Which government holds the documents?</h2>
+  <p class="jx-hint">Federal agencies, like Centrelink or the ATO, use the federal law wherever you live. State departments, councils and public hospitals use their state or territory’s law.</p>
+</div>
+<fieldset class="jx-states" aria-describedby="jx-title">
+  <legend class="visually-hidden">Which government holds the documents?</legend>
+  <div class="jx-states__list">
+    <label class="jx-state" for="jx-cth">
+      <input type="radio" name="jx" id="jx-cth" value="cth" checked>
+      <svg class="jx-state__shape" viewBox="0 0 400 362.3" aria-hidden="true" focusable="false"><path d="M274.8 301.2 L274.9 256.4 L286.6 258.3 L290.7 264.9 L292.7 262.9 L298.2 265.1 L299.0 269.2 L311.5 279.4 L319.0 276.6 L326.8 279.0 L343.8 278.6 L345.7 287.0 L363.6 294.9 L359.1 297.9 L343.2 299.7 L333.1 307.7 L326.8 308.4 L329.3 309.7 L328.6 313.0 L318.7 306.3 L319.5 303.1 L314.4 305.9 L312.0 304.2 L315.9 301.4 L313.7 299.3 L308.8 301.9 L311.4 302.7 L300.3 309.4 L289.6 304.7 L279.4 304.4 L274.8 301.2 Z"/><path d="M275.4 256.9 L275.2 201.3 L354.1 201.3 L359.4 196.7 L365.7 196.5 L373.9 198.2 L378.0 202.9 L384.2 200.0 L383.7 196.2 L388.9 193.2 L399.6 193.0 L399.9 199.7 L397.3 204.5 L393.3 228.1 L388.7 239.2 L377.0 251.8 L372.2 267.5 L366.1 276.6 L363.6 294.9 L345.7 287.0 L343.8 278.6 L326.8 279.0 L319.0 276.6 L314.8 277.1 L312.8 279.8 L299.0 269.2 L298.2 265.1 L292.7 262.9 L290.7 264.9 L286.6 258.3 L275.4 256.9 Z"/><path d="M245.5 168.3 L245.5 64.4 L255.5 68.2 L257.9 72.9 L265.6 77.0 L273.5 73.8 L278.1 63.4 L281.4 47.9 L279.9 34.0 L281.3 24.6 L284.4 22.4 L282.0 18.1 L284.7 14.8 L286.7 2.6 L290.5 0.0 L293.7 12.3 L296.7 13.7 L296.1 17.6 L298.9 21.3 L302.4 40.1 L304.5 41.3 L309.5 38.8 L317.6 46.6 L319.0 62.7 L323.8 68.3 L325.9 76.3 L325.0 83.3 L327.9 86.4 L327.6 89.5 L351.9 105.5 L353.2 107.6 L351.2 108.7 L358.8 119.7 L361.3 129.1 L364.0 130.4 L365.0 126.1 L369.6 130.5 L370.9 128.9 L372.6 140.3 L382.3 147.7 L393.0 162.1 L395.5 167.9 L395.1 181.5 L399.0 191.9 L395.1 194.2 L388.9 193.2 L383.7 196.2 L384.2 200.0 L378.0 202.9 L373.9 198.2 L365.7 196.5 L359.4 196.7 L354.1 201.3 L275.2 201.3 L275.2 168.3 L245.5 168.3 Z"/><path d="M156.5 168.3 L156.5 231.0 L139.8 237.3 L126.0 237.6 L109.4 245.5 L102.1 255.5 L88.7 256.3 L81.3 254.5 L66.0 256.1 L62.0 260.4 L46.3 268.0 L33.0 267.3 L18.0 259.2 L17.9 251.0 L21.5 252.4 L24.7 247.5 L24.9 231.0 L18.7 218.5 L16.5 202.9 L9.7 191.2 L8.3 183.2 L0.0 170.3 L1.4 171.0 L1.7 169.2 L3.9 174.5 L6.4 173.8 L2.6 163.9 L5.3 169.8 L6.6 168.5 L8.0 171.9 L10.2 171.5 L10.2 166.7 L2.3 151.1 L7.7 123.6 L9.3 122.4 L9.5 129.6 L15.1 122.4 L34.8 109.5 L41.8 110.2 L58.6 102.2 L63.3 102.7 L77.3 97.9 L85.6 85.5 L90.6 81.5 L88.7 75.3 L89.8 70.8 L96.8 63.1 L102.7 75.0 L103.0 69.6 L105.3 70.6 L105.8 68.4 L102.0 63.7 L103.1 60.7 L114.6 62.7 L111.0 61.5 L113.4 56.8 L112.0 58.0 L110.8 55.6 L111.3 52.7 L113.8 50.3 L117.5 52.1 L115.3 49.0 L117.3 47.3 L120.4 48.6 L118.7 44.1 L123.1 39.1 L123.4 42.1 L127.0 41.7 L127.3 36.0 L132.4 38.0 L135.7 33.4 L141.2 36.6 L148.5 44.5 L147.3 50.9 L149.1 50.5 L148.3 47.7 L151.3 44.9 L156.5 45.8 L156.5 168.3 Z"/><path d="M156.5 231.0 L156.5 168.3 L275.2 168.3 L274.8 301.2 L269.1 299.3 L263.2 292.1 L262.6 282.5 L255.1 273.8 L258.3 274.1 L258.2 271.5 L247.3 274.1 L250.6 267.7 L246.4 258.3 L242.4 269.0 L234.5 270.0 L235.7 266.5 L239.5 266.4 L240.5 258.2 L244.8 251.8 L243.4 240.7 L238.0 252.3 L230.0 256.7 L224.6 263.7 L225.4 267.2 L217.0 262.8 L220.3 262.8 L218.0 255.9 L213.0 248.2 L208.9 247.2 L206.9 242.6 L208.2 240.4 L202.6 236.7 L193.6 233.9 L188.3 234.4 L177.7 228.8 L156.5 231.0 Z M244.8 275.4 L246.2 277.3 L240.0 279.2 L231.1 277.2 L238.9 273.9 L244.8 275.4 Z"/><path d="M347.8 345.7 L347.3 347.2 L346.5 344.1 L344.7 347.3 L343.9 357.4 L341.5 356.8 L342.5 354.7 L340.2 353.7 L339.0 355.8 L337.5 353.1 L337.0 357.8 L334.5 357.2 L333.3 362.2 L325.1 361.5 L324.6 359.6 L326.7 358.9 L322.7 358.1 L317.4 350.4 L316.7 347.0 L320.0 348.7 L312.6 338.0 L312.0 329.8 L327.8 335.2 L344.8 331.0 L347.3 332.9 L347.8 345.7 Z"/><path d="M358.3 271.0 L356.2 271.6 L353.8 277.2 L352.6 270.8 L355.4 269.0 L358.3 271.0 Z"/><path d="M156.5 168.3 L156.5 45.8 L158.6 49.0 L159.1 45.8 L162.7 48.8 L162.8 45.6 L164.9 45.4 L160.2 40.6 L164.8 31.5 L168.9 28.6 L168.0 24.8 L172.5 21.3 L172.5 19.0 L174.9 20.4 L179.1 15.0 L180.6 17.3 L190.2 17.5 L193.2 15.6 L192.8 10.4 L186.9 8.4 L184.4 6.6 L185.8 5.2 L216.1 16.4 L224.9 12.3 L222.8 16.5 L225.8 16.3 L226.5 18.9 L228.3 19.0 L228.4 15.7 L231.1 13.8 L235.1 18.1 L231.0 22.9 L230.3 27.7 L225.0 28.6 L224.6 37.9 L219.8 44.6 L228.6 53.5 L242.6 60.8 L245.5 64.4 L245.5 168.3 L156.5 168.3 Z M180.9 7.4 L180.8 9.7 L175.8 13.4 L171.4 10.0 L170.0 5.6 L173.8 7.5 L178.9 5.3 L180.9 7.4 Z"/></svg>
+      <span class="jx-state__abbr">Federal</span><span class="visually-hidden">Federal government (Commonwealth)</span>
+    </label>
+    <label class="jx-state" for="jx-vic">
+      <input type="radio" name="jx" id="jx-vic" value="vic">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M2.0 26.7 L2.0 8.5 L4.0 9.3 L6.8 9.3 L8.4 12.0 L9.2 11.1 L11.5 12.0 L11.8 13.7 L16.8 17.8 L17.8 17.9 L18.2 16.9 L19.9 16.7 L23.1 17.7 L29.9 17.5 L31.0 20.2 L30.7 20.9 L38.0 24.1 L36.1 25.3 L29.7 26.1 L25.6 29.3 L23.1 29.6 L23.5 30.3 L24.1 30.1 L23.8 31.5 L22.8 30.2 L21.9 30.4 L21.3 29.3 L19.8 28.7 L20.4 28.1 L20.1 27.4 L18.0 28.6 L17.0 27.9 L17.8 27.9 L18.7 26.8 L17.7 25.9 L15.8 27.0 L16.8 27.3 L12.3 30.0 L8.0 28.1 L5.0 27.6 L3.8 28.0 L2.0 26.7 Z"/></svg>
+      <span class="jx-state__abbr">VIC</span><span class="visually-hidden">Victoria</span>
+    </label>
+    <label class="jx-state" for="jx-nsw">
+      <input type="radio" name="jx" id="jx-nsw" value="nsw">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M2.1 23.9 L2.0 7.9 L24.8 7.9 L26.3 6.5 L28.1 6.5 L30.5 6.9 L31.7 8.3 L33.5 7.5 L33.3 6.4 L34.8 5.5 L37.9 5.5 L38.0 7.4 L37.2 8.8 L36.1 15.6 L34.7 18.8 L31.4 22.4 L30.0 27.0 L28.2 29.6 L27.5 34.9 L22.3 32.6 L21.8 30.1 L16.9 30.3 L14.6 29.6 L13.4 29.7 L12.8 30.5 L8.9 27.4 L8.6 26.2 L7.1 25.6 L6.5 26.2 L5.3 24.3 L2.1 23.9 Z"/></svg>
+      <span class="jx-state__abbr">NSW</span><span class="visually-hidden">New South Wales</span>
+    </label>
+    <label class="jx-state" for="jx-qld">
+      <input type="radio" name="jx" id="jx-qld" value="qld">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M6.4 31.9 L6.4 13.4 L10.0 15.7 L11.3 15.1 L12.7 10.5 L12.5 8.0 L13.3 6.0 L12.9 5.2 L13.7 2.5 L14.4 2.0 L16.5 9.1 L17.7 8.9 L19.2 10.3 L19.4 13.1 L20.3 14.1 L20.9 17.9 L25.3 20.7 L26.9 24.9 L27.4 25.1 L27.6 24.4 L28.6 24.9 L28.9 26.9 L32.6 30.8 L33.6 36.1 L31.8 36.3 L29.9 38.0 L29.2 37.2 L27.7 36.9 L25.6 37.7 L11.7 37.7 L11.7 31.9 L6.4 31.9 Z"/></svg>
+      <span class="jx-state__abbr">QLD</span><span class="visually-hidden">Queensland</span>
+    </label>
+    <label class="jx-state" for="jx-wa">
+      <input type="radio" name="jx" id="jx-wa" value="wa">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M32.0 22.7 L32.0 32.3 L27.3 33.3 L24.8 34.5 L23.7 36.0 L18.1 36.1 L15.1 37.9 L13.1 37.8 L10.8 36.6 L10.8 35.3 L11.3 35.5 L11.8 34.8 L11.8 32.3 L10.6 28.0 L8.0 23.0 L9.0 23.5 L8.4 22.0 L9.6 23.2 L8.4 20.0 L9.2 15.8 L9.5 16.7 L13.4 13.6 L19.9 11.9 L21.9 9.4 L21.8 7.7 L22.8 6.5 L23.7 8.4 L24.2 7.4 L23.8 6.2 L25.6 6.5 L25.0 6.3 L25.1 4.9 L26.0 4.9 L25.7 4.4 L26.5 4.3 L26.2 3.6 L26.9 2.9 L27.5 3.3 L27.5 2.4 L28.3 2.7 L28.8 2.0 L29.6 2.5 L30.8 3.7 L30.6 4.7 L31.2 3.8 L32.0 3.9 L32.0 22.7 Z"/></svg>
+      <span class="jx-state__abbr">WA</span><span class="visually-hidden">Western Australia</span>
+    </label>
+    <label class="jx-state" for="jx-sa">
+      <input type="radio" name="jx" id="jx-sa" value="sa">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M3.9 19.0 L3.9 2.0 L36.0 2.0 L36.0 38.0 L34.4 37.5 L32.8 35.5 L32.6 32.9 L30.6 30.6 L31.5 30.7 L31.4 30.0 L28.5 30.7 L29.4 28.9 L28.2 26.4 L27.2 29.3 L25.0 29.6 L25.4 28.6 L26.4 28.6 L26.6 26.3 L27.8 24.6 L27.4 21.6 L26.0 24.8 L23.8 25.9 L22.4 27.8 L22.6 28.8 L20.3 27.6 L21.2 27.6 L20.5 25.7 L19.2 23.6 L18.1 23.4 L17.6 22.1 L17.9 21.5 L16.4 20.5 L12.5 19.9 L9.6 18.4 L3.9 19.0 Z M27.8 31.0 L28.2 31.5 L26.5 32.0 L24.1 31.5 L26.2 30.6 L27.8 31.0 Z"/></svg>
+      <span class="jx-state__abbr">SA</span><span class="visually-hidden">South Australia</span>
+    </label>
+    <label class="jx-state" for="jx-tas">
+      <input type="radio" name="jx" id="jx-tas" value="tas">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M38.0 19.6 L37.9 21.3 L37.5 21.2 L37.4 19.9 L36.4 19.1 L37.0 18.7 L36.7 18.1 L34.9 21.2 L33.8 25.6 L34.1 31.2 L32.6 31.6 L31.7 30.6 L31.2 29.5 L32.5 29.3 L32.7 28.5 L30.5 27.6 L30.2 29.2 L29.3 29.6 L27.8 27.0 L28.3 28.5 L27.3 31.6 L26.6 32.0 L24.9 31.0 L24.8 31.6 L25.7 32.2 L23.7 35.9 L22.0 35.8 L20.5 34.8 L15.6 35.2 L15.1 33.3 L17.4 33.1 L17.2 32.7 L13.3 31.9 L10.2 28.5 L8.1 24.3 L7.4 20.9 L9.1 22.1 L10.0 23.8 L10.6 22.6 L8.7 20.0 L7.7 20.6 L7.8 18.6 L3.3 12.1 L2.0 7.4 L2.7 4.0 L5.9 5.3 L8.2 5.1 L13.4 7.9 L18.3 9.4 L22.2 8.4 L23.4 9.4 L23.5 8.2 L24.8 7.5 L28.0 7.1 L29.4 7.6 L31.0 5.9 L33.4 6.2 L35.0 5.2 L37.5 7.0 L38.0 19.6 Z"/></svg>
+      <span class="jx-state__abbr">TAS</span><span class="visually-hidden">Tasmania</span>
+    </label>
+    <label class="jx-state" for="jx-act">
+      <input type="radio" name="jx" id="jx-act" value="act">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M33.4 10.6 L31.8 11.8 L28.1 11.4 L24.1 13.1 L22.3 15.8 L22.6 19.0 L21.7 22.5 L20.0 23.8 L20.8 34.0 L18.5 38.0 L14.2 36.7 L12.1 33.6 L11.7 30.0 L10.0 30.3 L7.6 28.4 L6.8 25.0 L6.6 18.3 L9.1 9.7 L20.8 2.0 L24.3 3.5 L24.5 5.3 L27.1 7.9 L33.4 10.6 Z"/></svg>
+      <span class="jx-state__abbr">ACT</span><span class="visually-hidden">Australian Capital Territory</span>
+    </label>
+    <label class="jx-state" for="jx-nt">
+      <input type="radio" name="jx" id="jx-nt" value="nt">
+      <svg class="jx-state__shape" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M10.2 38.0 L10.2 11.0 L10.6 11.7 L10.8 11.0 L11.6 11.6 L12.0 10.9 L11.0 9.8 L13.7 5.0 L14.2 5.3 L15.2 4.2 L15.5 4.7 L18.3 4.3 L18.2 3.1 L16.9 2.7 L16.6 2.0 L23.3 4.5 L25.3 3.6 L24.8 4.5 L25.6 5.0 L26.6 3.9 L27.5 4.8 L26.5 7.0 L25.3 7.2 L25.2 9.2 L24.2 10.7 L29.8 15.1 L29.8 38.0 L10.2 38.0 Z M15.6 2.5 L14.4 3.8 L13.2 2.1 L15.6 2.5 Z"/></svg>
+      <span class="jx-state__abbr">NT</span><span class="visually-hidden">Northern Territory</span>
+    </label>
+  </div>
+</fieldset>
+<p class="visually-hidden" aria-live="polite" id="jx-announce"></p>
+
+  <section class="foi-section" aria-labelledby="jx-glance-title">
+    <h2 class="visually-hidden" id="jx-glance-title">At a glance</h2>
+    <div class="jx-glance">
+      <div class="jx-glance__map"><svg class="jx-map" viewBox="0 0 400 362.3" aria-hidden="true" focusable="false"><path data-st="vic" d="M274.8 301.2 L274.9 256.4 L286.6 258.3 L290.7 264.9 L292.7 262.9 L298.2 265.1 L299.0 269.2 L311.5 279.4 L319.0 276.6 L326.8 279.0 L343.8 278.6 L345.7 287.0 L363.6 294.9 L359.1 297.9 L343.2 299.7 L333.1 307.7 L326.8 308.4 L329.3 309.7 L328.6 313.0 L318.7 306.3 L319.5 303.1 L314.4 305.9 L312.0 304.2 L315.9 301.4 L313.7 299.3 L308.8 301.9 L311.4 302.7 L300.3 309.4 L289.6 304.7 L279.4 304.4 L274.8 301.2 Z"><title>Victoria</title></path><path data-st="nsw" d="M275.4 256.9 L275.2 201.3 L354.1 201.3 L359.4 196.7 L365.7 196.5 L373.9 198.2 L378.0 202.9 L384.2 200.0 L383.7 196.2 L388.9 193.2 L399.6 193.0 L399.9 199.7 L397.3 204.5 L393.3 228.1 L388.7 239.2 L377.0 251.8 L372.2 267.5 L366.1 276.6 L363.6 294.9 L345.7 287.0 L343.8 278.6 L326.8 279.0 L319.0 276.6 L314.8 277.1 L312.8 279.8 L299.0 269.2 L298.2 265.1 L292.7 262.9 L290.7 264.9 L286.6 258.3 L275.4 256.9 Z"><title>New South Wales</title></path><path data-st="qld" d="M245.5 168.3 L245.5 64.4 L255.5 68.2 L257.9 72.9 L265.6 77.0 L273.5 73.8 L278.1 63.4 L281.4 47.9 L279.9 34.0 L281.3 24.6 L284.4 22.4 L282.0 18.1 L284.7 14.8 L286.7 2.6 L290.5 0.0 L293.7 12.3 L296.7 13.7 L296.1 17.6 L298.9 21.3 L302.4 40.1 L304.5 41.3 L309.5 38.8 L317.6 46.6 L319.0 62.7 L323.8 68.3 L325.9 76.3 L325.0 83.3 L327.9 86.4 L327.6 89.5 L351.9 105.5 L353.2 107.6 L351.2 108.7 L358.8 119.7 L361.3 129.1 L364.0 130.4 L365.0 126.1 L369.6 130.5 L370.9 128.9 L372.6 140.3 L382.3 147.7 L393.0 162.1 L395.5 167.9 L395.1 181.5 L399.0 191.9 L395.1 194.2 L388.9 193.2 L383.7 196.2 L384.2 200.0 L378.0 202.9 L373.9 198.2 L365.7 196.5 L359.4 196.7 L354.1 201.3 L275.2 201.3 L275.2 168.3 L245.5 168.3 Z"><title>Queensland</title></path><path data-st="wa" d="M156.5 168.3 L156.5 231.0 L139.8 237.3 L126.0 237.6 L109.4 245.5 L102.1 255.5 L88.7 256.3 L81.3 254.5 L66.0 256.1 L62.0 260.4 L46.3 268.0 L33.0 267.3 L18.0 259.2 L17.9 251.0 L21.5 252.4 L24.7 247.5 L24.9 231.0 L18.7 218.5 L16.5 202.9 L9.7 191.2 L8.3 183.2 L0.0 170.3 L1.4 171.0 L1.7 169.2 L3.9 174.5 L6.4 173.8 L2.6 163.9 L5.3 169.8 L6.6 168.5 L8.0 171.9 L10.2 171.5 L10.2 166.7 L2.3 151.1 L7.7 123.6 L9.3 122.4 L9.5 129.6 L15.1 122.4 L34.8 109.5 L41.8 110.2 L58.6 102.2 L63.3 102.7 L77.3 97.9 L85.6 85.5 L90.6 81.5 L88.7 75.3 L89.8 70.8 L96.8 63.1 L102.7 75.0 L103.0 69.6 L105.3 70.6 L105.8 68.4 L102.0 63.7 L103.1 60.7 L114.6 62.7 L111.0 61.5 L113.4 56.8 L112.0 58.0 L110.8 55.6 L111.3 52.7 L113.8 50.3 L117.5 52.1 L115.3 49.0 L117.3 47.3 L120.4 48.6 L118.7 44.1 L123.1 39.1 L123.4 42.1 L127.0 41.7 L127.3 36.0 L132.4 38.0 L135.7 33.4 L141.2 36.6 L148.5 44.5 L147.3 50.9 L149.1 50.5 L148.3 47.7 L151.3 44.9 L156.5 45.8 L156.5 168.3 Z"><title>Western Australia</title></path><path data-st="sa" d="M156.5 231.0 L156.5 168.3 L275.2 168.3 L274.8 301.2 L269.1 299.3 L263.2 292.1 L262.6 282.5 L255.1 273.8 L258.3 274.1 L258.2 271.5 L247.3 274.1 L250.6 267.7 L246.4 258.3 L242.4 269.0 L234.5 270.0 L235.7 266.5 L239.5 266.4 L240.5 258.2 L244.8 251.8 L243.4 240.7 L238.0 252.3 L230.0 256.7 L224.6 263.7 L225.4 267.2 L217.0 262.8 L220.3 262.8 L218.0 255.9 L213.0 248.2 L208.9 247.2 L206.9 242.6 L208.2 240.4 L202.6 236.7 L193.6 233.9 L188.3 234.4 L177.7 228.8 L156.5 231.0 Z M244.8 275.4 L246.2 277.3 L240.0 279.2 L231.1 277.2 L238.9 273.9 L244.8 275.4 Z"><title>South Australia</title></path><path data-st="tas" d="M347.8 345.7 L347.3 347.2 L346.5 344.1 L344.7 347.3 L343.9 357.4 L341.5 356.8 L342.5 354.7 L340.2 353.7 L339.0 355.8 L337.5 353.1 L337.0 357.8 L334.5 357.2 L333.3 362.2 L325.1 361.5 L324.6 359.6 L326.7 358.9 L322.7 358.1 L317.4 350.4 L316.7 347.0 L320.0 348.7 L312.6 338.0 L312.0 329.8 L327.8 335.2 L344.8 331.0 L347.3 332.9 L347.8 345.7 Z"><title>Tasmania</title></path><path data-st="act" d="M358.3 271.0 L356.2 271.6 L353.8 277.2 L352.6 270.8 L355.4 269.0 L358.3 271.0 Z"><title>Australian Capital Territory</title></path><path data-st="nt" d="M156.5 168.3 L156.5 45.8 L158.6 49.0 L159.1 45.8 L162.7 48.8 L162.8 45.6 L164.9 45.4 L160.2 40.6 L164.8 31.5 L168.9 28.6 L168.0 24.8 L172.5 21.3 L172.5 19.0 L174.9 20.4 L179.1 15.0 L180.6 17.3 L190.2 17.5 L193.2 15.6 L192.8 10.4 L186.9 8.4 L184.4 6.6 L185.8 5.2 L216.1 16.4 L224.9 12.3 L222.8 16.5 L225.8 16.3 L226.5 18.9 L228.3 19.0 L228.4 15.7 L231.1 13.8 L235.1 18.1 L231.0 22.9 L230.3 27.7 L225.0 28.6 L224.6 37.9 L219.8 44.6 L228.6 53.5 L242.6 60.8 L245.5 64.4 L245.5 168.3 L156.5 168.3 Z M180.9 7.4 L180.8 9.7 L175.8 13.4 L171.4 10.0 L170.0 5.6 L173.8 7.5 L178.9 5.3 L180.9 7.4 Z"><title>Northern Territory</title></path><circle class="jx-map__act" data-pick="act" cx="355.8" cy="271.8" r="15"><title>Australian Capital Territory</title></circle></svg></div>
+      <div class="jx-glance__body"><div class="jx-s" data-s="cth"><p class="jx-glance__name">Federal government</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/foia1982222/" target="_blank" rel="noopener">Freedom of Information Act 1982 (Cth)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>Free</dd></div>
+          <div><dt>Decision due</dt><dd>30 days</dd></div>
+          <div><dt>Help</dt><dd>OAIC<small><a href="tel:1300363992" target="_blank" rel="noopener">1300 363 992</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#cth">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="vic"><p class="jx-glance__name">Victoria</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/vic/consol_act/foia1982222/" target="_blank" rel="noopener">Freedom of Information Act 1982 (Vic)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$34.50</dd></div>
+          <div><dt>Decision due</dt><dd>30 days</dd></div>
+          <div><dt>Help</dt><dd>OVIC<small><a href="tel:1300006842" target="_blank" rel="noopener">1300 00 6842</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#vic">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="nsw"><p class="jx-glance__name">New South Wales</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/giaa2009368/" target="_blank" rel="noopener">Government Information (Public Access) Act 2009 (NSW)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$30</dd></div>
+          <div><dt>Decision due</dt><dd>20 working days</dd></div>
+          <div><dt>Help</dt><dd>IPC<small><a href="tel:1800472679" target="_blank" rel="noopener">1800 472 679</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#nsw">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="qld"><p class="jx-glance__name">Queensland</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/qld/consol_act/rtia2009234/" target="_blank" rel="noopener">Right to Information Act 2009 (Qld)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$59.60</dd></div>
+          <div><dt>Decision due</dt><dd>25 business days</dd></div>
+          <div><dt>Help</dt><dd>OIC<small><a href="tel:0732347373" target="_blank" rel="noopener">(07) 3234 7373</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#qld">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="wa"><p class="jx-glance__name">Western Australia</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/wa/consol_act/foia1992222/" target="_blank" rel="noopener">Freedom of Information Act 1992 (WA)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$30</dd></div>
+          <div><dt>Decision due</dt><dd>45 days</dd></div>
+          <div><dt>Help</dt><dd>OIC WA<small><a href="tel:0865517888" target="_blank" rel="noopener">(08) 6551 7888</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#wa">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="sa"><p class="jx-glance__name">South Australia</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/sa/consol_act/foia1991222/" target="_blank" rel="noopener">Freedom of Information Act 1991 (SA)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$44.70</dd></div>
+          <div><dt>Decision due</dt><dd>30 days</dd></div>
+          <div><dt>Help</dt><dd>Ombudsman SA<small><a href="tel:0873227020" target="_blank" rel="noopener">(08) 7322 7020</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#sa">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="tas"><p class="jx-glance__name">Tasmania</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/tas/consol_act/rtia2009234/" target="_blank" rel="noopener">Right to Information Act 2009 (Tas)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$49.00</dd></div>
+          <div><dt>Decision due</dt><dd>20 working days</dd></div>
+          <div><dt>Help</dt><dd>Ombudsman Tasmania<small><a href="tel:1800001170" target="_blank" rel="noopener">1800 001 170</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#tas">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="act"><p class="jx-glance__name">Australian Capital Territory</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/act/consol_act/foia2016222/" target="_blank" rel="noopener">Freedom of Information Act 2016 (ACT)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>Free</dd></div>
+          <div><dt>Decision due</dt><dd>20 working days</dd></div>
+          <div><dt>Help</dt><dd>ACT Ombudsman<small><a href="tel:0251173650" target="_blank" rel="noopener">(02) 5117 3650</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#act">How review works</a></small></dd></div>
+        </dl></div><div class="jx-s" data-s="nt"><p class="jx-glance__name">Northern Territory</p>
+        <p class="jx-glance__law"><a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nt/consol_act/ia2002144/" target="_blank" rel="noopener">Information Act 2002 (NT)</a></p>
+        <dl class="jx-facts">
+          <div><dt>Cost to apply</dt><dd>$30</dd></div>
+          <div><dt>Decision due</dt><dd>30 days</dd></div>
+          <div><dt>Help</dt><dd>Information Commissioner NT<small><a href="tel:1800005610" target="_blank" rel="noopener">1800 005 610</a></small></dd></div>
+          <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#nt">How review works</a></small></dd></div>
+        </dl></div></div>
     </div>
   </section>
 
@@ -1356,7 +1503,7 @@
               <h3 class="foi-step-title">Find the agency</h3>
             </div>
             <p class="foi-step-sentence">Send it to the body most likely to hold the documents.</p>
-            <div class="foi-step-detail">Pick the most likely record-holder &mdash; department, regulator, public authority or minister&rsquo;s office. Don&rsquo;t send the same broad request to everyone.</div>
+            <div class="foi-step-detail">Pick the most likely record-holder &mdash; department, regulator, public authority or minister&rsquo;s office. Don&rsquo;t send the same broad request to everyone.</div><div class="jx-line" data-s="cth"><b>Federal</b> Search the agency’s website for “FOI”. Most list an FOI email address. </div><div class="jx-line" data-s="vic"><b>VIC</b> OVIC’s guide helps you find the right agency and its FOI contact. <a class="jx-more" href="https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/" target="_blank" rel="noopener">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the OVIC website</span></a></div><div class="jx-line" data-s="nsw"><b>NSW</b> Check the agency’s website first. Much is published or released informally, without an application. <a class="jx-more" href="https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info" target="_blank" rel="noopener">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the IPC website</span></a></div><div class="jx-line" data-s="qld"><b>QLD</b> Many agencies give out common documents without an application. <a class="jx-more" href="https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government" target="_blank" rel="noopener">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the OIC website</span></a></div><div class="jx-line" data-s="wa"><b>WA</b> Ask the agency first. Many documents are given out without an FOI application. </div><div class="jx-line" data-s="sa"><b>SA</b> Agencies publish an Information Statement that shows what they hold. </div><div class="jx-line" data-s="tas"><b>TAS</b> Ask the authority first. Much is given out without a formal application. </div><div class="jx-line" data-s="act"><b>ACT</b> Check the ACT Government’s open access information first. <a class="jx-more" href="https://www.act.gov.au/directorates-and-agencies/access-act-government-information" target="_blank" rel="noopener">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the ACT Ombudsman website</span></a></div><div class="jx-line" data-s="nt"><b>NT</b> Talk to the organisation first about whether you need an application. </div>
           </div>
         </li>
 
@@ -1397,7 +1544,7 @@
               <h3 class="foi-step-title">Send request</h3>
             </div>
             <p class="foi-step-sentence">Use the FOI email or portal. Keep proof of what you sent.</p>
-            <div class="foi-step-detail">Most requests go by the agency&rsquo;s FOI portal or email. You can also post or hand-deliver a written request to the agency&rsquo;s published address. The time limit usually starts when the agency receives a valid request. Keep five things in one folder: date lodged, confirmation, exact wording sent, attachments and any charges notice.</div>
+            <div class="foi-step-detail">Most requests go by the agency&rsquo;s FOI portal or email. You can also post or hand-deliver a written request to the agency&rsquo;s published address. The time limit usually starts when the agency receives a valid request. Keep five things in one folder: date lodged, confirmation, exact wording sent, attachments and any charges notice.</div><div class="jx-line" data-s="cth"><b>Federal</b> In writing, by email, the agency’s online form or post. Say it is a request under the FOI Act, describe the documents and give an address for replies.<br><b class="jx-k">Fee</b> Free to apply. Processing charges can apply, but never for your own personal information.</div><div class="jx-line" data-s="vic"><b>VIC</b> In writing, by email or the agency’s form. Some agencies take requests through the Victorian online FOI portal.<br><b class="jx-k">Fee</b> $34.50. It rises each 1 July. The agency can waive or reduce it if paying would cause you hardship.</div><div class="jx-line" data-s="nsw"><b>NSW</b> In writing. Say it is an access application under the GIPA Act, include your name and a postal or email address, and pay the fee.<br><b class="jx-k">Fee</b> $30. Agencies can waive or reduce fees. Processing charges are $30 an hour, and the first 20 hours are free for your own personal information.</div><div class="jx-line" data-s="qld"><b>QLD</b> In writing, online or on the form. Give an address for notices, and proof of identity if you want personal information.<br><b class="jx-k">Fee</b> $59.60 from 1 July 2026. It cannot be waived. There is no fee if every document contains your personal information.</div><div class="jx-line" data-s="wa"><b>WA</b> In writing, with enough detail to find the documents and an Australian address.<br><b class="jx-k">Fee</b> $30, unless you only want your own personal information, which is free.</div><div class="jx-line" data-s="sa"><b>SA</b> In writing. Say it is under the FOI Act and give an Australian address. Many agencies use the online form at sa.gov.au.<br><b class="jx-k">Fee</b> $44.70 from 1 July 2026. Concession card holders and people in financial hardship can ask for a reduction.</div><div class="jx-line" data-s="tas"><b>TAS</b> In writing and signed. Say what you have already tried, because a formal application is the last resort.<br><b class="jx-k">Fee</b> $49.00 from 1 July 2026. It can be waived, for example if you cannot afford it.</div><div class="jx-line" data-s="act"><b>ACT</b> Online form, email or post. Give enough detail and an email or postal address, and ID if you want personal information.<br><b class="jx-k">Fee</b> Free to apply. Processing charges are rare, and never for your own personal information.</div><div class="jx-line" data-s="nt"><b>NT</b> In writing, with your name, an address, enough detail and proof of identity.<br><b class="jx-k">Fee</b> $30, unless you only want your own personal information. Processing fees may apply.</div>
           </div>
         </li>
 
@@ -1418,7 +1565,7 @@
               <span class="foi-step-tag">Timeline</span>
             </div>
             <p class="foi-step-sentence">The agency may ask you to clarify, narrow, respond to consultation or deal with charges.</p>
-            <div class="foi-step-detail">These are normal mid-process steps, not refusals. They may pause or extend the clock. Respond promptly to keep things moving.</div>
+            <div class="foi-step-detail">These are normal mid-process steps, not refusals. They may pause or extend the clock. Respond promptly to keep things moving.</div><div class="jx-line" data-s="cth"><b>Federal</b> 30 days. It can be extended, for example to consult other people or if you agree.</div><div class="jx-line" data-s="vic"><b>VIC</b> 30 days. Consultation can add up to 15 days, and you can agree to up to 30 more.</div><div class="jx-line" data-s="nsw"><b>NSW</b> 20 working days. Extensions can add up to 15 working days in total.</div><div class="jx-line" data-s="qld"><b>QLD</b> 25 business days, with extensions in some cases, such as consulting a third party.</div><div class="jx-line" data-s="wa"><b>WA</b> 45 days, or longer if you agree or the Information Commissioner allows.</div><div class="jx-line" data-s="sa"><b>SA</b> 30 days. No decision in that time counts as a refusal.</div><div class="jx-line" data-s="tas"><b>TAS</b> 20 working days after your application is accepted. Consulting a third party can add time.</div><div class="jx-line" data-s="act"><b>ACT</b> 20 working days, longer if other people must be consulted.</div><div class="jx-line" data-s="nt"><b>NT</b> 30 days, which can be extended in some cases.</div>
           </div>
         </li>
 
@@ -1470,7 +1617,7 @@
                 <span class="foi-step-option opt-review">Seek review</span>
                 <span class="foi-step-option opt-correct">Ask for correction</span>
               </div>
-            </div>
+            </div><div class="jx-line" data-s="cth"><b>Federal</b> Internal review within 30 days, or OAIC review within 60 days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#cth">How review works</a></div><div class="jx-line" data-s="vic"><b>VIC</b> Apply to OVIC within 28 days. There is no internal review step. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#vic">How review works</a></div><div class="jx-line" data-s="nsw"><b>NSW</b> Internal review within 20 working days, or the Information Commissioner or NCAT within 40 working days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#nsw">How review works</a></div><div class="jx-line" data-s="qld"><b>QLD</b> Internal review or OIC review within 20 business days of the date on the decision. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#qld">How review works</a></div><div class="jx-line" data-s="wa"><b>WA</b> Internal review within 30 days, then the Information Commissioner within 60 days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#wa">How review works</a></div><div class="jx-line" data-s="sa"><b>SA</b> Internal review within 30 days, then Ombudsman SA or SACAT within 30 days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#sa">How review works</a></div><div class="jx-line" data-s="tas"><b>TAS</b> Internal review within 20 working days, then the Ombudsman within 20 working days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#tas">How review works</a></div><div class="jx-line" data-s="act"><b>ACT</b> ACT Ombudsman review within 20 working days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#act">How review works</a></div><div class="jx-line" data-s="nt"><b>NT</b> Internal review within 30 days, then a complaint to the Information Commissioner within 90 days. <a class="jx-more" href="/pathways/challenging-an-foi-decision/#nt">How review works</a></div>
           </div>
         </li>
 
@@ -1580,7 +1727,7 @@
         </div>
         <div class="foi-mc-label">Option</div>
         <h3 class="foi-mc-title">Seek review</h3>
-        <p class="foi-mc-body">If you disagree, you can ask for an internal review or Information Commissioner review. A tribunal may review it later.</p>
+        <p class="foi-mc-body">If you disagree, ask for a review. Where you go, and how long you have, depends on the government. <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>.</p>
       </article>
       <article class="foi-mini-card m-correct">
         <div class="foi-mc-icon" aria-hidden="true">
@@ -1607,7 +1754,7 @@
       <ul>
         <li><strong>FOI is for documents.</strong> Not for asking questions, making complaints or appealing decisions. Use a different pathway for those.</li>
         <li><strong>Ask the agency first if you can.</strong> Many documents &mdash; policies, guidelines, published reports &mdash; are available without an FOI request. Check the agency&rsquo;s disclosure log or publication scheme. FOI is the tool when those don&rsquo;t get you the documents.</li>
-        <li><strong>Commonwealth FOI usually starts with a 30-day decision period.</strong> Extensions can apply for consultation, complex requests or agreement with you.</li>
+        <li class="jx-note" data-s="cth"><strong>Federal FOI usually starts with a 30-day decision period.</strong> Consultation, complex requests or your agreement can extend it.</li><li class="jx-note" data-s="vic"><strong>Victorian FOI usually starts with a 30-day decision period.</strong> Consultation can add 15 days, and you can agree to up to 30 more.</li><li class="jx-note" data-s="nsw"><strong>NSW applications are usually decided within 20 working days.</strong> Extensions can add up to 15 working days.</li><li class="jx-note" data-s="qld"><strong>Queensland applications are usually decided within 25 business days.</strong> Consulting a third party can add time.</li><li class="jx-note" data-s="wa"><strong>WA applications are usually decided within 45 days.</strong></li><li class="jx-note" data-s="sa"><strong>SA applications must be dealt with within 30 days.</strong></li><li class="jx-note" data-s="tas"><strong>Tasmanian applications are usually decided within 20 working days of being accepted.</strong></li><li class="jx-note" data-s="act"><strong>ACT applications are usually decided within 20 working days.</strong></li><li class="jx-note" data-s="nt"><strong>NT applications are usually decided within 30 days.</strong></li>
         <li><strong>Clarify, narrow, consult or respond to charges.</strong> These are normal mid-process steps. They are not refusals, but they may pause or extend the clock.</li>
         <li><strong>The schedule of documents is the map.</strong> It lists every document found, what the agency did with each one, and why. Read it before deciding what to do next.</li>
         <li><strong>Wrong record? Different pathway.</strong> If the record about you is wrong, ask the agency to correct it, amend it, or add a note. Don&rsquo;t lodge a fresh FOI request to fix it.</li>
@@ -1621,6 +1768,7 @@
     <h2>Choose how to use this page</h2>
     <div class="foi-how-card">
       <ul>
+        <li>Choose the government that holds the documents.</li>
         <li>Follow the 8 tiles first.</li>
         <li>Switch to step-by-step view if you want the detail inline.</li>
         <li>Read the detail cards if you need more.</li>
@@ -1637,13 +1785,13 @@
     <h2>Alpha feedback</h2>
     <div class="foi-feedback">
       <h3>Alpha feedback</h3>
-      <p>This is a v0.1 prototype. Three questions for reviewers:</p>
+      <p>This is a v0.2 prototype. Three questions for reviewers:</p>
       <ol>
         <li>Could you follow the pathway without reading the supporting cards?</li>
         <li>What still feels hard or unclear?</li>
         <li>What would make this clearer, safer or more accurate?</li>
       </ol>
-      <a class="foi-mail-btn" href="mailto:research@glasscase.org?subject=LightKey%20Alpha%200.1%20feedback%20%E2%80%94%20FOI%20pathway&body=1.%20Could%20you%20follow%20the%20pathway%3F%0A%0A%0A2.%20What%20still%20feels%20hard%3F%0A%0A%0A3.%20What%20would%20make%20this%20clearer%2C%20safer%20or%20more%20accurate%3F%0A%0A">Send feedback</a>
+      <a class="foi-mail-btn" href="mailto:research@glasscase.org?subject=LightKey%20Alpha%200.2%20feedback%20%E2%80%94%20FOI%20pathway&body=1.%20Could%20you%20follow%20the%20pathway%3F%0A%0A%0A2.%20What%20still%20feels%20hard%3F%0A%0A%0A3.%20What%20would%20make%20this%20clearer%2C%20safer%20or%20more%20accurate%3F%0A%0A">Send feedback</a>
     </div>
   </section>
 
@@ -1689,14 +1837,22 @@
     </details>
   </section>
 
+  <!-- ─── Sources ─── -->
+  <section class="foi-section jx-sources foi-print-hide" aria-labelledby="jx-src-title">
+    <p class="foi-section-label">Sources</p>
+    <h2 id="jx-src-title">Where these details come from</h2>
+    <p class="jx-checked">Checked 1 December 2026 against each regulator&rsquo;s website and the Act on AustLII. Fees usually change every 1 July, and processes change too. Check the official site before you act.</p>
+    <div class="jx-s" data-s="cth"><p>Every detail for the federal government comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/foia1982222/" target="_blank" rel="noopener">Freedom of Information Act 1982 (Cth)</a>.</p><ol class="jx-src"><li><a href="https://www.oaic.gov.au/about-us/access-our-information/freedom-of-information-requests-to-the-oaic" target="_blank" rel="noopener">www.oaic.gov.au/about-us/access-our-information/freedom-of-information-requests-to-the-oaic</a></li><li><a href="https://www.oaic.gov.au/freedom-of-information/how-to-access-government-information/make-a-freedom-of-information-request/what-charges-may-apply" target="_blank" rel="noopener">www.oaic.gov.au/freedom-of-information/how-to-access-government-information/make-a-freedom-of-information-request/what-charges-may-apply</a></li><li><a href="https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-to-make-a-freedom-of-information-request" target="_blank" rel="noopener">www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-to-make-a-freedom-of-information-request</a></li><li><a href="https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/more-guidance/freedom-of-information-guide/part-b-key-features-of-the-freedom-of-information-act" target="_blank" rel="noopener">www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/more-guidance/freedom-of-information-guide/part-b-key-features-of-the-freedom-of-information-act</a></li><li><a href="https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/government-agency-website-requirements/guide-to-the-access-of-information-page-on-an-agencys-website" target="_blank" rel="noopener">www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/government-agency-website-requirements/guide-to-the-access-of-information-page-on-an-agencys-website</a></li></ol></div><div class="jx-s" data-s="vic"><p>Every detail for Victoria comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/vic/consol_act/foia1982222/" target="_blank" rel="noopener">Freedom of Information Act 1982 (Vic)</a>.</p><ol class="jx-src"><li><a href="https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/" target="_blank" rel="noopener">ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information</a></li><li><a href="https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-17/" target="_blank" rel="noopener">ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-17</a></li><li><a href="https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-21/" target="_blank" rel="noopener">ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-21</a></li><li><a href="https://ovic.vic.gov.au/freedom-of-information/make-your-request-online/" target="_blank" rel="noopener">ovic.vic.gov.au/freedom-of-information/make-your-request-online</a></li><li><a href="https://ovic.vic.gov.au/freedom-of-information/for-the-public/foi-reviews/" target="_blank" rel="noopener">ovic.vic.gov.au/freedom-of-information/for-the-public/foi-reviews</a></li></ol></div><div class="jx-s" data-s="nsw"><p>Every detail for New South Wales comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nsw/consol_act/giaa2009368/" target="_blank" rel="noopener">Government Information (Public Access) Act 2009 (NSW)</a>.</p><ol class="jx-src"><li><a href="https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info" target="_blank" rel="noopener">www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info</a></li><li><a href="https://www.ipc.nsw.gov.au/resources/fact-sheet-your-right-access-government-information" target="_blank" rel="noopener">www.ipc.nsw.gov.au/resources/fact-sheet-your-right-access-government-information</a></li><li><a href="https://www.ipc.nsw.gov.au/resources/fact-sheet-processing-requests-personal-information" target="_blank" rel="noopener">www.ipc.nsw.gov.au/resources/fact-sheet-processing-requests-personal-information</a></li><li><a href="https://www.ipc.nsw.gov.au/sites/default/files/2022-10/Fact_Sheet_Calculation_of_Time_and_the_GIPA_Act_October_2022.pdf" target="_blank" rel="noopener">www.ipc.nsw.gov.au/sites/default/files/2022-10/Fact_Sheet_Calculation_of_Time_and_the_GIPA_Act_October_2022.pdf</a></li><li><a href="https://www.ipc.nsw.gov.au/resources/fact-sheet-your-review-rights-under-gipa-act" target="_blank" rel="noopener">www.ipc.nsw.gov.au/resources/fact-sheet-your-review-rights-under-gipa-act</a></li></ol></div><div class="jx-s" data-s="qld"><p>Every detail for Queensland comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/qld/consol_act/rtia2009234/" target="_blank" rel="noopener">Right to Information Act 2009 (Qld)</a>.</p><ol class="jx-src"><li><a href="https://www.rti.qld.gov.au/fees-and-charges" target="_blank" rel="noopener">www.rti.qld.gov.au/fees-and-charges</a></li><li><a href="https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government" target="_blank" rel="noopener">www.oic.qld.gov.au/community/how-to-access-information-from-qld-government</a></li><li><a href="https://www.oic.qld.gov.au/government/right-to-information/assess-new-rti-application" target="_blank" rel="noopener">www.oic.qld.gov.au/government/right-to-information/assess-new-rti-application</a></li><li><a href="https://www.premiers.qld.gov.au/publications/categories/policies-and-codes/handbooks/welcome-aboard/member-duties/rti.aspx" target="_blank" rel="noopener">www.premiers.qld.gov.au/publications/categories/policies-and-codes/handbooks/welcome-aboard/member-duties/rti.aspx</a></li><li><a href="https://www.oic.qld.gov.au/community/rti-internal-external-review" target="_blank" rel="noopener">www.oic.qld.gov.au/community/rti-internal-external-review</a></li></ol></div><div class="jx-s" data-s="wa"><p>Every detail for Western Australia comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/wa/consol_act/foia1992222/" target="_blank" rel="noopener">Freedom of Information Act 1992 (WA)</a>.</p><ol class="jx-src"><li><a href="https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-timeframes-and-cost-office-of-the-information-commissioner" target="_blank" rel="noopener">www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-timeframes-and-cost-office-of-the-information-commissioner</a></li><li><a href="https://www.wa.gov.au/organisation/department-of-justice/freedom-of-information-department-of-justice" target="_blank" rel="noopener">www.wa.gov.au/organisation/department-of-justice/freedom-of-information-department-of-justice</a></li><li><a href="https://www.dfes.wa.gov.au/foi" target="_blank" rel="noopener">www.dfes.wa.gov.au/foi</a></li><li><a href="https://www.oic.wa.gov.au/en-us/CustomerServiceCharter" target="_blank" rel="noopener">www.oic.wa.gov.au/en-us/CustomerServiceCharter</a></li></ol></div><div class="jx-s" data-s="sa"><p>Every detail for South Australia comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/sa/consol_act/foia1991222/" target="_blank" rel="noopener">Freedom of Information Act 1991 (SA)</a>.</p><ol class="jx-src"><li><a href="https://www.environment.sa.gov.au/about-us/freedom-of-information/fees-and-charges" target="_blank" rel="noopener">www.environment.sa.gov.au/about-us/freedom-of-information/fees-and-charges</a></li><li><a href="https://www.epa.sa.gov.au/public_register/freedom_of_information" target="_blank" rel="noopener">www.epa.sa.gov.au/public_register/freedom_of_information</a></li><li><a href="https://ombudsman.sa.gov.au/about-us/frequently-asked-questions" target="_blank" rel="noopener">ombudsman.sa.gov.au/about-us/frequently-asked-questions</a></li><li><a href="https://www.archives.sa.gov.au/__data/assets/pdf_file/0007/828871/Your-Right-To-Know-Brochure.pdf" target="_blank" rel="noopener">www.archives.sa.gov.au/__data/assets/pdf_file/0007/828871/Your-Right-To-Know-Brochure.pdf</a></li><li><a href="https://ombudsman.sa.gov.au/freedom-of-information" target="_blank" rel="noopener">ombudsman.sa.gov.au/freedom-of-information</a></li></ol></div><div class="jx-s" data-s="tas"><p>Every detail for Tasmania comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/tas/consol_act/rtia2009234/" target="_blank" rel="noopener">Right to Information Act 2009 (Tas)</a>.</p><ol class="jx-src"><li><a href="https://www.ombudsman.tas.gov.au/right-to-information/rti" target="_blank" rel="noopener">www.ombudsman.tas.gov.au/right-to-information/rti</a></li><li><a href="https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2009-070" target="_blank" rel="noopener">www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2009-070</a></li><li><a href="https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-036" target="_blank" rel="noopener">www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-036</a></li><li><a href="https://audit.tas.gov.au/rti/" target="_blank" rel="noopener">audit.tas.gov.au/rti</a></li><li><a href="https://www.ombudsman.tas.gov.au/contact" target="_blank" rel="noopener">www.ombudsman.tas.gov.au/contact</a></li></ol></div><div class="jx-s" data-s="act"><p>Every detail for Australian Capital Territory comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/act/consol_act/foia2016222/" target="_blank" rel="noopener">Freedom of Information Act 2016 (ACT)</a>.</p><ol class="jx-src"><li><a href="https://www.act.gov.au/directorates-and-agencies/access-act-government-information" target="_blank" rel="noopener">www.act.gov.au/directorates-and-agencies/access-act-government-information</a></li><li><a href="https://www.act.gov.au/directorates-and-agencies/justice-and-community-safety-directorate/get-information-from-jacs" target="_blank" rel="noopener">www.act.gov.au/directorates-and-agencies/justice-and-community-safety-directorate/get-information-from-jacs</a></li><li><a href="https://www.ombudsman.act.gov.au/about-us/access-our-information" target="_blank" rel="noopener">www.ombudsman.act.gov.au/about-us/access-our-information</a></li><li><a href="https://www.ombudsman.act.gov.au/improving-the-act/freedom-of-information/access-government-information" target="_blank" rel="noopener">www.ombudsman.act.gov.au/improving-the-act/freedom-of-information/access-government-information</a></li></ol></div><div class="jx-s" data-s="nt"><p>Every detail for Northern Territory comes from these pages and the <a href="https://www.austlii.edu.au/cgi-bin/viewdb/au/legis/nt/consol_act/ia2002144/" target="_blank" rel="noopener">Information Act 2002 (NT)</a>.</p><ol class="jx-src"><li><a href="https://infocomm.nt.gov.au/freedom-of-information/fees-and-charges" target="_blank" rel="noopener">infocomm.nt.gov.au/freedom-of-information/fees-and-charges</a></li><li><a href="https://infocomm.nt.gov.au/freedom-of-information/make-an-access-application" target="_blank" rel="noopener">infocomm.nt.gov.au/freedom-of-information/make-an-access-application</a></li><li><a href="https://nt.gov.au/law/rights/freedom-of-information/what-happens-after-you-lodge-a-request" target="_blank" rel="noopener">nt.gov.au/law/rights/freedom-of-information/what-happens-after-you-lodge-a-request</a></li><li><a href="https://infocomm.nt.gov.au/complaints-and-appeals" target="_blank" rel="noopener">infocomm.nt.gov.au/complaints-and-appeals</a></li></ol></div>
+  </section>
+
   <!-- ─── Version ─── -->
   <section class="foi-section foi-version foi-print-hide" aria-label="Version and revision">
     <p class="foi-section-label">Version</p>
     <dl class="foi-version-grid">
-      <dt>Pathway</dt><dd>Making an FOI Request &mdash; Commonwealth</dd>
-      <dt>Status</dt><dd>Alpha 0.1</dd>
-      <dt>Last updated</dt><dd>20 May 2026</dd>
-      <dt>Cite as</dt><dd>Jay Spudvilas, &lsquo;Making an FOI Request&rsquo;, <cite>LightKey</cite> (Web Page, Alpha 0.1, 20 May 2026) <span class="foi-cite-url">&lt;https://lightkey.org/pathways/making-an-foi-request/&gt;.</span></dd>
+      <dt>Pathway</dt><dd>Making an FOI Request &mdash; every Australian government</dd>
+      <dt>Status</dt><dd>Alpha 0.2</dd>
+      <dt>Last updated</dt><dd>1 December 2026</dd>
+      <dt>Cite as</dt><dd>Jay Spudvilas, &lsquo;Making an FOI Request&rsquo;, <cite>LightKey</cite> (Web Page, Alpha 0.2, 1 December 2026) <span class="foi-cite-url">&lt;https://lightkey.org/pathways/making-an-foi-request/&gt;.</span></dd>
       <dt>ORCID</dt><dd><a href="https://orcid.org/0009-0000-0945-0380">0009-0000-0945-0380</a></dd>
     </dl>
   </section>
@@ -1722,8 +1878,42 @@
 })();
 </script>
 
+<script>
+(function () {
+  'use strict';
+  var names = {"cth": "the federal government", "vic": "Victoria", "nsw": "New South Wales", "qld": "Queensland", "wa": "Western Australia", "sa": "South Australia", "tas": "Tasmania", "act": "Australian Capital Territory", "nt": "Northern Territory"};
+  var live = document.getElementById('jx-announce');
+  function pick(v, announce) {
+    var r = document.getElementById('jx-' + v);
+    if (!r) return;
+    r.checked = true;
+    try { localStorage.setItem('lightkey-state', v); } catch (e) {}
+    if (history.replaceState) history.replaceState(null, '', '#' + v);
+    if (announce && live) live.textContent = 'Showing ' + names[v];
+  }
+  var start = (location.hash || '').replace('#', '');
+  if (!names[start]) { try { start = localStorage.getItem('lightkey-state') || ''; } catch (e) { start = ''; } }
+  if (names[start]) { var r0 = document.getElementById('jx-' + start); if (r0) r0.checked = true; }
+  var map = document.querySelector('.jx-map');
+  if (map) {
+    map.classList.add('jx-map--live');
+    map.addEventListener('click', function (e) {
+      var el = e.target.closest('[data-st], [data-pick]');
+      if (el) pick(el.getAttribute('data-pick') || el.getAttribute('data-st'), true);
+    });
+  }
+  window.addEventListener('hashchange', function () {
+    var h = (location.hash || '').replace('#', '');
+    if (names[h]) pick(h, true);
+  });
+  var radios = document.querySelectorAll('input[name="jx"]');
+  for (var i = 0; i < radios.length; i++) {
+    radios[i].addEventListener('change', function (e) { if (e.target.checked) pick(e.target.value, true); });
+  }
+})();
+</script>
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261201"></script>
+<script src="/js/components.js?v=20261201b"></script>
 
 </body>
 </html>

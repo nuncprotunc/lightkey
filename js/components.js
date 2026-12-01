@@ -119,6 +119,7 @@ const LK = {
             <div class="site-footer__col">
               <h2>Pathways</h2>
               <a href="/pathways/making-an-foi-request/">Making an FOI Request</a>
+              <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>
               <a href="/pathways/going-to-a-tribunal/">Going to a Tribunal</a>
             </div>
           </nav>
