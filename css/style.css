@@ -28,6 +28,7 @@
   --stone-dark: #5C4D3A;
   --copper: #9A5530;
   --copper-hover: #7D4528;
+  --copper-deep: #713D20;     /* 7:1 or better as text on every LightKey ground */
   --copper-bg: rgba(154,85,48,0.08);
 
   /* Cool accent (the GlassCase bridge) */
@@ -173,10 +174,11 @@ a:hover { text-decoration-color: var(--copper); }
   text-decoration: none;
   cursor: pointer;
 }
+/* White on the deeper copper measures 7.6:1, and 8.8:1 on hover (WCAG 1.4.6) */
 .btn-primary,
-.cta-primary { background: var(--copper); color: #FFFFFF; }
+.cta-primary { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
 .btn-primary:hover,
-.cta-primary:hover { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
+.cta-primary:hover { background: var(--copper-deep); border-color: var(--copper-deep); color: #FFFFFF; }
 .btn-secondary { border-color: var(--line); }
 .btn-secondary:hover { background: var(--line); color: var(--bg); }
 
@@ -283,7 +285,7 @@ a:hover { text-decoration-color: var(--copper); }
 .site-header__tools { display: flex; align-items: center; gap: 8px; }
 
 /* Sections that are not written yet */
-.site-nav__soon { display: inline-flex; align-items: center; gap: 7px; padding: 12px 0; color: var(--text-muted); cursor: default; }
+.site-nav__soon { display: inline-flex; align-items: center; gap: 7px; padding: 12px 0; color: var(--text-soft); cursor: default; }
 /* Status pills. New pills use .pill (same look; .pill--live is filled).
    See WORKFLOW.md. */
 .pill,
@@ -559,6 +561,12 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   .index__meta { padding-top: 0; }
 }
 
+/* Targets: every link in the header and footer menus is at least 44 by 44px
+   (WCAG 2.2, 2.5.5). The sizes match the old padding to within half a pixel. */
+.site-nav a { min-width: 44px; text-align: center; }
+.site-footer__col a { display: flex; align-items: center; min-width: 44px; min-height: 44px; padding-block: 0; }
+.site-footer__totop { min-height: 44px; padding-block: 0; }
+
 /* 404 */
 .nf-main {
   max-width: var(--max);
@@ -570,7 +578,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   gap: 40px 72px;
 }
 .nf-card { flex: 1.4 1 480px; min-width: 0; }
-.nf-label { margin-bottom: 12px; font-size: 16px; font-weight: 500; color: var(--copper); }
+.nf-label { margin-bottom: 12px; font-size: 16px; font-weight: 500; color: var(--copper-deep); }
 .nf-title {
   font-family: var(--display);
   font-weight: 600;
@@ -582,7 +590,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .nf-copy { margin-top: 24px; max-width: 580px; font-size: 18px; }
 .nf-links { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
 .nf-more { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 0 22px; font-size: 16px; font-weight: 500; }
-.nf-more a { padding: 10px 0; }
+.nf-more a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding-block: 0; }
 .nf-main .mark { flex: 1 1 240px; max-width: 360px; min-width: 0; margin: 0 auto; }
 
 /* 6. Home ----------------------------------------------------------------- */
