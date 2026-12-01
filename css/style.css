@@ -959,6 +959,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 :root .s-decision :is(.trb-step__num, .rv-step__num) { background: var(--stone-ink); }
 :root .s-keystone .foi-tag.foi-tag { color: var(--keystone-ink); }
 
-/* Source lists: each link is a 24px target (WCAG 2.2, 2.5.8) */
-:root :is(.jx-src, .trb-src) a { display: inline-block; padding-block: 3px; }
+/* Source lists: each link is a 24px target (WCAG 2.2, 2.5.8). Top-aligned, so the
+   list number sits beside the first line of a long address rather than the last */
+:root :is(.jx-src, .trb-src) a { display: inline-block; vertical-align: top; padding-block: 0 6px; }
 
