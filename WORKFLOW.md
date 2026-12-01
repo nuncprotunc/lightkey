@@ -27,3 +27,12 @@ Every new page or element reuses what the site already has, so the sites look an
 - Add every new page to `sitemap.xml`.
 - Before pushing a page change, run `node scripts/check-pills.js`. It serves the site locally, checks every pill on every page in the sitemap at desktop and phone widths, and fails if any label sits more than 0.25px off centre.
 
+
+## Printing a pathway
+
+Every pathway prints on one A4 landscape page, whichever state or territory is chosen.
+
+- Each pathway page links `/css/pathway-print.css` with `media="print"` and loads `/js/pathway-print.js`. The stylesheet holds the whole printed layout; the script lays the page out at the printed width just before printing and, if it would run past one page, scales it to fit. It also writes the page's address, with the chosen state, into the printed header.
+- Each pathway page has the printed header (`.lk-print-head`, hidden on screen) as the first thing in `<body>`, and a "Print this pathway" button (`.lk-print-btn` with `data-lk-print`).
+- A new pathway reuses these. Its printed layout goes in `css/pathway-print.css`, next to the others.
+- After changing a pathway or its print styles, print every state to PDF and check each is one landscape page.

@@ -858,6 +858,26 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   }
 }
 
+/* Printing a pathway: the header that only appears on paper, and the button.
+   The printed layout itself is in /css/pathway-print.css. */
+.lk-print-head { display: none; }
+.lk-print-row { margin: 18px 0 0; }
+.lk-print-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  font: 500 15px/1.2 var(--body);
+  letter-spacing: 0.01em;
+  word-spacing: normal;
+  cursor: pointer;
+}
+.lk-print-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
+
 @media print {
   .site-nav, .menu-button, .skip-link, #cg-banner { display: none !important; }
   .site-footer { margin-top: 32px; background: none; color: #000; --text: #000; --text-soft: #333; }
@@ -899,7 +919,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
     :root :is(.trb-tag, .rv-tag) { padding-block: calc(2.5px + (1lh - 1cap) / 2); }
 
     /* Buttons centre their own content */
-    :root :is(.toggle, .foi-print-btn, .legal-cookie-btn) { text-box: trim-both cap alphabetic; }
+    :root :is(.toggle, .foi-print-btn, .lk-print-btn, .legal-cookie-btn) { text-box: trim-both cap alphabetic; }
     :root .legal-cookie-btn { min-height: calc(1lh + 9px); padding-block: 0; }
 
     /* Number markers with a set size: centre the numeral on its cap height.
