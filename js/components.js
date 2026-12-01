@@ -86,7 +86,6 @@ const LK = {
         <div class="site-header__tools">
           <button type="button" class="toggle" id="lkReadingToggle"
                   aria-pressed="false"
-                  aria-label="Relaxed reading"
                   title="Wider line spacing for easier reading">
             <b aria-hidden="true">Aa</b><span class="toggle__label">Relaxed reading</span>
           </button>

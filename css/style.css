@@ -53,7 +53,7 @@
   /* Text */
   --text: #2A2118;
   --text-soft: #5A4E40;
-  --text-muted: #8A7E70;
+  --text-muted: #6C6257;   /* 4.5:1 or better on every LightKey ground */
 
   /* Structure */
   --border: #D4C8B8;
@@ -897,3 +897,31 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
     :root :is(.legal-toc b, .legal-section-num) { display: block; text-align: center; align-content: center; text-box: trim-both cap alphabetic; }
   }
 }
+
+/* 9. Text contrast (WCAG 2.2 AA) ------------------------------------------ */
+/* The brand colours stay for fills, rules and icons. Where they colour small
+   text on a tinted ground, these darker inks keep at least 4.5:1. */
+:root {
+  --teal-ink: #31626E;
+  --copper-ink: #8E4E2C;
+  --stone-ink: #786349;
+  --keystone-ink: #953729;
+}
+:root .pathway__kicker { color: var(--copper-ink); }
+:root .section-label.label-teal { color: var(--teal-ink); }
+:root .section-label.label-stone { color: var(--stone-ink); }
+:root .section-label.label-keystone { color: var(--keystone-ink); }
+:root .scattered-chip.chip-found, :root .box-solution > h3, :root .pw-teal > .pw-label, :root .foi-feedback > h3 { color: var(--teal-ink); }
+:root .pw-stone > .pw-label { color: var(--stone-ink); }
+:root .seg-legal > :is(div, span), :root .pw-copper > .pw-label { color: var(--copper-ink); }
+:root .pw-key > .pw-label, :root .pw-tag { color: var(--keystone-ink); }
+:root :is(.foi-tile.s-keystone .foi-tile-title, .foi-step--keystone .foi-step-title, .foi-step--keystone .foi-step-tag, .foi-kc-title) { color: var(--keystone-ink); }
+:root .foi-ph.foi-ph { color: var(--keystone-ink); }
+:root .s-right .foi-tag.foi-tag { color: var(--teal-ink); }
+:root .s-timeline .foi-tag.foi-tag { color: var(--copper-ink); }
+:root .s-decision .foi-tag.foi-tag { color: var(--stone-ink); }
+:root .s-keystone .foi-tag.foi-tag { color: var(--keystone-ink); }
+
+/* Source lists: each link is a 24px target (WCAG 2.2, 2.5.8) */
+:root :is(.jx-src, .trb-src) a { display: inline-block; padding-block: 3px; }
+
