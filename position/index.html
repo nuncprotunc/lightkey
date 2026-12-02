@@ -3,6 +3,7 @@
 <head>
 <script src="/js/consent-gate.js?v=20261201c" defer></script>
 <meta charset="UTF-8">
+<script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Position Paper | LightKey</title>
 <meta name="description" content="When the pathway is the barrier: a position paper on legal legibility as accountability infrastructure. By Jay Spudvilas (LightKey). DOI-backed.">
@@ -149,7 +150,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261202f">
+<link rel="stylesheet" href="/css/style.css?v=20261202g">
 <style>
   /* Position paper custom styles using LightKey design tokens */
   .spread {
@@ -866,9 +867,9 @@
     letter-spacing: 0;
     text-transform: none;
   }
-  :root .pdf-label + .pdf-btn { background: var(--copper); border-color: var(--copper); color: #FFFFFF; }
+  :root .pdf-label + .pdf-btn { background: var(--copper); border-color: var(--copper); color: var(--on-fill); }
   :root .pdf-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
-  :root .pdf-label + .pdf-btn:hover { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
+  :root .pdf-label + .pdf-btn:hover { background: var(--copper-hover); border-color: var(--copper-hover); color: var(--on-fill); }
 
   /* Cards: square, one firm line on top */
   :root :is(.scenario, .poc-box, .objection-card, .cta-card, .comparison-box) { border-radius: 2px; box-shadow: none; }
@@ -895,12 +896,18 @@
   }
   :root .scattered-chip { font-size: 0.8rem; white-space: normal; max-width: 100%; }
   /* Numbered markers take the arch shape used on the FOI pathway */
-  :root .change-icon, :root .q-icon { border-radius: 999px 999px 2px 2px; }
+  :root .change-icon, :root .q-icon { border-radius: 999px 999px 2px 2px; color: var(--on-fill); }
   :root .objection-q { background: transparent; font-family: var(--display); font-weight: 600; font-size: 1.12rem; letter-spacing: -0.01em; }
   :root :is(.change-row strong, .eco-card strong) { font-family: var(--display); font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em; }
   :root .eco-card p, :root .cta-card p, :root .objection-a p, :root .change-row p { color: var(--text); }
   :root .progress-dot { border-radius: 0; }
   :root .pre-footer-meta .meta-text { color: var(--text-soft); }
+  /* The dark theme (see /css/style.css): the paper's own light grounds turn to night ones */
+  @media screen {
+    :root[data-theme="dark"] .seg-breach { background: var(--strand-keystone-bg); border-right-color: var(--strand-keystone); }
+    :root[data-theme="dark"] .box-problem { background: var(--surface); border-color: var(--border); }
+    :root[data-theme="dark"] .progress-bar { background: rgba(28, 22, 17, 0.92); }
+  }
 </style>
 </head>
 <body>
@@ -1045,11 +1052,11 @@
     <h2><strong>When people can see the path, three things change.</strong></h2>
     <div style="max-width:600px;margin:2rem 0;">
       <div class="change-row">
-        <div class="change-icon" style="background:var(--teal);">1</div>
+        <div class="change-icon" style="background:var(--teal-fill);">1</div>
         <div><strong>Gaps become visible.</strong><p>If you can see the 30-day timeline, you can see when it has been broken.</p></div>
       </div>
       <div class="change-row">
-        <div class="change-icon" style="background:var(--copper);">2</div>
+        <div class="change-icon" style="background:var(--copper-fill);">2</div>
         <div><strong>Accountability becomes possible.</strong><p>You can now lodge a complaint — not because the system changed, but because you can see it.</p></div>
       </div>
       <div class="change-row">
@@ -1188,7 +1195,7 @@ function toggleEvidence(btn){
 </script>
 
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261202a"></script>
+<script src="/js/components.js?v=20261202b"></script>
 
 </body>
 </html>

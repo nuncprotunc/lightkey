@@ -62,6 +62,8 @@
   --rule: var(--border);         /* the light rule between rows */
   --done: #6A8A5A;
   --focus: var(--teal);
+  --on-fill: #FFFFFF;            /* text on a colour fill: a pill, a chosen state, a step number */
+  --footer-bg: #2A2118;
 
   /* Type */
   --display: 'Bricolage Grotesque', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
@@ -84,6 +86,56 @@ body.reading-relaxed {
   --ls-body: 0.12em;
   --ws-body: 0.16em;
   --fs-body: 18px;
+}
+
+/* The dark theme: the Dark switch in the header (js/components.js) sets
+   data-theme="dark" on the page, and the <head> of each page sets it again
+   before the first paint, from lightkey-theme in local storage.
+   A night version of the same warm palette. The grounds turn dark and the
+   brand colours turn light, so every colour that marks text keeps 7:1 or
+   better on every dark ground, tints included (WCAG 2.2 AAA, 1.4.6). Colour
+   fills that carry white text by day carry dark text by night (--on-fill).
+   Screen only: on paper a page is always printed light. */
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --stone: #C2AE92;
+    --stone-dark: #D4C8B8;
+    --copper: #DCA47C;
+    --copper-hover: #E8B791;
+    --copper-deep: #F0C7A8;
+    --copper-bg: rgba(220,164,124,0.10);
+
+    --teal: #8FC6D3;
+    --teal-light: rgba(143,198,211,0.12);
+    --teal-border: rgba(143,198,211,0.35);
+
+    --strand-right: #8FC6D3;
+    --strand-right-bg: rgba(143,198,211,0.10);
+    --strand-timeline: #DCA47C;
+    --strand-timeline-bg: rgba(220,164,124,0.10);
+    --strand-decision: #C2AE92;
+    --strand-decision-bg: rgba(194,174,146,0.10);
+    --strand-keystone: #EF8F7C;
+    --strand-keystone-bg: rgba(239,143,124,0.12);
+
+    --bg: #1C1611;
+    --surface: #241C15;
+    --surface-raised: #2B221A;
+
+    --text: #F3EDE3;
+    --text-soft: #D8CDBD;
+    --text-muted: #D2C8B8;
+
+    --border: #514436;
+    --line: #D4C8B8;
+    --rule: #43382D;
+    --done: #A8C795;
+    --focus: #9ED3E0;
+    --on-fill: #1C1611;
+    --footer-bg: #110D0A;
+  }
 }
 
 /* 2. Base and typography -------------------------------------------------- */
@@ -176,9 +228,9 @@ a:hover { text-decoration-color: var(--copper); }
 }
 /* White on the deeper copper measures 7.6:1, and 8.8:1 on hover (WCAG 1.4.6) */
 .btn-primary,
-.cta-primary { background: var(--copper-hover); border-color: var(--copper-hover); color: #FFFFFF; }
+.cta-primary { background: var(--copper-hover); border-color: var(--copper-hover); color: var(--on-fill); }
 .btn-primary:hover,
-.cta-primary:hover { background: var(--copper-deep); border-color: var(--copper-deep); color: #FFFFFF; }
+.cta-primary:hover { background: var(--copper-deep); border-color: var(--copper-deep); color: var(--on-fill); }
 .btn-secondary { border-color: var(--line); }
 .btn-secondary:hover { background: var(--line); color: var(--bg); }
 
@@ -187,6 +239,18 @@ a:hover { text-decoration-color: var(--copper); }
 
 /* The mark: an arch, its keystone, and the threshold you step over */
 .mark { display: block; }
+/* The mark at night: the same arch in the light versions of its colours, and the
+   keyhole and the joints in the night ground. The footer's mark is always light on dark. */
+@media screen {
+  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#5C4D3A"] { stroke: var(--stone-dark); }
+  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#8B7355"] { stroke: var(--stone); }
+  :root[data-theme="dark"] .mark:not(.site-footer *) [fill="#9A5530"] { fill: var(--copper); }
+  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#3D7A8A"] { stroke: var(--teal); }
+  :root[data-theme="dark"] .mark:not(.site-footer *) [fill="#F5F0E8"] { fill: var(--bg); }
+  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#F5F0E8"] { stroke: var(--bg); }
+  :root[data-theme="dark"] .site-footer .mark [fill="#2A2118"] { fill: var(--footer-bg); }
+  :root[data-theme="dark"] .site-footer .mark [stroke="#2A2118"] { stroke: var(--footer-bg); }
+}
 
 /* The strand key: small squares that say what kind of step this is */
 .key { display: inline-flex; align-items: center; gap: 8px; }
@@ -314,11 +378,14 @@ a:hover { text-decoration-color: var(--copper); }
 }
 .toggle b { font-weight: 600; }
 .toggle b + .toggle__label { margin-left: 6px; }
+/* The Dark switch's moon: on phones it stands alone, as Aa does, and the word stays for screen readers */
+.toggle__icon { display: inline-block; width: 15px; height: 15px; vertical-align: -2px; }
+.toggle__icon + .toggle__label { margin-left: 6px; }
 .toggle[aria-pressed="true"] { background: var(--line); color: var(--bg); }
 
 .menu-button { display: none; }
 
-@media (max-width: 1020px) {
+@media (max-width: 1099px) {
   /* The menu button comes straight before the menu in the page, so Tab goes
      from the button into the open menu (WCAG 2.4.3). It shows left of Aa. */
   .site-header__inner { column-gap: 8px; }
@@ -340,8 +407,15 @@ a:hover { text-decoration-color: var(--copper); }
   .site-nav a, .site-nav__soon { padding: 13px 0; border-top: 1px solid var(--rule); }
   .site-nav__rule { display: none; }
 }
-@media (max-width: 480px) {
+/* Where the bar is tight, the two switches show only their marks, Aa and the moon; their
+   names stay for screen readers and in the tooltip. Just above the menu's width the full
+   menu needs the room, and on phones the menu button does. On the narrowest screens the
+   name beside the mark goes too, so the bar stays on one line (the link keeps its name). */
+@media (min-width: 1100px) and (max-width: 1299px), (max-width: 639px) {
   .toggle__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media (max-width: 379px) {
+  .brand__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 .site-footer {
@@ -350,7 +424,7 @@ a:hover { text-decoration-color: var(--copper); }
   --rule: rgba(245, 240, 232, 0.28);
   --focus: #9ECFDA;
   margin-top: clamp(80px, 10vw, 120px);
-  background: #2A2118;
+  background: var(--footer-bg);
   color: var(--text);
   font-size: 16px;
   line-height: 1.6;
@@ -555,7 +629,7 @@ a:hover { text-decoration-color: var(--copper); }
 }
 a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 .index__item--soon .index__main h2, .index__item--soon .index__main h3 { color: var(--text-soft); }
-.pill--live, .soon--live { border-color: var(--copper); background: var(--copper); color: #FFFFFF; }
+.pill--live, .soon--live { border-color: var(--copper); background: var(--copper); color: var(--on-fill); }
 @media (max-width: 760px) {
   .index__item { grid-template-columns: minmax(0, 1fr); }
   .index__meta { padding-top: 0; }
@@ -566,7 +640,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .site-nav a { min-width: 44px; }
 /* Centre a short label in its 44px box only in the desktop row. In the phone
    menu each link fills the width, so the text stays left-aligned. */
-@media (min-width: 1021px) { .site-nav a { text-align: center; } }
+@media (min-width: 1100px) { .site-nav a { text-align: center; } }
 .site-footer__col a { display: flex; align-items: center; min-width: 44px; min-height: 44px; padding-block: 0; }
 /* The footer marks the current page as the header does (2.4.8) */
 .site-footer__col a[aria-current] { font-weight: 700; text-decoration-thickness: 3px; }
@@ -637,7 +711,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 }
 .tagline-tags span { padding: 6px 13px 7px; }
 .tagline-tags .t-see { background: var(--surface); color: var(--text); }
-.tagline-tags .t-yours { background: var(--copper); color: #FFFFFF; }
+.tagline-tags .t-yours { background: var(--copper); color: var(--on-fill); }
 
 .home-hero__lede {
   margin-top: 28px;
@@ -781,7 +855,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   line-height: 1.05;
   letter-spacing: -0.025em;
   word-spacing: normal;
-  color: #FFFFFF;
+  color: var(--on-fill);
 }
 .values-band div:nth-child(1) h3 { background: var(--teal); }
 .values-band div:nth-child(2) h3 { background: var(--copper); }
@@ -990,9 +1064,12 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 :root .s-right .foi-tag.foi-tag { color: var(--teal-ink); }
 :root .s-timeline .foi-tag.foi-tag { color: var(--copper-ink); }
 :root .s-decision .foi-tag.foi-tag { color: var(--stone-ink); }
-/* White numerals on the stone strand use the stone ink, so they keep 4.5:1
-   at every size (the stone fill itself measures 4.49:1) */
+/* Step numbers are text too: each sits on its strand's deeper fill, so the
+   numeral keeps 7:1 (the strand colours themselves stay for the card's edge) */
+:root .s-right :is(.trb-step__num, .rv-step__num) { background: var(--teal-fill); }
+:root .s-timeline :is(.trb-step__num, .rv-step__num) { background: var(--copper-fill); }
 :root .s-decision :is(.trb-step__num, .rv-step__num) { background: var(--stone-ink); }
+:root .s-keystone :is(.trb-step__num, .rv-step__num) { background: var(--keystone-fill); }
 :root .s-keystone .foi-tag.foi-tag { color: var(--keystone-ink); }
 /* Copper text: labels, statuses and fallbacks */
 :root :is(.lk-section-label, .foi-section-label, .trb-status, .rv-status, .jx-fallback, .label-copper, .scenario-label, .poc-label) { color: var(--copper-ink); }
@@ -1017,6 +1094,25 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 @media screen { :root :is(.foi-tile.s-keystone .foi-tile-num, .foi-step--keystone .foi-step-num) { background: var(--keystone-fill); } }
 /* The stone heading in the values band is large text: a touch deeper reaches 4.5:1 */
 .values-band div:nth-child(3) h3 { background: #897154; }
+
+/* The dark theme's inks and fills: light, at 7:1 or better on every dark ground,
+   with dark text on the fills (see section 1) */
+@media screen {
+  :root[data-theme="dark"] {
+    --teal-ink: #B4DEE8;
+    --copper-ink: #F0C7A8;
+    --stone-ink: #DACAB2;
+    --keystone-ink: #FAC2B6;
+    --copper-fill: #E8B791;
+  }
+  :root[data-theme="dark"] .values-band div:nth-child(3) h3 { background: var(--stone); }
+}
+/* Text on a colour fill takes --on-fill: white by day, dark by night. These rules
+   reach the pathway pages' own styles too */
+:root :is(.trb-state:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label,
+  .trb-step__num, .rv-step__num, .foi-step--keystone .foi-step-num, .foi-tile.s-keystone .foi-tile-num,
+  .foi-mail-btn, .foi-mail-btn:hover, .foi-status) { color: var(--on-fill); }
+:root :is(.trb-state, .jx-state):has(input:checked) :is(.trb-state__shape, .jx-state__shape) { fill: var(--on-fill); }
 
 /* A DOI badge in real text, in the badge's two-part shape: it stays sharp at any zoom and
    keeps 7:1 (WCAG 1.4.9 and 1.4.6). The link around it is 44px tall. */
@@ -1147,11 +1243,11 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
   cursor: pointer;
 }
 .gloss-az button:hover { background: var(--surface); }
-.gloss-az button[aria-pressed="true"] { background: var(--copper-hover); color: #FFFFFF; }
+.gloss-az button[aria-pressed="true"] { background: var(--copper-hover); color: var(--on-fill); }
 /* The ring sits inside the button so the scrolling row cannot clip it, and takes the
    fill's text colour on the selected letter so it stays visible */
 .gloss-az button:focus-visible { outline-width: 4px; outline-offset: -4px; }
-.gloss-az button[aria-pressed="true"]:focus-visible { outline-color: #FFFFFF; }
+.gloss-az button[aria-pressed="true"]:focus-visible { outline-color: var(--on-fill); }
 /* The row's first letter lines up with the heavy rule under it. With room for the whole
    alphabet, the letters spread so the row ends where the rule does too */
 @media (min-width: 1200px) {
