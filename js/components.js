@@ -105,7 +105,7 @@ const LK = {
             <p class="site-footer__title">Get in touch</p>
             <a class="site-footer__email" href="mailto:research@glasscase.org">research@glasscase.org</a>
             <p class="site-footer__tagline">LightKey. Making law accessible.</p>
-            <p class="site-footer__wcag"><a class="site-footer__wcag-badge" href="https://www.w3.org/WAI/WCAG2AA-Conformance" title="Explanation of WCAG 2 Level AA conformance"><img src="/badges/wcag2.2AA.png" width="88" height="31" alt="Level AA conformance, W3C Web Content Accessibility Guidelines 2.2"></a><a href="/legal/#conformance">Accessibility statement</a></p>
+            <p class="site-footer__wcag"><a class="site-footer__wcag-badge" href="https://www.w3.org/WAI/WCAG2AAA-Conformance" title="Explanation of WCAG 2 Level AAA conformance"><img src="/badges/wcag2.2AAA.png" width="88" height="31" alt="Level AAA conformance, W3C Web Content Accessibility Guidelines 2.2"></a><a href="/legal/#conformance">Accessibility statement</a></p>
           </div>
           <nav class="site-footer__cols" aria-label="Site and project links">
             <div class="site-footer__col">
@@ -163,19 +163,35 @@ function lkInjectComponents() {
   lkSetActiveNav();
   lkInitMenu();
   lkInitReadingToggle();
+  lkStickyClearance();
 }
 
-function lkSetActiveNav() {
-  const path = window.location.pathname;
-  let key = '';
-  if (path.startsWith('/pathways'))  key = 'pathways';
-  else if (path.startsWith('/guides'))    key = 'guides';
-  else if (path.startsWith('/about'))     key = 'about';
-  else if (path.startsWith('/position'))  key = 'position';
-  if (!key) return;
+// A pathway's state picker stays at the top of the window as the page scrolls. Its height,
+// in --lk-sticky, keeps a focused link or a jumped-to heading clear of it (WCAG 2.4.12).
+// The height changes with Relaxed reading and the window's width, and is 0 when the
+// picker does not stick (on phones, for the FOI pathways).
+function lkStickyClearance() {
+  const bar = document.querySelector('.trb-states, .jx-states');
+  if (!bar) return;
+  const root = document.documentElement;
+  function set() {
+    const sticky = getComputedStyle(bar).position === 'sticky';
+    root.style.setProperty('--lk-sticky', sticky ? Math.ceil(bar.getBoundingClientRect().height) + 'px' : '0px');
+  }
+  if (window.ResizeObserver) new ResizeObserver(set).observe(bar);
+  window.addEventListener('resize', set);
+  set();
+}
 
-  document.querySelectorAll('.site-nav [data-nav="' + key + '"]').forEach(function(el) {
-    el.setAttribute('aria-current', 'page');
+// Mark where the reader is, in the header and the footer menus (WCAG 2.4.8). The link to
+// this page is the current page; the link to the section a page sits in (Pathways, for
+// one pathway) is marked as current too, as "true" rather than "page".
+function lkSetActiveNav() {
+  const here = window.location.pathname.replace(/index\.html$/, '');
+  document.querySelectorAll('.site-nav a[href^="/"], .site-footer__col a[href^="/"]').forEach(function(a) {
+    const href = a.getAttribute('href');
+    if (href === here) a.setAttribute('aria-current', 'page');
+    else if (href !== '/' && here.startsWith(href)) a.setAttribute('aria-current', 'true');
   });
 }
 

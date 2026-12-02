@@ -53,8 +53,8 @@
 
   /* Text */
   --text: #2A2118;
-  --text-soft: #5A4E40;
-  --text-muted: #6C6257;   /* 4.5:1 or better on every LightKey ground */
+  --text-soft: #504539;    /* 7:1 or better on every LightKey ground (WCAG 2.2 AAA) */
+  --text-muted: #4E473F;   /* 7:1 or better too: smaller type, not paler ink, sets it apart */
 
   /* Structure */
   --border: #D4C8B8;
@@ -273,7 +273,7 @@ a:hover { text-decoration-color: var(--copper); }
 }
 .site-nav a { padding: 12px 0; text-decoration: none; }
 .site-nav a:hover { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: 7px; }
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current] {
   font-weight: 600;
   text-decoration: underline;
   text-decoration-color: var(--copper);
@@ -568,6 +568,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
    menu each link fills the width, so the text stays left-aligned. */
 @media (min-width: 1021px) { .site-nav a { text-align: center; } }
 .site-footer__col a { display: flex; align-items: center; min-width: 44px; min-height: 44px; padding-block: 0; }
+/* The footer marks the current page as the header does (2.4.8) */
+.site-footer__col a[aria-current] { font-weight: 700; text-decoration-thickness: 3px; }
 .site-footer__totop { min-height: 44px; padding-block: 0; }
 
 /* 404 */
@@ -836,6 +838,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 }
 .sibling--glasscase { background: #0F1730; color: #E8F4F8; --focus: #F4C430; }
 .sibling--glasscase:hover { color: #E8F4F8; }
+/* The focus ring sits inside the card, where GlassCase's yellow stands out against its navy */
+.sibling--glasscase:focus-visible { outline-offset: -8px; }
 .sibling__text { flex: 1.4 1 420px; min-width: 0; }
 .sibling__kicker { font-size: 15px; font-weight: 500; color: #A9B7CC; }
 .sibling__name {
@@ -865,6 +869,17 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .sibling svg.sibling__mark { flex: 0.8 1 240px; max-width: 340px; min-width: 0; margin: 0 auto; }
 
 /* 7. Relaxed reading, motion, print -------------------------------------- */
+
+/* Relaxed reading is the page's way to meet WCAG 1.4.8 Visual Presentation. Besides the
+   wider spacing set in the tokens, it keeps every line of text to 80 characters or fewer,
+   and leaves more space between paragraphs than between lines. */
+@media screen {
+  body.reading-relaxed :is(main, .site-footer__bottom) :is(p, li, dd, dt, blockquote, figcaption) { max-width: 68ch; }
+  /* The footer keeps its own spacing, and its face has a wide zero, so its measure is shorter */
+  body.reading-relaxed .site-footer__bottom :is(p, li) { max-width: 58ch; }
+}
+body.reading-relaxed :is(.home-hero__note, .step__detail, .legal-updated) { margin-top: 24px; }
+body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-top: 20px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -943,15 +958,25 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   }
 }
 
-/* 9. Text contrast (WCAG 2.2 AA) ------------------------------------------ */
-/* The brand colours stay for fills, rules and icons. Where they colour small
-   text on a tinted ground, these darker inks keep at least 4.5:1. */
+/* 9. Text contrast (WCAG 2.2 AAA) ----------------------------------------- */
+/* The brand colours stay for rules, icons, the strands and fills without text.
+   Wherever one colours text, it uses its ink, which keeps 7:1 or better on every
+   LightKey ground (1.4.6); a fill behind white text uses its deeper fill, 7:1 too.
+   Large text (24px, or 18.66px bold) needs 4.5:1 and keeps the brand colours. */
 :root {
-  --teal-ink: #31626E;
-  --copper-ink: #8E4E2C;
-  --stone-ink: #786349;
-  --keystone-ink: #953729;
+  --teal-ink: #23454E;
+  --copper-ink: #65371F;
+  --stone-ink: #544633;
+  --keystone-ink: #7C2E22;
+  --copper-fill: #7D4528;      /* white on it: 7.6:1 */
+  --teal-fill: var(--teal-ink);
+  --keystone-fill: var(--keystone-ink);
 }
+/* Each strand's ink, for the tags, state names and titles that take its colour */
+:root :is(.s-right, .foi-step--right) { --strand-ink: var(--teal-ink); }
+:root :is(.s-timeline, .foi-step--timeline) { --strand-ink: var(--copper-ink); }
+:root :is(.s-decision, .foi-step--decision) { --strand-ink: var(--stone-ink); }
+:root :is(.s-keystone, .foi-step--keystone) { --strand-ink: var(--keystone-ink); }
 :root .pathway__kicker { color: var(--copper-ink); }
 :root .section-label.label-teal { color: var(--teal-ink); }
 :root .section-label.label-stone { color: var(--stone-ink); }
@@ -969,10 +994,86 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
    at every size (the stone fill itself measures 4.49:1) */
 :root .s-decision :is(.trb-step__num, .rv-step__num) { background: var(--stone-ink); }
 :root .s-keystone .foi-tag.foi-tag { color: var(--keystone-ink); }
+/* Copper text: labels, statuses and fallbacks */
+:root :is(.lk-section-label, .foi-section-label, .trb-status, .rv-status, .jx-fallback, .label-copper, .scenario-label, .poc-label) { color: var(--copper-ink); }
+/* Strand tags, state names and keystone headings on the three pathways */
+:root :is(.trb-tag, .rv-tag, .trb-step__state b, .rv-step__state b, .jx-line b:first-child) { color: var(--strand-ink, var(--copper-ink)); }
+:root :is(.foi-step--right, .foi-step--timeline, .foi-step--decision) .foi-step-tag { color: var(--strand-ink); }
+:root .s-keystone :is(.trb-step__head, .rv-step__head) h3 { color: var(--keystone-ink); }
+:root .trb-branch__card b { color: var(--teal-ink); }
+:root .seg-breach > :is(div, span) { color: var(--keystone-ink); }
+:root .box-problem > h3 { color: var(--text-soft); }
+/* A keystone tag or placeholder sits on a keystone-tinted card. Two tints stacked are too
+   dark for its ink, so the tag is white and the placeholder takes one light tint */
+:root :is(.foi-tile.s-keystone .foi-tag, .pw-key .pw-tag) { background: var(--surface-raised); }
+:root :is(.foi-step--keystone .foi-step-tag, .foi-ph) { background: var(--strand-keystone-bg); }
+/* Fills behind white text */
+:root :is(.pill--live, .soon--live) { border-color: var(--copper-fill); background: var(--copper-fill); }
+:root .tagline-tags .t-yours, :root .foi-status { background: var(--copper-fill); }
+:root .pdf-label + a.pdf-btn { border-color: var(--copper-fill); background: var(--copper-fill); }
+:root .foi-view-switch input:checked + label, :root .trb-state:has(input:checked) { border-color: var(--copper-fill); background: var(--copper-fill); }
+:root .foi-mail-btn { border-color: var(--teal-fill); background: var(--teal-fill); }
+/* On screen only: on paper the step numbers are light arches, as the pathway prints them */
+@media screen { :root :is(.foi-tile.s-keystone .foi-tile-num, .foi-step--keystone .foi-step-num) { background: var(--keystone-fill); } }
+/* The stone heading in the values band is large text: a touch deeper reaches 4.5:1 */
+.values-band div:nth-child(3) h3 { background: #897154; }
 
-/* Source lists: each link is a 24px target (WCAG 2.2, 2.5.8). Top-aligned, so the
-   list number sits beside the first line of a long address rather than the last */
-:root :is(.jx-src, .trb-src) a { display: inline-block; vertical-align: top; padding-block: 0 6px; }
+/* A DOI badge in real text, in the badge's two-part shape: it stays sharp at any zoom and
+   keeps 7:1 (WCAG 1.4.9 and 1.4.6). The link around it is 44px tall. */
+.doi-badge { display: inline-flex; align-items: center; min-height: 44px; font: 600 12px/1 var(--body); letter-spacing: 0.02em; word-spacing: normal; text-decoration: none; }
+.doi-badge > span { padding: 5px 8px 6px; color: #FFFFFF; }
+.doi-badge__k { border-radius: 3px 0 0 3px; background: #4A4A4A; }
+.doi-badge__v { border-radius: 0 3px 3px 0; background: #0A5585; }
+.doi-badge:hover .doi-badge__v { text-decoration: underline; text-underline-offset: 2px; }
+
+/* 10. Target size (WCAG 2.2 AAA, 2.5.5) ---------------------------------- */
+/* Links and buttons that stand on their own are at least 44 by 44 CSS pixels; links inside a
+   sentence are exempt. The extra size is height around the text, so the type itself does not
+   change, and the space between rows shrinks to match.
+   On paper the print layout sets its own sizes, so these are for the screen only. */
+@media screen {
+  /* Source lists: top-aligned, so the list number sits beside the first line of a long
+     address rather than the last. The target runs on below the text by the same amount
+     under every address, so the gaps stay even when an address wraps */
+  :root :is(.jx-src, .trb-src) a { display: inline-block; vertical-align: top; min-height: 44px; padding-block: 0 calc(44px - 1lh); }
+  :root :is(.jx-src, .trb-src) li + li { margin-top: 0; }
+  /* The jurisdiction tiles */
+  :root :is(.jx-state, .trb-state) { min-height: 44px; }
+  /* Quick links and contact links in the reviewer and tribunal cards */
+  :root :is(.rv-id__quick, .trb-id__quick) li { padding: 0; }
+  :root :is(.rv-id__quick, .trb-id__quick, .trb-contact__item ul) a,
+  :root :is(.rv-contact__item p, .rv-small:not(.rv-end), .trb-small:not(.trb-end), .foi-doi, .pos-cover__doi, .jx-glance__law, .foi-version-grid dd, .jx-facts dd small) > a {
+    display: inline-flex; align-items: center; min-height: 44px; padding-block: 0;
+  }
+  :root .rv-contact__item p a { padding-block: 0; }
+  /* The FOI request's view switch. Each hidden radio button sits exactly over its label,
+     so the control is as large as the label and the focus ring round the label is round
+     the control too (2.4.13) */
+  :root .foi-view-switch { display: grid; grid-auto-flow: column; gap: 0 2px; }
+  :root .foi-view-switch > :is(input, label) { grid-row: 1; }
+  :root .foi-view-switch > input:nth-of-type(1), :root .foi-view-switch > input:nth-of-type(1) + label { grid-column: 1; }
+  :root .foi-view-switch > input:nth-of-type(2), :root .foi-view-switch > input:nth-of-type(2) + label { grid-column: 2; }
+  :root .foi-view-switch > input { position: static; width: 100%; height: 100%; margin: 0; appearance: none; -webkit-appearance: none; }
+  :root .foi-view-switch label { min-height: 44px; }
+  /* The focus ring stays inside the switch's padding, clear of its dark border */
+  :root .foi-view-switch input:focus-visible + label { outline-offset: 1px; }
+  /* Lists on the legal notice */
+  :root :is(.notice-switch a, .legal-glance li a) { min-height: 44px; }
+  :root .legal-section > ul > li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+  :root .legal-section > ul > li:has(> a:only-child) { margin-bottom: 0; }
+}
+
+/* 11. Your own colours (WCAG 2.2 AAA, 1.4.8) ------------------------------ */
+/* Browsers and systems can replace every colour on the page with the reader's own
+   (Contrast Themes, High Contrast, forced colours). They drop background fills, so
+   whatever is chosen or switched on is drawn in the system's highlight colours. */
+@media (forced-colors: active) {
+  :root :is(.toggle[aria-pressed="true"], .gloss-az button[aria-pressed="true"], .notice-switch a[aria-current],
+    .trb-state:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label) {
+    forced-color-adjust: none; border-color: Highlight; background: Highlight; color: HighlightText;
+  }
+  :root :is(.trb-state, .jx-state):has(input:checked) :is(.trb-state__shape, .jx-state__shape) { fill: HighlightText; }
+}
 
 /* WCAG conformance: W3C's logo (a local copy, as W3C allows) beside the
    statement that sets out what it covers. Both links are 44px tall. */
@@ -1071,6 +1172,10 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
    and every control that can take focus (2.4.11). */
 :root:has(.gloss-az) { scroll-padding-top: 0; }
 :root:has(.gloss-az) :is([id], a[href], button, input, select, textarea, summary, [tabindex]):not(.gloss-az *) { scroll-margin-top: 100px; }
+/* The same on the pathways, below the sticky state picker. js/components.js keeps its
+   height in --lk-sticky; without JavaScript the picker is about 150px tall. */
+:root:has(.trb-states, .jx-states) { scroll-padding-top: 0; }
+:root:has(.trb-states, .jx-states) :is([id], a[href], button, input, select, textarea, summary, [tabindex]):not(:is(.trb-states, .jx-states) *) { scroll-margin-top: calc(var(--lk-sticky, 170px) + 24px); }
 
 /* The lists: each name on the left, its terms on the right, as in the site's index rows.
    The first list shown sits close under the letters; later ones keep the usual space above
