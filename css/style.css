@@ -243,14 +243,6 @@ a:hover { text-decoration-color: var(--copper); }
   line-height: 1.5;
 }
 .notice-switch + .link-key { margin: .5rem 0 0; }
-@media screen {
-  :root:not(.lk-measure) a[target="_blank"]::after {
-    content: "\00a0↗";
-    content: "\00a0↗" / "";
-    font-family: sans-serif;
-    font-weight: normal;
-  }
-}
 .lk-measure .link-key { display: none; }
 @media print { .link-key { display: none; } }
 
