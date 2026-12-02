@@ -68,7 +68,11 @@
     document.head.appendChild(s);
   }
 
-  function loadAll() { loadGA(); loadAhrefs(); }
+  function loadAll() {
+    // Some guides allow readers to open a sensitive topic through a shared link.
+    if (document.documentElement.hasAttribute('data-lk-no-analytics')) return;
+    loadGA(); loadAhrefs();
+  }
 
   /* ── banner ── */
   /* Same pattern as jayspudvilas.com, in this site's colours: 44px pill
