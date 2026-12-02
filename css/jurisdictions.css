@@ -23,8 +23,8 @@
 .jx-state__shape { width: 40px; height: 40px; fill: var(--stone); }
 .jx-state__abbr { font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: 0.01em; }
 .jx-state:hover { border-color: var(--line); }
-.jx-state:has(input:checked) { border-color: var(--copper-fill, #7D4528); background: var(--copper-fill, #7D4528); color: #FFFFFF; }
-.jx-state:has(input:checked) .jx-state__shape { fill: #FFFFFF; }
+.jx-state:has(input:checked) { border-color: var(--copper-fill, #7D4528); background: var(--copper-fill, #7D4528); color: var(--on-fill, #FFFFFF); }
+.jx-state:has(input:checked) .jx-state__shape { fill: var(--on-fill, #FFFFFF); }
 .jx-state:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
 @media (max-width: 760px) {
   .jx-title { font-size: 19px; }

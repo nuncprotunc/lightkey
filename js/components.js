@@ -90,6 +90,11 @@ const LK = {
                   title="Wider line spacing for easier reading">
             <b aria-hidden="true">Aa</b><span class="toggle__label">Relaxed reading</span>
           </button>
+          <button type="button" class="toggle" id="lkThemeToggle"
+                  aria-pressed="false"
+                  title="Switch between the light and dark themes">
+            <svg class="toggle__icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M15.6 12.6 A6.8 6.8 0 1 1 7.4 4.4 A5.4 5.4 0 0 0 15.6 12.6 Z" fill="currentColor"/></svg><span class="toggle__label">Dark</span>
+          </button>
         </div>
       </div>
     </header>
@@ -163,6 +168,7 @@ function lkInjectComponents() {
   lkSetActiveNav();
   lkInitMenu();
   lkInitReadingToggle();
+  lkInitThemeToggle();
   lkStickyClearance();
 }
 
@@ -232,6 +238,31 @@ function lkInitReadingToggle() {
     const on = btn.getAttribute('aria-pressed') !== 'true';
     apply(on);
     lkStore('lightkey-reading', on ? 'relaxed' : 'standard');
+  });
+}
+
+// The dark theme. The <head> of each page sets data-theme="dark" before the first
+// paint when lightkey-theme says so; this mirrors it on the switch, and keeps the
+// browser's own colour (theme-color, on phones) in step.
+function lkInitThemeToggle() {
+  const btn = document.getElementById('lkThemeToggle');
+  if (!btn) return;
+  const root = document.documentElement;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  const light = meta ? meta.getAttribute('content') : null;
+
+  function apply(dark) {
+    if (dark) root.setAttribute('data-theme', 'dark');
+    else root.removeAttribute('data-theme');
+    btn.setAttribute('aria-pressed', String(dark));
+    if (meta) meta.setAttribute('content', dark ? '#1C1611' : light);
+  }
+
+  apply(root.getAttribute('data-theme') === 'dark' || lkStore('lightkey-theme') === 'dark');
+  btn.addEventListener('click', function() {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    apply(dark);
+    lkStore('lightkey-theme', dark ? 'dark' : 'light');
   });
 }
 
