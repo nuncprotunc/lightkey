@@ -234,8 +234,25 @@ a:hover { text-decoration-color: var(--copper); }
 .btn-secondary { border-color: var(--line); }
 .btn-secondary:hover { background: var(--line); color: var(--bg); }
 
-.ext { display: inline-flex; align-items: center; gap: 6px; }
-.ext svg { flex: 0 0 auto; }
+/* The same marker is explained in text on every page. */
+.link-key {
+  margin: 1rem auto;
+  width: fit-content;
+  max-width: 100%;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.notice-switch + .link-key { margin: .5rem 0 0; }
+@media screen {
+  :root:not(.lk-measure) a[target="_blank"]::after {
+    content: "\00a0↗";
+    content: "\00a0↗" / "";
+    font-family: sans-serif;
+    font-weight: normal;
+  }
+}
+.lk-measure .link-key { display: none; }
+@media print { .link-key { display: none; } }
 
 /* The mark: an arch, its keystone, and the threshold you step over */
 .mark { display: block; }

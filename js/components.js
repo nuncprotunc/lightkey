@@ -63,7 +63,6 @@ const LK_FAMILY = {
   </svg>`
 };
 
-const LK_EXT_ICON = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 8 L8 2 M3.5 2 H8 V6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
 
 const LK = {
 
@@ -82,7 +81,7 @@ const LK = {
           <span class="site-nav__soon">Guides <span class="soon">Building</span></span>
           <span class="site-nav__soon">About <span class="soon">Building</span></span>
           <span class="site-nav__rule" aria-hidden="true"></span>
-          <a class="ext" href="https://glasscase.org">GlassCase${LK_EXT_ICON}</a>
+          <a href="https://glasscase.org">GlassCase</a>
         </nav>
         <div class="site-header__tools">
           <button type="button" class="toggle" id="lkReadingToggle"
@@ -110,7 +109,7 @@ const LK = {
             <p class="site-footer__title">Get in touch</p>
             <a class="site-footer__email" href="mailto:research@glasscase.org">research@glasscase.org</a>
             <p class="site-footer__tagline">LightKey. Making law accessible.</p>
-            <p class="site-footer__wcag"><a class="site-footer__wcag-badge" href="https://www.w3.org/WAI/WCAG2AAA-Conformance" title="Explanation of WCAG 2 Level AAA conformance"><img src="/badges/wcag2.2AAA.png" width="88" height="31" alt="Level AAA conformance, W3C Web Content Accessibility Guidelines 2.2"></a><a href="/legal/#conformance">Accessibility statement</a></p>
+            <p class="site-footer__wcag"><a class="site-footer__wcag-badge" href="https://www.w3.org/WAI/WCAG2AAA-Conformance" title="Explanation of WCAG 2 Level AAA conformance. Opens in a new tab." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note"><img src="/badges/wcag2.2AAA.png" width="88" height="31" alt="Level AAA conformance, W3C Web Content Accessibility Guidelines 2.2"></a><a href="/legal/#conformance">Accessibility statement</a></p>
           </div>
           <nav class="site-footer__cols" aria-label="Site and project links">
             <div class="site-footer__col">
@@ -141,7 +140,7 @@ const LK = {
           <p class="site-footer__copyright">&copy; 2026 LightKey. A <a href="https://glasscase.org">GlassCase</a> initiative.</p>
           <p>Led by Jay Spudvilas. Built in Australia. Made for everyone who believes fairness should be visible.</p>
           <p>Information only, not legal advice. See <a href="/legal/">Use, Privacy &amp; Legal</a> for full terms.</p>
-          <p>GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499">registered trade mark<span class="visually-hidden">: the GlassCase record on IP Australia</span></a> of Jayden Spudvilas-Powell.</p>
+          <p>GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">registered trade mark<span class="visually-hidden">: the GlassCase record on IP Australia</span></a> of Jayden Spudvilas-Powell.</p>
         </div>
       </div>
     </footer>
