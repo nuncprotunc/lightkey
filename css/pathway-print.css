@@ -288,9 +288,14 @@
 :root .trb .trb-main > section { grid-row: 3; }   /* where to start comes before the steps */
 :root .trb .trb-route { max-width: none; margin: calc(2 * var(--mm)) 0 0; padding: calc(1.2 * var(--mm)) calc(2 * var(--mm)); border: 0; border-left: calc(1.6 * var(--pt)) solid #5C4D3A; background: none; break-inside: avoid; }
 :root .trb .trb-route__title { font-size: calc(9.5 * var(--pt)); }
+:root .trb .trb-route__list li p { margin: 0; }
+:root .trb .trb-route__list li p + p { margin-top: calc(0.6 * var(--mm)); }
 :root .trb .trb-route :is(p, li) { font-size: calc(7.6 * var(--pt)); line-height: 1.35; }
 :root .trb .trb-route__list li { padding-top: calc(0.8 * var(--mm)); }
 :root .trb .trb-route__list li + li { margin-top: calc(0.8 * var(--mm)); }
+:root .trb .trb-route__screen { display: none; }   /* an instruction for the screen, not the page */
+:root .trb .trb-route p.trb-route__steps { margin-top: calc(1 * var(--mm)); padding-top: calc(0.8 * var(--mm)); font-weight: 600; }
+:root .trb .trb-case-note p:not(.trb-case-note__for) + p { margin-top: calc(0.6 * var(--mm)); }
 /* Where to go next is the point of these lines, so on paper they carry the address */
 :root .trb .trb-route a[href]::after { content: " (" attr(href) ")"; display: inline; font: inherit; font-weight: 400; overflow-wrap: anywhere; }
 :root .lk-print-head__where:has(.lk-print-head__url) { white-space: normal; overflow-wrap: anywhere; }
