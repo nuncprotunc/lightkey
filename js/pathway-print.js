@@ -35,11 +35,6 @@
     if (!el) return;
     var canon = document.querySelector('link[rel="canonical"]');
     var base = canon ? canon.href : 'https://lightkey.org' + location.pathname;
-    var caseGuide = document.querySelector('main.trb[data-print-search]');
-    if (caseGuide) {
-      el.textContent = base.replace(/^https?:\/\//, '') + caseGuide.dataset.printSearch;
-      return;
-    }
     var state = new URLSearchParams(location.search).get('s');
     if (!state) { var on = document.querySelector('input[name="jx"]:checked, input[name="trb-state"]:checked'); state = on && on.value; }
     el.textContent = base.replace(/^https?:\/\//, '') + (state ? '?s=' + state : '');

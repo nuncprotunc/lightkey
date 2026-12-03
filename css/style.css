@@ -1087,7 +1087,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 :root :is(.pill--live, .soon--live) { border-color: var(--copper-fill); background: var(--copper-fill); }
 :root .tagline-tags .t-yours, :root .foi-status { background: var(--copper-fill); }
 :root .pdf-label + a.pdf-btn { border-color: var(--copper-fill); background: var(--copper-fill); }
-:root .foi-view-switch input:checked + label, :root .trb-state:has(input:checked) { border-color: var(--copper-fill); background: var(--copper-fill); }
+:root .foi-view-switch input:checked + label, :root :is(.trb-state, .trb-topic):has(input:checked) { border-color: var(--copper-fill); background: var(--copper-fill); }
 :root .foi-mail-btn { border-color: var(--teal-fill); background: var(--teal-fill); }
 /* On screen only: on paper the step numbers are light arches, as the pathway prints them */
 @media screen { :root :is(.foi-tile.s-keystone .foi-tile-num, .foi-step--keystone .foi-step-num) { background: var(--keystone-fill); } }
@@ -1108,7 +1108,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 }
 /* Text on a colour fill takes --on-fill: white by day, dark by night. These rules
    reach the pathway pages' own styles too */
-:root :is(.trb-state:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label,
+:root :is(.trb-state:has(input:checked), .trb-topic:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label,
   .trb-step__num, .rv-step__num, .foi-step--keystone .foi-step-num, .foi-tile.s-keystone .foi-tile-num,
   .foi-mail-btn, .foi-mail-btn:hover, .foi-status) { color: var(--on-fill); }
 :root :is(.trb-state, .jx-state):has(input:checked) :is(.trb-state__shape, .jx-state__shape) { fill: var(--on-fill); }
@@ -1167,7 +1167,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
    whatever is chosen or switched on is drawn in the system's highlight colours. */
 @media (forced-colors: active) {
   :root :is(.toggle[aria-pressed="true"], .gloss-az button[aria-pressed="true"], .notice-switch a[aria-current],
-    .trb-state:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label) {
+    .trb-state:has(input:checked), .trb-topic:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label) {
     forced-color-adjust: none; border-color: Highlight; background: Highlight; color: HighlightText;
   }
   :root :is(.trb-state, .jx-state):has(input:checked) :is(.trb-state__shape, .jx-state__shape) { fill: HighlightText; }
