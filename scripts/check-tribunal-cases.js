@@ -84,9 +84,14 @@ const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discriminatio
         const routes = await page.locator('.trb-route:visible').count();
         assert.ok(steps.length || routes, `${st} ${t} adds nothing`);
         assert.ok(routes <= 1, `${st} ${t} shows ${routes} callouts`);
-        const want = !steps.length ? '' : steps.length === 1 ? `Notes added to step ${steps[0]}.`
+        const stepsShown = await page.locator('.trb-layout').isVisible();
+        const want = !stepsShown ? 'The TASCAT steps are not shown, because these cases do not start at TASCAT.'
+          : !steps.length ? '' : steps.length === 1 ? `Notes added to step ${steps[0]}.`
           : `Notes added to steps ${steps.slice(0, -1).join(', ')} and ${steps.at(-1)}.`;
         assert.equal(sum, want, `${st} ${t}`);
+        // Only Tasmanian renting hides the tribunal's own steps; every callout says which cases the steps cover
+        assert.equal(stepsShown, !(st === 'tas' && t === 'renting'), `${st} ${t} steps`);
+        if (routes) assert.equal(await page.locator('.trb-route:visible .trb-route__steps').count(), 1, `${st} ${t} closing line`);
         for (const a of await page.locator('.trb-case-note:visible a, .trb-route:visible a').all()) {
           assert.equal(await a.getAttribute('target'), '_blank');
           assert.equal(await a.getAttribute('aria-describedby'), 'new-tab-note');
@@ -111,7 +116,10 @@ const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discriminatio
     await plain.page.locator('label[for="st-tas"]').click();
     await plain.page.locator('label[for="c-renting"]').click();
     assert.equal(await plain.page.locator('#start-tas-renting').isVisible(), true);
+    assert.equal(await plain.page.locator('.trb-layout').isVisible(), false);
+    assert.equal(await plain.page.locator('#tribunal-contact').isVisible(), false);
     await plain.page.locator('label[for="c-discrimination"]').click();
+    assert.equal(await plain.page.locator('.trb-layout').isVisible(), true);
     assert.equal(await plain.page.locator('.trb-case-note:visible').count(), 3);
     await plain.context.close();
     console.log('Topic row, keyboard, kept topic, all 40 state and topic notes, privacy, old links and no-script passed.');

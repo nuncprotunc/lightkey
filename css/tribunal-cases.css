@@ -29,6 +29,10 @@
 .trb-route__list li { margin: 0; padding: 10px 0 0; font-size: 16px; line-height: 1.6; color: var(--text); }
 .trb-route__list li + li { margin-top: 10px; border-top: 1px solid var(--rule); }
 .trb-route__list b { display: block; font-weight: 600; }
+.trb-route__list li p { margin: 0; }
+.trb-route__list li p + p { margin-top: 6px; }
+/* Which cases the steps below cover: the last thing read before them */
+.trb-route p.trb-route__steps { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--rule); font-weight: 600; }
 
 /* The line that says which steps have notes */
 .trb-case-sum p { margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: var(--text-soft); }
@@ -37,6 +41,7 @@
 .trb-case-note { margin: 12px 0 0; padding: 2px 0 2px 12px; border-inline-start: 3px solid var(--copper); }
 .trb-case-note p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--text); }
 .trb-case-note p.trb-case-note__for { font-size: 14px; font-weight: 600; }
+.trb-case-note p:not(.trb-case-note__for) + p { margin-top: 6px; }
 
 .trb-route a, .trb-case-note a { color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: .17em; }
 .trb-route a:focus-visible, .trb-case-note a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -58,6 +63,10 @@
   .trb:has(#c-guardianship:checked) [data-c="guardianship"],
   .trb:has(#c-government:checked) [data-c="government"],
   .trb:has(#c-discrimination:checked) [data-c="discrimination"] { display: revert; }
+  /* Tasmanian renting disputes start with the Commissioner or the court, never TASCAT,
+     so TASCAT's steps, hearings, time limits and contacts would mislead. They come back
+     with General steps. */
+  .trb:has(#st-tas:checked):has(#c-renting:checked) :is(.trb-layout, #apply-for, #hearing, #late, #tribunal-contact) { display: none !important; }
 }
 
 @media (forced-colors: active) {
