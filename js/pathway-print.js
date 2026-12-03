@@ -24,9 +24,14 @@
   var webkit = /AppleWebKit/.test(ua) && !/(Chrome|Chromium|Edg|OPR|SamsungBrowser)\//.test(ua);
   if (webkit) root.classList.add('lk-webkit');
 
-  // The space inside the @page margins (8 mm top and bottom, 10 mm left and right), in mm
+  // The space the page is measured for, in mm. Most browsers keep the stylesheet's
+  // A4 sheet and @page margins (8 mm top and bottom, 10 mm left and right). An
+  // iPhone or iPad does not: it prints on the paper and margins of its own print
+  // options, A4 or US Letter. There the page is measured for the smaller of the
+  // two sheets with half-inch (12.7 mm) margins all round, so it fits either.
+  var ios = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var SCALE = webkit ? 0.9375 : 1;   // WebKit: 1.25 CSS pixels to the point, not 4/3
-  var SHEETS = { wide: [277, 194], narrow: [190, 281] };
+  var SHEETS = ios ? { wide: [254, 184.6], narrow: [184.6, 254] } : { wide: [277, 194], narrow: [190, 281] };
 
   // The printed address is always the page's official lightkey.org address
   // (its canonical link), with the chosen state, wherever the page was opened.
@@ -63,7 +68,23 @@
     return Math.floor(lo * 1000) / 1000;
   }
 
+  // The page's own media for the print stylesheet, so it is always put back as it was
+  var MEDIA = (link && link.getAttribute('media')) || 'print';
+  var busy = false;
+
+  // Paper is always light: the dark theme is turned off while the page prints
+  var darkWas = false;
+  function lightForPrint() {
+    if (root.getAttribute('data-theme') === 'dark') { darkWas = true; root.removeAttribute('data-theme'); }
+  }
+  function themeBack() {
+    if (darkWas) { root.setAttribute('data-theme', 'dark'); darkWas = false; }
+  }
+
   function fit() {
+    if (busy) return;
+    busy = true;
+    lightForPrint();
     address();
     root.style.removeProperty('--lk-k-wide');
     root.style.removeProperty('--lk-k-narrow');
@@ -71,8 +92,7 @@
     // through the stylesheet object: changing the link's media attribute makes
     // Safari reload the sheet later, so the measurement would miss it.
     var media = link && link.sheet && link.sheet.media;
-    if (!media) return;
-    var was = media.mediaText;
+    if (!media) { busy = false; return; }
     var k = {};
     media.mediaText = 'all';
     root.classList.add('lk-measure');
@@ -87,17 +107,31 @@
       root.style.removeProperty('--lk-print-width');
       root.style.removeProperty('--lk-k-wide');
       root.style.removeProperty('--lk-k-narrow');
-      media.mediaText = was;
+      media.mediaText = MEDIA;
+      busy = false;
     }
     if (k.wide) root.style.setProperty('--lk-k-wide', String(k.wide));
     if (k.narrow) root.style.setProperty('--lk-k-narrow', String(k.narrow));
   }
 
-  window.addEventListener('beforeprint', fit);
-  window.addEventListener('afterprint', function () {
+  function done() {
     root.style.removeProperty('--lk-k-wide');
     root.style.removeProperty('--lk-k-narrow');
-  });
+    themeBack();
+  }
+  window.addEventListener('beforeprint', fit);
+  window.addEventListener('afterprint', done);
+  // Some WebKit browsers (an iPhone among them) may not send beforeprint, but they
+  // do switch the print media query, so that starts the same work
+  if (window.matchMedia) {
+    var printing = window.matchMedia('print');
+    var onChange = function (e) {
+      if (e.matches) { lightForPrint(); if (!root.style.getPropertyValue('--lk-k-wide')) fit(); }
+      else done();
+    };
+    if (printing.addEventListener) printing.addEventListener('change', onChange);
+    else if (printing.addListener) printing.addListener(onChange);
+  }
   document.addEventListener('click', function (e) {
     if (e.target.closest && e.target.closest('[data-lk-print]')) window.print();
   });
