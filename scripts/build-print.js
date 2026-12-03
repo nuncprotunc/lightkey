@@ -14,8 +14,13 @@
       one to a row.
 
    2. The PDFs. A portrait A4 PDF of each pathway, state and kind of case, in
-      print/<pathway>/<state>[-<topic>].pdf. iPhone and iPad open these from
-      the page's print button.
+      print/<pathway>/<state>[-<topic>].pdf. In Safari (Mac, iPhone and iPad)
+      the page's print button opens these.
+
+   3. The checks. Each choice is printed with the stylesheet as written, in
+      dark mode, as Chrome prints it on A4 and on Letter and as the iPhone
+      PDF, and each print is checked against the rules in
+      scripts/print-rules.js. The build fails if any print breaks one.
 
    Run after changing a pathway's text:  node scripts/build-print.js
    Check without writing anything:       node scripts/build-print.js --check
@@ -35,6 +40,7 @@ const origin = 'https://lightkey.test';
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.json': 'application/json' };
 const sheet = path.join(root, 'css/pathway-print.css');
 const START = '/* print-scale:start */', END = '/* print-scale:end */';
+const rules = require('./print-rules.js');
 
 const SMALLEST = 8;        // no text on paper below 8pt
 const MAX_ONE = 1.25, MAX_MORE = 1.6, SAFETY = 0.02;
@@ -56,11 +62,11 @@ const STATES = ['vic', 'nsw', 'qld', 'wa', 'sa', 'tas', 'act', 'nt'];
 const TOPICS = ['general', 'renting', 'money', 'guardianship', 'government', 'discrimination'];
 const JX = ['cth', ...STATES];
 const PAGES = [
-  { path: 'going-to-a-tribunal', scope: 'main.trb', rows: true,
+  { path: 'going-to-a-tribunal', short: 'trb', scope: 'main.trb', rows: true,
     choices: STATES.flatMap(s => TOPICS.map(c => ({ file: `${s}-${c}`, pick: [`#st-${s}`, `#c-${c}`], css: `:has(#st-${s}:checked):has(#c-${c}:checked)` }))) },
-  { path: 'making-an-foi-request', scope: 'main.jx:not(.rv)',
+  { path: 'making-an-foi-request', short: 'foi', scope: 'main.jx:not(.rv)',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
-  { path: 'challenging-an-foi-decision', scope: 'main.rv',
+  { path: 'challenging-an-foi-decision', short: 'rv', scope: 'main.rv',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
 ];
 
@@ -116,6 +122,18 @@ const smallest = p => p.evaluate(() => {
   return Math.round(min * 0.75 * 100) / 100;
 });
 
+// What a sheet after the first says at its top: LightKey · pathway · state, kind of case
+const heading = p => p.evaluate(() => {
+  const shown = el => el && el.getClientRects().length;
+  const text = el => (el ? el.textContent.trim().replace(/\s+/g, ' ') : '');
+  const first = sel => [...document.querySelectorAll(sel)].find(shown);
+  let kind = text(first('.case-print-label span'));
+  if (kind) kind = kind[0].toLowerCase() + kind.slice(1);
+  const where = [text(first('.trb-id__state, .rv-id__state, .jx-glance__name')), kind].filter(Boolean).join(', ');
+  return ['LightKey', text(document.querySelector('h1')), where].filter(Boolean).join(' · ');
+});
+const quote = s => '"' + s.replace(/["\\]/g, m => '\\' + m) + '"';
+
 async function measure(ctx, page, choice, shape) {
   const p = await open(ctx, page, choice);
   if (shape === 'rows') await p.evaluate(() => document.documentElement.classList.add('lk-rows'));
@@ -127,8 +145,9 @@ async function measure(ctx, page, choice, shape) {
   k = Math.max(Math.ceil(floor * 1000) / 1000, Math.floor(k * 1000) / 1000);
   const got = await sheets(p, shape, k);
   const text = await smallest(p);
+  const head = await heading(p);
   await p.close();
-  return { k, n, got, text };
+  return { k, n, got, text, head };
 }
 
 (async () => {
@@ -145,8 +164,9 @@ async function measure(ctx, page, choice, shape) {
     catch { await route.fulfill({ status: 404, body: '' }); }
   });
   await ctx.addInitScript(() => localStorage.setItem('analytics_consent', 'declined:2026-12-03'));
-  const lines = [], problems = [], report = [], fresh = new Map();
+  const lines = [], problems = [], report = [], fresh = new Map(), done = [];
   try {
+    // 1. Measure every choice
     for (const page of PAGES) {
       for (const choice of page.choices) {
         if (only && !`${page.path}/${choice.file}`.includes(only)) continue;
@@ -163,25 +183,68 @@ async function measure(ctx, page, choice, shape) {
         const tall = narrow.n < wide.n || (narrow.n === wide.n && narrow.k > wide.k);
         lines.push(`:root:has(${page.scope})${choice.css} { --lk-k-wide: ${wide.k}; --lk-k-narrow: ${narrow.k};${rows ? ` --lk-k-rows: ${rows.k};` : ''} }` +
           ` /* ${words(wide.n)} landscape, ${words(narrow.n)} portrait${rows ? `, ${words(rows.n)} landscape in Safari` : ''}${tall ? ', prints portrait' : ''} */`);
-        if (tall) lines.push(`:root:has(${page.scope})${choice.css} body { page: lk-portrait; }`);
+        // A page of its own: its direction, its running head, and page numbers if it can take two sheets
+        const name = `lk-${page.short}-${choice.file}`;
+        const numbered = Math.max(wide.n, narrow.n) > 1;
+        lines.push(`:root:has(${page.scope})${choice.css} body { page: ${name}; }`);
+        lines.push(`@page ${name} { size: ${tall ? 'portrait' : 'landscape'}; @top-left { content: ${quote(narrow.head)}; }` +
+          (numbered ? ' @bottom-right { content: "Page " counter(page) " of " counter(pages); }' : '') + ' }');
         const prefix = `:root:has(${page.scope})${choice.css} `;
-        fresh.set(prefix, lines.filter(l => l.startsWith(prefix)));
+        const mine = l => l.startsWith(prefix) || l.startsWith(`@page ${name} `);
+        fresh.set(mine, lines.filter(mine));
         report.push([page.path, choice.file, wide.k, wide.n, narrow.k, narrow.n, Math.min(wide.text, narrow.text), tall ? narrow.n : wide.n]);
+        done.push({ page, choice, wide, narrow, tall, numbered });
         console.log(`${page.path} ${choice.file}: landscape ${wide.n} at ${wide.k}, portrait ${narrow.n} at ${narrow.k}` + (rows ? `, Safari landscape ${rows.n} at ${rows.k}` : ''));
+      }
+    }
 
-        // The PDF for iPhone and iPad: portrait A4, at the portrait scale
-        if (!check) {
-          const p = await open(ctx, page, choice);
-          await p.addStyleTag({ content: '@page { size: A4 portrait !important; margin: 12.7mm !important; }' });
-          await setScale(p, narrow.k);
-          const pdf = await p.pdf({ preferCSSPageSize: true, printBackground: true, tagged: true, outline: true });
-          if (count(pdf) !== narrow.n) problems.push(`${page.path} ${choice.file} PDF: ${count(pdf)} sheets, expected ${narrow.n}`);
+    // 2. Write the scales (with --only, the other choices keep their lines)
+    const css = await fs.readFile(sheet, 'utf8');
+    const a = css.indexOf(START), b = css.indexOf(END);
+    if (a < 0 || b < a) throw new Error('print-scale markers are missing from css/pathway-print.css');
+    const old = css.slice(a + START.length, b).split('\n').filter(Boolean);
+    let block = lines;
+    if (only) {
+      block = []; const seen = new Set();
+      for (const l of old) {
+        const mine = [...fresh.keys()].find(m => m(l));
+        if (!mine) block.push(l);
+        else if (!seen.has(mine)) { block.push(...fresh.get(mine)); seen.add(mine); }
+      }
+      for (const [mine, ls] of fresh) if (!seen.has(mine)) block.push(...ls);
+    }
+    if (check) {
+      // The stylesheet must already say what was just measured
+      if (block.join('\n') !== old.join('\n')) problems.push('The print scales in css/pathway-print.css are out of date: run node scripts/build-print.js');
+    } else {
+      await fs.writeFile(sheet, css.slice(0, a + START.length) + '\n' + block.join('\n') + '\n' + css.slice(b));
+    }
+
+    // 3. Print each choice with the stylesheet as written, in dark mode, and check it against
+    //    scripts/print-rules.js: as Chrome prints it on A4 and on Letter, and as the Safari PDF
+    for (const { page, choice, narrow, tall, wide, numbered } of done) {
+      const prints = [
+        { label: 'Chrome, A4', format: 'A4', sheets: tall ? narrow.n : wide.n },
+        { label: 'Chrome, Letter', format: 'Letter', sheets: tall ? narrow.n : wide.n },
+        { label: 'Safari PDF', sheets: narrow.n, pdf: true },
+      ];
+      for (const print of prints) {
+        const p = await open(ctx, page, choice);
+        await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
+        if (print.pdf) await p.addStyleTag({ content: '@page { size: A4 portrait !important; margin: 12.7mm !important; }' });
+        const f = await rules.facts(p);
+        const pdf = await p.pdf(print.pdf
+          ? { preferCSSPageSize: true, printBackground: true, tagged: true, outline: true }
+          : { format: print.format, preferCSSPageSize: true, printBackground: true });
+        await p.close();
+        const result = await rules.check(pdf, f, { sheets: print.sheets, smallest: SMALLEST, head: narrow.head, numbered, tagged: !!print.pdf });
+        for (const problem of result.problems) problems.push(`${page.path} ${choice.file} (${print.label}): ${problem}`);
+        if (print.pdf && !check) {
           const out = path.join(root, 'print', page.path, choice.file + '.pdf');
           await fs.mkdir(path.dirname(out), { recursive: true });
           // Leave a PDF alone if only its dates would change, so unchanged pathways are not recommitted
           const same = norm(pdf) === norm(await fs.readFile(out).catch(() => Buffer.alloc(0)));
           if (!same) await fs.writeFile(out, pdf);
-          await p.close();
         }
       }
     }
@@ -189,30 +252,9 @@ async function measure(ctx, page, choice, shape) {
     await browser.close();
   }
 
-  // The new print-scale block. With --only, the other choices keep their lines.
-  const css = await fs.readFile(sheet, 'utf8');
-  const a = css.indexOf(START), b = css.indexOf(END);
-  if (a < 0 || b < a) throw new Error('print-scale markers are missing from css/pathway-print.css');
-  const old = css.slice(a + START.length, b).split('\n').filter(Boolean);
-  let block = lines;
-  if (only) {
-    block = []; const done = new Set();
-    for (const l of old) {
-      const prefix = [...fresh.keys()].find(x => l.startsWith(x));
-      if (!prefix) block.push(l);
-      else if (!done.has(prefix)) { block.push(...fresh.get(prefix)); done.add(prefix); }
-    }
-    for (const [prefix, ls] of fresh) if (!done.has(prefix)) block.push(...ls);
-  }
-  if (check) {
-    // The stylesheet must already say what was just measured
-    if (block.join('\n') !== old.join('\n')) problems.push('The print scales in css/pathway-print.css are out of date: run node scripts/build-print.js');
-  } else {
-    await fs.writeFile(sheet, css.slice(0, a + START.length) + '\n' + block.join('\n') + '\n' + css.slice(b));
-  }
   const tally = i => [1, 2, 3, 4].map(n => `${report.filter(r => r[i] === n).length} on ${n}`).join(', ');
   console.log(`${report.length} pathways and choices. Sheets in landscape: ${tally(3)}. In portrait: ${tally(5)}. As Chrome prints them: ${tally(7)}.`);
-  console.log(`Smallest text on paper: ${Math.min(...report.map(r => r[6]))}pt.`);
-  if (problems.length) { console.error(problems.join('\n')); process.exitCode = 1; }
-  else console.log(check ? 'Print scales are up to date.' : 'Wrote the print scales and the PDFs.');
+  console.log(`Smallest text on paper: ${Math.min(...report.map(r => r[6]))}pt. ${report.length * 3} prints checked against scripts/print-rules.js.`);
+  if (problems.length) { console.error(`${problems.length} problems:\n` + problems.join('\n')); process.exitCode = 1; }
+  else console.log(check ? 'Print scales are up to date and every print passes the rules.' : 'Wrote the print scales and the PDFs. Every print passes the rules.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
