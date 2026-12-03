@@ -234,17 +234,7 @@ a:hover { text-decoration-color: var(--copper); }
 .btn-secondary { border-color: var(--line); }
 .btn-secondary:hover { background: var(--line); color: var(--bg); }
 
-/* The same marker is explained in text on every page. */
-.link-key {
-  margin: 1rem auto;
-  width: fit-content;
-  max-width: 100%;
-  font-size: 1rem;
-  line-height: 1.5;
-}
-.notice-switch + .link-key { margin: .5rem 0 0; }
-.lk-measure .link-key { display: none; }
-@media print { .link-key { display: none; } }
+.notice-switch + .lk-measure @media print { }
 
 /* The mark: an arch, its keystone, and the threshold you step over */
 .mark { display: block; }
@@ -1147,10 +1137,13 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
   /* Quick links and contact links in the reviewer and tribunal cards */
   :root :is(.rv-id__quick, .trb-id__quick) li { padding: 0; }
   :root :is(.rv-id__quick, .trb-id__quick, .trb-contact__item ul) a,
-  :root :is(.rv-contact__item p, .rv-small:not(.rv-end), .trb-small:not(.trb-end), .foi-doi, .pos-cover__doi, .jx-glance__law, .foi-version-grid dd, .jx-facts dd small) > a {
+  :root :is(.rv-contact__item p, .rv-small:not(.rv-end), .trb-small:not(.trb-end), .foi-doi, .pos-cover__doi, .foi-version-grid dd, .jx-facts dd small) > a {
     display: inline-flex; align-items: center; min-height: 44px; padding-block: 0;
   }
   :root .rv-contact__item p a { padding-block: 0; }
+  /* The Act's name can wrap on a phone, so its link stays inline and the new-tab arrow
+     follows the last word; the padding keeps a one-line link 44px tall */
+  :root .jx-glance__law > a { display: inline-block; min-height: 44px; padding-block: calc((44px - 1lh) / 2); }
   /* The FOI request's view switch. Each hidden radio button sits exactly over its label,
      so the control is as large as the label and the focus ring round the label is round
      the control too (2.4.13) */
