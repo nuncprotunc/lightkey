@@ -5,10 +5,12 @@
      turned off from the moment printing starts until it ends;
    - writes the page's lightkey.org address, with the chosen state, into the
      printed header;
-   - makes any [data-lk-print] button print the page. On iPhone and iPad it
-     opens a ready-made PDF of the chosen pathway instead: their print panel
-     captures the web page in ways a page cannot control, but prints a PDF
-     exactly. The PDFs are made by scripts/build-print.js. */
+   - makes any [data-lk-print] button print the page. In Safari (Mac, iPhone
+     and iPad) it opens a ready-made PDF of the chosen pathway instead: Safari
+     ignores some of the print rules (it can split a card, or part the
+     "Agreed?" box from its step) and an iPhone captures the page in ways a page
+     cannot control, but a PDF prints exactly. The PDFs are made, and checked,
+     by scripts/build-print.js. */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -18,7 +20,6 @@
   // the stylesheet evens this out under .lk-webkit
   var webkit = /AppleWebKit/.test(ua) && !/(Chrome|Chromium|Edg|OPR|SamsungBrowser)\//.test(ua);
   if (webkit) root.classList.add('lk-webkit');
-  var ios = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 
   // Paper is always light. The theme comes back when printing ends.
   var darkWas = false;
@@ -65,15 +66,15 @@
 
   document.addEventListener('click', function (e) {
     if (!(e.target.closest && e.target.closest('[data-lk-print]'))) return;
-    var file = ios && pdf();
+    var file = webkit && pdf();
     if (file) { location.href = file; return; }
     light();
     address();
     window.print();
   });
 
-  // On iPhone and iPad the button says what it does
-  if (ios) {
+  // In Safari the button says what it does
+  if (webkit) {
     document.querySelectorAll('[data-lk-print]').forEach(function (b) {
       b.textContent = 'Open a printable PDF';
     });
