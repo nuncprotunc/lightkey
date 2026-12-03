@@ -1,71 +1,65 @@
-/* A second, optional choice below the existing state picker. */
-.trb-case-picker { margin: 16px 0; max-width: 72ch; color: var(--text); }
-.trb-case-picker summary {
-  display: list-item; width: fit-content; max-width: 100%; min-height: 44px;
-  padding: 7px 2px; font-weight: 600; cursor: pointer;
+/* Going to a Tribunal: an optional second choice, the kind of case.
+   It works like the state tiles above it. Choosing a topic shows, straight away,
+   where that kind of case starts (when it is not always the tribunal) and adds
+   short notes to the steps. Choosing never hides the general steps.
+   CSS does the showing and hiding, so it also works without JavaScript. */
+
+.trb-topics { margin: 20px 0 0; padding: 0; border: 0; min-inline-size: 0; }
+.trb-topics legend { margin: 0 0 8px; padding: 0; font-size: 14px; font-weight: 600; color: var(--text-soft); }
+.trb-topics__opt { margin-inline-start: 6px; font-weight: 400; }
+.trb-topics__list { display: flex; flex-wrap: wrap; gap: 6px; }
+.trb-topic {
+  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px;
+  border: 2px solid var(--border); background: var(--surface-raised); color: var(--text);
+  font-size: 15px; font-weight: 600; line-height: 1.3; cursor: pointer;
 }
-.trb-case-picker > p, #case-state, #case-instructions, #case-share-help {
-  color: var(--text-soft); max-width: 70ch;
+.trb-topic input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.trb-topic:hover { border-color: var(--line); }
+.trb-topic:has(input:checked) { border-color: var(--copper); background: var(--copper); color: #FFFFFF; }
+.trb-topic:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Where a kind of case starts, when that depends on the details */
+.trb-route {
+  max-width: 72ch; margin: 20px 0 0; padding: 14px 18px 16px;
+  border: 1px solid var(--border); border-left: 4px solid var(--copper); background: var(--surface-raised);
 }
-#case-form { margin: 8px 0 16px; }
-#case-form fieldset { min-inline-size: 0; border: 0; }
-#case-form legend { font-weight: 600; }
-.case-radios {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  gap: 4px 16px; margin: 8px 0 12px;
+.trb-route__title { margin: 0; font: 600 20px/1.3 var(--display); letter-spacing: -0.01em; color: var(--text); }
+.trb-route > p { margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: var(--text); }
+.trb-route__list { margin: 10px 0 0; padding: 0; list-style: none; }
+.trb-route__list li { margin: 0; padding: 10px 0 0; font-size: 16px; line-height: 1.6; color: var(--text); }
+.trb-route__list li + li { margin-top: 10px; border-top: 1px solid var(--rule); }
+.trb-route__list b { display: block; font-weight: 600; }
+
+/* The line that says which steps have notes */
+.trb-case-sum p { margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: var(--text-soft); }
+
+/* A note inside a step */
+.trb-case-note { margin: 12px 0 0; padding: 2px 0 2px 12px; border-inline-start: 3px solid var(--copper); }
+.trb-case-note p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--text); }
+.trb-case-note p.trb-case-note__for { font-size: 14px; font-weight: 600; }
+
+.trb-route a, .trb-case-note a { color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: .17em; }
+.trb-route a:focus-visible, .trb-case-note a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.reading-relaxed :is(.trb-route, .trb-case-note, .trb-case-sum) {
+  line-height: var(--lh-body); letter-spacing: var(--ls-body); word-spacing: var(--ws-body);
 }
-.case-radios label, #case-remember-row {
-  display: flex; align-items: flex-start; gap: 10px; padding: 8px 4px;
-  min-height: 44px; cursor: pointer;
+
+.case-print-label { display: none; }
+
+/* Without :has() the choice cannot show anything, so it is not offered:
+   the general steps for every state show instead. */
+.trb-topics, .trb [data-c] { display: none; }
+@supports selector(:has(*)) {
+  .trb-topics { display: block; }
+  .trb:has(#c-general:checked) [data-c="general"],
+  .trb:has(#c-renting:checked) [data-c="renting"],
+  .trb:has(#c-money:checked) [data-c="money"],
+  .trb:has(#c-guardianship:checked) [data-c="guardianship"],
+  .trb:has(#c-government:checked) [data-c="government"],
+  .trb:has(#c-discrimination:checked) [data-c="discrimination"] { display: revert; }
 }
-.case-radios input, #case-remember-row input {
-  appearance: auto; flex: none; width: 18px; height: 18px; margin-top: .35em; accent-color: var(--text);
-}
-.trb-case-picker :is(button, summary):focus-visible, .case-radios label:has(input:focus-visible),
-#case-remember-row:has(input:focus-visible), #case-result:focus-visible, .case-applied a:focus-visible,
-.case-sheet a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-.case-applied, .case-sheet { max-width: 72ch; margin: 20px 0; }
-.case-applied h2, .case-sheet h2, .case-static-steps h2 { font: 600 clamp(22px, 3vw, 30px)/1.25 var(--display); color: var(--text); }
-.case-applied h3, .case-sheet h3 { font: 600 1.08em/1.5 var(--body); }
-.case-applied > :not(:first-child), .case-sheet > :not(:first-child), .case-sheet .case-fact p,
-#case-form button, .case-destination p { margin-block-start: 8px; }
-.case-applied :is(.case-question, .case-destination), .trb-case-note {
-  border-inline-start: 3px solid var(--line); padding-inline-start: 12px; margin-top: 12px; color: var(--text);
-}
-.trb-case-note { font-size: var(--fs-body); line-height: var(--lh-body); }
-.case-actions { display: flex; gap: 8px 12px; flex-wrap: wrap; }
-.case-applied button, .trb-case-picker button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
-.case-applied a, .case-sheet a, .trb-case-note a, #case-fallback a { color: var(--text); text-decoration: underline; text-underline-offset: .17em; }
-.case-question ul, #case-fallback ul { list-style: none; padding: 0; }
-:is(.case-question, .case-destination, #case-fallback, .case-sheet-actions) a {
-  display: inline-flex; align-items: center; min-height: 44px;
-}
-#case-copy-fallback input { display: block; width: 100%; max-width: 65ch; min-height: 44px; font: inherit; color: var(--text); background: var(--surface-raised); border: 2px solid var(--line); }
-.reading-relaxed .case-radios { grid-template-columns: 1fr; }
-.reading-relaxed :is(.case-applied, .trb-case-picker, .case-sheet, .case-static-steps, .trb-case-note) {
-  line-height: var(--lh-body); letter-spacing: var(--ls-body); word-spacing: var(--ws-body); max-width: 68ch;
-}
-.trb-case-picker [hidden], .trb [hidden], .case-print-label, .case-sheet, .case-static-steps { display: none !important; }
-.trb.case-away :is(.trb-layout, .trb-section) { display: none !important; }
-/* General filing, late-application and appeal examples cover different lists.
-   Once a case has been applied, use its scoped notes and the reader's notice. */
-.trb.case-on .trb-step:has(:is(#step-1, #step-2, #step-7)) .trb-step__state,
-.trb.case-on .trb-step:has(#step-1) .trb-step__text,
-.trb.case-on #late, .trb.case-on .trb-step:has(.trb-case-note) .trb-step__state { display: none; }
-.trb:not(.case-ready) .case-sheet:target { display: block !important; }
-.trb:not(.case-ready):has(.case-sheet:target) :is(.trb-states, .trb-case-picker, .trb-layout, .trb-section) { display: none !important; }
-.trb:not(.case-ready):has(.case-sheet:target:not([data-handoff])) .case-static-steps { display: block !important; }
-.case-static-steps { max-width: 68ch; margin: 24px 0; }
-.case-static-steps ol { padding-inline-start: 1.5em; }
-.case-static-steps li { margin-block: .5em; }
-.trb:not(.case-ready) .case-sheet:target { scroll-margin-block-start: 1rem; }
-@media (max-height: 620px) {
-  .trb .trb-states, .trb .trb-aside { position: static; }
-}
+
 @media (forced-colors: active) {
-  .case-radios label:has(input:focus-visible), #case-remember-row:has(input:focus-visible),
-  .trb-case-picker summary:focus-visible, #case-result:focus-visible { outline-color: Highlight; }
-  .trb-case-note, .case-question, .case-destination { border-color: CanvasText; }
+  .trb-route, .trb-case-note { border-color: CanvasText; }
 }
-.case-step-intro { display: none; }
-.case-on .case-step-intro { display: block; margin-top: 8px; color: var(--text); }

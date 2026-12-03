@@ -38,52 +38,83 @@ async function openGuide(browser, enabled) {
   return { context, page, outbound };
 }
 
+const STATES = ['vic', 'nsw', 'qld', 'wa', 'sa', 'tas', 'act', 'nt'];
+const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discrimination'];
+
 (async () => {
   const browser = await playwright.chromium.launch();
   try {
     const { context, page, outbound } = await openGuide(browser, true);
+    await page.addInitScript(() => localStorage.setItem('lightkey-tribunal-case-wa', 'case-wa-renting-park'));
     await page.goto(guide + '?s=wa');
+    // Old saved case choices are cleared, and nothing is chosen until the reader chooses
+    assert.equal(await page.evaluate(() => Object.keys(localStorage).some(k => k.startsWith('lightkey-tribunal-case-'))), false);
     assert.equal(await page.locator('.trb-flow .trb-step:visible').count(), 7);
-    assert.equal(await page.locator('.case-sheet:not([data-issue]):not([data-case="general"])').count(), 40);
-    const summary = page.locator('#case-choice summary');
-    await summary.focus();
-    await page.keyboard.press('Enter');
-    await page.keyboard.press('Tab');
-    await page.keyboard.press('ArrowRight');
-    assert.equal(await page.locator('#case-applied').isHidden(), true);
-    await page.keyboard.press('Tab');
-    await page.keyboard.press('Enter');
-    assert.equal(await page.locator('.trb-case-note').count(), 2);
-    await page.locator('#case-next a[href="#case-wa-renting-possession"]').click();
-    assert.equal(await page.locator('#tribunal-contact').isHidden(), true);
-    assert.equal(new URL(page.url()).searchParams.has('case'), false);
+    assert.equal(await page.locator('#c-general').isChecked(), true);
+    assert.equal(await page.locator('.trb-case-note:visible, .trb-route:visible, .trb-case-sum p:visible').count(), 0);
 
-    // Remembering a case entered through a shared state link must restore that
-    // state as well as its issue when this device next opens the bare pathway.
-    await page.locator('#case-remember').check();
-    await page.goto(guide);
-    assert.match(await page.locator('#case-next').innerText(), /Magistrates Court/);
+    // The topic row is one radio group: arrow keys choose, and the choice applies at once
+    await page.locator('#c-general').focus();
+    await page.keyboard.press('ArrowRight');
+    assert.equal(await page.locator('#c-renting').isChecked(), true);
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'c-renting');
+    assert.equal(await page.locator('#start-wa-renting').isVisible(), true);
+    await page.waitForTimeout(120);
+    assert.match(await page.locator('#trb-announce').textContent(), /^Renting\. Most WA renting disputes/);
+    // The topic stays out of the address and off the device
+    assert.equal(new URL(page.url()).searchParams.has('case'), false);
+    assert.equal(await page.evaluate(() => JSON.stringify(localStorage).includes('renting')), false);
+
+    // Changing state keeps the topic
+    await page.locator('label[for="st-nt"]').click();
+    assert.equal(await page.locator('#c-renting').isChecked(), true);
+    assert.equal(await page.locator('.trb-case-note:visible').count(), 2);
+    await page.waitForTimeout(120);
+    assert.match(await page.locator('#trb-announce').textContent(), /^Showing NTCAT, Northern Territory\. Renting\. Notes added to steps 1 and 2\.$/);
+
+    // Every state and topic: the summary names exactly the steps that carry a note,
+    // and every link in a note or callout opens safely in a new tab
+    let combos = 0;
+    for (const st of STATES) {
+      await page.locator(`#st-${st}`).check({ force: true });
+      for (const t of TOPICS) {
+        await page.locator(`#c-${t}`).check({ force: true });
+        const steps = await page.locator('.trb-step:has(.trb-case-note:visible) h3').evaluateAll(hs => hs.map(h => h.id.replace('step-', '')));
+        const sum = (await page.locator('.trb-case-sum p:visible').allTextContents()).join('');
+        const routes = await page.locator('.trb-route:visible').count();
+        assert.ok(steps.length || routes, `${st} ${t} adds nothing`);
+        assert.ok(routes <= 1, `${st} ${t} shows ${routes} callouts`);
+        const want = !steps.length ? '' : steps.length === 1 ? `Notes added to step ${steps[0]}.`
+          : `Notes added to steps ${steps.slice(0, -1).join(', ')} and ${steps.at(-1)}.`;
+        assert.equal(sum, want, `${st} ${t}`);
+        for (const a of await page.locator('.trb-case-note:visible a, .trb-route:visible a').all()) {
+          assert.equal(await a.getAttribute('target'), '_blank');
+          assert.equal(await a.getAttribute('aria-describedby'), 'new-tab-note');
+        }
+        combos++;
+      }
+    }
+    assert.equal(combos, 40);
+
+    // An old shared case link opens on its topic, then the address drops it
+    await page.goto(guide + '?s=wa&case=renting&issue=park#case-wa-renting-park');
+    assert.equal(await page.locator('#c-renting').isChecked(), true);
     assert.equal(await page.locator('#st-wa').isChecked(), true);
-    await page.goto(guide + '?s=wa');
-    assert.equal(await page.locator('#case-applied').isHidden(), true);
-    await page.locator('#case-restore').click();
-    await page.locator('#case-edit').click();
-    assert.equal(await page.locator('#case-next .case-question').isVisible(), true);
-    await page.locator('#case-reset').click();
-    assert.equal(await page.locator('#tribunal-contact').isVisible(), true);
-    await page.goto(guide + '?s=wa&case=renting&issue=unknown');
-    assert.equal(await page.locator('#case-link-message').isVisible(), true);
+    assert.equal(new URL(page.url()).search, '?s=wa');
+    assert.equal(new URL(page.url()).hash, '');
     assert.deepEqual(outbound, []);
     await context.close();
 
+    // Without JavaScript the same choices work, through CSS
     const plain = await openGuide(browser, false);
-    await plain.page.goto(guide + '?s=wa&case=renting&issue=possession#case-wa-renting-possession');
-    assert.equal(await plain.page.locator('#case-wa-renting-possession').isVisible(), true);
-    assert.equal(await plain.page.locator('#tribunal-contact').isHidden(), true);
-    await plain.page.locator('#case-wa-renting-possession a[href="#case-wa-general"]').click();
-    assert.equal(await plain.page.locator('.case-static-steps').isVisible(), true);
+    await plain.page.goto(guide);
+    await plain.page.locator('label[for="st-tas"]').click();
+    await plain.page.locator('label[for="c-renting"]').click();
+    assert.equal(await plain.page.locator('#start-tas-renting').isVisible(), true);
+    await plain.page.locator('label[for="c-discrimination"]').click();
+    assert.equal(await plain.page.locator('.trb-case-note:visible').count(), 3);
     await plain.context.close();
-    console.log('Optional choice, remembered and shared routes, privacy, reset and static fallback passed.');
+    console.log('Topic row, keyboard, kept topic, all 40 state and topic notes, privacy, old links and no-script passed.');
   } finally {
     await browser.close();
   }

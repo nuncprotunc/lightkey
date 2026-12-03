@@ -276,23 +276,21 @@
 :root.lk-webkit :is(.trb-step, .rv-step, .trb-branch, .rv-branch, .foi-tile, .foi-keystone-card, .foi-notes-card, .foi-notes-card li) { break-inside: auto; page-break-inside: auto; }
 
 /* Optional tribunal case notes. Both the browser's Print command and the
-   print button use this sheet, including when measuring landscape/portrait. */
-:root :is(.trb-case-picker, #case-general-label, #case-link-message, #case-applied, .case-sheet-actions) { display: none !important; }
+   print button use this sheet, including when measuring landscape/portrait.
+   The topic row is a control, so it does not print; the label under the title
+   says which notes the sheet carries. */
+:root :is(.trb-topics, .trb-case-sum) { display: none !important; }
 :root .trb .case-print-label { display: block !important; margin: calc(1 * var(--mm)) 0; font: 600 calc(9 * var(--pt))/1.4 var(--body); }
-:root .trb .trb-case-note { margin: calc(1 * var(--mm)) 0 0; padding: 0 0 0 calc(2 * var(--mm)); border-left: calc(1.2 * var(--pt)) solid #5C4D3A; font: 400 calc(7.6 * var(--pt))/1.35 var(--body); }
-:root .trb .trb-case-note p { margin: 0; }
-:root .trb.case-away #case-applied { display: block !important; grid-column: 1 / -1; grid-row: 2; max-width: none; }
-:root .trb.case-away #case-applied > :not(#case-next), :root .trb.case-away .trb-layout { display: none !important; }
-:root #case-next a, :root .case-sheet .case-destination a { min-height: 0; display: inline; }
-:root #case-next .case-destination a::after, :root .case-sheet .case-destination a::after {
-  content: " (" attr(href) ")"; font-family: monospace; overflow-wrap: anywhere;
-}
-:root .trb:not(.case-ready):has(.case-sheet:target) .case-print-label { display: none !important; }
-:root .case-sheets { grid-column: 1 / -1; }
-:root .trb .case-sheet, :root .trb .case-static-steps { margin: calc(2 * var(--mm)) 0; max-width: none; }
-:root .trb .case-sheet h2, :root .trb .case-static-steps h2 { font-size: calc(12 * var(--pt)); }
-:root .trb .case-sheet h3 { font-size: calc(9 * var(--pt)); }
-:root .trb .case-sheet :is(p, li), :root .trb .case-static-steps li { font-size: calc(8 * var(--pt)); line-height: 1.45; }
-:root .trb .case-sheet a { display: inline; min-height: 0; }
-:root .trb.case-on .case-step-intro { margin-top: calc(1 * var(--mm)); font-size: calc(7.6 * var(--pt)); }
+:root .trb .trb-case-note { margin: calc(1 * var(--mm)) 0 0; padding: 0 0 0 calc(2 * var(--mm)); border-left: calc(1.2 * var(--pt)) solid #5C4D3A; }
+:root .trb .trb-case-note p { margin: 0; font: 400 calc(7.6 * var(--pt))/1.35 var(--body); }
+:root .trb .trb-case-note p.trb-case-note__for { font-weight: 600; }
+:root .trb .trb-routes { grid-column: 1 / -1; grid-row: 2; }
+:root .trb .trb-main > section { grid-row: 3; }   /* where to start comes before the steps */
+:root .trb .trb-route { max-width: none; margin: calc(2 * var(--mm)) 0 0; padding: calc(1.2 * var(--mm)) calc(2 * var(--mm)); border: 0; border-left: calc(1.6 * var(--pt)) solid #5C4D3A; background: none; break-inside: avoid; }
+:root .trb .trb-route__title { font-size: calc(9.5 * var(--pt)); }
+:root .trb .trb-route :is(p, li) { font-size: calc(7.6 * var(--pt)); line-height: 1.35; }
+:root .trb .trb-route__list li { padding-top: calc(0.8 * var(--mm)); }
+:root .trb .trb-route__list li + li { margin-top: calc(0.8 * var(--mm)); }
+/* Where to go next is the point of these lines, so on paper they carry the address */
+:root .trb .trb-route a[href]::after { content: " (" attr(href) ")"; display: inline; font: inherit; font-weight: 400; overflow-wrap: anywhere; }
 :root .lk-print-head__where:has(.lk-print-head__url) { white-space: normal; overflow-wrap: anywhere; }
