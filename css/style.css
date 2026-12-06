@@ -1360,14 +1360,12 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
       under every row.
    3. Label-and-value lists all use one label column (--kv-label). On phones
       the label sits above the value.
-   4. Lists and tables made of running text stop at the reading width
-      (--measure, in rem), so their rules end where their text ends. Relaxed
-      reading narrows it, so no line passes 80 characters (WCAG 1.4.8).
+   4. Only the text wraps at the reading measure (--measure), so lines stay
+      under 80 characters (WCAG 1.4.8) while the rules run edge to edge.
    ========================================================================== */
-:root { --measure: 43rem; --kv-label: 180px; }
-body.reading-relaxed { --measure: 36rem; }
+:root { --measure: 66ch; --kv-label: 180px; }
 
-main :is(.gloss, .foi-version-grid) { margin: 14px 0 0; padding: 0; max-width: var(--measure); border-top: 3px solid var(--line); }
+main :is(.gloss, .foi-version-grid) { margin: 14px 0 0; padding: 0; max-width: none; border-top: 3px solid var(--line); }
 main .gloss { margin-top: 0; }
 main .gloss > div { display: grid; grid-template-columns: var(--kv-label) minmax(0, 1fr); border-bottom: 1px solid var(--rule); }
 main .gloss > div + div { margin-top: 0; }
@@ -1398,12 +1396,11 @@ main :is(.gloss, .foi-version-grid) dd { font-size: 16px; line-height: 1.6; colo
 
 /* Correction logs: one row per corrected piece, the date as its label, the
    fixes folded under a one-line summary (corrections pages) */
-main .corr-log { list-style: none; max-width: var(--measure); margin: 14px 0 0; padding: 0; border-top: 3px solid var(--line); }
+main .corr-log { list-style: none; margin: 14px 0 0; padding: 0; border-top: 3px solid var(--line); }
 main .corr-log > li { display: grid; grid-template-columns: var(--kv-label) minmax(0, 1fr); max-width: none; margin: 0; border-bottom: 1px solid var(--rule); }
 main .corr-log > li > * { margin: 0; padding-block: 12px 13px; }
 main .corr-log .corr-log__date { padding-right: 24px; font-size: 15px; font-weight: 700; line-height: 1.6; color: var(--text); }
 main .corr-log > li > div > :first-child { margin-top: 0; }
-main .corr-log > li > div > * { max-width: var(--measure); }
 main .corr-log ul { margin: 8px 0 0; padding-left: 1.25rem; }
 main .corr-log li li + li { margin-top: 8px; }
 @media (max-width: 600px) {
@@ -1411,12 +1408,3 @@ main .corr-log li li + li { margin-top: 8px; }
   main .corr-log .corr-log__date { padding-bottom: 0; }
   main .corr-log > li > div { padding-top: 2px; }
 }
-
-/* Boxes that hold only text are the reading width, so their edges meet the
-   text inside them. The FOI request formula fits its one sentence. */
-main :is(.foi-how-card, .foi-feedback, .foi-notes-card, .foi-rationale) { max-width: var(--measure); }
-main .foi-formula { width: fit-content; max-width: 100%; }
-
-/* Running text stops at the reading width on every page. :where() keeps this
-   at zero weight, so a component that sets its own width still wins. */
-main :where(p, dd, blockquote, li) { max-width: var(--measure); }
