@@ -49,3 +49,16 @@ A pathway prints on one sheet when it can be read on one, and otherwise on the f
 - After changing a pathway's text or its print styles, run `node scripts/build-print.js` (about 25 minutes). For every state and kind of case it measures, in Chromium on A4 and US Letter, the scale that fits one sheet with no text under 8pt, or the fewest full sheets otherwise. It writes those scales into the print-scale block of `css/pathway-print.css`, with the direction Chrome, Edge and Firefox should print, and rewrites the Safari PDFs in `print/<pathway>/`. Commit both. Every print it makes is checked against the rules in `scripts/print-rules.js`, and the build fails if one breaks any of them: no more sheets than planned, no text under 8pt, light paper in dark mode, no card split across sheets, "Agreed?" on the same sheet as its step, no heading left at the foot of a sheet, a last sheet at least a quarter full, a running head on every sheet after the first, page numbers on any pathway that can take two sheets, the state in the printed address, a tagged PDF that says its language, and every run of text at 7:1 or better against what is behind it (4.5:1 for large text). Add a rule there when a new kind of mistake turns up. `node scripts/build-print.js --check` checks the scales without writing anything, and `--only=vic-renting` rebuilds the matching choices only.
 - Contrast is measured twice, because the web page and the paper can disagree: a print stylesheet can change a background and leave its text colour behind, and a theme can fail to take. The build checks the colours each page prints with, then runs `scripts/pdf-contrast.py`, which reads the text colour and the pixels behind it from the finished PDFs. It needs Python with PyMuPDF (`pip install pymupdf`); without it the build fails and says so. With no arguments it measures every PDF in `print/` and `position/`.
 - After changing `position/index.html`, its styles or the mark, run `node scripts/build-position-pdf.js`. It prints the paper twice from the page itself, in the site's light theme and its real dark theme, then checks both PDFs: every run of text at AAA contrast (measured from the PDF), tagged with its language for screen readers, and the same words in light and dark. Never make the dark paper by laying dark colours over the light page: that changed the backgrounds and left dark inks on them, as low as 1.4:1.
+
+## Corrections
+
+The public rule is on `/corrections/` and in `/legal/` section 3.
+
+- **Fix the page.** A pathway always shows the rule as it is now.
+- **List it on `/corrections/`** if the mistake could have changed what someone did: a wrong time
+  limit, fee, form, step or contact detail. Newest first, with the date and a link to the commit.
+  Say what was wrong in plain words. Do not restate the rule there: the pathway is the one place
+  for the rule.
+- **Do not list** clearer wording or a repaired link.
+- **A rule change is an update, not a correction.** Change the page and its "Checked" date.
+- Keep the page at the reading level of the pathways (WCAG 3.1.5).
