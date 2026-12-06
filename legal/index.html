@@ -67,7 +67,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261206-foot3">
+<link rel="stylesheet" href="/css/style.css?v=20261207-fill2">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <style>
   /* Use, Privacy & Legal ---------------------------------------------------
@@ -238,7 +238,7 @@
   .legal-table .legal-what, .legal-table td {
     display: grid;
     grid-template-columns: var(--kv-label) minmax(0, 1fr);
-    padding: 12px max(0px, calc(100% - var(--kv-label) - var(--measure))) 13px 0;
+    padding: 12px 0 13px;
     border-bottom: 1px solid var(--rule);
     text-wrap: pretty;
   }
@@ -259,7 +259,6 @@
            section opens it (js/folds.js). Sections run the full width of the page; only
            their text stops at the reading measure. */
         .legal-section { max-width: none; grid-template-columns: 64px minmax(0, 1fr); }
-        .legal-section :is(p, li) { max-width: var(--measure); }
         .legal-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; cursor: pointer; list-style: none; }
         .legal-fold > summary::-webkit-details-marker { display: none; }
         .legal-fold > summary h2 { margin: 0; }

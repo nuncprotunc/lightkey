@@ -1373,7 +1373,7 @@ main .foi-version-grid { display: grid; grid-template-columns: var(--kv-label) m
 main .foi-version-grid > :is(dt, dd) { border-bottom: 1px solid var(--rule); }
 main :is(.gloss > div, .foi-version-grid) > :is(dt, dd) { margin: 0; padding-block: 12px 13px; }
 main :is(.gloss, .foi-version-grid) dt { align-self: stretch; padding-right: 24px; font-family: var(--body); font-size: 15px; font-weight: 700; line-height: 1.6; letter-spacing: 0; text-transform: none; color: var(--text); }
-main :is(.gloss, .foi-version-grid) dd { padding-right: max(0px, calc(100% - var(--measure))); font-size: 16px; line-height: 1.6; color: var(--text); }
+main :is(.gloss, .foi-version-grid) dd { font-size: 16px; line-height: 1.6; color: var(--text); }
 @media (max-width: 600px) {
   main :is(.gloss > div, .foi-version-grid) { grid-template-columns: minmax(0, 1fr); }
   main :is(.gloss, .foi-version-grid) dt { padding-bottom: 0; }
@@ -1401,7 +1401,6 @@ main .corr-log > li { display: grid; grid-template-columns: var(--kv-label) minm
 main .corr-log > li > * { margin: 0; padding-block: 12px 13px; }
 main .corr-log .corr-log__date { padding-right: 24px; font-size: 15px; font-weight: 700; line-height: 1.6; color: var(--text); }
 main .corr-log > li > div > :first-child { margin-top: 0; }
-main .corr-log > li > div > * { max-width: var(--measure); }
 main .corr-log ul { margin: 8px 0 0; padding-left: 1.25rem; }
 main .corr-log li li + li { margin-top: 8px; }
 @media (max-width: 600px) {
