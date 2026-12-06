@@ -122,8 +122,8 @@ const LK = {
             <div class="site-footer__col">
               <h2>Site</h2>
               <a href="/">Home</a>
-              <a href="/pathways/">Pathways</a>
               <a href="/position/">Position Paper</a>
+              <a href="/pathways/">Pathways</a>
               <a href="/glossary/">Glossary</a>
               <a href="/corrections/">Corrections</a>
               <a href="/legal/">Use, Privacy &amp; Legal</a>
