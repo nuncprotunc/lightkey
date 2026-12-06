@@ -947,7 +947,7 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
    wider spacing set in the tokens, it keeps every line of text to 80 characters or fewer,
    and leaves more space between paragraphs than between lines. */
 @media screen {
-  body.reading-relaxed :is(main, .site-footer__bottom) :is(p, li, dd, dt, blockquote, figcaption) { max-width: 68ch; }
+  body.reading-relaxed :is(main, .site-footer__bottom) :is(p, li, dd, dt, blockquote, figcaption, .legal-what) { max-width: 68ch; }
   /* The footer keeps its own spacing, and its face has a wide zero, so its measure is shorter */
   body.reading-relaxed .site-footer__bottom :is(p, li) { max-width: 58ch; }
 }
