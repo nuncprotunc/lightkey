@@ -64,3 +64,8 @@ The public rule is on `/corrections/` and in `/legal/` section 3.
 - **Do not list** clearer wording or a repaired link.
 - **A rule change is an update, not a correction.** Change the page and its "Checked" date.
 - Keep the page at the reading level of the pathways (WCAG 3.1.5).
+
+## Zenodo DOIs
+
+- Every Zenodo link, badge and citation uses the "all versions" DOI, which always opens the latest deposit, and gives no version number beside it. The version lives on the page itself.
+- All-versions DOIs: Consideration Matrix 18087523, Redaction Taxonomy 18062442, Stress Mapper 18522838, GlassCase position paper 18814498, LightKey position paper 18814593, LightKey FOI pathway 20302674.
