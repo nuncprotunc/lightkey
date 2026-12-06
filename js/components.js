@@ -135,6 +135,10 @@ const LK = {
               <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>
               <a href="/pathways/going-to-a-tribunal/">Going to a Tribunal</a>
             </div>
+            <div class="site-footer__col">
+              <h2>Projects</h2>
+              <a href="https://glasscase.org">GlassCase</a>
+            </div>
           </nav>
         </div>
         <div class="family">
