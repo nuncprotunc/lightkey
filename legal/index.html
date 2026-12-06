@@ -67,7 +67,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261207-ops">
+<link rel="stylesheet" href="/css/style.css?v=20261207-lic">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <style>
   /* Use, Privacy & Legal ---------------------------------------------------
@@ -258,7 +258,10 @@
            "At a glance" and "On this page" stay open, and a link to anything inside a
            section opens it (js/folds.js). Sections run the full width of the page; only
            their text stops at the reading measure. */
-        .legal-section { max-width: none; grid-template-columns: 64px minmax(0, 1fr); }
+        .legal-section { max-width: none; }
+        /* Wider than a phone only: on phones each section is one column (rule above),
+           and a 64px first column here would squeeze the text into it. */
+        @media (min-width: 701px) { .legal-section { grid-template-columns: 64px minmax(0, 1fr); } }
         .legal-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; cursor: pointer; list-style: none; }
         .legal-fold > summary::-webkit-details-marker { display: none; }
         .legal-fold > summary h2 { margin: 0; }
@@ -393,6 +396,14 @@
       <details class="legal-fold">
       <summary><h2 id="s4">Copyright &amp; reuse</h2></summary>
       <p>Content on this site is &copy; 2026 Jay Spudvilas (Jayden Spudvilas-Powell).</p>
+      <h3 id="licences">Which licence covers what</h3>
+      <dl class="gloss lic-list">
+      <div><dt>Our pathway guides and other writing</dt><dd><b>CC BY 4.0.</b> Use them for anything, including paid work. Credit LightKey and link to the page.</dd></div>
+      <div><dt>The site&rsquo;s code</dt><dd><b>MIT Licence.</b> Use and change it freely. Keep the copyright and licence notice with it.</dd></div>
+      <div><dt>Laws and other material we quote</dt><dd><b>Their owners&rsquo; terms.</b> They are not ours to share, so check the owner&rsquo;s rules before you reuse them.</dd></div>
+      <div><dt>The LightKey and GlassCase&reg; names and logos, and the site design</dt><dd><b>All rights reserved.</b> Ask us before you use them.</dd></div>
+      </dl>
+      <h3 id="licence-detail">In detail</h3>
       <p>
         Unless otherwise noted, the written content of this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. You may share and adapt it for any purpose, including commercially, if you credit LightKey (Jayden Spudvilas-Powell), link to the page you used and say if you made changes. The licence does not cover the LightKey and GlassCase&reg; names and logos, the site&rsquo;s design, or third-party material, which remain subject to their own terms. The site&rsquo;s source code is available under the <a href="https://github.com/nuncprotunc/lightkey/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">MIT Licence</a>.
       </p>
