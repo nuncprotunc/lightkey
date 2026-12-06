@@ -954,6 +954,38 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 body.reading-relaxed :is(.home-hero__note, .step__detail, .legal-updated) { margin-top: 24px; }
 body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-top: 20px; }
 
+/* Source lists on a pathway stay closed until asked for. The sentence naming the Act
+   stays in view; the list of pages opens under it. Works without scripts. Not printed. */
+.src-more { margin-top: 6px; }
+.src-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  min-height: 44px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+.src-more > summary::-webkit-details-marker { display: none; }
+.src-more > summary::before {
+  content: "+";
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border: 2px solid currentColor;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+}
+.src-more[open] > summary::before { content: "\2212"; }
+.src-more > summary:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.src-more[open] > summary .src-more__show, .src-more:not([open]) > summary .src-more__hide { display: none; }
+.src-more > :is(.jx-src, .trb-src) { margin-top: 4px; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
