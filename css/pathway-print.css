@@ -262,7 +262,7 @@
 :root .jx-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(1.2 * var(--mm)); margin: calc(1.8 * var(--mm)) 0 0; }
 :root .jx-facts > div { padding: calc(1.2 * var(--mm)) calc(1.8 * var(--mm)); background: #F3ECE2; }
 :root .jx-facts dt { font-size: calc(7.5 * var(--pt)); font-weight: 600; color: #4F4437; }
-:root .jx-facts dd { margin: calc(0.3 * var(--mm)) 0 0; font: 600 calc(9 * var(--pt))/1.2 var(--display); }
+:root .jx-facts dd { overflow-wrap: normal; margin: calc(0.3 * var(--mm)) 0 0; font: 600 calc(9 * var(--pt))/1.2 var(--display); }
 :root .jx-facts dd small { margin-top: calc(0.2 * var(--mm)); font: 500 calc(7.5 * var(--pt))/1.25 var(--body); }
 :root .jx-checked { display: none; }
 
