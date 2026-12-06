@@ -13,6 +13,7 @@ one colour and not its partner, a theme that did not take, a see-through layer.
     python3 scripts/pdf-contrast.py --list ...      print every failing run
 
 Large text (18pt, or 14pt bold) needs 4.5:1 at AAA and 3:1 at AA, as WCAG sets.
+Emoji are skipped: they are small pictures, not text in one ink.
 Exit status is 1 when anything is below the pass mark.
 
 Needs PyMuPDF: pip install pymupdf
@@ -50,6 +51,11 @@ def dist(a, b):
     return sum((x - y) ** 2 for x, y in zip(a, b))
 
 
+def pictures_only(text):
+    """An emoji is a small picture in several colours, not text: it has no one ink to measure."""
+    return all(ord(ch) >= 0x1F000 or ch in '\ufe0f\u200d' or ch.isspace() for ch in text)
+
+
 def measure(path):
     """Every text run in the file: (page, text, size, bold, ink, ground, ratio)."""
     runs = []
@@ -66,7 +72,7 @@ def measure(path):
             for line in block.get('lines', []):
                 for span in line['spans']:
                     text = span['text'].strip()
-                    if not text:
+                    if not text or pictures_only(text):
                         continue
                     x0, y0, x1, y1 = (int(v * ZOOM) for v in span['bbox'])
                     x0, y0, x1, y1 = max(0, x0), max(0, y0), min(w, x1), min(h, y1)
