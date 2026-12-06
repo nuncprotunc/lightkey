@@ -65,7 +65,10 @@ The public rule is on `/corrections/` and in `/legal/` section 3.
 - **A rule change is an update, not a correction.** Change the page and its "Checked" date.
 - Keep the page at the reading level of the pathways (WCAG 3.1.5).
 
-## Zenodo DOIs
+## Versions
 
-- Every Zenodo link, badge and citation uses the "all versions" DOI, which always opens the latest deposit, and gives no version number beside it. The version lives on the page itself.
-- All-versions DOIs: Consideration Matrix 18087523, Redaction Taxonomy 18062442, Stress Mapper 18522838, GlassCase position paper 18814498, LightKey position paper 18814593, LightKey FOI pathway 20302674.
+- `versions.json` is the one list of current versions and DOIs for all three sites. The master is the copy in the GlassCase repo (served at glasscase.org/versions.json); LightKey and jayspudvilas.com keep identical copies.
+- To release a new version: change it in `versions.json` on GlassCase, copy the file to the other two sites, then run `python3 scripts/check-versions.py` on all three and fix every line it lists. Rebuild any PDF it names.
+- Every version number in a page must sit inside an element marked `data-version="ITEM"` (it states the current version; the check compares it with the list), `data-version-history` (a past version, a dated update box, a correction note or a corrections page) or `data-version-ignore` (not one of ours: WCAG 2.2, a book edition, a glossary example). An unmarked version number fails the check, so a new mention cannot slip through.
+- A page that belongs to an item (its home page in `versions.json`) may name only that item's current version in its title, meta tags and JSON-LD.
+- Every Zenodo DOI on the site must be an all-versions DOI in the list.
