@@ -11,7 +11,7 @@ LightKey breaks legal processes into colour-coded steps you can follow. Built fo
 - `/legal/` — Use & Privacy
 - `/css/`, `/js/` — Stylesheets and scripts
 - `index.html`, `404.html` — Site entry points
-- `favicon.svg` and PNGs — Site identity assets
+- `favicon.svg`, the PNG favicons, `og-image.png` and `new-logos/` — the mark (see WORKFLOW.md, The mark)
 - `WORKFLOW.md` — Internal build notes
 - `sitemap.xml`, `robots.txt` — SEO infrastructure
 

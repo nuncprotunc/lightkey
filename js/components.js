@@ -10,20 +10,26 @@
  * Styles are in /css/style.css.
  */
 
-/* The LightKey mark: an arch, its keystone, and the threshold you step over.
-   On the dark footer it switches to the light versions of the same colours. */
+/* The LightKey mark: a stone archway, its copper keystone with the keyhole cut
+   through, warm light inside and the teal threshold you step over. The header uses
+   the simple version (no joints or keyhole at 38px), which dark mode recolours by
+   class; the dark footer uses the full mark in its dark colours. The gaps between the
+   stones are real gaps, so the mark sits on any ground. Source: /new-logos/. */
 function lkMark(onDark) {
-  const arch = onDark ? '#F5F0E8' : '#5C4D3A';
-  const keystone = onDark ? '#C4956A' : '#9A5530';
-  const threshold = onDark ? '#9ECFDA' : '#3D7A8A';
-  const keyhole = onDark ? '#2A2118' : '#F5F0E8';
-  return `<svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-    <path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="${arch}" stroke-width="9"/>
-    <path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="${keystone}"/>
-    <circle cx="50" cy="14.4" r="2.5" fill="${keyhole}"/>
-    <path d="M50 14.4 V20.5" fill="none" stroke="${keyhole}" stroke-width="2" stroke-linecap="round"/>
-    <path d="M35 76 H65" fill="none" stroke="${threshold}" stroke-width="6" stroke-linecap="round"/>
-    <path d="M12 88 H88" fill="none" stroke="${arch}" stroke-width="7" stroke-linecap="round"/>
+  if (onDark) return `<svg class="mark" viewBox="6 5 88 88" aria-hidden="true" focusable="false">
+    <path d="M29 85V46A21 21 0 0 1 71 46V85Z" fill="#F0C98F"/>
+    <path d="M29 82V46A21 21 0 0 1 71 46V82H68V46A18 18 0 0 0 32 46V82Z" fill="#A8916F"/>
+    <path d="M18.01 45.2 A32 32 0 0 1 20.9 32.7 L30.79 37.52 A21 21 0 0 0 29.02 45.2ZM21.6 31.26 A32 32 0 0 1 29.67 21.28 L36.45 29.96 A21 21 0 0 0 31.49 36.08ZM30.94 20.3 A32 32 0 0 1 41.75 15.08 L44.32 25.78 A21 21 0 0 0 37.71 28.97ZM58.25 15.08 A32 32 0 0 1 69.06 20.3 L62.29 28.97 A21 21 0 0 0 55.68 25.78ZM70.33 21.28 A32 32 0 0 1 78.4 31.26 L68.51 36.08 A21 21 0 0 0 63.55 29.96ZM79.1 32.7 A32 32 0 0 1 81.99 45.2 L70.98 45.2 A21 21 0 0 0 69.21 37.52ZM18 49.5H29V58.2H18ZM18 59.8H29V70.2H18ZM18 71.8H29V83H18ZM71 49.5H82V58.2H71ZM71 59.8H82V70.2H71ZM71 71.8H82V83H71Z" fill="#C2AE92"/>
+    <path d="M16.5 45h14a1 1 0 0 1 1 1v2.5a1 1 0 0 1-1 1h-14a1 1 0 0 1-1-1v-2.5a1 1 0 0 1 1-1zM69.5 45h14a1 1 0 0 1 1 1v2.5a1 1 0 0 1-1 1h-14a1 1 0 0 1-1-1v-2.5a1 1 0 0 1 1-1zM17 82h13a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-13a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5zM70 82h13a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-13a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z" fill="#8E7A60"/>
+    <path d="M34 85h32a2 2 0 0 1 0 4h-32a2 2 0 0 1 0-4z" fill="#8FC6D3"/>
+    <path d="M46.21 28.91 L41.99 9.88 L58.01 9.88 L53.79 28.91ZM48.95 18.88 A2.6 2.6 0 1 1 51.05 18.88 V21.95 A1.05 1.05 0 0 1 48.95 21.95Z" fill="#DCA47C" fill-rule="evenodd"/>
+  </svg>`;
+  return `<svg class="mark" viewBox="6 5 88 88" aria-hidden="true" focusable="false">
+    <path class="lk-m-glow" d="M31 85V46A19 19 0 0 1 69 46V85Z" fill="#F1D4AE"/>
+    <path class="lk-m-stone" d="M17 83V46A33 33 0 0 1 83 46V83H69V46A19 19 0 0 0 31 46V83Z" fill="#8B7355"/>
+    <path class="lk-m-dark" d="M14.5 83a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2zM68.5 83a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z" fill="#5C4D3A"/>
+    <path class="lk-m-teal" d="M37.5 84h25a2.5 2.5 0 0 1 0 5h-25a2.5 2.5 0 0 1 0-5z" fill="#3D7A8A"/>
+    <path class="lk-m-key" d="M46.12 31.51 L40.42 10.26 L59.58 10.26 L53.88 31.51Z" fill="#9A5530"/>
   </svg>`;
 }
 
@@ -54,12 +60,13 @@ const LK_FAMILY = {
   </svg>`,
   lightkey: `<svg viewBox="0 0 60 60" aria-hidden="true" focusable="false">
     <circle cx="30" cy="30" r="30" fill="#F5F0E8"/>
-    <g transform="translate(10.5 8.5) scale(0.39)">
-      <path d="M22 86 V50 Q22 20 50 20 Q78 20 78 50 V86" fill="none" stroke="#5C4D3A" stroke-width="9"/>
-      <path d="M39.5 25 L42.5 8 H57.5 L60.5 25 Z" fill="#9A5530"/>
-      <path d="M35 76 H65" fill="none" stroke="#3D7A8A" stroke-width="6" stroke-linecap="round"/>
-      <path d="M12 88 H88" fill="none" stroke="#5C4D3A" stroke-width="7" stroke-linecap="round"/>
-    </g>
+    <svg x="9" y="8.5" width="42" height="42" viewBox="6 5 88 88">
+      <path d="M31 85V46A19 19 0 0 1 69 46V85Z" fill="#F1D4AE"/>
+      <path d="M17 83V46A33 33 0 0 1 83 46V83H69V46A19 19 0 0 0 31 46V83Z" fill="#8B7355"/>
+      <path d="M14.5 83a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2zM68.5 83a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z" fill="#5C4D3A"/>
+      <path d="M37.5 84h25a2.5 2.5 0 0 1 0 5h-25a2.5 2.5 0 0 1 0-5z" fill="#3D7A8A"/>
+      <path d="M46.12 31.51 L40.42 10.26 L59.58 10.26 L53.88 31.51Z" fill="#9A5530"/>
+    </svg>
   </svg>`
 };
 
