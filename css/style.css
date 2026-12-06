@@ -1376,9 +1376,10 @@ main :is(.gloss, .foi-version-grid) dt { align-self: stretch; padding-right: 24p
 main :is(.gloss, .foi-version-grid) dd { font-size: 16px; line-height: 1.6; color: var(--text); }
 @media (max-width: 600px) {
   main :is(.gloss > div, .foi-version-grid) { grid-template-columns: minmax(0, 1fr); }
-  main :is(.gloss, .foi-version-grid) dt { padding-bottom: 0; }
+  /* Same weight as the rule that sets the row padding, so these win on phones */
+  main :is(.gloss > div, .foi-version-grid) > dt { padding-bottom: 0; }
   main .foi-version-grid > dt { border-bottom: 0; }
-  main :is(.gloss, .foi-version-grid) dd { padding-top: 2px; }
+  main :is(.gloss > div, .foi-version-grid) > dd { padding-top: 2px; }
 }
 
 /* Phones: a shorter footer. The header already carries the mark, the links
