@@ -1152,6 +1152,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 .doi-badge__k { border-radius: 3px 0 0 3px; background: #4A4A4A; }
 .doi-badge__v { border-radius: 0 3px 3px 0; background: #0A5585; }
 .doi-badge:hover .doi-badge__v { text-decoration: underline; text-underline-offset: 2px; }
+.foi-doi__note { display: inline-block; margin: 4px 0 0 10px; font-size: 15px; color: var(--text); }
 
 /* 10. Target size (WCAG 2.2 AAA, 2.5.5) ---------------------------------- */
 /* Links and buttons that stand on their own are at least 44 by 44 CSS pixels; links inside a
