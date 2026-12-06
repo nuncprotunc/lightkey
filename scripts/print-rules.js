@@ -18,6 +18,11 @@
                     "Page n of N".
    10. Address      The first sheet carries the page's address with the state.
    11. Accessible   The PDF is tagged and says its language. (PDFs only.)
+   12. Readable     Every run of text has a contrast of 7:1 or more with what
+                    is behind it (4.5:1 for text of 18pt, or 14pt bold), as
+                    WCAG 2.2 AAA asks. Checked twice: here, from the colours
+                    the page prints with, and by scripts/pdf-contrast.py from
+                    the finished PDFs.
 
    Where a rule looks for words on a sheet, it compares letters only, so line
    breaks and spacing in the PDF do not matter. */
@@ -84,8 +89,38 @@ const facts = p => p.evaluate(() => {
     while (next && !ends(next)) next = next.nextElementSibling;
     return [{ runs: nodes(h), label: nodes(h).join(' ') }, ends(next)];
   }).filter(([h, n]) => h.runs.length && n);
+  // Text that is hard to read: each printed run against what is behind it. The ground is
+  // the element's own background, or the nearest one behind it, laid over white paper
+  const parse = s => { const m = (s.match(/[\d.]+/g) || []).map(Number); return { r: m[0] || 0, g: m[1] || 0, b: m[2] || 0, a: m[3] === undefined ? 1 : m[3] }; };
+  const over = (top, under) => ({ r: top.r * top.a + under.r * (1 - top.a), g: top.g * top.a + under.g * (1 - top.a), b: top.b * top.a + under.b * (1 - top.a), a: 1 });
+  const lum = c => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b); };
+  const hex = c => '#' + [c.r, c.g, c.b].map(v => Math.round(v).toString(16).padStart(2, '0')).join('').toUpperCase();
+  const faint = [], looked = new Set(), told = new Set();
+  const texts = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (texts.nextNode()) {
+    const el = texts.currentNode.parentElement, text = texts.currentNode.textContent.replace(/\s+/g, ' ').trim();
+    if (!text || !el || looked.has(el) || hidden(el) || el.closest('title, desc, script, style, noscript, template')) continue;   // an SVG's title is read out, not printed
+    looked.add(el);
+    const cs = getComputedStyle(el), layers = [];
+    let opacity = 1, solid = false;
+    for (let e = el; e; e = e.parentElement) {
+      const s = getComputedStyle(e);
+      opacity *= +s.opacity;
+      const c = parse(s.backgroundColor);
+      if (!solid && c.a > 0) { layers.push(c); solid = c.a === 1; }
+    }
+    let ground = { r: 255, g: 255, b: 255, a: 1 };
+    for (const c of layers.reverse()) ground = over(c, ground);
+    const colour = parse(el instanceof SVGElement ? cs.fill : cs.color);
+    const ink = over({ ...colour, a: colour.a * opacity }, ground);
+    const ratio = (Math.max(lum(ink), lum(ground)) + 0.05) / (Math.min(lum(ink), lum(ground)) + 0.05);
+    const pt = parseFloat(cs.fontSize) * 0.75, large = pt >= 17.9 || (pt >= 13.9 && +cs.fontWeight >= 700);
+    const need = large ? 4.5 : 7;
+    const key = hex(ink) + hex(ground) + need;
+    if (ratio + 0.005 < need && !told.has(key)) { told.add(key); faint.push({ text: text.slice(0, 40), ratio: Math.round(ratio * 100) / 100, need, ink: hex(ink), ground: hex(ground) }); }
+  }
   const state = document.querySelector('input[name="trb-state"]:checked, input[name="jx"]:checked');
-  return { dark, whole, pairs, heads, state: state ? state.value : '' };
+  return { dark, whole, pairs, heads, faint, state: state ? state.value : '' };
 });
 
 // The words on each sheet, and how far down the last sheet the text reaches
@@ -149,6 +184,7 @@ async function check(pdf, f, want) {
   if (want.head) for (let i = 1; i < n; i++) if (!sheets[i].includes(squash(want.head))) problems.push(`sheet ${i + 1} has no running head`);
   if (want.numbered) for (let i = 0; i < n; i++) if (!sheets[i].includes(squash(`Page ${i + 1} of ${n}`))) problems.push(`sheet ${i + 1} has no page number`);
   if (f.state && !sheets[0].includes(squash(`?s=${f.state}`))) problems.push('the address on sheet 1 has no state');
+  for (const t of f.faint) problems.push(`hard to read at ${t.ratio}:1 (needs ${t.need}:1): "${t.text}" is ${t.ink} on ${t.ground}`);
   if (want.tagged) {
     const raw = pdf.toString('latin1');
     if (!/\/StructTreeRoot/.test(raw)) problems.push('PDF is not tagged');
