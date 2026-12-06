@@ -129,7 +129,7 @@
 
 :root :is(.trb-status, .rv-status, .foi-status) {
   display: inline-block; margin: 0 0 calc(1.2 * var(--mm)); padding: calc(0.3 * var(--mm)) calc(2.2 * var(--mm)) calc(0.5 * var(--mm));
-  border-radius: 999px; background: #9A5530; color: #FFFFFF;
+  border-radius: 999px; background: #7D4528; color: #FFFFFF;   /* white on it: 7.6:1 */
   font: 500 calc(7.5 * var(--pt))/1.4 var(--body); letter-spacing: 0; text-transform: none;
 }
 :root :is(.trb-hero, .rv-hero, .foi-hero) h1 {
@@ -155,7 +155,7 @@
 :root :is(.trb-id__abbr, .rv-id__abbr, .trb-id__name, .rv-id__name, .trb-id__state, .rv-id__state) { margin-right: 0; }
 :root :is(.trb-id, .rv-id) > :not(svg, .jx-map) { grid-column: 2; grid-row: 1; }
 :root :is(.trb-map, .jx-map) path { stroke-width: 1.4; }
-:root :is(.trb-id__abbr, .rv-id__abbr) { margin: 0; font: 600 calc(17 * var(--pt))/1 var(--display); letter-spacing: -0.03em; color: #9A5530; }
+:root :is(.trb-id__abbr, .rv-id__abbr) { margin: 0; font: 600 calc(17 * var(--pt))/1 var(--display); letter-spacing: -0.03em; color: var(--copper-ink); }
 :root :is(.trb-id__name, .rv-id__name) { margin: calc(1 * var(--mm)) 0 0; font: 600 calc(9 * var(--pt))/1.25 var(--reading); color: #2A2118; }
 :root :is(.trb-id__state, .rv-id__state) { margin: calc(0.4 * var(--mm)) 0 0; font-size: calc(7.5 * var(--pt)); color: #5A4E40; }
 :root :is(.trb-id__quick, .rv-id__quick) { list-style: none; margin: calc(1.6 * var(--mm)) 0 0; padding: calc(1.4 * var(--mm)) 0 0; border-top: calc(0.5 * var(--pt)) solid #D4C8B8; font-size: calc(8 * var(--pt)); }
@@ -257,11 +257,11 @@
 }
 :root .jx-glance__map { margin-top: calc(0.6 * var(--mm)); }
 :root .jx-glance__map .jx-map { width: 100%; max-width: none; }
-:root .jx-glance__name { margin: 0; font: 600 calc(15 * var(--pt))/1 var(--display); letter-spacing: -0.025em; color: #9A5530; }
+:root .jx-glance__name { margin: 0; font: 600 calc(15 * var(--pt))/1 var(--display); letter-spacing: -0.025em; color: var(--copper-ink); }
 :root .jx-glance__law { margin: calc(1 * var(--mm)) 0 0; font: 400 calc(8 * var(--pt))/1.3 var(--reading); }
 :root .jx-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(1.2 * var(--mm)); margin: calc(1.8 * var(--mm)) 0 0; }
 :root .jx-facts > div { padding: calc(1.2 * var(--mm)) calc(1.8 * var(--mm)); background: #F3ECE2; }
-:root .jx-facts dt { font-size: calc(7.5 * var(--pt)); font-weight: 600; color: #5A4E40; }
+:root .jx-facts dt { font-size: calc(7.5 * var(--pt)); font-weight: 600; color: #4F4437; }
 :root .jx-facts dd { margin: calc(0.3 * var(--mm)) 0 0; font: 600 calc(9 * var(--pt))/1.2 var(--display); }
 :root .jx-facts dd small { margin-top: calc(0.2 * var(--mm)); font: 500 calc(7.5 * var(--pt))/1.25 var(--body); }
 :root .jx-checked { display: none; }
@@ -272,6 +272,9 @@
 :root .foi-tiles-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: calc(2.4 * var(--mm)); margin: 0; }
 :root .foi-tile { min-height: 0; padding: calc(1.8 * var(--mm)) calc(2.4 * var(--mm)) calc(2.2 * var(--mm)); border-radius: 0; break-inside: avoid; }
 :root .foi-tile-num { top: calc(1.6 * var(--mm)); left: calc(2 * var(--mm)); padding: calc(0.6 * var(--mm)) calc(1.8 * var(--mm)) calc(0.3 * var(--mm)); font-size: calc(7.5 * var(--pt)); }
+/* On paper every step number is a light arch, so the keystone's number is dark like the rest
+   (on screen it is white on a colour fill) */
+:root :is(.foi-tile.s-keystone .foi-tile-num, .foi-step--keystone .foi-step-num) { color: #2A2118; }
 :root .foi-tile-icon { width: calc(4.4 * var(--mm)); height: calc(4.4 * var(--mm)); margin: calc(0.6 * var(--mm)) auto calc(0.8 * var(--mm)); }
 :root .foi-tile-title { margin: 0 0 calc(0.8 * var(--mm)); font-size: calc(9.5 * var(--pt)); line-height: 1.2; }
 :root .foi-tile-sentence { margin: 0 0 calc(1 * var(--mm)); font-size: calc(7.5 * var(--pt)); line-height: 1.35; }

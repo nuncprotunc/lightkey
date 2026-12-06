@@ -252,6 +252,27 @@ async function measure(ctx, page, choice, shape) {
     await browser.close();
   }
 
+  // 4. Measure the contrast of the text in the finished PDFs, from the PDFs themselves
+  //    (rule 12). A check that cannot run is a problem too, not a pass.
+  {
+    const { spawnSync } = require('node:child_process');
+    const files = [];
+    for (const { page, choice } of done) files.push(path.join(root, 'print', page.path, choice.file + '.pdf'));
+    const run = spawnSync('python3', [path.join(__dirname, 'pdf-contrast.py'), ...files], { encoding: 'utf8', maxBuffer: 1 << 26 });
+    const said = (run.stdout || '').split('\n');
+    if (run.error || (run.status !== 0 && !said.some(l => l.startsWith('FAIL')))) {
+      problems.push('could not measure contrast in the PDFs: scripts/pdf-contrast.py needs python3 with PyMuPDF (pip install pymupdf)');
+    } else {
+      let file = '';
+      for (const line of said) {
+        if (line.startsWith('FAIL')) file = line.replace(/^FAIL\s+/, '').split(':')[0];
+        else if (file && /^\s+[\d.]+:1/.test(line)) problems.push(`${file} (in the PDF): hard to read at ${line.trim()}`);
+        else if (line.startsWith('ok')) file = '';
+      }
+      console.log(said.filter(l => /^\d+ files/.test(l)).join('') || 'Contrast measured in the PDFs.');
+    }
+  }
+
   const tally = i => [1, 2, 3, 4].map(n => `${report.filter(r => r[i] === n).length} on ${n}`).join(', ');
   console.log(`${report.length} pathways and choices. Sheets in landscape: ${tally(3)}. In portrait: ${tally(5)}. As Chrome prints them: ${tally(7)}.`);
   console.log(`Smallest text on paper: ${Math.min(...report.map(r => r[6]))}pt. ${report.length * 3} prints checked against scripts/print-rules.js.`);
