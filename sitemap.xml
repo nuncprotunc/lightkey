@@ -13,6 +13,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lightkey.org/corrections/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lightkey.org/glossary/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<script src="/js/consent-gate.js?v=20261201c" defer></script>
+<meta charset="UTF-8">
+<script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corrections | LightKey</title>
+<meta name="description" content="How LightKey fixes mistakes in its pathways, and a dated list of the corrections made so far.">
+<meta name="author" content="Jay Spudvilas (Jayden Spudvilas-Powell)">
+<link rel="canonical" href="https://lightkey.org/corrections/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#F5F0E8">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lightkey.org/corrections/">
+<meta property="og:title" content="Corrections | LightKey">
+<meta property="og:description" content="How LightKey fixes mistakes in its pathways, and a dated list of the corrections made so far.">
+<meta property="og:site_name" content="LightKey">
+<meta property="og:locale" content="en_AU">
+<meta property="og:image" content="https://lightkey.org/og-image.png?v=20261206">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LightKey | Making Law Accessible">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Corrections | LightKey">
+<meta name="twitter:description" content="How LightKey fixes mistakes in its pathways, and a dated list of the corrections made so far.">
+<meta name="twitter:image" content="https://lightkey.org/og-image.png?v=20261206">
+<meta name="twitter:image:alt" content="LightKey | Making Law Accessible">
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://lightkey.org/corrections/#webpage",
+  "url": "https://lightkey.org/corrections/",
+  "name": "Corrections | LightKey",
+  "description": "How LightKey fixes mistakes in its pathways, and a dated list of the corrections made so far.",
+  "inLanguage": "en-AU",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "LightKey",
+    "url": "https://lightkey.org/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jay Spudvilas",
+    "alternateName": "Jayden Spudvilas-Powell",
+    "url": "https://jayspudvilas.com/",
+    "sameAs": [
+      "https://linkedin.com/in/jayspudvilas",
+      "https://orcid.org/0009-0000-0945-0380",
+      "https://github.com/nuncprotunc"
+    ]
+  }
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261206">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261206">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=20261206">
+<link rel="apple-touch-icon" sizes="128x128" href="/favicon-128.png?v=20261206">
+<link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
+<link rel="stylesheet" href="/css/style.css?v=20261206a">
+<link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
+<style>
+  /* Use, Privacy & Legal ---------------------------------------------------
+     The same frame as the notices on jayspudvilas.com and glasscase.org: the
+     page head, one panel with the summary and the contents, then numbered
+     sections. Each number sits in the left column, in LightKey's arch, and the
+     text runs up to 780px beside it, under a heavy rule the width of the page. */
+  .page-head--legal, .legal-body {
+    --lg-line: var(--border);
+    --lg-accent: var(--teal-ink, #31626E);
+    --lg-on-accent: var(--on-fill);
+    --lg-mark: var(--teal-fill, #23454E);
+    --lg-on-mark: var(--on-fill);
+  }
+
+  /* Page head: title on the left; summary, date and the other notices on the right */
+  .page-head--legal .page-head__lede { max-width: 46ch; }
+  .legal-updated { margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--text-soft); }
+  .notice-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--text-soft); }
+  .notice-switch span { margin-right: 4px; }
+  .notice-switch a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 15px; border: 2px solid var(--lg-line); border-radius: 999px; color: var(--text); text-decoration: none; }
+  .notice-switch a:hover { border-color: var(--lg-accent); }
+  .notice-switch a[aria-current] { background: var(--lg-accent); border-color: var(--lg-accent); color: var(--lg-on-accent); }
+
+  .legal-body { max-width: var(--max); margin-inline: auto; padding: 0 var(--gutter) 88px; }
+  .legal-body h2, .legal-body h3, .legal-table caption { font-family: var(--display); font-weight: 600; word-spacing: normal; color: var(--text); }
+
+  /* The short version and the contents share one panel, as wide as the notice */
+  .legal-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 290px);
+    column-gap: clamp(36px, 4.5vw, 64px);
+    padding: clamp(22px, 3vw, 34px) clamp(20px, 3vw, 36px) 14px;
+    border-top: 3px solid var(--line);
+    background: var(--surface-raised);
+  }
+  .legal-intro h2 { font-size: clamp(24px, 2.6vw, 30px); line-height: 1.1; letter-spacing: -0.02em; }
+  .legal-glance ul {
+    list-style: none;
+    margin-top: 16px;
+    border-top: 3px solid var(--line);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    column-gap: 36px;
+  }
+  .legal-glance li {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+    align-items: baseline;
+    padding: 12px 0 10px;
+    border-top: 1px solid var(--rule);
+  }
+  .legal-glance li:first-child { border-top: 0; }
+  .legal-glance li p { font-size: 17px; line-height: 1.6; text-wrap: pretty; }
+  .legal-glance li a { justify-self: start; padding: 6px 0; font-size: 15px; font-weight: 500; white-space: nowrap; }
+  .legal-toc__list { margin-top: 16px; border-top: 3px solid var(--line); display: grid; column-gap: 32px; }
+  .legal-toc a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 6px 0;
+    border-top: 1px solid var(--rule);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+  .legal-toc a:first-child { border-top: 0; }
+  .legal-toc a:hover span { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .legal-toc b {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 28px;
+    padding-top: 3px;
+    border-radius: 13px 13px 0 0;
+    background: var(--lg-mark);
+    color: var(--lg-on-mark);
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0;
+    word-spacing: normal;
+    line-height: 1;
+  }
+  /* Tablet: the contents move under the summary, in two columns */
+  @media (max-width: 1000px) {
+    .legal-intro { grid-template-columns: minmax(0, 1fr); }
+    .legal-toc { margin-top: 30px; }
+    .legal-toc__list { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, auto); grid-auto-flow: column; }
+    .legal-toc a:nth-child(5) { border-top: 0; }
+  }
+  /* Phone: everything in one column */
+  @media (max-width: 640px) {
+    .legal-glance ul { grid-template-columns: minmax(0, 1fr); }
+    .legal-glance li { padding: 14px 0 8px; }
+    .legal-glance li a { padding: 8px 0 4px; }
+    .legal-toc__list { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; }
+    .legal-toc a:nth-child(5) { border-top: 1px solid var(--rule); }
+  }
+
+  /* Sections: the number in the left column, the text beside it */
+  /* Each section is only as wide as its number and text column, so its rule ends where
+     the text does instead of running on across the empty side of the page */
+  .legal-section {
+    max-width: calc(64px + 40px + 780px);
+    margin-top: 36px;
+    padding-top: 36px;
+    border-top: 3px solid var(--line);
+    display: grid;
+    grid-template-columns: 64px minmax(0, 780px);
+    gap: 0 40px;
+  }
+  .legal-section > * { grid-column: 2; }
+  .legal-section-num {
+    grid-column: 1;
+    grid-row: 1 / span 40;
+    align-self: start;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 68px;
+    padding-top: 6px;
+    border-radius: 32px 32px 0 0;
+    background: var(--lg-mark);
+    color: var(--lg-on-mark);
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 34px;
+    letter-spacing: -0.02em;
+    word-spacing: normal;
+    line-height: 1;
+  }
+  .legal-section h2 { margin-bottom: 18px; font-size: clamp(28px, 3vw, 40px); line-height: 1.08; letter-spacing: -0.025em; }
+  .legal-section h3 { margin: 26px 0 10px; font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
+  .legal-section p { margin-bottom: 16px; }
+  .legal-section ul { margin-bottom: 16px; padding-left: 22px; }
+  .legal-section li { margin-bottom: 6px; }
+  .legal-a11y-callout { margin-bottom: 16px; padding: 20px 24px; border-left: 6px solid var(--teal); background: var(--teal-light); }
+  .legal-a11y-callout p { margin: 0; font-size: 18px; font-weight: 500; line-height: 1.6; }
+  #before-you-rely { border-left-color: var(--strand-keystone); background: var(--strand-keystone-bg); }
+  #before-you-rely p { font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: -0.01em; }
+  #before-you-rely ul { margin: 8px 0 0; padding-left: 22px; }
+  #before-you-rely li { margin: 8px 0 0; font-size: 17px; line-height: 1.6; }
+  @media (max-width: 700px) {
+    .legal-section { grid-template-columns: minmax(0, 1fr); }
+    .legal-section > *, .legal-section-num { grid-column: 1; grid-row: auto; }
+    .legal-section-num { width: 52px; height: 56px; padding-top: 5px; border-radius: 26px 26px 0 0; margin-bottom: 16px; font-size: 28px; }
+  }
+
+  /* What is collected: one item at a time, labels on the left and the
+     answers on one shared edge. The table keeps its markup and roles. */
+  .legal-table-wrap { margin: 8px 0 24px; }
+  .legal-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.6; }
+  .legal-table caption { display: block; padding-bottom: 12px; text-align: left; font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; }
+  .legal-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .legal-table, .legal-table tbody, .legal-table tr, .legal-table tbody th { display: block; width: auto; }
+  .legal-table tr { padding: 16px 0 18px; border-top: 1px solid var(--rule); }
+  .legal-table tbody tr:first-child { border-top: 3px solid var(--line); }
+  .legal-table tbody tr:last-child { border-bottom: 1px solid var(--rule); }
+  .legal-table th, .legal-table td { padding: 0; border: 0; text-align: left; font-weight: 400; }
+  .legal-table tbody th b { margin-right: 10px; font-size: 18px; font-weight: 600; }
+  .legal-table .legal-what, .legal-table td {
+    display: grid;
+    grid-template-columns: 132px minmax(0, 1fr);
+    column-gap: 22px;
+    align-items: baseline;
+    margin-top: 8px;
+    text-wrap: pretty;
+  }
+  .legal-table .legal-what { margin-top: 12px; }
+  .legal-table .legal-what::before { content: "What"; content: "What" / ""; }
+  .legal-table td::before { content: attr(data-label); content: attr(data-label) / ""; }
+  .legal-table .legal-what::before, .legal-table td::before { font-size: 14px; font-weight: 600; color: var(--text-soft); }
+  @media (max-width: 560px) {
+    .legal-table .legal-what, .legal-table td { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  }
+  .legal-tag { display: inline-block; padding: 1px 10px; vertical-align: 1px; white-space: nowrap; border: 2px solid var(--lg-line); border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.5; letter-spacing: 0; word-spacing: normal; }
+  .legal-tag--always { background: var(--lg-accent); border-color: var(--lg-accent); color: var(--lg-on-accent); }
+  .legal-cookie-btn { display: inline-block; margin: -4px 1px; padding: 2px 12px 3px; line-height: 1.3; vertical-align: baseline; border: 2px solid var(--lg-accent); border-radius: 999px; background: transparent; color: var(--lg-accent); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .legal-cookie-btn:hover { background: var(--lg-accent); color: var(--lg-on-accent); }
+.corr-list { margin: 12px 0 0; padding-left: 1.25rem; }
+.corr-list li { margin-top: 10px; }
+.corr-list li::marker { color: var(--text); }
+.corr-entry { margin-top: 28px; padding-top: 20px; border-top: 2px solid var(--line, currentColor); }
+.corr-entry:first-of-type { margin-top: 12px; padding-top: 0; border-top: 0; }
+</style>
+</head>
+<body>
+
+<div id="lk-nav"></div>
+<div id="lk-mobile-menu"></div>
+
+<main id="main" aria-labelledby="corr-title">
+
+<header class="page-head page-head--legal">
+  <h1 id="corr-title">Corrections</h1>
+  <div class="page-head__side">
+    <p class="page-head__lede">When we get something wrong, we fix it and say so here.</p>
+    <p class="legal-updated">Last updated: 6 December 2026</p>
+  <span id="new-tab-note" hidden>Opens in a new tab.</span>
+  </div>
+</header>
+
+<div class="legal-body">
+
+  <div class="legal-card">
+
+    <section class="legal-section" aria-labelledby="c1">
+      <p class="legal-section-num"><span class="visually-hidden">Section </span>1</p>
+      <h2 id="c1">How we fix mistakes</h2>
+      <p>We check each pathway against official sources. We can still get things wrong.</p>
+      <ul class="corr-list">
+        <li><strong>We fix the page.</strong> The pathway then shows the right rule.</li>
+        <li><strong>We list it here if it could have changed what you did.</strong> That means a wrong time limit, fee, form, step or contact detail.</li>
+        <li><strong>We do not list small fixes.</strong> Clearer wording or a repaired link is just made.</li>
+        <li><strong>A rule change is an update, not a mistake.</strong> We change the page and the date it was checked.</li>
+      </ul>
+      <p><strong>Did you act on something that was wrong?</strong> Check the official source for your case now. If a time limit may have passed, get advice quickly. You can sometimes ask for more time.</p>
+      <p>Found a mistake? Tell us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>. Every change to this site is also in its <a href="https://github.com/nuncprotunc/lightkey/commits/main" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">public history on GitHub</a>.</p>
+    </section>
+
+    <section class="legal-section" aria-labelledby="c2">
+      <p class="legal-section-num"><span class="visually-hidden">Section </span>2</p>
+      <h2 id="c2">Corrections so far</h2>
+      <p>The newest is first. Each pathway shows the rules as they are now.</p>
+
+      <div class="corr-entry">
+        <h3 id="2026-12-03">3 December 2026: Going to a tribunal</h3>
+        <p>A second check of <a href="/pathways/going-to-a-tribunal/">this pathway</a> against each Act and each tribunal&rsquo;s website found these mistakes. We fixed:</p>
+        <ul class="corr-list">
+          <li>Northern Territory: the time to ask for a discrimination complaint to go to the tribunal.</li>
+          <li>Western Australia: where to appeal a bond decision, and how long you have.</li>
+          <li>Northern Territory: the money limits for claims.</li>
+          <li>Tasmania: renting steps that did not apply to the tribunal. We took them out.</li>
+          <li>Most states and territories: how to ask for written reasons, and the time limits and routes for appeals.</li>
+          <li>Western Australia and the Northern Territory: what stays private after a conference.</li>
+          <li>Step 1 now asks if the two sides are in different states.</li>
+        </ul>
+        <p><a href="https://github.com/nuncprotunc/lightkey/commit/7324a6cbc9d70eee00c166e726c221ccbc0f036d" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Full list of the 3 December changes on GitHub</a>.</p>
+      </div>
+
+      <div class="corr-entry">
+        <h3 id="2026-12-01">1 December 2026: Going to a tribunal</h3>
+        <p>The first check of <a href="/pathways/going-to-a-tribunal/">this pathway</a> found these mistakes. We fixed:</p>
+        <ul class="corr-list">
+          <li>Step 7 said most time limits are 28 days to a month. Some are much shorter. It now tells you to check your own time limit first.</li>
+          <li>All eight states and territories: time limits for appeals, reviews and written reasons.</li>
+          <li>Queensland, Tasmania and the ACT: contact details.</li>
+          <li>Northern Territory: the form to ask for a fee waiver.</li>
+          <li>ACT: which decisions go straight to the Supreme Court.</li>
+        </ul>
+        <p><a href="https://github.com/nuncprotunc/lightkey/commit/36670ee9bc78ce4a8d9eb9aa094539d09b4445c4" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Full list of the 1 December changes on GitHub</a>.</p>
+      </div>
+    </section>
+
+  </div>
+</div>
+</main>
+
+<div id="lk-footer"></div>
+
+<script src="/js/main.js?v=20261130"></script>
+<script src="/js/components.js?v=20261206b"></script>
+
+</body>
+</html>
