@@ -67,7 +67,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261206d">
+<link rel="stylesheet" href="/css/style.css?v=20261206-foot3">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <style>
   /* Use, Privacy & Legal ---------------------------------------------------
@@ -177,12 +177,12 @@
   /* Each section is only as wide as its number and text column, so its rule ends where
      the text does instead of running on across the empty side of the page */
   .legal-section {
-    max-width: calc(64px + 40px + 780px);
+    max-width: none;
     margin-top: 36px;
     padding-top: 36px;
     border-top: 3px solid var(--line);
     display: grid;
-    grid-template-columns: 64px minmax(0, 780px);
+    grid-template-columns: 64px minmax(0, 1fr);
     gap: 0 40px;
   }
   .legal-section > * { grid-column: 2; }
@@ -257,8 +257,7 @@
 .corr-list { margin: 12px 0 0; padding-left: 1.25rem; }
 .corr-list li { margin-top: 10px; }
 .corr-list li::marker { color: var(--text); }
-.corr-entry { margin-top: 28px; padding-top: 20px; border-top: 2px solid var(--line, currentColor); }
-.corr-entry:first-of-type { margin-top: 12px; padding-top: 0; border-top: 0; }
+  .legal-section :is(p, li) { max-width: var(--measure); }
 </style>
 </head>
 <body>
@@ -300,10 +299,13 @@
       <h2 id="c2">Corrections so far</h2>
       <p>The newest is first. Each pathway shows the rules as they are now.</p>
 
-      <div class="corr-entry">
-        <h3 id="2026-12-06">6 December 2026: Position paper</h3>
-        <p>A check of <a href="/position/">When the Pathway Is the Barrier</a> against its sources found these mistakes. We fixed them in Version 1.2:</p>
-        <ul class="corr-list">
+      <ol class="corr-log">
+        <li id="2026-12-06">
+          <p class="corr-log__date">6 December 2026</p>
+          <div>
+            <p><b>Position paper</b>. A check of <a href="/position/">When the Pathway Is the Barrier</a> against its sources found 7 mistakes. We fixed them in Version 1.2.</p>
+            <details class="src-more"><summary><span><span class="src-more__show">Show</span><span class="src-more__hide">Hide</span> the 7 fixes</span></summary>
+            <ul class="corr-list">
           <li>It said an agency that decides late faces no practical consequence. It can no longer charge you for the request.</li>
           <li>It said the law gives an agency 30 days, without saying that the time can be extended.</li>
           <li>It said OAIC reports show many requests are late, without a figure. It now gives one: in 2025&ndash;26, 80% of applications for review by the Information Commissioner were about requests not decided in time.</li>
@@ -311,13 +313,16 @@
           <li>It named the Australian Law Reform Commission as a source. The paper does not cite any of its work, so we took it out.</li>
           <li>It said the FOI pathway has five steps. It has eight.</li>
           <li>Two sentences said that more complaints would prove the current numbers are too low. More complaints would show that, only if they have good grounds. Both now say so.</li>
-        </ul>
-      </div>
-
-      <div class="corr-entry">
-        <h3 id="2026-12-03">3 December 2026: Going to a tribunal</h3>
-        <p>A second check of <a href="/pathways/going-to-a-tribunal/">this pathway</a> against each Act and each tribunal&rsquo;s website found these mistakes. We fixed:</p>
-        <ul class="corr-list">
+            </ul>
+            </details>
+          </div>
+        </li>
+        <li id="2026-12-03">
+          <p class="corr-log__date">3 December 2026</p>
+          <div>
+            <p><b>Going to a tribunal</b>. A second check of <a href="/pathways/going-to-a-tribunal/">this pathway</a> against each Act and each tribunal&rsquo;s website found 7 mistakes. We fixed them.</p>
+            <details class="src-more"><summary><span><span class="src-more__show">Show</span><span class="src-more__hide">Hide</span> the 7 fixes</span></summary>
+            <ul class="corr-list">
           <li>Northern Territory: the time to ask for a discrimination complaint to go to the tribunal.</li>
           <li>Western Australia: where to appeal a bond decision, and how long you have.</li>
           <li>Northern Territory: the money limits for claims.</li>
@@ -325,22 +330,28 @@
           <li>Most states and territories: how to ask for written reasons, and the time limits and routes for appeals.</li>
           <li>Western Australia and the Northern Territory: what stays private after a conference.</li>
           <li>Step 1 now asks if the two sides are in different states.</li>
-        </ul>
-        <p><a href="https://github.com/nuncprotunc/lightkey/commit/7324a6cbc9d70eee00c166e726c221ccbc0f036d" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Full list of the 3 December changes on GitHub</a>.</p>
-      </div>
-
-      <div class="corr-entry">
-        <h3 id="2026-12-01">1 December 2026: Going to a tribunal</h3>
-        <p>The first check of <a href="/pathways/going-to-a-tribunal/">this pathway</a> found these mistakes. We fixed:</p>
-        <ul class="corr-list">
+            </ul>
+            <p><a href="https://github.com/nuncprotunc/lightkey/commit/7324a6cbc9d70eee00c166e726c221ccbc0f036d" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Full list of the 3 December changes on GitHub</a>.</p>
+            </details>
+          </div>
+        </li>
+        <li id="2026-12-01">
+          <p class="corr-log__date">1 December 2026</p>
+          <div>
+            <p><b>Going to a tribunal</b>. The first check of <a href="/pathways/going-to-a-tribunal/">this pathway</a> found 5 mistakes. We fixed them.</p>
+            <details class="src-more"><summary><span><span class="src-more__show">Show</span><span class="src-more__hide">Hide</span> the 5 fixes</span></summary>
+            <ul class="corr-list">
           <li>Step 7 said most time limits are 28 days to a month. Some are much shorter. It now tells you to check your own time limit first.</li>
           <li>All eight states and territories: time limits for appeals, reviews and written reasons.</li>
           <li>Queensland, Tasmania and the ACT: contact details.</li>
           <li>Northern Territory: the form to ask for a fee waiver.</li>
           <li>ACT: which decisions go straight to the Supreme Court.</li>
-        </ul>
-        <p><a href="https://github.com/nuncprotunc/lightkey/commit/36670ee9bc78ce4a8d9eb9aa094539d09b4445c4" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Full list of the 1 December changes on GitHub</a>.</p>
-      </div>
+            </ul>
+            <p><a href="https://github.com/nuncprotunc/lightkey/commit/36670ee9bc78ce4a8d9eb9aa094539d09b4445c4" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Full list of the 1 December changes on GitHub</a>.</p>
+            </details>
+          </div>
+        </li>
+      </ol>
     </section>
 
   </div>
@@ -350,7 +361,8 @@
 <div id="lk-footer"></div>
 
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261206c"></script>
+<script src="/js/folds.js?v=20261206b" defer></script>
+<script src="/js/components.js?v=20261206-foot1"></script>
 
 </body>
 </html>
