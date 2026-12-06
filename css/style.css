@@ -1323,11 +1323,8 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 @media (min-width: 861px) {
   .gloss-section > h2 { position: sticky; top: 92px; align-self: start; }
 }
-.gloss { margin: 0; max-width: 72ch; }
-.gloss > div + div { margin-top: 18px; }
-.gloss dt { margin: 0; font-size: 18px; font-weight: 700; scroll-margin-top: 84px; }
-.gloss dd { margin: 4px 0 0; font-size: 17px; line-height: 1.6; }
-.gloss dt:target { background: var(--surface); box-shadow: 0 0 0 6px var(--surface); }
+.gloss dt { scroll-margin-top: 84px; }
+.gloss > div:has(> dt:target) { background: var(--surface); }
 
 /* The end of the page: the no-match message and the invitation to suggest a word, in the
    same column as the definitions */
@@ -1354,3 +1351,32 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 }
 .gloss__missing { margin: 0; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 17px; }
 .gloss-empty:not([hidden]) + .gloss__missing { margin-top: 32px; }
+
+/* ==========================================================================
+   Shared construction for tables and lists (every page). The same rules hold
+   on GlassCase and jayspudvilas.com, each in its own colours and type.
+   1. Every table, list and grid fills the full width of the column it sits in.
+   2. A heavy rule (--line) opens every table; a light rule (--rule) sits
+      under every row.
+   3. Label-and-value lists all use one label column (--kv-label). On phones
+      the label sits above the value.
+   4. Only the text wraps at the reading measure (--measure), so lines stay
+      under 80 characters (WCAG 1.4.8) while the rules run edge to edge.
+   ========================================================================== */
+:root { --measure: 66ch; --kv-label: 180px; }
+
+main :is(.gloss, .foi-version-grid) { margin: 14px 0 0; padding: 0; max-width: none; border-top: 3px solid var(--line); }
+main .gloss { margin-top: 0; }
+main .gloss > div { display: grid; grid-template-columns: var(--kv-label) minmax(0, 1fr); border-bottom: 1px solid var(--rule); }
+main .gloss > div + div { margin-top: 0; }
+main .foi-version-grid { display: grid; grid-template-columns: var(--kv-label) minmax(0, 1fr); gap: 0; font-size: inherit; }
+main .foi-version-grid > :is(dt, dd) { border-bottom: 1px solid var(--rule); }
+main :is(.gloss > div, .foi-version-grid) > :is(dt, dd) { margin: 0; padding-block: 12px 13px; }
+main :is(.gloss, .foi-version-grid) dt { align-self: stretch; padding-right: 24px; font-family: var(--body); font-size: 15px; font-weight: 700; line-height: 1.6; letter-spacing: 0; text-transform: none; color: var(--text); }
+main :is(.gloss, .foi-version-grid) dd { padding-right: max(0px, calc(100% - var(--measure))); font-size: 16px; line-height: 1.6; color: var(--text); }
+@media (max-width: 600px) {
+  main :is(.gloss > div, .foi-version-grid) { grid-template-columns: minmax(0, 1fr); }
+  main :is(.gloss, .foi-version-grid) dt { padding-bottom: 0; }
+  main .foi-version-grid > dt { border-bottom: 0; }
+  main :is(.gloss, .foi-version-grid) dd { padding-top: 2px; }
+}
