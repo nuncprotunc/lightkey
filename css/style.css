@@ -236,19 +236,19 @@ a:hover { text-decoration-color: var(--copper); }
 
 .notice-switch + .lk-measure @media print { }
 
-/* The mark: an arch, its keystone, and the threshold you step over */
+/* The mark: a stone archway, its copper keystone with the keyhole cut through, warm
+   light inside, and the teal threshold you step over. The gaps between the stones and
+   the keyhole are real gaps, so they show whatever ground the mark sits on. */
 .mark { display: block; }
-/* The mark at night: the same arch in the light versions of its colours, and the
-   keyhole and the joints in the night ground. The footer's mark is always light on dark. */
+/* The mark at night: the same archway in the light versions of its colours, with the
+   doorway still lit. The footer's mark is already drawn in these colours. */
 @media screen {
-  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#5C4D3A"] { stroke: var(--stone-dark); }
-  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#8B7355"] { stroke: var(--stone); }
-  :root[data-theme="dark"] .mark:not(.site-footer *) [fill="#9A5530"] { fill: var(--copper); }
-  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#3D7A8A"] { stroke: var(--teal); }
-  :root[data-theme="dark"] .mark:not(.site-footer *) [fill="#F5F0E8"] { fill: var(--bg); }
-  :root[data-theme="dark"] .mark:not(.site-footer *) [stroke="#F5F0E8"] { stroke: var(--bg); }
-  :root[data-theme="dark"] .site-footer .mark [fill="#2A2118"] { fill: var(--footer-bg); }
-  :root[data-theme="dark"] .site-footer .mark [stroke="#2A2118"] { stroke: var(--footer-bg); }
+  :root[data-theme="dark"] .mark:not(.site-footer *) .lk-m-stone { fill: #C2AE92; }
+  :root[data-theme="dark"] .mark:not(.site-footer *) .lk-m-dark { fill: #8E7A60; }
+  :root[data-theme="dark"] .mark:not(.site-footer *) .lk-m-key { fill: #DCA47C; }
+  :root[data-theme="dark"] .mark:not(.site-footer *) .lk-m-teal { fill: #8FC6D3; }
+  :root[data-theme="dark"] .mark:not(.site-footer *) .lk-m-glow { fill: #F0C98F; }
+  :root[data-theme="dark"] .mark:not(.site-footer *) .lk-m-reveal { fill: #A8916F; }
 }
 
 /* The strand key: small squares that say what kind of step this is */

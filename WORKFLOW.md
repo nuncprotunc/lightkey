@@ -30,6 +30,14 @@ Every new page or element reuses what the site already has, so the sites look an
 - On the tribunal pathway, the kind-of-case notes live in the page: a `.trb-route` callout before the steps (where a case starts, when that is not always the tribunal), `.trb-case-note` notes inside the steps and a `.trb-case-sum` line naming those steps, each wrapped in `data-s` (state) and `data-c` (topic). CSS shows them, so they work without JavaScript. The topic is never saved or put in the address. Every callout ends with a `.trb-route__steps` line saying which cases the steps cover. Where no route reaches the tribunal (Tasmanian renting), a rule in `css/tribunal-cases.css` hides the tribunal's own sections. After changing them, run `node scripts/check-tribunal-cases.js`, then `node scripts/build-print.js` (see Printing a pathway).
 
 
+## The mark
+
+LightKey's mark is a lit doorway: a round stone arch with a copper keystone (the keyhole cut through it), a ledge where the arch springs, a base under each pier, warm light inside and a teal threshold. The gaps between the stones are real gaps, so it sits on any ground. Below about 48px the simple version is used: the same outline without joints or keyhole.
+
+- `scripts/build-logos.py` draws it and writes `new-logos/` (the full, dark and simple marks, and the icon, circle and wordmark files) and `favicon.svg`. Then `node scripts/build-brand-images.js` renders the PNG favicons and `og-image.png`.
+- The pages carry their own copies of the drawing: `index.html`, `404.html` and `position/` (full, with the `lk-m-*` classes that `css/style.css` recolours in dark mode), `js/components.js` (simple in the header, full in its dark colours in the footer, and the family badge), and the printed header on each pathway (simple). GlassCase carries it too, in `index.html` (its card for LightKey) and `js/components.js` (the family badge). When the mark changes, change all of them, run `node scripts/build-print.js`, and reprint the position paper.
+- Version the favicon and `og-image.png` links when they change, so browsers and link previews fetch the new ones.
+
 ## Printing a pathway
 
 A pathway prints on one sheet when it can be read on one, and otherwise on the fewest full sheets. No printed text is smaller than 8pt. Paper is always light, even when the screen uses the dark theme.
