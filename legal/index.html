@@ -67,7 +67,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261206d">
+<link rel="stylesheet" href="/css/style.css?v=20261206-foot3">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <style>
   /* Use, Privacy & Legal ---------------------------------------------------
@@ -253,6 +253,24 @@
   .legal-tag--always { background: var(--lg-accent); border-color: var(--lg-accent); color: var(--lg-on-accent); }
   .legal-cookie-btn { display: inline-block; margin: -4px 1px; padding: 2px 12px 3px; line-height: 1.3; vertical-align: baseline; border: 2px solid var(--lg-accent); border-radius: 999px; background: transparent; color: var(--lg-accent); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
   .legal-cookie-btn:hover { background: var(--lg-accent); color: var(--lg-on-accent); }
+
+        /* Each section folds behind its heading, as on jayspudvilas.com and LightKey.
+           "At a glance" and "On this page" stay open, and a link to anything inside a
+           section opens it (js/folds.js). Sections run the full width of the page; only
+           their text stops at the reading measure. */
+        .legal-section { max-width: none; grid-template-columns: 64px minmax(0, 1fr); }
+        .legal-section :is(p, li) { max-width: var(--measure); }
+        .legal-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; cursor: pointer; list-style: none; }
+        .legal-fold > summary::-webkit-details-marker { display: none; }
+        .legal-fold > summary h2 { margin: 0; }
+        .legal-fold > summary::after { content: ""; flex: 0 0 auto; width: 40px; height: 40px; border: 2px solid currentColor; border-radius: 50%; background: linear-gradient(currentColor, currentColor) center / 14px 2px no-repeat, linear-gradient(currentColor, currentColor) center / 2px 14px no-repeat; }
+        .legal-fold[open] > summary::after { background: linear-gradient(currentColor, currentColor) center / 14px 2px no-repeat; }
+        .legal-fold > summary:hover h2 { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+        .legal-fold[open] > summary { margin-bottom: 18px; }
+        @media print {
+            .legal-fold > summary::after { display: none; }
+            .legal-fold::details-content { content-visibility: visible; display: block; }
+        }
 </style>
 </head>
 <body>
@@ -306,7 +324,8 @@
 
     <section class="legal-section" aria-labelledby="s1">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>1</p>
-      <h2 id="s1">Information only &mdash; not legal advice</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s1">Information only &mdash; not legal advice</h2></summary>
       <p>
         LightKey is an accessibility initiative of <a href="https://glasscase.org">GlassCase®</a>. It publishes pathway guides that break legal processes into plain-language steps, and position papers on legal accessibility and governance.
       </p>
@@ -332,22 +351,26 @@
       <p>
         Unless clearly stated otherwise, all views are those of the project lead (<a href="https://jayspudvilas.com">Jay Spudvilas</a>) and do not represent any current or past employer, agency or organisation.
       </p>
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s2">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>2</p>
-      <h2 id="s2">About LightKey</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s2">About LightKey</h2></summary>
       <p>
         LightKey is a project of <a href="https://glasscase.org">GlassCase.org</a>, which is operated by Jay Spudvilas (Jayden Spudvilas-Powell) in a personal capacity. References to &ldquo;LightKey&rdquo; and &ldquo;we&rdquo; on this site refer to this project and its author. LightKey is not a separate legal entity.
       </p>
       <p>
         GlassCase and jayspudvilas.com have their own terms and privacy notices: the <a href="https://glasscase.org/legal">GlassCase legal notice</a> and the <a href="https://jayspudvilas.com/legal/">jayspudvilas.com legal notice</a>. This page applies to lightkey.org only.
       </p>
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s3">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>3</p>
-      <h2 id="s3">Accuracy &amp; liability</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s3">Accuracy &amp; liability</h2></summary>
       <p>
         We check each pathway against official sources and correct errors when we find them. We cannot guarantee that everything is complete, accurate or current.
       </p>
@@ -363,11 +386,13 @@
       <p id="corrections-policy">
         <strong>Corrections.</strong> When we find a mistake, we fix the page. If the mistake could have changed what you did, such as a wrong time limit, fee, form, step or contact detail, we also list it on the <a href="/corrections/">corrections page</a> with the date.
       </p>
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s4">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>4</p>
-      <h2 id="s4">Copyright &amp; reuse</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s4">Copyright &amp; reuse</h2></summary>
       <p>Content on this site is &copy; 2026 Jay Spudvilas (Jayden Spudvilas-Powell).</p>
       <p>
         Unless otherwise noted, the written content of this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. You may share and adapt it for any purpose, including commercially, if you credit LightKey (Jayden Spudvilas-Powell), link to the page you used and say if you made changes. The licence does not cover the LightKey and GlassCase&reg; names and logos, the site&rsquo;s design, or third-party material, which remain subject to their own terms. The site&rsquo;s source code is available under the <a href="https://github.com/nuncprotunc/lightkey/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">MIT Licence</a>.
@@ -382,11 +407,13 @@
       <p>
         For permission to use content beyond the scope described above, contact <a href="mailto:research@glasscase.org">research@glasscase.org</a>.
       </p>
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s5">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>5</p>
-      <h2 id="s5">Privacy, analytics &amp; cookies</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s5">Privacy, analytics &amp; cookies</h2></summary>
 <p>This site collects as little as it can. The table lists everything, and the notes under it explain each row.</p>
 <div class="legal-table-wrap" id="data">
 <table class="legal-table" role="table">
@@ -438,11 +465,13 @@
 <p>This site is not directed at children under 16, and we do not knowingly collect personal information from children.</p>
 <p>We take reasonable steps to protect the personal information we hold. The site is served over HTTPS and has no user accounts or passwords. No method of sending information over the internet is completely secure.</p>
 
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s6">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>6</p>
-      <h2 id="s6">Accessibility</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s6">Accessibility</h2></summary>
       <div class="legal-a11y-callout">
         <p>LightKey exists to make legal processes easier to follow. Accessibility is not a feature of this site &mdash; it is the reason for it.</p>
       </div>
@@ -476,19 +505,23 @@
       <p>
         We aim to develop LightKey in consultation with accessibility advocates, neurodivergent people and legal practitioners. If you encounter an accessibility barrier on this site, please contact us at <a href="mailto:research@glasscase.org">research@glasscase.org</a> so we can address it.
       </p>
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s7">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>7</p>
-      <h2 id="s7">External links</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s7">External links</h2></summary>
       <p>
         This site links to official sources, including legislation on <a href="https://www.austlii.edu.au" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">AustLII</a> and <a href="https://www.legislation.gov.au" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">legislation.gov.au</a>, and the websites of agencies, regulators, tribunals and courts, as well as <a href="https://glasscase.org">GlassCase.org</a>. We do not control those sites and are not responsible for their content or practices. Contact details on LightKey are copied from them and can change.
       </p>
+    </details>
     </section>
 
     <section class="legal-section" aria-labelledby="s8">
       <p class="legal-section-num"><span class="visually-hidden">Section </span>8</p>
-      <h2 id="s8">Governing law, jurisdiction &amp; contact</h2>
+      <details class="legal-fold">
+      <summary><h2 id="s8">Governing law, jurisdiction &amp; contact</h2></summary>
       <p>
         This site is operated from Victoria, Australia. The law of Victoria governs any disputes or issues arising out of or in connection with this site. Any disputes will be subject to the non-exclusive jurisdiction of the courts of Victoria. We encourage informal resolution of any concerns before formal proceedings.
       </p>
@@ -511,6 +544,7 @@
       <p>
         If a change goes beyond the analytics choice you previously made, the changed analytics will stay off unless you accept them. Corrections and changes that reduce data collection can take effect immediately. If we need to act sooner to protect people or comply with the law, we will explain the change as soon as we can lawfully do so. The date at the top of this page shows when this notice last changed.
       </p>
+    </details>
     </section>
 
   </div>
@@ -520,7 +554,8 @@
 <div id="lk-footer"></div>
 
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261206c"></script>
+<script src="/js/folds.js?v=20261206b" defer></script>
+    <script src="/js/components.js?v=20261206-foot1"></script>
 
 </body>
 </html>

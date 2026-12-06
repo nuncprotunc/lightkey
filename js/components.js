@@ -118,16 +118,12 @@ const LK = {
             <p class="site-footer__tagline">LightKey. Making law accessible.</p>
             <p class="site-footer__wcag"><a class="site-footer__wcag-badge" href="https://www.w3.org/WAI/WCAG2AAA-Conformance" title="Explanation of WCAG 2 Level AAA conformance"><img src="/badges/wcag2.2AAA.png" width="88" height="31" alt="Level AAA conformance, W3C Web Content Accessibility Guidelines 2.2"></a><a href="/legal/#conformance">Accessibility statement</a></p>
           </div>
-          <nav class="site-footer__cols" aria-label="Site and project links">
+          <nav class="site-footer__cols" aria-label="Footer links">
             <div class="site-footer__col">
               <h2>Site</h2>
               <a href="/">Home</a>
               <a href="/position/">Position Paper</a>
               <a href="/pathways/">Pathways</a>
-              <a href="/glossary/">Glossary</a>
-              <a href="/corrections/">Corrections</a>
-              <a href="/legal/">Use, Privacy &amp; Legal</a>
-              <a href="#" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</a>
             </div>
             <div class="site-footer__col">
               <h2>Pathways</h2>
@@ -136,8 +132,11 @@ const LK = {
               <a href="/pathways/going-to-a-tribunal/">Going to a Tribunal</a>
             </div>
             <div class="site-footer__col">
-              <h2>Projects</h2>
-              <a href="https://glasscase.org">GlassCase</a>
+              <h2>More</h2>
+              <a href="/glossary/">Glossary</a>
+              <a href="/corrections/">Corrections</a>
+              <a href="/legal/">Use, Privacy &amp; Legal</a>
+              <a href="#" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie settings</a>
             </div>
           </nav>
         </div>
