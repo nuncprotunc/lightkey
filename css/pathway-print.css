@@ -347,139 +347,139 @@
 :root:has(main.trb):has(#st-vic:checked):has(#c-money:checked) { --lk-k-wide: 1.355; --lk-k-narrow: 1.231; --lk-k-rows: 1.118; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-vic:checked):has(#c-money:checked) body { page: lk-trb-vic-money; }
 @page lk-trb-vic-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Victoria, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-vic:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.199; --lk-k-narrow: 1.331; --lk-k-rows: 1.219; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-vic:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.199; --lk-k-narrow: 1.323; --lk-k-rows: 1.203; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-vic:checked):has(#c-guardianship:checked) body { page: lk-trb-vic-guardianship; }
 @page lk-trb-vic-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Victoria, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-vic:checked):has(#c-government:checked) { --lk-k-wide: 1.235; --lk-k-narrow: 1.142; --lk-k-rows: 1.351; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-vic:checked):has(#c-government:checked) body { page: lk-trb-vic-government; }
 @page lk-trb-vic-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Victoria, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-vic:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.231; --lk-k-rows: 1.118; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-vic:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.219; --lk-k-rows: 1.094; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-vic:checked):has(#c-discrimination:checked) body { page: lk-trb-vic-discrimination; }
 @page lk-trb-vic-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Victoria, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nsw:checked):has(#c-general:checked) { --lk-k-wide: 1.235; --lk-k-narrow: 1.407; --lk-k-rows: 1.295; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nsw:checked):has(#c-general:checked) { --lk-k-wide: 1.235; --lk-k-narrow: 1.403; --lk-k-rows: 1.287; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nsw:checked):has(#c-general:checked) body { page: lk-trb-nsw-general; }
 @page lk-trb-nsw-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · New South Wales, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-nsw:checked):has(#c-renting:checked) { --lk-k-wide: 1.178; --lk-k-narrow: 1.315; --lk-k-rows: 1.207; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nsw:checked):has(#c-renting:checked) body { page: lk-trb-nsw-renting; }
 @page lk-trb-nsw-renting { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · New South Wales, with notes for renting"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nsw:checked):has(#c-money:checked) { --lk-k-wide: 1.339; --lk-k-narrow: 1.215; --lk-k-rows: 1.07; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nsw:checked):has(#c-money:checked) { --lk-k-wide: 1.339; --lk-k-narrow: 1.199; --lk-k-rows: 1.291; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nsw:checked):has(#c-money:checked) body { page: lk-trb-nsw-money; }
 @page lk-trb-nsw-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · New South Wales, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nsw:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.17; --lk-k-narrow: 1.383; --lk-k-rows: 1.255; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nsw:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.162; --lk-k-narrow: 1.379; --lk-k-rows: 1.247; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nsw:checked):has(#c-guardianship:checked) body { page: lk-trb-nsw-guardianship; }
 @page lk-trb-nsw-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · New South Wales, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-nsw:checked):has(#c-government:checked) { --lk-k-wide: 1.303; --lk-k-narrow: 1.211; --lk-k-rows: 1.086; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nsw:checked):has(#c-government:checked) body { page: lk-trb-nsw-government; }
 @page lk-trb-nsw-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · New South Wales, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nsw:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.098; --lk-k-narrow: 1.335; --lk-k-rows: 1.211; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nsw:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.094; --lk-k-narrow: 1.335; --lk-k-rows: 1.211; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nsw:checked):has(#c-discrimination:checked) body { page: lk-trb-nsw-discrimination; }
 @page lk-trb-nsw-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · New South Wales, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-qld:checked):has(#c-general:checked) { --lk-k-wide: 1.295; --lk-k-narrow: 1.407; --lk-k-rows: 1.331; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-qld:checked):has(#c-general:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.407; --lk-k-rows: 1.311; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-qld:checked):has(#c-general:checked) body { page: lk-trb-qld-general; }
 @page lk-trb-qld-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Queensland, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-qld:checked):has(#c-renting:checked) { --lk-k-wide: 1.447; --lk-k-narrow: 1.194; --lk-k-rows: 1.379; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-qld:checked):has(#c-renting:checked) body { page: lk-trb-qld-renting; }
 @page lk-trb-qld-renting { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Queensland, with notes for renting"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-qld:checked):has(#c-money:checked) { --lk-k-wide: 1.339; --lk-k-narrow: 1.243; --lk-k-rows: 1.122; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-qld:checked):has(#c-money:checked) { --lk-k-wide: 1.339; --lk-k-narrow: 1.239; --lk-k-rows: 1.122; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-qld:checked):has(#c-money:checked) body { page: lk-trb-qld-money; }
 @page lk-trb-qld-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Queensland, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-qld:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.162; --lk-k-narrow: 1.371; --lk-k-rows: 1.271; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-qld:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.158; --lk-k-narrow: 1.371; --lk-k-rows: 1.271; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-qld:checked):has(#c-guardianship:checked) body { page: lk-trb-qld-guardianship; }
 @page lk-trb-qld-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Queensland, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-qld:checked):has(#c-government:checked) { --lk-k-wide: 1.094; --lk-k-narrow: 1.255; --lk-k-rows: 1.154; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-qld:checked):has(#c-government:checked) { --lk-k-wide: 1.074; --lk-k-narrow: 1.255; --lk-k-rows: 1.15; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-qld:checked):has(#c-government:checked) body { page: lk-trb-qld-government; }
 @page lk-trb-qld-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Queensland, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-qld:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.122; --lk-k-narrow: 1.363; --lk-k-rows: 1.247; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-qld:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.102; --lk-k-narrow: 1.351; --lk-k-rows: 1.235; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-qld:checked):has(#c-discrimination:checked) body { page: lk-trb-qld-discrimination; }
 @page lk-trb-qld-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Queensland, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-wa:checked):has(#c-general:checked) { --lk-k-wide: 1.279; --lk-k-narrow: 1.367; --lk-k-rows: 1.287; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-wa:checked):has(#c-general:checked) { --lk-k-wide: 1.267; --lk-k-narrow: 1.367; --lk-k-rows: 1.287; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-wa:checked):has(#c-general:checked) body { page: lk-trb-wa-general; }
 @page lk-trb-wa-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Western Australia, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-wa:checked):has(#c-renting:checked) { --lk-k-wide: 1.367; --lk-k-narrow: 1.194; --lk-k-rows: 1.367; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-wa:checked):has(#c-renting:checked) { --lk-k-wide: 1.363; --lk-k-narrow: 1.194; --lk-k-rows: 1.363; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-wa:checked):has(#c-renting:checked) body { page: lk-trb-wa-renting; }
 @page lk-trb-wa-renting { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Western Australia, with notes for renting"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-wa:checked):has(#c-money:checked) { --lk-k-wide: 1.082; --lk-k-narrow: 1.299; --lk-k-rows: 1.158; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-wa:checked):has(#c-money:checked) { --lk-k-wide: 1.483; --lk-k-narrow: 1.299; --lk-k-rows: 1.158; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-wa:checked):has(#c-money:checked) body { page: lk-trb-wa-money; }
 @page lk-trb-wa-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Western Australia, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-wa:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.134; --lk-k-narrow: 1.367; --lk-k-rows: 1.255; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-wa:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.126; --lk-k-narrow: 1.367; --lk-k-rows: 1.231; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-wa:checked):has(#c-guardianship:checked) body { page: lk-trb-wa-guardianship; }
 @page lk-trb-wa-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Western Australia, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-wa:checked):has(#c-government:checked) { --lk-k-wide: 1.09; --lk-k-narrow: 1.211; --lk-k-rows: 1.07; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-wa:checked):has(#c-government:checked) { --lk-k-wide: 1.07; --lk-k-narrow: 1.211; --lk-k-rows: 1.07; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-wa:checked):has(#c-government:checked) body { page: lk-trb-wa-government; }
 @page lk-trb-wa-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Western Australia, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-wa:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.126; --lk-k-narrow: 1.299; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-wa:checked):has(#c-discrimination:checked) body { page: lk-trb-wa-discrimination; }
 @page lk-trb-wa-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Western Australia, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-sa:checked):has(#c-general:checked) { --lk-k-wide: 1.295; --lk-k-narrow: 1.399; --lk-k-rows: 1.319; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-sa:checked):has(#c-general:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.399; --lk-k-rows: 1.311; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-sa:checked):has(#c-general:checked) body { page: lk-trb-sa-general; }
 @page lk-trb-sa-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · South Australia, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-sa:checked):has(#c-renting:checked) { --lk-k-wide: 1.235; --lk-k-narrow: 1.331; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-sa:checked):has(#c-renting:checked) { --lk-k-wide: 1.211; --lk-k-narrow: 1.315; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-sa:checked):has(#c-renting:checked) body { page: lk-trb-sa-renting; }
 @page lk-trb-sa-renting { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · South Australia, with notes for renting"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-sa:checked):has(#c-money:checked) { --lk-k-wide: 1.094; --lk-k-narrow: 1.311; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-sa:checked):has(#c-money:checked) { --lk-k-wide: 1.07; --lk-k-narrow: 1.311; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-sa:checked):has(#c-money:checked) body { page: lk-trb-sa-money; }
 @page lk-trb-sa-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · South Australia, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-sa:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.215; --lk-k-narrow: 1.283; --lk-k-rows: 1.15; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-sa:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.211; --lk-k-narrow: 1.267; --lk-k-rows: 1.126; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-sa:checked):has(#c-guardianship:checked) body { page: lk-trb-sa-guardianship; }
 @page lk-trb-sa-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · South Australia, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-sa:checked):has(#c-government:checked) { --lk-k-wide: 1.094; --lk-k-narrow: 1.211; --lk-k-rows: 1.086; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-sa:checked):has(#c-government:checked) { --lk-k-wide: 1.074; --lk-k-narrow: 1.211; --lk-k-rows: 1.078; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-sa:checked):has(#c-government:checked) body { page: lk-trb-sa-government; }
 @page lk-trb-sa-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · South Australia, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-sa:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.122; --lk-k-narrow: 1.311; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-sa:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.102; --lk-k-narrow: 1.311; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-sa:checked):has(#c-discrimination:checked) body { page: lk-trb-sa-discrimination; }
 @page lk-trb-sa-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · South Australia, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-general:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.407; --lk-k-rows: 1.295; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-general:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.403; --lk-k-rows: 1.287; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-general:checked) body { page: lk-trb-tas-general; }
 @page lk-trb-tas-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-tas:checked):has(#c-renting:checked) { --lk-k-wide: 1.23; --lk-k-narrow: 1.23; --lk-k-rows: 1.23; } /* one sheet landscape, one sheet portrait, one sheet landscape in Safari */
 :root:has(main.trb):has(#st-tas:checked):has(#c-renting:checked) body { page: lk-trb-tas-renting; }
 @page lk-trb-tas-renting { size: landscape; @top-left { content: "LightKey · Going to a Tribunal · with notes for renting"; } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-money:checked) { --lk-k-wide: 1.102; --lk-k-narrow: 1.339; --lk-k-rows: 1.186; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-money:checked) { --lk-k-wide: 1.102; --lk-k-narrow: 1.319; --lk-k-rows: 1.162; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-money:checked) body { page: lk-trb-tas-money; }
 @page lk-trb-tas-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.178; --lk-k-narrow: 1.391; --lk-k-rows: 1.271; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.178; --lk-k-narrow: 1.383; --lk-k-rows: 1.247; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-guardianship:checked) body { page: lk-trb-tas-guardianship; }
 @page lk-trb-tas-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-government:checked) { --lk-k-wide: 1.067; --lk-k-narrow: 1.255; --lk-k-rows: 1.154; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-government:checked) { --lk-k-wide: 1.379; --lk-k-narrow: 1.239; --lk-k-rows: 1.15; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-government:checked) body { page: lk-trb-tas-government; }
 @page lk-trb-tas-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.13; --lk-k-narrow: 1.283; --lk-k-rows: 1.15; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.13; --lk-k-narrow: 1.267; --lk-k-rows: 1.126; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-discrimination:checked) body { page: lk-trb-tas-discrimination; }
 @page lk-trb-tas-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-act:checked):has(#c-general:checked) { --lk-k-wide: 1.259; --lk-k-narrow: 1.399; --lk-k-rows: 1.299; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-act:checked):has(#c-general:checked) { --lk-k-wide: 1.255; --lk-k-narrow: 1.399; --lk-k-rows: 1.295; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-act:checked):has(#c-general:checked) body { page: lk-trb-act-general; }
 @page lk-trb-act-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Australian Capital Territory, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-act:checked):has(#c-renting:checked) { --lk-k-wide: 1.219; --lk-k-narrow: 1.331; --lk-k-rows: 1.219; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-act:checked):has(#c-renting:checked) { --lk-k-wide: 1.194; --lk-k-narrow: 1.315; --lk-k-rows: 1.199; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-act:checked):has(#c-renting:checked) body { page: lk-trb-act-renting; }
 @page lk-trb-act-renting { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Australian Capital Territory, with notes for renting"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-act:checked):has(#c-money:checked) { --lk-k-wide: 1.363; --lk-k-narrow: 1.255; --lk-k-rows: 1.122; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-act:checked):has(#c-money:checked) { --lk-k-wide: 1.363; --lk-k-narrow: 1.239; --lk-k-rows: 1.122; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-act:checked):has(#c-money:checked) body { page: lk-trb-act-money; }
 @page lk-trb-act-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Australian Capital Territory, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-act:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.199; --lk-k-narrow: 1.383; --lk-k-rows: 1.247; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-act:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.182; --lk-k-narrow: 1.379; --lk-k-rows: 1.235; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-act:checked):has(#c-guardianship:checked) body { page: lk-trb-act-guardianship; }
 @page lk-trb-act-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Australian Capital Territory, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-act:checked):has(#c-government:checked) { --lk-k-wide: 1.094; --lk-k-narrow: 1.283; --lk-k-rows: 1.182; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-act:checked):has(#c-government:checked) { --lk-k-wide: 1.074; --lk-k-narrow: 1.279; --lk-k-rows: 1.162; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-act:checked):has(#c-government:checked) body { page: lk-trb-act-government; }
 @page lk-trb-act-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Australian Capital Territory, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-act:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.299; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-act:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.13; --lk-k-narrow: 1.299; --lk-k-rows: 1.194; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-act:checked):has(#c-discrimination:checked) body { page: lk-trb-act-discrimination; }
 @page lk-trb-act-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Australian Capital Territory, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-general:checked) { --lk-k-wide: 1.267; --lk-k-narrow: 1.407; --lk-k-rows: 1.295; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-general:checked) { --lk-k-wide: 1.267; --lk-k-narrow: 1.403; --lk-k-rows: 1.287; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-general:checked) body { page: lk-trb-nt-general; }
 @page lk-trb-nt-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-renting:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.351; --lk-k-rows: 1.255; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-renting:checked) { --lk-k-wide: 1.13; --lk-k-narrow: 1.351; --lk-k-rows: 1.255; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-renting:checked) body { page: lk-trb-nt-renting; }
 @page lk-trb-nt-renting { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for renting"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-money:checked) { --lk-k-wide: 1.355; --lk-k-narrow: 1.134; --lk-k-rows: 1.375; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-money:checked) { --lk-k-wide: 1.355; --lk-k-narrow: 1.118; --lk-k-rows: 1.375; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-money:checked) body { page: lk-trb-nt-money; }
 @page lk-trb-nt-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.17; --lk-k-narrow: 1.391; --lk-k-rows: 1.271; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.383; --lk-k-rows: 1.255; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-guardianship:checked) body { page: lk-trb-nt-guardianship; }
 @page lk-trb-nt-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-government:checked) { --lk-k-wide: 1.07; --lk-k-narrow: 1.279; --lk-k-rows: 1.154; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-government:checked) { --lk-k-wide: 1.07; --lk-k-narrow: 1.267; --lk-k-rows: 1.15; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-government:checked) body { page: lk-trb-nt-government; }
 @page lk-trb-nt-government { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for a government decision"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.142; --lk-k-narrow: 1.211; --lk-k-rows: 1.15; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.126; --lk-k-narrow: 1.211; --lk-k-rows: 1.126; } /* two sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-discrimination:checked) body { page: lk-trb-nt-discrimination; }
 @page lk-trb-nt-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.jx:not(.rv)):has(#jx-cth:checked) { --lk-k-wide: 1.415; --lk-k-narrow: 1.519; } /* two sheets landscape, two sheets portrait, prints portrait */
