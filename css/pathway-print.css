@@ -509,33 +509,33 @@
 :root:has(main.jx:not(.rv)):has(#jx-nt:checked) { --lk-k-wide: 1.391; --lk-k-narrow: 1.08; } /* two sheets landscape, one sheet portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-nt:checked) body { page: lk-foi-nt; }
 @page lk-foi-nt { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv):has(#jx-cth:checked) { --lk-k-wide: 1.09; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait, prints portrait */
+:root:has(main.rv):has(#jx-cth:checked) { --lk-k-wide: 1.078; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait, prints portrait */
 :root:has(main.rv):has(#jx-cth:checked) body { page: lk-rv-cth; }
 @page lk-rv-cth { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Federal government"; } }
-:root:has(main.rv):has(#jx-vic:checked) { --lk-k-wide: 1.108; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-vic:checked) { --lk-k-wide: 1.085; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
 :root:has(main.rv):has(#jx-vic:checked) body { page: lk-rv-vic; }
 @page lk-rv-vic { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Victoria"; } }
-:root:has(main.rv):has(#jx-nsw:checked) { --lk-k-wide: 1.078; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait, prints portrait */
+:root:has(main.rv):has(#jx-nsw:checked) { --lk-k-wide: 1.071; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait, prints portrait */
 :root:has(main.rv):has(#jx-nsw:checked) body { page: lk-rv-nsw; }
 @page lk-rv-nsw { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · New South Wales"; } }
-:root:has(main.rv):has(#jx-qld:checked) { --lk-k-wide: 1.115; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-qld:checked) { --lk-k-wide: 1.115; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
 :root:has(main.rv):has(#jx-qld:checked) body { page: lk-rv-qld; }
 @page lk-rv-qld { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Queensland"; } }
-:root:has(main.rv):has(#jx-wa:checked) { --lk-k-wide: 1.144; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-wa:checked) { --lk-k-wide: 1.125; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
 :root:has(main.rv):has(#jx-wa:checked) body { page: lk-rv-wa; }
 @page lk-rv-wa { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Western Australia"; } }
-:root:has(main.rv):has(#jx-sa:checked) { --lk-k-wide: 1.116; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-sa:checked) { --lk-k-wide: 1.115; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
 :root:has(main.rv):has(#jx-sa:checked) body { page: lk-rv-sa; }
 @page lk-rv-sa { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · South Australia"; } }
-:root:has(main.rv):has(#jx-tas:checked) { --lk-k-wide: 1.106; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-tas:checked) { --lk-k-wide: 1.084; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
 :root:has(main.rv):has(#jx-tas:checked) body { page: lk-rv-tas; }
 @page lk-rv-tas { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Tasmania"; } }
-:root:has(main.rv):has(#jx-act:checked) { --lk-k-wide: 1.144; --lk-k-narrow: 1.092; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-act:checked) { --lk-k-wide: 1.129; --lk-k-narrow: 1.084; } /* one sheet landscape, one sheet portrait */
 :root:has(main.rv):has(#jx-act:checked) body { page: lk-rv-act; }
 @page lk-rv-act { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Australian Capital Territory"; } }
-:root:has(main.rv):has(#jx-nt:checked) { --lk-k-wide: 1.075; --lk-k-narrow: 1.075; } /* one sheet landscape, one sheet portrait */
+:root:has(main.rv):has(#jx-nt:checked) { --lk-k-wide: 1.391; --lk-k-narrow: 1.069; } /* two sheets landscape, one sheet portrait, prints portrait */
 :root:has(main.rv):has(#jx-nt:checked) body { page: lk-rv-nt; }
-@page lk-rv-nt { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Northern Territory"; } }
+@page lk-rv-nt { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 /* print-scale:end */
 /* Where to go next is the point of these lines, so on paper they carry the address */
 :root .trb .trb-route a[href]::after { content: " (" attr(href) ")"; display: inline; font: inherit; font-weight: 400; overflow-wrap: anywhere; }
