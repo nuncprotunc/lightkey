@@ -832,6 +832,11 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .steps-more__title { font-family: var(--reading); font-weight: 700; font-size: 18px; line-height: 1.3; letter-spacing: 0; word-spacing: normal; }
 .steps-more .key { font-size: 14px; min-height: 24px; }
 .pathway__cta { margin-top: 32px; }
+.pathway__cta p { margin: 20px 0 0; }
+
+/* Site links for readers without scripts. components.js replaces #lk-nav with the full header. */
+.lk-nav-fallback { max-width: 1232px; margin: 0 auto; padding: 16px 24px; line-height: 2; }
+.lk-nav-fallback a { display: inline-block; margin-right: 6px; }
 
 @media (max-width: 960px) {
   .steps { grid-template-columns: minmax(0, 1fr); }

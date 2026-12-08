@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LightKey | Making Law Accessible | A GlassCase Initiative</title>
-<meta name="description" content="Plain-language pathway guides for Australian legal processes. A GlassCase initiative by Jay Spudvilas. Designed for neurodivergent people.">
+<title>LightKey | Australian FOI and tribunal guides</title>
+<meta name="description" content="Plain-language guides to Australian freedom of information requests, FOI decision reviews and civil and administrative tribunals. Choose the government or tribunal involved.">
 <meta name="keywords" content="LightKey, legal accessibility, FOI, freedom of information, plain language law, legal pathways, GlassCase, Jay Spudvilas, Jayden Spudvilas-Powell, Jayden Leigh Spudvilas-Powell, Australian law, administrative law, information law, OAIC, accessibility, neurodivergent, cognitive fatigue, legal education, public sector integrity, policy implementation, governance and regulation, legal design, accountability frameworks, regulatory compliance">
 <meta name="author" content="LightKey — Jay Spudvilas (Jayden Spudvilas-Powell)">
 <link rel="canonical" href="https://lightkey.org/">
@@ -17,8 +17,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lightkey.org/">
-<meta property="og:title" content="LightKey | Making Law Accessible">
-<meta property="og:description" content="Plain-language pathway guides for Australian legal processes. An accessibility initiative of GlassCase.org. Designed for people who process information differently.">
+<meta property="og:title" content="LightKey | Australian FOI and tribunal guides">
+<meta property="og:description" content="Plain-language guides to Australian freedom of information requests, FOI decision reviews and civil and administrative tribunals. Choose the government or tribunal involved.">
 <meta property="og:site_name" content="LightKey">
 <meta property="og:locale" content="en_AU">
 <meta property="og:image" content="https://lightkey.org/og-image.png?v=20261206">
@@ -29,8 +29,8 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://lightkey.org/">
-<meta name="twitter:title" content="LightKey | Making Law Accessible">
-<meta name="twitter:description" content="Plain-language pathway guides for Australian legal processes. An accessibility initiative of GlassCase.org.">
+<meta name="twitter:title" content="LightKey | Australian FOI and tribunal guides">
+<meta name="twitter:description" content="Plain-language guides to Australian freedom of information requests, FOI decision reviews and civil and administrative tribunals. Choose the government or tribunal involved.">
 <meta name="twitter:image" content="https://lightkey.org/og-image.png?v=20261206">
 <meta name="twitter:image:alt" content="LightKey | Making Law Accessible">
 
@@ -95,7 +95,7 @@
   "@type": "WebPage",
   "@id": "https://lightkey.org/#webpage",
   "url": "https://lightkey.org/",
-  "name": "LightKey | Making Law Accessible",
+  "name": "LightKey | Australian FOI and tribunal guides",
   "description": "LightKey makes Australian legal processes accessible through plain-language pathway guides.",
   "isPartOf": {
     "@id": "https://lightkey.org/#website"
@@ -115,13 +115,20 @@
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261207-flow2">
+<link rel="stylesheet" href="/css/style.css?v=20261208-seo1">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 
 </head>
 <body>
 
-<div id="lk-nav"></div>
+<div id="lk-nav">
+  <noscript>
+    <nav class="lk-nav-fallback" aria-label="Site navigation">
+      <a href="#main">Skip to content</a>
+      <a href="/">LightKey home</a> · <a href="/position/">Position paper</a> · <a href="/pathways/">Pathways</a> · <a href="/glossary/">Glossary</a> · <a href="/corrections/">Corrections</a> · <a href="/legal/">Privacy and terms</a> · <a href="https://glasscase.org">GlassCase</a>
+    </nav>
+  </noscript>
+</div>
 
 <main id="main">
 
@@ -130,11 +137,11 @@
     <div class="home-hero__text">
       <h1><span class="visually-hidden">LightKey</span><span aria-hidden="true">Light<br><i>Key</i></span></h1>
       <p class="tagline-tags"><span class="t-see">See the path through</span> <span class="t-yours">your legal process</span></p>
-      <p class="home-hero__lede">LightKey breaks down legal steps so you can follow them. Built for everyone — especially people who process information differently.</p>
+      <p class="home-hero__lede">LightKey’s <a href="/pathways/">Australian FOI and tribunal guides</a> break down legal steps so you can follow them. Built for everyone — especially people who process information differently.</p>
       <p class="home-hero__note">An accessibility project of <a href="https://glasscase.org">GlassCase®</a>, the civic-legal lab that maps how law works in Australia.</p>
       <div class="home-hero__actions">
         <a href="#explainer" class="btn btn-primary">Enter the archway<span class="visually-hidden">: how a pathway works</span></a>
-        <a href="/pathways/making-an-foi-request/" class="btn btn-secondary">See the full pathway<span class="visually-hidden">: Making an FOI Request</span></a>
+        <a href="/pathways/making-an-foi-request/" class="btn btn-secondary">See the FOI request guide</a>
       </div>
     </div>
     <svg class="mark" viewBox="6 5 88 88" role="img" aria-label="The LightKey mark: a stone archway with a copper keystone and keyhole, warm light inside, and a teal threshold to step over">
@@ -241,7 +248,8 @@
       </ol>
 
       <div class="pathway__cta">
-        <a href="/pathways/making-an-foi-request/" class="btn btn-primary">See the full pathway<span class="visually-hidden">: Making an FOI Request</span></a>
+        <a href="/pathways/making-an-foi-request/" class="btn btn-primary">See the FOI request guide</a>
+        <p>Already have an FOI decision? <a href="/pathways/challenging-an-foi-decision/">Check your FOI review options</a>. Going to a tribunal? <a href="/pathways/going-to-a-tribunal/">Get ready for a tribunal hearing</a>.</p>
       </div>
     </div>
   </section>

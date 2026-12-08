@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Use, Privacy &amp; Legal | LightKey</title>
-<meta name="description" content="Plain-English use, privacy and legal notice for LightKey (lightkey.org). Information only, not legal advice.">
+<title>Privacy, cookies and terms of use | LightKey</title>
+<meta name="description" content="How LightKey handles analytics consent, browser settings and email, how its legal guides can be reused, and where to report an error or privacy concern.">
 <meta name="author" content="Jay Spudvilas (Jayden Spudvilas-Powell)">
 <link rel="canonical" href="https://lightkey.org/legal/">
 <meta name="robots" content="index,follow">
@@ -15,8 +15,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lightkey.org/legal/">
-<meta property="og:title" content="Use, Privacy &amp; Legal | LightKey">
-<meta property="og:description" content="Plain-English use, privacy and legal notice for LightKey (lightkey.org). Information only, not legal advice.">
+<meta property="og:title" content="Privacy, cookies and terms of use | LightKey">
+<meta property="og:description" content="How LightKey handles analytics consent, browser settings and email, how its legal guides can be reused, and where to report an error or privacy concern.">
 <meta property="og:site_name" content="LightKey">
 <meta property="og:locale" content="en_AU">
 <meta property="og:image" content="https://lightkey.org/og-image.png?v=20261206">
@@ -26,8 +26,8 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Use, Privacy &amp; Legal | LightKey">
-<meta name="twitter:description" content="Plain-English use, privacy and legal notice for LightKey (lightkey.org).">
+<meta name="twitter:title" content="Privacy, cookies and terms of use | LightKey">
+<meta name="twitter:description" content="How LightKey handles analytics consent, browser settings and email, how its legal guides can be reused, and where to report an error or privacy concern.">
 <meta name="twitter:image" content="https://lightkey.org/og-image.png?v=20261206">
 <meta name="twitter:image:alt" content="LightKey | Making Law Accessible">
 
@@ -38,7 +38,7 @@
   "@type": "WebPage",
   "@id": "https://lightkey.org/legal/#webpage",
   "url": "https://lightkey.org/legal/",
-  "name": "Use, Privacy & Legal | LightKey",
+  "name": "Privacy, cookies and terms of use | LightKey",
   "description": "Plain-English use, privacy and legal notice for LightKey (lightkey.org). Information only, not legal advice.",
   "inLanguage": "en-AU",
   "isPartOf": {
@@ -67,7 +67,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261207-flow2">
+<link rel="stylesheet" href="/css/style.css?v=20261208-seo1">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <style>
   /* Use, Privacy & Legal ---------------------------------------------------
@@ -277,7 +277,14 @@
 </head>
 <body>
 
-<div id="lk-nav"></div>
+<div id="lk-nav">
+  <noscript>
+    <nav class="lk-nav-fallback" aria-label="Site navigation">
+      <a href="#main">Skip to content</a>
+      <a href="/">LightKey home</a> · <a href="/position/">Position paper</a> · <a href="/pathways/">Pathways</a> · <a href="/glossary/">Glossary</a> · <a href="/corrections/">Corrections</a> · <a href="/legal/">Privacy and terms</a> · <a href="https://glasscase.org">GlassCase</a>
+    </nav>
+  </noscript>
+</div>
 <div id="lk-mobile-menu"></div>
 
 <main id="main" aria-labelledby="legal-title">
@@ -304,6 +311,7 @@
 <li><p>Whatever you choose on the banner, GitHub (the host) receives your IP address when pages load. Fonts and site scripts are self-hosted. External analytics scripts load only if you accept analytics.</p><a href="#hosting">Hosting</a></li>
 <li><p>No advertising, no selling data, no profiling.</p><a href="#data">What is collected</a></li>
 <li><p>Hit an accessibility barrier? Tell us at research@glasscase.org.</p><a href="#s6">Section 6<span class="visually-hidden">: Accessibility</span></a></li>
+<li><p>We use AI tools to help build and check this site. We check legal information against official sources, and no computer program makes decisions about you.</p><a href="#ai">How we use AI</a></li>
 <li><p>Questions, corrections or complaints go to research@glasscase.org. We reply within 30 days.</p><a href="#rights">Your rights</a></li>
 </ul>
 </section>
@@ -385,6 +393,9 @@
       <p>
         Found something wrong or out of date? Tell us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>. We fix errors as soon as we can.
       </p>
+      <h3 id="ai">How we use AI</h3>
+      <p>We use AI tools, including Claude by Anthropic, to help build, check and update this site. They review wording, readability, accessibility, code, privacy settings and the legal information on each page. They point out problems, suggest changes and make the changes we ask for.</p>
+      <p>We decide what work is done, and we are responsible for what this site says. We check legal information against the law itself and against official court, tribunal and agency websites, not against what an AI tool says.</p>
       <p id="corrections-policy">
         <strong>Corrections.</strong> When we find a mistake, we fix the page. If the mistake could have changed what you did, such as a wrong time limit, fee, form, step or contact detail, we also list it on the <a href="/corrections/">corrections page</a> with the date.
       </p>
@@ -452,7 +463,7 @@
 
 <h3 id="choice">Your choice</h3>
 <p>Analytics are off until you accept them on the banner. If you decline, or leave the banner alone, Google Analytics does not load.</p>
-<p>To change or withdraw your choice, use <button type="button" class="legal-cookie-btn" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</button> here or in the footer of any page. It clears your saved choice and this site&rsquo;s Google Analytics cookies, then asks you again. No analytics load while you decide.</p>
+<p>To change or withdraw your choice, use <button type="button" class="legal-cookie-btn" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</button> here or in the footer of any page. It clears your saved choice and this site&rsquo;s Google Analytics cookies, then asks you again. No analytics load while you decide. Your choice applies from then on. It does not delete anything Google has already received.</p>
 <p>Browser cookie settings and content blockers can add protection, but they are not the same as withdrawing consent, and what they do varies. You can read the site with Google Analytics blocked. Some interactive features need JavaScript.</p>
 
 <h3 id="analytics">Analytics</h3>
@@ -472,11 +483,14 @@
 
 <h3 id="storage">Settings saved in your browser</h3>
 <p>This site saves four settings in your browser&rsquo;s local storage: your analytics choice, so the banner does not reappear; whether the dark theme is on; whether Relaxed reading is on; and the state or territory you last picked on a pathway, so the pathway opens there next time. They stay in this browser, are not sent to us and contain no personal information. Clearing this site&rsquo;s data in your browser removes them.</p>
-<p>The state or territory you pick also goes into the page address (for example <code>?s=vic</code>), so the page can be shared or printed for that place. It can appear in your browser history. On pathways that use analytics, it may also be recorded in the page address if you accept analytics.</p>
+<p>The state or territory you pick also goes into the page address (for example <code>?s=vic</code>), so the page can be shared or printed for that place. Anyone you share the link with can see the place you picked. It can appear in your browser history. On pathways that use analytics, it may also be recorded in the page address if you accept analytics.</p>
 <p>On the tribunal pathway, the kind of case you choose (renting or discrimination, for example) is not saved and does not go into the page address, so it is not in your browser history. Google Analytics is disabled on the tribunal pathway, even if you have accepted analytics elsewhere. The pathway does not send its address as a referrer when you follow a link.</p>
 
 <h3 id="email">Email</h3>
 <p>Our email runs on Google Workspace, so Google stores your message for us and handles it on our behalf under its Workspace terms. If you email us, we keep the correspondence for up to 24 months. If we work together, we keep what that work needs for as long as it needs it, including records the law requires us to keep. If you ask, we will delete or de-identify what we hold about you, unless we need to keep it for one of those reasons. If we do, we will tell you what we are keeping and why.</p>
+
+<h3 id="automated">Automated decisions</h3>
+<p>We do not use computer programs, including AI, to make decisions about you or anyone else who uses this site. So there is nothing for us to list under the new transparency rule for automated decisions in <a href="https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Australian Privacy Principle 1.7</a>, which starts on 10 December 2026. We check this each December, along with the rest of this notice.</p>
 
 <h3 id="rights">Your rights and our commitments</h3>
 <p>Wherever you live, you can ask us what personal information we hold about you, ask us to correct or delete it, and withdraw analytics consent at any time. If you think we have mishandled your information, you can complain to us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>. We will respond within 30 days.</p>

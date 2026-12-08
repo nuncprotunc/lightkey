@@ -80,8 +80,9 @@
   var topic = url.searchParams.get('case') || (old && old[2]);
   var topicRadio = topic && document.getElementById('c-' + topic);
   if (topicRadio) topicRadio.checked = true;
+  // A fresh visit keeps the clean address. A state that was asked for, or an old case link, is kept as ?s=.
   var cur = checked('trb-state');
-  if (cur) keep(cur);
+  if (cur && (names[start] || url.searchParams.has('case') || url.searchParams.has('issue'))) keep(cur);
 
   main.querySelectorAll('input[name="trb-state"]').forEach(function (r) {
     r.addEventListener('change', function () { if (r.checked) pickState(r.value, true); });
