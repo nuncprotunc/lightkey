@@ -1,0 +1,19 @@
+# Built by scripts/redirects.py; do not edit by hand.
+# Old page addresses go permanently (301) to the clean address.
+/corrections/index.html /corrections/ 301
+/corrections /corrections/ 301
+/glossary/index.html /glossary/ 301
+/glossary /glossary/ 301
+/index.html / 301
+/legal/index.html /legal/ 301
+/legal /legal/ 301
+/pathways/challenging-an-foi-decision/index.html /pathways/challenging-an-foi-decision/ 301
+/pathways/challenging-an-foi-decision /pathways/challenging-an-foi-decision/ 301
+/pathways/going-to-a-tribunal/index.html /pathways/going-to-a-tribunal/ 301
+/pathways/going-to-a-tribunal /pathways/going-to-a-tribunal/ 301
+/pathways/index.html /pathways/ 301
+/pathways /pathways/ 301
+/pathways/making-an-foi-request/index.html /pathways/making-an-foi-request/ 301
+/pathways/making-an-foi-request /pathways/making-an-foi-request/ 301
+/position/index.html /position/ 301
+/position /position/ 301
