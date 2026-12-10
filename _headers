@@ -7,6 +7,7 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
   Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-F6FKGJrINiEqWdYJVo8vghKHMXT+D4paA5FxSv6PdZU=' 'sha256-g6oj65eUxrQBUSWSJsoPgIv62TlqqLaFIVKWTJOk/Pg=' 'sha256-k3Q5fv4i+IdoE/w375L+KRQlwlE9/KtC84YaCJNKUnQ=' 'sha256-uU2v7fAl0R1y/erYFO0r+2UQj02iqsvPx+yANQCg5YY=' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; frame-ancestors 'self'; upgrade-insecure-requests
 /*.pdf
   ! Content-Security-Policy
