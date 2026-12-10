@@ -3,6 +3,8 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy, cookies and terms of use | LightKey</title>
@@ -463,7 +465,7 @@
 
 <h3 id="choice">Your choice</h3>
 <p>Analytics are off until you accept them on the banner. If you decline, or leave the banner alone, Google Analytics does not load.</p>
-<p>To change or withdraw your choice, use <button type="button" class="legal-cookie-btn" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie Settings</button> here or in the footer of any page. It clears your saved choice and this site&rsquo;s Google Analytics cookies, then asks you again. No analytics load while you decide. Your choice applies from then on. It does not delete anything Google has already received.</p>
+<p>To change or withdraw your choice, use <button type="button" class="legal-cookie-btn" data-on-click="resetAnalyticsConsent">Cookie Settings</button> here or in the footer of any page. It clears your saved choice and this site&rsquo;s Google Analytics cookies, then asks you again. No analytics load while you decide. Your choice applies from then on. It does not delete anything Google has already received.</p>
 <p>Browser cookie settings and content blockers can add protection, but they are not the same as withdrawing consent, and what they do varies. You can read the site with Google Analytics blocked. Some interactive features need JavaScript.</p>
 
 <h3 id="analytics">Analytics</h3>
