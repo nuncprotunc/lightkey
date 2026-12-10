@@ -3,6 +3,8 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' 'sha256-uU2v7fAl0R1y/erYFO0r+2UQj02iqsvPx+yANQCg5YY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>When the Pathway Is the Barrier: Position Paper | LightKey</title>
@@ -965,7 +967,7 @@
     <p>If you already know how government works — if you have a lawyer, or you work in the system — you can find your way. If you do not, the path is hidden.</p>
     <p>This is not a gap in the law. The law works. It is a gap in the <strong>map</strong>.</p>
     <div class="evidence-drawer">
-      <button class="evidence-toggle" onclick="toggleEvidence(this)" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
+      <button class="evidence-toggle" data-on-click="toggleEvidence" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
       <div class="evidence-content">
         <p>The <a href="https://www.legislation.gov.au/Series/C2004A02562" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">FOI Act 1982 (Cth)</a> gives every person the right to access government documents (s 11). Merits review is available under the <a href="https://www.legislation.gov.au/C2024A00046/2024-10-14/text" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Administrative Review Tribunal Act 2024 (Cth)</a> (replacing the former AAT Act 1975). Judicial review is available under the <a href="https://www.legislation.gov.au/Current/C2015C00006" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">ADJR Act 1977 (Cth)</a>.</p>
         <p>These pathways are spread across separate laws, agency guidance, and tribunal rules. The <a href="https://lawcouncil.au/justice-project" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Law Council of Australia's Justice Project (2018)</a> identifies legal complexity and hard-to-follow information as barriers.</p>
@@ -1000,7 +1002,7 @@
     </div>
     <p>The <strong>timeline is invisible</strong> to the person it affects. If you cannot see the timeline, you cannot see the breach. And if you cannot see the breach, you cannot use the remedy.</p>
     <div class="evidence-drawer">
-      <button class="evidence-toggle" onclick="toggleEvidence(this)" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
+      <button class="evidence-toggle" data-on-click="toggleEvidence" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
       <div class="evidence-content">
         <p>The <a href="https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/oaic-annual-reports" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Office of the Australian Information Commissioner (OAIC) Annual Report 2025–26</a> records 3,025 applications for review by the Information Commissioner (IC review). 2,415 of them (80%) were about deemed refusals: the agency had not decided in time. An agency that decides late cannot charge for the request (<a href="https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-4-charges-for-providing-access" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">FOI Guidelines, Part 4</a>). The 30-day period: s 15(5)(b) <a href="https://www.legislation.gov.au/Series/C2004A02562" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">FOI Act 1982</a>. Deemed refusal when no decision is made: s 15AC. IC review: s 54L.</p>
         <p>Cognitive load theory (<a href="https://www.sciencedirect.com/science/article/abs/pii/0364021388900237" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Sweller, 1988</a>) and its split-attention effect (<a href="https://doi.org/10.1207/s1532690xci0804_2" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Chandler and Sweller, 1991</a>) explain why information spread across separate sources is harder to use. These findings come from studies of learning. LightKey applies them to legal pathways.</p>
@@ -1028,7 +1030,7 @@
     <p>This gap appears in many areas. In business supply chains, researchers have shown how ticking the right boxes can satisfy the rules on paper without improving things for the people affected.</p>
     <p>A similar pattern appears in government. Agencies follow the law. But when the people affected cannot find or follow the pathway, following the rules does not produce real accountability.</p>
     <div class="evidence-drawer">
-      <button class="evidence-toggle" onclick="toggleEvidence(this)" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
+      <button class="evidence-toggle" data-on-click="toggleEvidence" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
       <div class="evidence-content">
         <p>Locke, R. (2013), <em>The Promise and Limits of Private Power</em>, finds that factory audits in global supply chains did little on their own to improve working conditions.</p>
         <p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3434196" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Nolan, J. &amp; Frishling, N. (2019)</a> argued, as the <a href="https://www.legislation.gov.au/Details/C2018A00153" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Modern Slavery Act 2018 (Cth)</a> began, that reporting alone risked compliance on paper without change for affected workers. The 2023 independent review of the Act reported widespread views that there was not yet hard evidence it had made a meaningful difference for people in modern slavery.</p>
@@ -1095,7 +1097,7 @@
     </p>
     <p>This is not simplification. It is applying what we know about how people process information to a domain that has not yet used it.</p>
     <div class="evidence-drawer">
-      <button class="evidence-toggle" onclick="toggleEvidence(this)" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
+      <button class="evidence-toggle" data-on-click="toggleEvidence" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
       <div class="evidence-content">
         <p>Cognitive load theory (<a href="https://doi.org/10.1023/A:1022193728205" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Sweller, van Merriënboer and Paas, 1998</a>) distinguishes intrinsic load (inherent complexity) from extraneous load (poor presentation). LightKey reduces extraneous load while preserving intrinsic complexity.</p>
         <p><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Web Content Accessibility Guidelines (WCAG) 2.2</a>, particularly the "understandable" principle, provides the accessibility foundation. Universal design aims for designs that as many people as possible can use, without needing changes.</p>

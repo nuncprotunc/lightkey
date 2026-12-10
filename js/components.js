@@ -136,7 +136,7 @@ const LK = {
               <a href="/glossary/">Glossary</a>
               <a href="/corrections/">Corrections</a>
               <a href="/legal/">Use, Privacy &amp; Legal</a>
-              <a href="#" onclick="if(typeof resetAnalyticsConsent==='function')resetAnalyticsConsent();return false;">Cookie settings</a>
+              <a href="#" data-on-click="resetAnalyticsConsent">Cookie settings</a>
             </div>
           </nav>
         </div>
@@ -278,3 +278,23 @@ function lkInitThemeToggle() {
 // already exist: build the header straight away to avoid a layout jump.
 if (document.getElementById('lk-nav') || document.readyState !== 'loading') lkInjectComponents();
 else document.addEventListener('DOMContentLoaded', lkInjectComponents);
+
+/* Buttons and links name the function they run in a data-on-click,
+   data-on-input or data-on-change attribute. The content security policy
+   blocks inline onclick="…" handlers, so one listener here runs them. */
+(function () {
+  function run(e) {
+    var attr = 'data-on-' + e.type;
+    var el = e.target && e.target.closest ? e.target.closest('[' + attr + ']') : null;
+    if (!el) return;
+    var fn = window[el.getAttribute(attr)];
+    if (typeof fn !== 'function') return;
+    if (e.type === 'click' && el.tagName === 'A') e.preventDefault();
+    fn.call(el, el, e);
+  }
+  /* The 404 page's Go Back button. Without a previous page it goes home. */
+  window.goBack = function () { if (history.length > 1) history.back(); else location.href = '/'; };
+  ['click', 'input', 'change'].forEach(function (type) {
+    document.addEventListener(type, run);
+  });
+})();
