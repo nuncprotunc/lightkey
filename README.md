@@ -38,10 +38,10 @@ Code: MIT (see [LICENSE](LICENSE)). Content: CC BY 4.0 (see [LICENSE-CONTENT.md]
 
 ## Citation
 
-Spudvilas-Powell, J. (2026). *Making an FOI Request: A LightKey Legal Pathway* (Alpha 0.2.1). Zenodo. https://doi.org/10.5281/zenodo.20302674
+Spudvilas-Powell, J. (2026). *Making an FOI request: A LightKey legal pathway* (Alpha 0.2.1). Zenodo. https://doi.org/10.5281/zenodo.20302674
 
-Spudvilas-Powell, J. (2026). *Challenging an FOI Decision: A LightKey Legal Pathway* (Alpha 0.1.1). Zenodo. https://doi.org/10.5281/zenodo.24931008
+Spudvilas-Powell, J. (2026). *Challenging an FOI decision: A LightKey legal pathway* (Alpha 0.1.1). Zenodo. https://doi.org/10.5281/zenodo.24931008
 
-Spudvilas-Powell, J. (2026). *Going to a Tribunal: A LightKey Legal Pathway* (Alpha 0.1). Zenodo. https://doi.org/10.5281/zenodo.24929564
+Spudvilas-Powell, J. (2026). *Going to a tribunal: A LightKey legal pathway* (Alpha 0.1). Zenodo. https://doi.org/10.5281/zenodo.24929564
 
 ORCID: [0009-0000-0945-0380](https://orcid.org/0009-0000-0945-0380)
