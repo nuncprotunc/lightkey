@@ -65,6 +65,10 @@ The public rule is on `/corrections/` and in `/legal/` section 3.
   Say what was wrong in plain words. Do not restate the rule there: the pathway is the one place
   for the rule.
 - **Do not list** clearer wording or a repaired link.
+- **Copies.** Fix the text on this site (the canonical copy). A fix that changes a deposited file
+  (a pathway PDF, the position paper) goes out as a new Zenodo version (see "Releasing a new
+  version"). Every other copy (a LinkedIn or Bluesky post, a page on another site) gets one dated
+  line that links to `/corrections/`, and nothing else: no rewrite, no second note.
 - **A rule change is an update, not a correction.** Change the page and its "Checked" date.
 - Keep the page at the reading level of the pathways (WCAG 3.1.5).
 
