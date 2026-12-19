@@ -1530,3 +1530,8 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 @media print { .pv-switch-wrap, .pv-tiles { display: none !important; } [data-pv-view] ol[data-pv] { display: block !important; } }
 .pv-tile.s-keystone .pv-tile__tag { background: var(--surface-raised); color: color-mix(in srgb, var(--strand-keystone) 55%, #000); }
 :root[data-theme="dark"] .pv-tile.s-keystone .pv-tile__tag { background: var(--surface); color: var(--text); }
+/* A step that doesn't happen in the chosen state or territory */
+.pv-tile.is-skipped { background: var(--surface); border-style: dashed; border-left-style: solid; border-left-color: var(--border); }
+.pv-tile.is-skipped .pv-tile__icon { color: var(--text-soft); }
+.pv-tile.is-skipped .pv-tile__text, .pv-tile.is-skipped .pv-tile__tag { display: none; }
+.pv-tile__skip { flex: 1; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--text); }

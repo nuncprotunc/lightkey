@@ -75,6 +75,10 @@
       h3.focus({ preventScroll: true });
       try { history.replaceState(null, '', '#' + h3.id); } catch (err) {}
     });
+    var skip = document.createElement('span');
+    skip.className = 'pv-tile__skip';
+    skip.hidden = true;
+    a.insertBefore(skip, a.querySelector('.pv-tile__tag'));
     item.appendChild(a);
     tiles.appendChild(item);
   });
@@ -82,6 +86,24 @@
   var legend = root.querySelector('[class$="-legend"]');
   (legend || list).parentNode.insertBefore(wrap, legend || list);
   list.parentNode.insertBefore(tiles, list);
+
+  // Steps that don't happen in the chosen state or territory are dimmed and say where to go
+  function markSkips() {
+    var on = document.querySelector('input[name="jx"]:checked');
+    var st = on ? on.value : '';
+    steps.forEach(function (li, i) {
+      var note = st ? li.querySelector('[data-s="' + st + '"][data-pv-skip]') : null;
+      var a = tiles.children[i].firstChild;
+      var tag = a.querySelector('.pv-tile__skip');
+      a.classList.toggle('is-skipped', !!note);
+      tag.hidden = !note;
+      tag.textContent = note ? note.getAttribute('data-pv-skip') : '';
+    });
+  }
+  document.addEventListener('change', function (e) {
+    if (e.target && e.target.name === 'jx') markSkips();
+  });
+  markSkips();
 
   function setView(v, remember) {
     root.setAttribute('data-pv-view', v);
