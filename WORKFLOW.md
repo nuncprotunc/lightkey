@@ -204,3 +204,5 @@ The accessibility statement on the legal page is a claim about the site as teste
 - **Once a year, and after a major change:** repeat the hand checks the statement lists, then update both dates in the paragraph that begins "This is a claim about the site as it was tested".
 - **New outside services** (an embed, a widget, a font from elsewhere): test them before they go live, and say in the statement if they do not conform.
 
+
+- **Pathway views.** Every pathway offers "View as: Tiles / Step-by-step". On the review and tribunal pathways the tiles are built by `js/pathway-views.js` from the steps (`ol[data-pv]` inside `[data-pv-root]`), so edit the steps only. Tiles are an at-a-glance map; each opens its step. Steps carry one border, and colour sits on the step number.
