@@ -1,0 +1,47 @@
+name: Links
+
+# Checks every link on the site: pages within LightKey (including #section
+# anchors) and every outside address (tribunals, regulators, legislation).
+# Runs on every pull request that changes a page, every Monday, and on demand.
+# A broken link fails the run, so GitHub emails the owner on the weekly sweep.
+on:
+  pull_request:
+    paths: ['**.html', 'js/**', '.github/workflows/links.yml']
+  schedule:
+    - cron: '17 21 * * 0'   # Monday 8:17am in Melbourne (summer time)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every link
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          format: markdown
+          output: lychee-report.md
+          jobSummary: true
+          args: >-
+            --root-dir ${{ github.workspace }}
+            --index-files index.html
+            --fallback-extensions html
+            --include-fragments
+            --exclude-path _layouts --exclude-path print --exclude-path node_modules
+            --exclude '^mailto:' --exclude '^tel:'
+            --max-concurrency 8 --max-retries 3 --retry-wait-time 5 --timeout 30
+            --accept '200..=299,429'
+            --user-agent 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 (LightKey link check; research@glasscase.org)'
+            --no-progress
+            './**/*.html' 'js/components.js'
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: lychee-report.md
