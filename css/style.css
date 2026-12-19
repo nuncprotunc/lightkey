@@ -1481,3 +1481,10 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 
 /* Wayfinding: the home page's "Find your pathway" list and the FOI hub (Dec 2026). */
 .find-more, .foi-more { margin: 24px 0 0; }
+.foi-journey .step { padding-bottom: 28px; }
+.foi-journey .step__detail { padding-bottom: 0; }
+.foi-journey__path { margin: 16px 0 18px; font-size: 15px; color: var(--text-soft); }
+.foi-journey__path b { color: var(--text); }
+.foi-journey__go { margin-top: auto; }
+.foi-journey .step__num { background: var(--surface); }
+.foi-journey + .foi-more { margin-top: 32px; }
