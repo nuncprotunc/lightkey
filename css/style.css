@@ -1481,4 +1481,3 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 
 /* Wayfinding: the home page's "Find your pathway" list and the FOI hub (Dec 2026). */
 .find-more, .foi-more { margin: 24px 0 0; }
-.index + .steps-label { margin-top: 56px; }
