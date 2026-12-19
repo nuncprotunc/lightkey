@@ -1478,3 +1478,7 @@ main .corr-log li li + li { margin-top: 8px; }
 main .gloss-section > .gloss { border-top: 0; }
 main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden]):not(:has(~ div:not([hidden]))) { border-bottom: 0; }
 .gloss__missing { border-top: 0; }
+
+/* Wayfinding: the home page's "Find your pathway" list and the FOI hub (Dec 2026). */
+.find-more, .foi-more { margin: 24px 0 0; }
+.index + .steps-label { margin-top: 56px; }

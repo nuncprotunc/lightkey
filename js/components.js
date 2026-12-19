@@ -83,10 +83,9 @@ const LK = {
         </a>
         <button type="button" class="toggle menu-button" id="lkMenuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
         <nav class="site-nav" id="siteNav" aria-label="Primary">
-          <a href="/position/" data-nav="position">Position Paper</a>
+          <a href="/foi/" data-nav="foi">Freedom of Information</a>
           <a href="/pathways/" data-nav="pathways">Pathways</a>
-          <span class="site-nav__soon">Guides <span class="soon">Building</span></span>
-          <span class="site-nav__soon">About <span class="soon">Building</span></span>
+          <a href="/position/" data-nav="position">Position Paper</a>
           <span class="site-nav__rule" aria-hidden="true"></span>
           <a href="https://glasscase.org">GlassCase</a>
         </nav>
@@ -122,8 +121,9 @@ const LK = {
             <div class="site-footer__col">
               <h2>Site</h2>
               <a href="/">Home</a>
-              <a href="/position/">Position Paper</a>
+              <a href="/foi/">Freedom of Information</a>
               <a href="/pathways/">Pathways</a>
+              <a href="/position/">Position Paper</a>
             </div>
             <div class="site-footer__col">
               <h2>Pathways</h2>

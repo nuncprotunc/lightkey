@@ -2,6 +2,8 @@
 # Old page addresses go permanently (301) to the clean address.
 /corrections/index.html /corrections/ 301
 /corrections /corrections/ 301
+/foi/index.html /foi/ 301
+/foi /foi/ 301
 /glossary/index.html /glossary/ 301
 /glossary /glossary/ 301
 /index.html / 301

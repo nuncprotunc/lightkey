@@ -115,7 +115,7 @@ function longLines(limit) {
   const bad = []; const list = pages(); const themesSeen = new Set();
 
   const open = async (width, store) => {
-    const ctx = await browser.newContext({ viewport: { width, height: 900 } });
+    const ctx = await browser.newContext({ viewport: { width, height: 900 }, bypassCSP: true });
     await ctx.addInitScript(s => { try { localStorage.setItem('analytics_consent', 'declined'); for (const k in s) localStorage.setItem(k, s[k]); } catch (e) {} }, store);
     await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, route => route.abort());
     return ctx;

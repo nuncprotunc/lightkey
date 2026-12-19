@@ -26,6 +26,7 @@ Every new page or element reuses what the site already has, so the sites look an
 - Never centre pill text by nudging padding or line-height. The "Pill labels: optical centring" part of `css/style.css` (section 8) trims every pill label to its cap height and centres it. If a page really needs a new pill class, add it there.
 - Use regular same-tab links within and between jayspudvilas.com, glasscase.org and lightkey.org. Keep email, phone and download links native. For a link to another website, use `target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab."`. The WCAG badge in the footer is the one exception: it links to W3C's explanation in the same tab, so no arrow sits beside the logo. Each page keeps one hidden `<span id="new-tab-note" hidden>Opens in a new tab.</span>`, and `css/new-tab.css` draws the arrow from `fonts/link-mark.woff2`; the accessibility statement explains the arrow, so pages carry no visible key. Apply the same rule to links created by scripts. Markdown files are served as plain text, not as web pages, so keep reader-facing content in HTML. Run `python3 scripts/check-link-targets.py` after editing links.
 - Add every new page to `sitemap.xml`.
+- Wayfinding: visitors arrive with a situation, not a format. The home page's "Find your pathway" list and the topic hubs (`/foi/`) phrase each choice as what is happening to the reader. A topic gets a hub only when it has three or more items or items that form a sequence; until then its pathway is linked straight from the home page. Keep "Building" items out of the header: a menu link must lead somewhere. A hub routes to pathways and says nothing about the law that its pathways do not already say.
 - Sources on a pathway: keep the "Checked" line and the sentence naming the Act in view, and put the list of pages in `<details class="src-more">` (styled in `css/style.css`), closed. The summary says how many pages. History of corrections goes on `/corrections/`, not in the "Checked" line.
 - Menus: every site menu follows one order on all three sites: Home, then the header's pages in the header's order, then Glossary, Corrections and Use, Privacy & Legal, then the sister sites in the header's order. A site menu is the footer in `js/components.js` or any `<nav>` in a page that repeats two or more header links (the 404 page, a no-script menu), and it must hold every header link. Other links (a home-page section, a pathway, a social site) can sit anywhere. When a page is added to the header, add it to the footer, the 404 page and any no-script menu. `python3 scripts/check-link-targets.py` fails if a menu is out of order or missing a link.
 - Sitemap: `sitemap.xml` lists every page that is not marked noindex, and each `<lastmod>` is no earlier than the last change to that page. Change the date when you change a page. The same check fails if a page is missing or a date is stale.
@@ -124,6 +125,10 @@ needs no styles of its own.
   that: "a list starts here". A light rule sits under every row. Prose
   sections and feature blocks get no opening rule. Colour does not replace
   the rule: a special item is marked with its pill, not a coloured rule.
+- **One rule per edge.** When a list or table starts a section, the
+  section's heavy rule is its opening rule, so the list drops its own. When
+  another heavy rule follows (the next section, or the edge of a fold), the
+  last row drops its light rule. Two lines never stack with nothing between.
 - **One label column.** Every label-and-value list uses `--kv-label` (180px).
   On phones the label sits above the value.
 - **Text reaches the edge.** Text inside a table, box, fold or legal section
