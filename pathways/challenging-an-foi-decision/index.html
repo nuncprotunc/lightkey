@@ -63,7 +63,7 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261206">
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261219-foi3">
+<link rel="stylesheet" href="/css/style.css?v=20261219-views1">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <link rel="stylesheet" href="/css/jurisdictions.css?v=20261202b">
 <link rel="stylesheet" href="/css/pathway-print.css?v=20261208a" media="print">
@@ -217,6 +217,16 @@
   .lk-crumbs ol { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 0; padding: 0; list-style: none; }
   .lk-crumbs li + li::before { content: "/"; margin-right: 8px; }
   @media print { .lk-crumbs { display: none; } }
+
+  /* Calmer steps (Dec 2026): one border per step; colour sits on the number only. */
+  .rv-step__card { border-left-width: 1px; border-left-color: var(--border); }
+  .rv-step__head .rv-icon { color: var(--text-soft); }
+  .rv-tag { padding: 0; background: none; border-radius: 0; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .rv-tag, .rv-step__state b { color: var(--text-soft); }
+  .rv-step__state { margin-top: 10px; padding: 0; background: none; }
+  .rv-step__state b { margin-right: 4px; }
+  .rv-contact { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+  @media (max-width: 640px) { .rv-tag { margin-left: 34px; } .rv-step__state { margin-left: 0; margin-right: 0; } }
 </style>
 </head>
 <body>
@@ -307,7 +317,7 @@
 
   <div class="rv-wrap">
     <div class="rv-layout">
-      <div class="rv-main">
+      <div class="rv-main" data-pv-root>
         <section aria-labelledby="flow-title">
           <h2 class="rv-h2" id="flow-title">The pathway</h2>
           <p class="rv-sub">Most reviews follow these steps. Some places skip one.</p>
@@ -317,7 +327,7 @@
             <span><i style="background:var(--strand-timeline)"></i>Timeline</span>
             <span><i style="background:var(--strand-decision)"></i>Decision</span>
           </div>
-          <ol class="rv-flow">
+          <ol class="rv-flow" data-pv>
       <li class="rv-step s-decision">
         <span class="rv-step__num" aria-hidden="true">1</span>
         <div class="rv-step__card">
@@ -550,5 +560,6 @@
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/components.js?v=20261219-foi1"></script>
 <script src="/js/pathway-print.js?v=20261203e" defer></script>
+<script src="/js/pathway-views.js?v=20261219a" defer></script>
 </body>
 </html>
