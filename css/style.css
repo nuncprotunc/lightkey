@@ -1535,3 +1535,6 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 .pv-tile.is-skipped .pv-tile__icon { color: var(--text-soft); }
 .pv-tile.is-skipped .pv-tile__text, .pv-tile.is-skipped .pv-tile__tag { display: none; }
 .pv-tile__skip { flex: 1; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--text); }
+
+/* Break lines at better places: avoids a lone word or a split phrase on the last line */
+p, li, dd, dt { text-wrap: pretty; }
