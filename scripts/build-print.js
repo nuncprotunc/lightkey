@@ -59,15 +59,21 @@ const SHAPES = {
 SHAPES.rows = SHAPES.wide;   // landscape, with the steps one to a row, as Safari prints them
 
 const STATES = ['vic', 'nsw', 'qld', 'wa', 'sa', 'tas', 'act', 'nt'];
-const TOPICS = ['general', 'renting', 'money', 'guardianship', 'government', 'discrimination'];
+const TOPICS = ['general', 'renting', 'money', 'guardianship', 'government', 'discrimination', 'privacy'];
 const JX = ['cth', ...STATES];
 const PAGES = [
   { path: 'going-to-a-tribunal', short: 'trb', scope: 'main.trb', rows: true,
     choices: STATES.flatMap(s => TOPICS.map(c => ({ file: `${s}-${c}`, pick: [`#st-${s}`, `#c-${c}`], css: `:has(#st-${s}:checked):has(#c-${c}:checked)` }))) },
   { path: 'making-an-foi-request', short: 'foi', scope: 'main.jx:not(.rv)',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
-  { path: 'challenging-an-foi-decision', short: 'rv', scope: 'main.rv',
+  // Making a Privacy Complaint shares the review pathway's layout (main.rv.jx), so each scope names its own page
+  { path: 'challenging-an-foi-decision', short: 'rv', scope: 'main.rv.jx:not(.pc)',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
+  { path: 'making-a-privacy-complaint', short: 'pc', scope: 'main.pc',
+    choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
+  // After a Data Breach has no state to choose, so it has one PDF: all.pdf
+  { path: 'after-a-data-breach', short: 'bd', scope: 'main.bd',
+    choices: [{ file: 'all', pick: [], css: '' }] },
 ];
 
 const norm = pdf => pdf.toString('latin1').replace(/\/(CreationDate|ModDate)\s*\(D:[^)]*\)/g, '').replace(/\/ID\s*\[\s*<[0-9A-Fa-f]*>\s*<[0-9A-Fa-f]*>\s*\]/g, '');

@@ -245,6 +245,8 @@
     text-wrap: pretty;
   }
   .legal-table .legal-what { margin-top: 12px; border-top: 3px solid var(--line); }
+  /* Relaxed reading caps each row like the "What" row, so no line runs past 80 characters */
+  body.reading-relaxed .legal-table td { max-width: 68ch; }
   .legal-table .legal-what::before { content: "What"; content: "What" / ""; }
   .legal-table td::before { content: attr(data-label); content: attr(data-label) / ""; }
   .legal-table .legal-what::before, .legal-table td::before { padding-right: 24px; font-size: 15px; font-weight: 700; color: var(--text); }
@@ -283,7 +285,7 @@
   <noscript>
     <nav class="lk-nav-fallback" aria-label="Site navigation">
       <a href="#main">Skip to content</a>
-      <a href="/">LightKey home</a> · <a href="/foi/">Freedom of information</a> · <a href="/pathways/">Pathways</a> · <a href="/position/">Position paper</a> · <a href="/glossary/">Glossary</a> · <a href="/corrections/">Corrections</a> · <a href="/legal/">Privacy and terms</a> · <a href="https://glasscase.org">GlassCase</a>
+      <a href="/">LightKey home</a> · <a href="/foi/">Freedom of information</a> · <a href="/privacy/">Privacy</a> · <a href="/pathways/">Pathways</a> · <a href="/position/">Position paper</a> · <a href="/glossary/">Glossary</a> · <a href="/corrections/">Corrections</a> · <a href="/legal/">Privacy and terms</a> · <a href="https://glasscase.org">GlassCase</a>
     </nav>
   </noscript>
 </div>
@@ -295,7 +297,7 @@
   <h1 id="legal-title">Use, Privacy &amp;&nbsp;Legal</h1>
   <div class="page-head__side">
     <p class="page-head__lede">Plain-English notes on how this site works. What the content is (and isn't), how we handle your information, and the basics on copyright and law.</p>
-    <p class="legal-updated" data-updated="self">Last updated: 19 December 2026</p>
+    <p class="legal-updated" data-updated="self">Last updated: 20 December 2026</p>
     <nav class="notice-switch" aria-label="Legal notices for each site"><span>Legal notices</span><a href="https://jayspudvilas.com/legal/">jayspudvilas.com<span class="visually-hidden"> legal notice</span></a><a href="https://glasscase.org/legal">GlassCase<span class="visually-hidden"> legal notice</span></a><a href="https://lightkey.org/legal/" aria-current="page">LightKey<span class="visually-hidden"> legal notice</span></a></nav>
   <span id="new-tab-note" hidden>Opens in a new tab.</span>
   </div>
@@ -449,7 +451,7 @@
 <li class="flow__route flow__route--if"><span class="flow__line" aria-hidden="true"><i class="flow__gate"></i></span><div class="flow__end"><span class="legal-tag">Only if you write</span><b>Us, by email</b><p>Your name, email address and message, held in our Google Workspace mailbox.</p></div></li>
 </ul>
 </div>
-<p class="flow__note">Each of the three sites (jayspudvilas.com, glasscase.org and lightkey.org) asks you separately and has its own analytics. Nothing is combined across them. On the tribunal pathway, analytics stay off even if you accept.</p>
+<p class="flow__note">Each of the three sites (jayspudvilas.com, glasscase.org and lightkey.org) asks you separately and has its own analytics. Nothing is combined across them. On the tribunal and privacy pages, analytics stay off even if you accept.</p>
 </figure>
 <div class="legal-table-wrap" id="data">
 <table class="legal-table" role="table">
@@ -506,6 +508,7 @@
 <p>This site saves four settings in your browser&rsquo;s local storage: your analytics choice, so the banner does not reappear; whether the dark theme is on; whether Relaxed reading is on; and the state or territory you last picked on a pathway, so the pathway opens there next time. They stay in this browser, are not sent to us and contain no personal information. Clearing this site&rsquo;s data in your browser removes them.</p>
 <p>The state or territory you pick also goes into the page address (for example <code>?s=vic</code>), so the page can be shared or printed for that place. Anyone you share the link with can see the place you picked. It can appear in your browser history. On pathways that use analytics, it may also be recorded in the page address if you accept analytics.</p>
 <p>On the tribunal pathway, the kind of case you choose (renting or discrimination, for example) is not saved and does not go into the page address, so it is not in your browser history. Google Analytics is disabled on the tribunal pathway, even if you have accepted analytics elsewhere. The pathway does not send its address as a referrer when you follow a link.</p>
+<p>The same goes for the privacy pages: the Privacy hub, After a Data Breach and Making a Privacy Complaint. Reading about a data breach or a privacy complaint can say something about you, so Google Analytics is disabled on those pages too, even if you have accepted analytics elsewhere, and they do not send their address as a referrer when you follow a link.</p>
 
 <h3 id="email">Email</h3>
 <p>Our email runs on Google Workspace, so Google stores your message for us and handles it on our behalf under its Workspace terms. If you email us, we keep the correspondence for up to 24 months. If we work together, we keep what that work needs for as long as it needs it, including records the law requires us to keep. If you ask, we will delete or de-identify what we hold about you, unless we need to keep it for one of those reasons. If we do, we will tell you what we are keeping and why.</p>
@@ -617,7 +620,7 @@
 
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/folds.js?v=20261207-flow" defer></script>
-    <script src="/js/components.js?v=20261219-foi1"></script>
+    <script src="/js/components.js?v=20261220-privacy1"></script>
 
 </body>
 </html>

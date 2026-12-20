@@ -48,6 +48,8 @@
   function pdf() {
     var page = location.pathname.replace(/^\/pathways\/|\/$/g, '');
     var s = state();
+    // A pathway with nothing to choose has a single PDF
+    if (page && document.querySelector('main[data-print-one]')) return '/print/' + page + '/all.pdf';
     if (!page || !s) return '';
     var topic = document.querySelector('input[name="trb-case"]:checked');
     return '/print/' + page + '/' + s + (topic ? '-' + topic.value : '') + '.pdf';

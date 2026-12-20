@@ -84,6 +84,7 @@ const LK = {
         <button type="button" class="toggle menu-button" id="lkMenuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
         <nav class="site-nav" id="siteNav" aria-label="Primary">
           <a href="/foi/" data-nav="foi">Freedom of Information</a>
+          <a href="/privacy/" data-nav="privacy">Privacy</a>
           <a href="/pathways/" data-nav="pathways">Pathways</a>
           <a href="/position/" data-nav="position">Position Paper</a>
           <span class="site-nav__rule" aria-hidden="true"></span>
@@ -122,6 +123,7 @@ const LK = {
               <h2>Site</h2>
               <a href="/">Home</a>
               <a href="/foi/">Freedom of Information</a>
+              <a href="/privacy/">Privacy</a>
               <a href="/pathways/">Pathways</a>
               <a href="/position/">Position Paper</a>
             </div>
@@ -130,6 +132,8 @@ const LK = {
               <a href="/pathways/making-an-foi-request/">Making an FOI Request</a>
               <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>
               <a href="/pathways/going-to-a-tribunal/">Going to a Tribunal</a>
+              <a href="/pathways/after-a-data-breach/">After a Data Breach</a>
+              <a href="/pathways/making-a-privacy-complaint/">Making a Privacy Complaint</a>
             </div>
             <div class="site-footer__col">
               <h2>More</h2>
