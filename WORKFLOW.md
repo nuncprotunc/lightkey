@@ -225,6 +225,9 @@ The accessibility statement on the legal page is a claim about the site as teste
 - `python3 scripts/test-check-rules.py` breaks the register on purpose, in memory, and expects the check to fail each time. Run it after any change to the check. Add a test for every new kind of mistake found.
 - `--gaps` lists the blanks rule by rule. `--dump PAGE PLACE [TOPIC]` prints the text the check reads.
 - A blank (`null`) means not checked yet. It never means "no". Use `n/a` where a field does not apply. Start a value with `Silent:` when the Act was read and says nothing. Write a discretion out in words. The check counts separately the blanks that matter most: a time limit with no answer on whether it can move or what happens if it is missed.
+- Every blank needs a question in `open`, keyed by field: what is still to be found out and where it was looked for. On a time limit, write `n/a: why`, never a bare `n/a`. A lead from someone else's review stays a question until the section has been read.
+- A use can name the `step` its words are in. Words on the regulator card go in `card`. `evidence` records the source field by field when one rule rests on more than one instrument (an Act for the right, tribunal rules for the time).
+- `laws` records what kind of instrument each source is. A regulator's practice (a usual 30 days) is not a section of an Act: leave the pinpoint to what the Act says and say so in the note.
 - To change a rule: read the section in the Act, change the entry and its `checked` date, change every page in `used`, then run the check.
 - `covers` lists the pages whose time and money limits are all in the register. `not_yet` lists the pages still to do.
 - Readers never see this file. It changes no page and no PDF.

@@ -15,7 +15,11 @@ cr=importlib.util.module_from_spec(spec); spec.loader.exec_module(cr)
 REG=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
 
 def broken(change):
-    reg=copy.deepcopy(REG); change(reg['rules'],reg); return cr.check(reg)['bad']
+    reg=copy.deepcopy(REG); saved=dict(cr._cache)
+    try:
+        change(reg['rules'],reg); return cr.check(reg)['bad']
+    finally:
+        cr._cache.clear(); cr._cache.update(saved)   # undo any change a test made to a page held in memory
 def setf(rid,field,value):
     def f(rules,reg): rules[rid][field]=value
     return f
@@ -25,6 +29,25 @@ def says(rid,old,new):
     return f
 def drop_rule(rid):
     def f(rules,reg): del rules[rid]
+    return f
+def step(rid,n):
+    def f(rules,reg): rules[rid]['used'][0]['step']=n
+    return f
+def blank(rid,field,keep_question=False):
+    def f(rules,reg):
+        rules[rid][field]=None
+        if not keep_question: (rules[rid].get('open') or {}).pop(field,None)
+    return f
+def question_on_filled(rid,field):
+    def f(rules,reg): rules[rid].setdefault('open',{})[field]='left over'
+    return f
+def page_loses(path,place,words):
+    """The page itself changes: these words disappear from one place's text."""
+    def f(rules,reg):
+        pg=dict(cr.page(path))
+        for k in list(pg):
+            if k[0]==place: pg[k]=pg[k].replace(cr.norm(words),'')
+        cr._cache[path]=pg
     return f
 
 TESTS=[
@@ -44,6 +67,13 @@ TESTS=[
  ("A must-or-can value that is not allowed", setf('qld-agency-45','force','will'), "force"),
  ("A checked date that is not a date", setf('nt-ntcat-cap','checked','last week'), "not a date"),
  ("A checked date in the future", setf('nt-ntcat-cap','checked','2031-01-01'), "in the future"),
+ ("The words are on the page, but in a different step", step('qld-qcat-referral',3), "does not say"),
+ ("Earlier swapped for later in the recorded words", says('qld-oic-12-months','whichever came first','whichever came later'), "does not say"),
+ ("The page drops one of the two NT triggers", page_loses('pathways/making-a-privacy-complaint/index.html','nt',"and the mediator's certificate"), "does not say"),
+ ("The page changes a period and the register does not (60 days to 90 days)", page_loses('pathways/making-a-privacy-complaint/index.html','vic',"60 days from getting OVIC's notice"), "does not say"),
+ ("A blank with no question recorded", blank('vic-vcat-referral','if_late'), "blank with no question"),
+ ("A question left on a field that now has a value", question_on_filled('wa-sat-review','moves'), "has a value"),
+ ("'n/a' on a time limit with no reason", setf('tas-ombudsman-6-months','review','n/a'), "n/a with no reason"),
 ]
 
 def main():

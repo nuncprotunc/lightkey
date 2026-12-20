@@ -10,8 +10,11 @@ What the check ties together, and what it cannot:
   - every number in a rule's 'period' (28 days, $60,000) must sit inside the 'says' phrases of
     every page that uses the rule, so the recorded period cannot drift from the page;
   - every time or money limit on a covered page must sit inside some rule.
+  - where a use names a step, its phrases must be in that step for that place, not just on the page;
+  - a blank (null) must carry a question in 'open', and on a time limit 'n/a' must carry a reason.
   It cannot tell whether who, must or can, starts, moves, if_late or review are right.
   Those rest on a person reading the section, and on the 'checked' date.
+A pass means the pages and the register agree. It is not a legal sign-off.
 scripts/test-check-rules.py breaks the register on purpose and expects this check to fail.
 """
 import json, re, sys, datetime
@@ -35,24 +38,28 @@ class Page(HTMLParser):
     """Collects the text shown for each place, and for each place and topic."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.stack=[]; self.text={}; self.skip=0
+        self.stack=[]; self.text={}; self.skip=0; self.nstep=0
     def handle_starttag(self,tag,attrs):
         if tag in VOID: return
-        a=dict(attrs)
-        self.stack.append((tag,a.get('data-s'),a.get('data-c')))
+        a=dict(attrs); step=None
+        if tag=='li' and 'rv-step' in (a.get('class') or '').split():
+            self.nstep+=1; step=self.nstep
+        self.stack.append((tag,a.get('data-s'),a.get('data-c'),step))
         if tag in('script','style'): self.skip+=1
     def handle_endtag(self,tag):
         for i in range(len(self.stack)-1,-1,-1):
             if self.stack[i][0]==tag:
-                for t,_,_ in self.stack[i:]:
+                for t,*_ in self.stack[i:]:
                     if t in('script','style'): self.skip-=1
                 del self.stack[i:]; break
     def handle_data(self,data):
         if self.skip or not data.strip(): return
-        places=[p for _,s,_ in self.stack if s for p in s.split()]
-        topics=[c for _,_,c in self.stack if c]
+        places=[p for _,s,_,_ in self.stack if s for p in s.split()]
+        topics=[c for _,_,c,_ in self.stack if c]
+        steps=[n for *_,n in self.stack if n]
+        where=('step',steps[-1]) if steps else ('outside',0)   # inside a numbered step, or outside them (the cards)
         for p in set(places) or {'all'}:
-            for key in {(p,None)} | {(p,t) for t in topics}:
+            for key in {(p,None)} | {(p,t) for t in topics} | {(p,where)}:
                 self.text.setdefault(key,[]).append(data)
 
 _cache={}
@@ -85,17 +92,32 @@ def check(reg, today=None):
         if not r.get('used'): offpage.append(rid)
         for u in r.get('used',[]):
             place=u.get('place',r['place'])   # 'all' is text shown for every place
-            text=page(u['page']).get((place,u.get('topic')),'')
+            pg=page(u['page'])
+            if 'step' in u:      # the phrases must be in that numbered step; 'card' phrases outside the steps
+                text=pg.get((place,('step',u['step'])),''); where=f"{place}, step {u['step']}"
+            else:
+                text=pg.get((place,u.get('topic')),''); where=place
             for phrase in u['says']:
                 said.setdefault((u['page'],place),[]).append(norm(phrase))
                 if norm(phrase) not in text:
-                    bad.append(f"{rid}: {u['page']} ({place}) does not say: {phrase}")
-            words=' | '.join(norm(p) for p in u['says'])
+                    bad.append(f"{rid}: {u['page']} ({where}) does not say: {phrase}")
+            for phrase in u.get('card',[]):
+                said.setdefault((u['page'],place),[]).append(norm(phrase))
+                if norm(phrase) not in pg.get((place,('outside',0)),''):
+                    bad.append(f"{rid}: {u['page']} ({place}, outside the steps) does not say: {phrase}")
+            words=' | '.join(norm(p) for p in u['says']+u.get('card',[]))
             for n in numbers:
                 if not re.search(r'(?<![\d,$])'+re.escape(n)+r'(?![\d,])', words):
                     bad.append(f"{rid}: the period '{r['period']}' is not in what {u['page']} ({place}) is recorded as saying")
         blank=[f for f in NEED if r.get(f) in (None,'')]
         if blank: gaps[rid]=blank
+        for f in blank:          # a blank must say what is still to be found out
+            if not (r.get('open') or {}).get(f): bad.append(f"{rid}: '{f}' is blank with no question in 'open'")
+        for f in (r.get('open') or {}):
+            if r.get(f) not in (None,''): bad.append(f"{rid}: 'open' has a question for '{f}', but '{f}' has a value")
+        if r.get('kind')=='time limit':   # on a time limit, 'does not apply' needs its reason
+            for f in ('starts','moves','if_late','review','section'):
+                if r.get(f)=='n/a': bad.append(f"{rid}: '{f}' is n/a with no reason (write 'n/a: why')")
         # The blanks that matter most: a time limit with no answer on whether it can move or what happens if it is missed
         if r.get('kind')=='time limit':
             hard=[f for f in ('moves','if_late') if r.get(f) in (None,'')]
@@ -107,7 +129,7 @@ def check(reg, today=None):
     # Coverage: every time limit and money limit a covered page shows should sit inside a rule.
     loose=[]; todo=[]
     for path in reg['covers']:
-        for (place,topic),text in sorted(page(path).items(), key=lambda kv:(kv[0][0],kv[0][1] or '')):
+        for (place,topic),text in sorted(page(path).items(), key=lambda kv:(kv[0][0],str(kv[0][1] or ''))):
             if topic is not None: continue
             have=' | '.join(said.get((path,place),[]))
             miss=sorted({m.group(0) for m in MENTION.finditer(text) if norm(m.group(0)) not in have})
@@ -127,7 +149,8 @@ def main():
     print(f"{len(rules)} rules, {len(laws)} laws.")
     print(f"Pages against the register: {'all match' if not f['bad'] else str(len(f['bad']))+' PROBLEMS'}")
     for b in f['bad']: print('  FAIL', b)
-    print(f"Rules with a blank field: {len(f['gaps'])} of {len(rules)}")
+    nopen=sum(len(r.get('open') or {}) for r in rules.values())
+    print(f"Rules with a blank field: {len(f['gaps'])} of {len(rules)}. Each blank carries its open question ({nopen} questions).")
     count={}
     for fs in f['gaps'].values():
         for x in fs: count[x]=count.get(x,0)+1
@@ -145,6 +168,11 @@ def main():
     print(f"Laws with no version recorded: {sum(1 for l in laws.values() if not l.get('version_read'))} of {len(laws)}")
     for t in f['todo']: print('  TO DO', t)
     for d in f['due']: print('  DUE', d)
+    if show:
+        print('Open questions:')
+        for rid,r in rules.items():
+            for k,q in (r.get('open') or {}).items(): print(f"  {rid} / {k}: {q}")
+    if not f['bad']: print("The pages and the register agree. This is not a legal sign-off: see the open questions and the rules not yet read in the Act.")
     return 1 if f['bad'] else 0
 
 if __name__=='__main__': sys.exit(main())

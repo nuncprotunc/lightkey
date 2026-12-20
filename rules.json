@@ -31,79 +31,114 @@
   "cth-privacy-1988": {
    "title": "Privacy Act 1988 (Cth)",
    "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
-   "version_read": null,
+   "version_read": "Compilation of 10 December 2026 (C2026C00555)",
    "read_on": "2026-12-20",
-   "how": "Section 96 read on the official site. The compilation number was not recorded. Other federal rules rest on OAIC and ART pages."
+   "how": "Sections 6D, 20K, 36, 40(1A), 41, 52, 55A, 62 and 96 and Schedule 2 clauses 7 and 14 read on the Federal Register of Legislation.",
+   "kind": "Act"
   },
   "vic-pdp-2014": {
    "title": "Privacy and Data Protection Act 2014 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014",
    "version_read": null,
    "read_on": "2026-12-20",
-   "how": "Not opened. Rules rest on OVIC and VCAT pages and AustLII extracts."
+   "how": "Not opened. Rules rest on OVIC and VCAT pages and AustLII extracts.",
+   "kind": "Act"
   },
   "nsw-ppip-1998": {
    "title": "Privacy and Personal Information Protection Act 1998 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133",
    "version_read": null,
    "read_on": "2026-12-20",
-   "how": "Not opened: the NSW legislation site refused the tools used. Rules rest on IPC fact sheets."
+   "how": "Not opened: the NSW legislation site refused the tools used. Rules rest on IPC fact sheets.",
+   "kind": "Act"
   },
   "nsw-ncat-rules-2014": {
    "title": "Civil and Administrative Tribunal Rules 2014 (NSW)",
    "url": null,
    "version_read": null,
    "read_on": "2026-12-20",
-   "how": "Rule 24 read in the amending rule as made, not in the rules as in force."
+   "how": "Rule 24 read in the amending rule as made, not in the rules as in force.",
+   "kind": "Rules"
   },
   "qld-ip-2009": {
    "title": "Information Privacy Act 2009 (Qld)",
    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-014",
-   "version_read": null,
+   "version_read": "Version in force from 29 October 2026 (from the address of the whole-Act view)",
    "read_on": "2026-12-20",
-   "how": "Read on the official site, in the version with the July 2025 changes. The reprint date was not recorded."
+   "how": "Sections 164A, 166, 166A, 168, 175, 175A, 176 and 178 read in the whole-Act view on the official site.",
+   "kind": "Act"
   },
   "wa-pris-2024": {
    "title": "Privacy and Responsible Information Sharing Act 2024 (WA)",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147470.html",
-   "version_read": "Official version as at 1 July 2026",
+   "version_read": "Official version 00-g0-03, in force from 1 July 2026",
    "read_on": "2026-12-20",
-   "how": "Read on the official site."
+   "how": "Sections 2, 90, 93 to 105 and 223 to 227 read in the official HTML version.",
+   "kind": "Act"
   },
   "sa-ipps": {
    "title": "Privacy in South Australia (administrative scheme, no Act)",
    "url": null,
    "version_read": null,
    "read_on": "2026-12-20",
-   "how": "State Records and Privacy Committee pages."
+   "how": "The Privacy Committee's complaint page on the State Records site, read 20 December 2026. It rests the scheme on the Information Privacy Principles Instruction.",
+   "kind": "Administrative instruction and guidance"
   },
   "tas-pip-2004": {
    "title": "Personal Information Protection Act 2004 (Tas)",
    "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046",
    "version_read": "Current version on the official site; the authorised version listed there is dated 5 September 2024",
    "read_on": "2026-12-20",
-   "how": "Sections 17A to 22 read in the whole-Act view on the official site."
+   "how": "Sections 17A to 22 read in the whole-Act view on the official site.",
+   "kind": "Act"
   },
   "act-ip-2014": {
    "title": "Information Privacy Act 2014 (ACT)",
    "url": "https://www.legislation.act.gov.au/a/2014-24/",
    "version_read": "R13, effective 16 December 2025",
    "read_on": "2026-12-20",
-   "how": "Official PDF of the current republication. First read in R11, which ended 12 September 2025; reread in R13 the same day. Sections 39, 46 and 47 are unchanged. Section 45 was replaced by A2025-22."
+   "how": "Official PDF of the current republication. First read in R11, which ended 12 September 2025; reread in R13 the same day. Sections 39, 46 and 47 are unchanged. Section 45 was replaced by A2025-22.",
+   "kind": "Act"
   },
   "nt-info-2002": {
    "title": "Information Act 2002 (NT)",
    "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
    "version_read": "As in force at 1 June 2026",
    "read_on": "2026-12-20",
-   "how": "Read on the official site."
+   "how": "Sections 104 to 115, 129 and 154 read in the official PDF.",
+   "kind": "Act"
   },
   "wa-sat-rules-2004": {
    "title": "State Administrative Tribunal Rules 2004 (WA)",
    "url": null,
    "version_read": "Official version as at 16 August 2025",
    "read_on": "2026-12-20",
-   "how": "Rules 9 and 10 read in the official PDF."
+   "how": "Rules 9 and 10 read in the official PDF.",
+   "kind": "Rules"
+  },
+  "cth-art-act-2024": {
+   "title": "Administrative Review Tribunal Act 2024 (Cth)",
+   "kind": "Act",
+   "url": "https://www.legislation.gov.au/C2024A00040/latest/text",
+   "version_read": null,
+   "read_on": "2026-12-20",
+   "how": "Not read. Section headings seen (s 18 When to apply, s 19 Tribunal may extend period) and the ART extension-of-time form, which cites s 19."
+  },
+  "cth-art-rules-2024": {
+   "title": "Administrative Review Tribunal Rules 2024 (Cth)",
+   "kind": "Rules",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-20",
+   "how": "Not read. A search extract of the rules as made says the general period ends 28 days after notice is given."
+  },
+  "cth-cr-code-2025": {
+   "title": "Privacy (Credit Reporting) Code 2025",
+   "kind": "Registered code",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-20",
+   "how": "Not opened. Named by an outside audit as the source of the 5 business days."
   }
  },
  "rules": {
@@ -119,12 +154,13 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "cth-privacy-1988",
-   "section": null,
+   "section": "40(1A), 41(2)",
    "basis": "regulator",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "hear nothing for 30 days"
      ]
@@ -132,11 +168,13 @@
     {
      "page": "pathways/after-a-data-breach/index.html",
      "place": "all",
+     "step": 7,
      "says": [
       "hear nothing for 30 days"
      ]
     }
-   ]
+   ],
+   "note": "The Act makes complaining to the respondent first a condition of investigation, unless that was not appropriate (s 40(1A)), and lets the OAIC hold off while the respondent has not had an adequate opportunity (s 41(2)). The 30 days is OAIC practice, not in the Act."
   },
   "cth-oaic-12-months": {
    "place": "cth",
@@ -145,19 +183,22 @@
    "who": "the OAIC",
    "force": "can",
    "period": "12 months",
-   "starts": "From when you found out.",
+   "starts": "From when you became aware of the act or practice, counted to the day you complain.",
    "moves": "Discretion: the OAIC can still take a late complaint.",
    "if_late": "The OAIC can decline the complaint.",
    "review": "Not by the ART. A court can, on legal grounds only.",
    "law": "cth-privacy-1988",
-   "section": null,
-   "basis": "regulator",
+   "section": "41(1)(c)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
-      "found out more than 12 months ago",
+      "found out more than 12 months ago"
+     ],
+     "card": [
       "12 months from finding out"
      ]
     }
@@ -171,8 +212,8 @@
    "force": "can",
    "period": "28 days (usual)",
    "starts": "From getting the determination.",
-   "moves": null,
-   "if_late": null,
+   "moves": "Yes: the ART may extend the period (ART Act s 19).",
+   "if_late": "You need the ART to extend the time. Apply for an extension with your application.",
    "review": "n/a: this is the review step",
    "law": "cth-privacy-1988",
    "section": "96",
@@ -181,12 +222,19 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
-      "usually have 28 days from getting it"
+      "usually have 28 days from getting it",
+      "Late? You can ask the ART for more time"
      ]
     }
    ],
-   "note": "Section 96 was read in the Act for which decisions the ART can review. The 28 days and the fee come from the ART website."
+   "note": "Section 96 was read in the Act for which decisions the ART can review. The 28 days and the fee come from the ART website. Section 96 itself sets no time limit. A decision under s 41 not to investigate is not in the s 96 list.",
+   "evidence": {
+    "section": "Privacy Act s 96(1)(c), read in the Act.",
+    "period": "ART Rules, general rule of 28 days after notice (search extract, rules not read).",
+    "moves": "ART Act s 19 heading and the ART's own extension-of-time form. The text of s 19 was not read."
+   }
   },
   "cth-tort-limit": {
    "place": "cth",
@@ -195,23 +243,24 @@
    "who": "you",
    "force": "must",
    "period": "1 year or 3 years",
-   "starts": "1 year from finding out, or 3 years from when it happened, whichever comes first. A different rule applies if you were under 18.",
-   "moves": null,
-   "if_late": null,
-   "review": "n/a",
+   "starts": "18 or over: the earlier of 1 year after you became aware and 3 years after the invasion. Under 18 when it happened: before your 21st birthday.",
+   "moves": "Yes: a court can allow a later start if it was not reasonable in the circumstances to start in time, but no later than 6 years after the invasion (cl 14(2) to (4)).",
+   "if_late": "You need a court order to start late (cl 14(2)).",
+   "review": "n/a: a limitation period, not a decision",
    "law": "cth-privacy-1988",
-   "section": null,
-   "basis": "regulator",
+   "section": "Schedule 2, clause 14",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "within 1 year of finding out, or 3 years of when it happened, whichever comes first"
      ]
     }
    ],
-   "note": "From the OAIC page and the Law Handbook. Schedule 2 of the Privacy Act was not opened."
+   "note": "Schedule 2 clause 14 read in the Act. The tort needs an intentional or reckless invasion (cl 7(1)(c))."
   },
   "vic-ovic-wait": {
    "place": "vic",
@@ -231,18 +280,23 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "hear nothing for 28 days"
      ]
     }
-   ]
+   ],
+   "open": {
+    "section": "The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 62(1)(c)."
+   },
+   "note": "The 28 days is OVIC practice. The 45 days to reach OVIC keeps running while you wait (vic-ovic-45-days), which step 3 says."
   },
   "vic-ovic-45-days": {
    "place": "vic",
    "kind": "time limit",
    "what": "Complaining to OVIC in time",
-   "who": "you",
-   "force": "must",
+   "who": "OVIC",
+   "force": "can",
    "period": "45 days",
    "starts": "From when you find out, not from when the organisation answers.",
    "moves": "Discretion: OVIC may decline a later complaint.",
@@ -255,13 +309,17 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
       "within 45 days of finding out",
-      "OVIC may decline a later complaint",
+      "OVIC may decline a later complaint"
+     ],
+     "card": [
       "45 days from finding out"
      ]
     }
-   ]
+   ],
+   "note": "The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 62(1)(d) rather than s 62 alone."
   },
   "vic-vcat-referral": {
    "place": "vic",
@@ -281,6 +339,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "60 days from getting OVIC's notice",
       "OVIC cannot extend the 60 days"
@@ -295,7 +354,11 @@
      "topic": "privacy"
     }
    ],
-   "note": "From OVIC's guide for respondents and the VCAT page. An outside review says a referral right also arises under s 62(4) (complaint declined) and s 66(3) (conciliation inappropriate), as well as s 71(3). To be read in the Act."
+   "note": "From OVIC's guide for respondents and the VCAT page. An outside review says a referral right also arises under s 62(4) (complaint declined) and s 66(3) (conciliation inappropriate), as well as s 71(3). To be read in the Act.",
+   "open": {
+    "if_late": "What follows a missed 60 days? OVIC says it cannot extend. Is any other route left? The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser.",
+    "review": "Is a referral a fresh hearing of the complaint, and can a refusal to refer be reviewed? The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser."
+   }
   },
   "nsw-review-6-months": {
    "place": "nsw",
@@ -315,13 +378,21 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
       "within 6 months of finding out",
-      "The agency can allow longer",
+      "The agency can allow longer"
+     ],
+     "card": [
       "6 months from finding out"
      ]
     }
-   ]
+   ],
+   "open": {
+    "if_late": "If the agency will not accept a late application, can anything be done? The NSW Act has not been opened: its site refuses the tools used. To be read in a browser.",
+    "review": "Can NCAT review a refusal to accept a late application? The NSW Act has not been opened: its site refuses the tools used. To be read in a browser.",
+    "section": "The NSW Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 53(3)(d)."
+   }
   },
   "nsw-review-60-days": {
    "place": "nsw",
@@ -341,11 +412,16 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 4,
      "says": [
       "It should finish within 60 days"
      ]
     }
-   ]
+   ],
+   "open": {
+    "moves": "Does anything postpone the right to go to NCAT after 60 days? The NSW Act has not been opened: its site refuses the tools used. To be read in a browser.",
+    "section": "The NSW Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 53(6) and (8)."
+   }
   },
   "nsw-ncat-28-days": {
    "place": "nsw",
@@ -365,6 +441,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "within 28 days of being told it",
       "28 days from the end of the 60 days, or from the result if that comes later"
@@ -378,7 +455,12 @@
      ],
      "topic": "privacy"
     }
-   ]
+   ],
+   "open": {
+    "moves": "Can NCAT extend the 28 days? Lead: Civil and Administrative Tribunal Act 2013 s 41. Not read.",
+    "if_late": "What must a late applicant show? Not read."
+   },
+   "note": "Rule 24 was read only in the amending rule as made. Read the rules as in force before relying on this."
   },
   "nsw-ncat-cap": {
    "place": "nsw",
@@ -398,11 +480,16 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "up to $40,000"
      ]
     }
-   ]
+   ],
+   "open": {
+    "review": "What is the appeal route from an NCAT order? Leads: Civil and Administrative Tribunal Act 2013 ss 32 and 80 and Schedule 3. Not read.",
+    "section": "The NSW Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 55(2)(a), (4) and (4A). The $40,000 may be conditional."
+   }
   },
   "qld-agency-45": {
    "place": "qld",
@@ -411,20 +498,21 @@
    "who": "the agency",
    "force": "must",
    "period": "45 business days",
-   "starts": "From your complaint.",
-   "moves": "Yes: the agency can ask you for more time, and you can say no.",
+   "starts": "After the day the agency receives the complaint (s 164A(1)(a)).",
+   "moves": "Yes: before the period ends the agency may ask for a further stated period, more than once. It may keep considering the complaint until you refuse or that further period ends (s 164A(2) to (4)).",
    "if_late": "You can go to the OIC.",
-   "review": "n/a",
+   "review": "n/a: a time for the agency to respond, not a decision",
    "law": "qld-ip-2009",
-   "section": "164A, 166A",
+   "section": "164A",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "45 business days to answer",
-      "It can ask you for more time, and you can say no"
+      "It can ask you for more time. It gets that time unless you say no"
      ]
     }
    ]
@@ -438,22 +526,28 @@
    "period": "12 months",
    "starts": "From finding out.",
    "moves": "Yes: the agency can agree to a later complaint if that is reasonable.",
-   "if_late": null,
+   "if_late": "Ask the agency to agree to a longer period. It may, if satisfied that is reasonable (s 166A(2)).",
    "review": null,
    "law": "qld-ip-2009",
-   "section": "166A",
+   "section": "166A(1)(d), (2)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
       "within 12 months of finding out",
-      "It can agree to a later complaint if that is reasonable",
+      "It can agree to a later complaint if that is reasonable"
+     ],
+     "card": [
       "12 months from finding out, to complain to the agency"
      ]
     }
-   ]
+   ],
+   "open": {
+    "review": "If the agency will not agree to a longer period, can that be challenged, and can the OIC still take the complaint? Section 166(3)(a) needs a complaint first made under s 166A."
+   }
   },
   "qld-oic-12-months": {
    "place": "qld",
@@ -467,17 +561,21 @@
    "if_late": "The OIC may refuse the complaint.",
    "review": null,
    "law": "qld-ip-2009",
-   "section": "168",
+   "section": "168(1)(f)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
       "12 months have passed since the agency answered, or since its time to answer ran out, whichever came first"
      ]
     }
-   ]
+   ],
+   "open": {
+    "review": "The Act as read gives no review of a decision to decline (s 168). Is judicial review the only route?"
+   }
   },
   "qld-oic-no-wait": {
    "place": "qld",
@@ -489,14 +587,15 @@
    "starts": "As soon as you think the agency's answer is not good enough.",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": "n/a",
+   "review": "n/a: a condition for complaining, not a decision",
    "law": "qld-ip-2009",
-   "section": "166",
+   "section": "166(3)(b)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 4,
      "says": [
       "You don't have to wait out the 45 business days"
      ]
@@ -511,16 +610,17 @@
    "force": "can",
    "period": "20 business days",
    "starts": "From the date on the OIC's notice.",
-   "moves": "Yes: you can ask the OIC for more time.",
-   "if_late": null,
+   "moves": "Yes: the OIC may extend the time if you ask and it is satisfied that is reasonable in all the circumstances (s 175A(2)). Silent: the Act does not say whether it can extend after the 20 business days have passed.",
+   "if_late": "Without an extension the time to ask for referral has passed. Ask the OIC at once.",
    "review": null,
    "law": "qld-ip-2009",
-   "section": "175A",
+   "section": "175, 175A, 176",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "20 business days from the date on the OIC's notice",
       "Ask the OIC for more time"
@@ -533,7 +633,11 @@
      ],
      "topic": "privacy"
     }
-   ]
+   ],
+   "open": {
+    "review": "Can a refusal to extend be reviewed? Not found in the sections read."
+   },
+   "note": "Once asked in time, the OIC must refer the complaint to QCAT within 20 business days (s 176(1))."
   },
   "qld-qcat-cap": {
    "place": "qld",
@@ -547,17 +651,22 @@
    "if_late": "n/a",
    "review": null,
    "law": "qld-ip-2009",
-   "section": "178",
+   "section": "178(a)(v)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 6,
      "says": [
       "up to $100,000"
      ]
     }
-   ]
+   ],
+   "open": {
+    "review": "What is the appeal route from a QCAT order, and is leave needed? QCAT Act not read."
+   },
+   "note": "For loss or damage, including injury to feelings or humiliation."
   },
   "wa-oic-wait": {
    "place": "wa",
@@ -571,18 +680,20 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "wa-pris-2024",
-   "section": null,
+   "section": "90(1)(a), (b)",
    "basis": "regulator",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "hear nothing in a reasonable time",
       "That is usually 30 days"
      ]
     }
-   ]
+   ],
+   "note": "The Act lets the OIC decline if you did not complain to the respondent first, or it has not had sufficient time (s 90(1)(a), (b)). The 30 days is OIC practice, not in the Act."
   },
   "wa-oic-12-months": {
    "place": "wa",
@@ -591,23 +702,27 @@
    "who": "the OIC",
    "force": "can",
    "period": "12 months",
-   "starts": "From when you found out, counted to the day you complain.",
+   "starts": "From the day you became aware, counted to the day the complaint is made.",
    "moves": "Discretion in the Act: the OIC may decline. The OIC's website says it cannot look at late complaints.",
    "if_late": "The OIC can decline the complaint.",
    "review": "SAT, within 28 days of the notice (wa-sat-review).",
    "law": "wa-pris-2024",
-   "section": "90",
+   "section": "90(1)(d), (4), (5)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
-      "found out more than 12 months before you complain",
+      "found out more than 12 months before you complain"
+     ],
+     "card": [
       "12 months from finding out"
      ]
     }
-   ]
+   ],
+   "note": "The OIC must give written notice of a decision to decline within 90 days after the complaint is made (s 90(4)). Some privacy principles apply only to information collected on or after the commencement day (s 223(2)); that is a question of scope, not of lateness."
   },
   "wa-oic-cap": {
    "place": "wa",
@@ -619,19 +734,21 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": "SAT (wa-sat-review).",
+   "review": "SAT can review the determination (s 105; wa-sat-review). An appeal from SAT goes to the Supreme Court under the State Administrative Tribunal Act 2004 s 105.",
    "law": "wa-pris-2024",
-   "section": "104",
+   "section": "104(2)(c), (3)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 6,
      "says": [
       "up to $75,000"
      ]
     }
-   ]
+   ],
+   "note": "For loss or damage from the interference, which may include injury to feelings and humiliation."
   },
   "wa-sat-review": {
    "place": "wa",
@@ -642,15 +759,16 @@
    "period": "28 days",
    "starts": "From the notice of the OIC's decision.",
    "moves": "Yes: SAT may extend the time, even after it has passed (SAT Rules r 10).",
-   "if_late": null,
+   "if_late": "Apply to SAT for an extension. SAT may extend even after the time has passed (SAT Rules r 10(2)). It does not have to.",
    "review": "n/a: this is the review step",
    "law": "wa-pris-2024",
-   "section": "90, 105",
+   "section": "PRIS Act 90(5), 105; SAT Rules 9, 10",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "within 28 days of the notice",
       "That includes a decision to decline your complaint"
@@ -665,7 +783,11 @@
      "topic": "privacy"
     }
    ],
-   "note": "The extension power is not on the page yet. It needs a link to the SAT Rules for the sources list first."
+   "note": "The extension power is not on the page yet. It needs a link to the SAT Rules for the sources list first.",
+   "evidence": {
+    "period": "SAT Rules r 9: 28 days. The PRIS Act itself states no time (s 105).",
+    "moves": "SAT Rules r 10, official version as at 16 August 2025."
+   }
   },
   "sa-no-limit": {
    "place": "sa",
@@ -674,22 +796,24 @@
    "who": "you",
    "force": "can",
    "period": "none",
-   "starts": "n/a",
-   "moves": "n/a",
-   "if_late": "n/a",
-   "review": "No tribunal step (sa-no-tribunal).",
+   "starts": "n/a: no period",
+   "moves": "n/a: no period",
+   "if_late": "n/a: no period",
+   "review": "n/a: no tribunal step (sa-no-tribunal)",
    "law": "sa-ipps",
-   "section": "n/a",
+   "section": "n/a: an administrative scheme with no Act",
    "basis": "regulator",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
-      "There is no fixed time limit"
+      "The Privacy Committee's process sets no time limit"
      ]
     }
-   ]
+   ],
+   "note": "The Committee's page states no time limit. That is all the page supports, so the pathway says the process sets none."
   },
   "sa-no-tribunal": {
    "place": "sa",
@@ -709,6 +833,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "There is no tribunal step"
      ]
@@ -720,7 +845,8 @@
      ],
      "topic": "privacy"
     }
-   ]
+   ],
+   "note": "For the ordinary Privacy Committee process only. Whether SACAT has any other jurisdiction over a privacy matter was not searched."
   },
   "tas-ombudsman-6-months": {
    "place": "tas",
@@ -731,7 +857,7 @@
    "period": "6 months",
    "starts": "From when you first became aware of the matter.",
    "moves": "Yes: the Ombudsman may allow any further period.",
-   "if_late": null,
+   "if_late": "Ask the Ombudsman to allow a further period (s 18(5)).",
    "review": "No tribunal step (tas-no-tribunal).",
    "law": "tas-pip-2004",
    "section": "18(5)",
@@ -740,9 +866,12 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
       "within 6 months of finding out",
-      "The Ombudsman can allow longer",
+      "The Ombudsman can allow longer"
+     ],
+     "card": [
       "6 months from finding out"
      ]
     }
@@ -766,6 +895,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "There is no tribunal step"
      ]
@@ -778,7 +908,7 @@
      "topic": "privacy"
     }
    ],
-   "note": "Sections 18 to 22 give no tribunal or court review. The Ombudsman advises and may recommend; the advice is tabled in Parliament (s 22)."
+   "note": "Sections 18 to 22 give no tribunal or court review. The Ombudsman advises and may recommend; the advice is tabled in Parliament (s 22). Whether TASCAT has jurisdiction under another law was not searched."
   },
   "act-agency-first": {
    "place": "act",
@@ -790,7 +920,7 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "n/a: practical advice. The power is a discretion not to deal with a complaint (act-12-months).",
    "law": "act-ip-2014",
    "section": "39(g)",
    "basis": "act",
@@ -798,6 +928,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "the Commission may wait until the agency has had a fair chance to deal with it"
      ]
@@ -823,12 +954,18 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
-      "found out about the problem more than 12 months ago",
+      "found out about the problem more than 12 months ago"
+     ],
+     "card": [
       "12 months from finding out"
      ]
     }
-   ]
+   ],
+   "open": {
+    "review": "Can a decision not to deal with a complaint (s 39, notified under s 41) be reviewed? Not found in the sections read."
+   }
   },
   "act-court-notice": {
    "place": "act",
@@ -848,6 +985,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 6,
      "says": [
       "finds your privacy was interfered with and you can't agree, it gives you a notice"
      ]
@@ -860,7 +998,10 @@
      "topic": "privacy"
     }
    ],
-   "note": "Section 45 was replaced on 13 September 2025 (A2025-22). The page wording fits the new section."
+   "note": "Section 45 was replaced on 13 September 2025 (A2025-22). The page wording fits the new section.",
+   "open": {
+    "review": "If the Commissioner is not satisfied there was an interference, no notice is given and the court step does not open. Is there any review of that?"
+   }
   },
   "act-court-6-months": {
    "place": "act",
@@ -872,7 +1013,7 @@
    "starts": "From the day you are notified under section 45.",
    "moves": "Silent: section 46 gives no power to extend. Other laws were not checked.",
    "if_late": null,
-   "review": "n/a",
+   "review": "n/a: this is the court step itself. Appeal from its order is a separate question (act-court-cap).",
    "law": "act-ip-2014",
    "section": "46",
    "basis": "act",
@@ -880,6 +1021,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "within 6 months of the Commission's notice"
      ]
@@ -892,7 +1034,10 @@
      "topic": "privacy"
     }
    ],
-   "note": "The Act says 'a court'. 'ACT Magistrates Court' comes from the Commission's own page."
+   "note": "The Act says 'a court'. 'ACT Magistrates Court' comes from the Commission's own page.",
+   "open": {
+    "if_late": "Section 46 gives no power to extend. Can the court extend under another law? ACT limitation and court procedure laws not read. Until answered, treat the 6 months as firm."
+   }
   },
   "act-court-cap": {
    "place": "act",
@@ -912,12 +1057,16 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "up to $100,000 for money you lost"
      ]
     }
    ],
-   "note": "For economic loss or damage."
+   "note": "For economic loss or damage.",
+   "open": {
+    "review": "What is the appeal route from the court’s order? It depends on which court hears it. Not read."
+   }
   },
   "nt-organisation-first": {
    "place": "nt",
@@ -928,15 +1077,16 @@
    "period": "none",
    "starts": "n/a",
    "moves": "n/a",
-   "if_late": null,
-   "review": null,
+   "if_late": "n/a: no separate clock (see nt-commissioner-12-months)",
+   "review": "A complaint rejected because you did not ask first can be made again (s 106(5), by reference to s 106(3)(c)(i)).",
    "law": "nt-info-2002",
-   "section": "104",
+   "section": "104(2)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "You must ask the organisation to fix it first"
      ]
@@ -947,13 +1097,13 @@
    "place": "nt",
    "kind": "time limit",
    "what": "Complaining to the Information Commissioner in time",
-   "who": "you",
-   "force": "must",
+   "who": "the Commissioner",
+   "force": "can",
    "period": "12 months",
    "starts": "From finding out.",
    "moves": "Discretion: the Commissioner may refuse a late complaint.",
    "if_late": "The Commissioner may reject the complaint. A rejected complaint cannot be made again on the same matter, with limited exceptions (s 106(5)).",
-   "review": null,
+   "review": "Appeal to the Supreme Court on a question of law only, within 60 days after the decision (s 129). No other review (s 154).",
    "law": "nt-info-2002",
    "section": "106(3)(d)",
    "basis": "act",
@@ -961,9 +1111,12 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
       "within 12 months of finding out",
-      "The Commissioner may refuse a late complaint",
+      "The Commissioner may refuse a late complaint"
+     ],
+     "card": [
       "12 months from finding out"
      ]
     }
@@ -979,14 +1132,15 @@
    "starts": "When you have both the Commissioner's notice and the mediator's certificate. After a dismissal: from that notice.",
    "moves": "Silent: section 112A gives no power to extend. The NTCAT Act was not checked.",
    "if_late": null,
-   "review": null,
+   "review": "The Commissioner must refer the complaint if the application is made (s 112A(5)). A decision of the Commissioner or of NTCAT can be appealed to the Supreme Court on a question of law only, within 60 days (s 129).",
    "law": "nt-info-2002",
-   "section": "112A",
+   "section": "112A(1), (3), (4), (5)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
      "says": [
       "to NTCAT within 28 days",
       "both the Commissioner's notice and the mediator's certificate",
@@ -1009,7 +1163,10 @@
      ],
      "topic": "privacy"
     }
-   ]
+   ],
+   "open": {
+    "if_late": "Section 112A gives no power to extend or to accept a late application. Does any other law? NTCAT Act not read."
+   }
   },
   "nt-ntcat-cap": {
    "place": "nt",
@@ -1021,19 +1178,21 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "Appeal to the Supreme Court on a question of law only, within 60 days after the decision (s 129).",
    "law": "nt-info-2002",
-   "section": "115",
+   "section": "115(4)(b)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 6,
      "says": [
       "up to $60,000"
      ]
     }
-   ]
+   ],
+   "note": "For loss or damage, including injury to feelings and humiliation. NTCAT may also order an apology."
   },
   "cth-coverage-3-million": {
    "place": "cth",
@@ -1047,11 +1206,12 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "cth-privacy-1988",
-   "section": null,
-   "basis": "regulator",
+   "section": "6D",
+   "basis": "act",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 1,
      "says": [
       "yearly turnover over $3 million"
      ]
@@ -1059,12 +1219,13 @@
     {
      "page": "pathways/after-a-data-breach/index.html",
      "place": "all",
+     "step": 2,
      "says": [
       "yearly turnover over $3 million"
      ]
     }
    ],
-   "note": "Yearly turnover. There are exceptions both ways. From the OAIC page.",
+   "note": "Annual turnover for the previous financial year of $3,000,000 or less makes a small business (s 6D(1)); a new business is tested on the current year (s 6D(2)). Exceptions in s 6D(4) include health service providers and businesses that trade in personal information.",
    "checked": "2026-12-20"
   },
   "cth-credit-ban-21-days": {
@@ -1074,24 +1235,25 @@
    "who": "the credit reporting body",
    "force": "must",
    "period": "21 days",
-   "starts": "From when the ban starts.",
-   "moves": "Yes: you can ask to extend it if you are still at risk. There is no limit on how many times.",
-   "if_late": "n/a",
-   "review": null,
+   "starts": "When you make the request. It ends 21 days after the day of the request (s 20K(3)).",
+   "moves": "Yes: ask before the ban ends. The body must extend it by a reasonable period if it believes on reasonable grounds you are, or are likely to be, a victim of fraud, and can do so more than once (s 20K(4), (5)).",
+   "if_late": "n/a: how long the ban runs, not a deadline on you. To keep it going, ask before it ends.",
+   "review": "n/a: a period fixed by the Act, not a decision",
    "law": "cth-privacy-1988",
-   "section": null,
-   "basis": "regulator",
+   "section": "20K",
+   "basis": "act",
    "used": [
     {
      "page": "pathways/after-a-data-breach/index.html",
      "place": "all",
+     "step": 4,
      "says": [
       "The first ban lasts 21 days",
       "You can ask to extend it if you are still at risk"
      ]
     }
    ],
-   "note": "From the OAIC page on credit bans.",
+   "note": "Read in the Act. The request and the ban are free (s 20K(6)). The page does not yet say to ask before the ban ends.",
    "checked": "2026-12-20"
   },
   "cth-credit-ban-notice": {
@@ -1102,46 +1264,53 @@
    "force": "must",
    "period": "5 business days",
    "starts": "Counted back from the day the ban ends.",
-   "moves": "n/a",
+   "moves": "n/a: a minimum notice period, not a time that can be extended",
    "if_late": null,
-   "review": null,
-   "law": "cth-privacy-1988",
+   "review": "n/a: a duty on the credit reporting body, not a decision",
+   "law": "cth-cr-code-2025",
    "section": null,
    "basis": "regulator",
    "used": [
     {
      "page": "pathways/after-a-data-breach/index.html",
      "place": "all",
+     "step": 4,
      "says": [
       "at least 5 business days before the ban ends"
      ]
     }
    ],
-   "checked": "2026-12-20"
+   "checked": "2026-12-20",
+   "open": {
+    "section": "Section 20K does not hold the 5 business days. An outside audit points to the Privacy (Credit Reporting) Code 2025 s 17(7). Read the code.",
+    "if_late": "What follows if the body gives the notice late or not at all? Check the code and the complaint route."
+   }
   },
   "sa-committee-25-days": {
    "place": "sa",
    "kind": "time limit",
    "what": "How long the agency usually has to respond to the Privacy Committee",
-   "who": "the agency",
+   "who": "the Committee's Executive Officer",
    "force": "should",
    "period": "usually 25 business days",
-   "starts": "From the Committee's request.",
-   "moves": null,
-   "if_late": null,
+   "starts": "n/a: the Committee's page does not say what the 25 business days run from",
+   "moves": "n/a: a target for the agency's reply, not a time limit on you",
+   "if_late": "n/a: a target for the agency's reply, not a time limit on you",
    "review": "No tribunal step (sa-no-tribunal).",
    "law": "sa-ipps",
-   "section": "n/a",
+   "section": "n/a: an administrative scheme with no Act",
    "basis": "regulator",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 5,
      "says": [
       "usually within 25 business days"
      ]
     }
    ],
-   "checked": "2026-12-20"
+   "checked": "2026-12-20",
+   "note": "The page says the Executive Officer will seek a response from the agency within 25 business days. It does not promise a reply."
   },
   "wa-breach-scheme-start": {
    "place": "wa",
@@ -1153,7 +1322,7 @@
    "starts": "1 January 2027.",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "n/a: a commencement date, not a decision",
    "law": "wa-pris-2024",
    "section": null,
    "basis": "secondary",
@@ -1163,12 +1332,16 @@
     {
      "page": "pathways/after-a-data-breach/index.html",
      "place": "all",
+     "step": 2,
      "says": [
       "WA's rules for its agencies start on 1 January 2027"
      ]
     }
    ],
-   "note": "The sentence goes out of date on 1 January 2027. Reread the Act and reword it then. The source of the date was not recorded here."
+   "note": "The sentence goes out of date on 1 January 2027. Reread the Act and reword it then. The source of the date was not recorded here.",
+   "open": {
+    "section": "Division 6 (ss 57 to 75) had not come into operation in the version in force from 1 July 2026 and starts on a day fixed by proclamation (s 2). The proclamation fixing 1 January 2027 has not been read. Lead: Commencement Proclamation (No. 2) 2026."
+   }
   },
   "act-conciliation-attend": {
    "place": "act",
@@ -1180,7 +1353,7 @@
    "starts": "When the Commissioner holds a conciliation. The offence needs a written direction to attend at a stated time and place.",
    "moves": "n/a",
    "if_late": "Not attending after a written direction is an offence (maximum 50 penalty units), unless you have a reasonable excuse. Section 44B is silent on the complaint itself, but the Commissioner may stop dealing with a complaint if you do not comply with a reasonable request or, without a reasonable excuse, do not cooperate (s 40(2)(a) and (b)).",
-   "review": null,
+   "review": "n/a: a duty, not a decision. Review of a decision to stop dealing with a complaint is a separate open question (act-12-months).",
    "law": "act-ip-2014",
    "section": "44B",
    "basis": "act",
@@ -1188,6 +1361,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 5,
      "says": [
       "If it holds one, you must attend",
       "it is an offence not to attend, unless you have a reasonable excuse"
@@ -1214,6 +1388,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 5,
      "says": [
       "You do not have to agree to anything at a conciliation"
      ]
@@ -1239,13 +1414,19 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
      "says": [
-      "20 working days from the day it gives you its decision",
+      "20 working days from the day it gives you its decision"
+     ],
+     "card": [
       "20 working days if the agency refused to correct your information"
      ]
     }
    ],
-   "note": "Found by an outside review on 20 December 2026 and confirmed in the Act. Part 3A (ss 17A to 17I) covers requests to amend personal information. After a refusal a person can also require a notation at any time (s 17G)."
+   "note": "Found by an outside review on 20 December 2026 and confirmed in the Act. Part 3A (ss 17A to 17I) covers requests to amend personal information. After a refusal a person can also require a notation at any time (s 17G).",
+   "open": {
+    "if_late": "Section 18(5A) gives no power to extend. Does any other law let the Ombudsman take a late complaint about a refused correction?"
+   }
   },
   "tas-agency-first": {
    "place": "tas",
@@ -1265,6 +1446,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 2,
      "says": [
       "If you are not satisfied with its answer, you can go to the Ombudsman"
      ]
@@ -1282,7 +1464,7 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "n/a: a requirement of form, not a decision",
    "law": "nt-info-2002",
    "section": "105",
    "basis": "act",
@@ -1290,6 +1472,7 @@
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 4,
      "says": [
       "in writing, using the Commissioner's complaint form",
       "Give your name and an address for replies",
@@ -1315,7 +1498,56 @@
    "basis": "act",
    "checked": "2026-12-20",
    "used": [],
-   "note": "Not on the page yet."
+   "note": "Not on the page yet.",
+   "open": {
+    "moves": "Can the 90 days be extended? Not found in s 106.",
+    "if_late": "What follows if the Commissioner does not decide within 90 days? Not found in s 106.",
+    "review": "Can a delay past the 90 days be challenged? Not checked."
+   }
+  },
+  "qld-oic-refer-20-days": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "How long the OIC has to refer a complaint to QCAT once asked",
+   "who": "the OIC",
+   "force": "must",
+   "period": "20 business days",
+   "starts": "After receiving your written request (s 176(1)).",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: a duty on the OIC, not a decision",
+   "law": "qld-ip-2009",
+   "section": "176(1)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [],
+   "note": "Not on the page yet.",
+   "open": {
+    "moves": "Not found in s 176.",
+    "if_late": "Not found in s 176."
+   }
+  },
+  "wa-oic-decline-90-days": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "How long the OIC has to tell you it has declined a complaint",
+   "who": "the OIC",
+   "force": "must",
+   "period": "90 days",
+   "starts": "After the day the complaint is made (s 90(4)).",
+   "moves": null,
+   "if_late": null,
+   "review": "SAT can review a decision to decline (s 90(5)).",
+   "law": "wa-pris-2024",
+   "section": "90(4)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [],
+   "note": "Not on the page yet.",
+   "open": {
+    "moves": "Not found in s 90.",
+    "if_late": "Not found in s 90."
+   }
   }
  }
 }
