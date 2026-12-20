@@ -593,7 +593,7 @@
 :root:has(main.pc):has(#jx-vic:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-vic:checked) body { page: lk-pc-vic; }
 @page lk-pc-vic { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-nsw:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.427; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-nsw:checked) { --lk-k-wide: 1.219; --lk-k-narrow: 1.427; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-nsw:checked) body { page: lk-pc-nsw; }
 @page lk-pc-nsw { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-qld:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.475; } /* two sheets landscape, two sheets portrait, prints portrait */
@@ -608,7 +608,7 @@
 :root:has(main.pc):has(#jx-tas:checked) { --lk-k-wide: 1.423; --lk-k-narrow: 1.539; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-tas:checked) body { page: lk-pc-tas; }
 @page lk-pc-tas { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-act:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-act:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-act:checked) body { page: lk-pc-act; }
 @page lk-pc-act { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-nt:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
