@@ -13,7 +13,7 @@
 .jx-note b { display: block; font-weight: 600; color: var(--text); }
 @media (max-width: 860px) { .jx-intro--notes { grid-template-columns: minmax(0, 1fr); } .jx-notes { margin-top: 2px; } }
 .jx-title { margin: 0 0 6px; font-family: var(--display); font-size: clamp(22px, 2.2vw, 26px); font-weight: 600; line-height: 1.2; letter-spacing: -0.015em; color: var(--text); text-wrap: balance; }
-.jx-hint { margin: 0; max-width: 64ch; font-size: 16px; line-height: 1.55; color: var(--text-soft); text-wrap: balance; }
+.jx-hint { margin: 0; font-size: 16px; line-height: 1.55; color: var(--text-soft); text-wrap: pretty; }
 /* A routing note above the picker: is this the right pathway? Hidden in print with the rest of the intro. */
 .jx-route { margin: 8px 0 0; }
 .jx-states {

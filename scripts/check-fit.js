@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
   Checks how the text sits on every page: nothing runs off the side, nothing is cut off,
-  phone numbers stay whole and are written one way, lines are not too long to read, and
+  phone numbers stay whole and are written one way, and
   short paragraphs and headings do not strand a word or two on a last line
   (WORKFLOW.md, "Every content change is a design change").
 
@@ -15,10 +15,14 @@
     - a page wider than the window (sideways scrolling);
     - text cut off by its box;
     - a phone number split across two lines, or one number written two ways on the site;
-    - running text whose lines pass about 110 characters (at 1024px and wider);
     - a heading, or a block of text of three lines or fewer, whose last line is a stranded
       word or two (at 768px and wider).
   To leave an element out on purpose, give it data-fit-ignore.
+
+  Line length is not a failure. Running text fills its section, table or box on this site
+  (WORKFLOW.md, "Tables, lists and grids"; decided 7 December 2026), and Relaxed reading is the
+  mode that keeps every line to 80 characters. To see where lines pass about 110 characters,
+  add --long: node scripts/check-fit.js --long
 
   It finds candidates. It cannot tell whether a section looks composed: a person still looks.
 */
@@ -31,7 +35,8 @@ try { ({ chromium } = require('playwright')); } catch (e) {
 const ROOT = path.resolve(__dirname, '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.json': 'application/json', '.xml': 'application/xml', '.ico': 'image/x-icon', '.pdf': 'application/pdf' };
 function fileFor(u) { const p = decodeURIComponent(u.split(/[?#]/)[0]); for (const c of [p, p + '.html', path.join(p, 'index.html')]) { const f = path.join(ROOT, c); if (f.startsWith(ROOT) && fs.existsSync(f) && fs.statSync(f).isFile()) return f; } return null; }
-const only = process.argv[2] || '';
+const LONG = process.argv.includes('--long');   // also list running text whose lines pass about 110 characters
+const only = process.argv.slice(2).find(a => !a.startsWith('--')) || '';
 const site = (fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').match(/<loc>https?:\/\/[^/]+/) || [''])[0].replace('<loc>', '');
 const PAGES = [...fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(site, '') || '/').concat(['/404.html']).filter(p => /(\/|\.html)$/.test(p) && p.includes(only));
 const WIDTHS = [320, 390, 768, 1024, 1280, 1920];
@@ -98,7 +103,7 @@ function measure(opts) {
       await page.goto(base + pg); await page.waitForLoadState('networkidle');
       await page.evaluate(() => { document.querySelectorAll('details').forEach(d => d.open = true); return document.fonts.ready; });
       await page.waitForTimeout(120);
-      const opts = { strand: width >= 768, long: width >= 1024 };
+      const opts = { strand: width >= 768, long: LONG && width >= 1024 };
       add(pg, width, '', await page.evaluate(measure, opts)); views++;
       if (width === 1280) for (const [href, text] of await page.evaluate(() => [...document.querySelectorAll('a[href^="tel:"]')].map(a => [a.getAttribute('href'), a.textContent.replace(/\s+/g, ' ').trim()]))) { (tel[href] = tel[href] || {}); (tel[href][text] = tel[href][text] || new Set()).add(pg); }
       if (width === 390 || width === 1280) {
