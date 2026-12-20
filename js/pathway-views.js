@@ -14,7 +14,7 @@
   if (!steps.length) return;
 
   function strandOf(li) {
-    var m = (li.className || '').match(/\bs-(right|timeline|decision|keystone)\b/);
+    var m = (li.className || '').match(/\bs-(right|timeline|decision|keystone|process)\b/);
     return m ? m[1] : '';
   }
   // First sentence, or two when the first is very short ("Still disagree?")
@@ -26,7 +26,7 @@
     return out;
   }
 
-  // The switch, built to match the Making an FOI Request page
+  // The switch (styled in css/pathway.css)
   var wrap = document.createElement('div');
   wrap.className = 'pv-switch-wrap';
   wrap.innerHTML =
@@ -66,7 +66,7 @@
     a.className = 'pv-tile' + (s ? ' s-' + s : '');
     a.href = '#' + h3.id;
     a.innerHTML =
-      '<span class="pv-tile__num"><span class="visually-hidden">Step </span>' + (i < 9 ? '0' : '') + (i + 1) + '</span>' +
+      '<span class="pv-tile__num"><span class="visually-hidden">Step </span>' + (i + 1) + '</span>' +
       '<span class="pv-tile__icon" aria-hidden="true"></span>' +
       '<span class="pv-tile__title"></span>' +
       '<span class="pv-tile__text"></span>' +
@@ -80,7 +80,8 @@
     if (tag) a.querySelector('.pv-tile__tag').textContent = tag.textContent.trim();
     if (icon) {
       var ic = icon.cloneNode(true);
-      ic.removeAttribute('class');
+      // keep only the marker that says which grid the icon was drawn on
+      if (/\brv-icon--64\b/.test(ic.getAttribute('class') || '')) ic.setAttribute('class', 'pv-icon--64'); else ic.removeAttribute('class');
       a.querySelector('.pv-tile__icon').appendChild(ic);
     }
     a.addEventListener('click', function (e) {
@@ -101,6 +102,13 @@
 
   var legend = root.querySelector('[class$="-legend"]');
   (legend || list).parentNode.insertBefore(wrap, legend || list);
+  // One row of controls: the print button joins the view switch (it stays where it was without JavaScript)
+  var printBtn = document.querySelector('.lk-print-row > [data-lk-print]');
+  if (printBtn) {
+    var printRow = printBtn.parentNode;
+    wrap.appendChild(printBtn);
+    if (!printRow.children.length && printRow.parentNode) printRow.parentNode.removeChild(printRow);
+  }
   list.parentNode.insertBefore(tiles, list);
 
   // Steps that don't happen in the chosen state or territory are dimmed and say where to go

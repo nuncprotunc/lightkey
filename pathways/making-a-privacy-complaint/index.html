@@ -123,196 +123,11 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261206">
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261221-find1">
+<link rel="stylesheet" href="/css/style.css?v=20261221-fit2">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
-<link rel="stylesheet" href="/css/jurisdictions.css?v=20261221a">
-<link rel="stylesheet" href="/css/pathway-print.css?v=20261221d" media="print">
-<style>
-  .rv-hero .foi-doi { margin-top: 18px; }
-  /* ═══ Challenging an FOI decision: page styles ═══ */
-  .rv-wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
-  .rv-hero { padding-top: 44px; }
-  .rv-status { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--copper); }
-  .rv-hero h1 {
-    margin: 0;
-    font-family: var(--display);
-    font-size: clamp(44px, 7vw, 92px);
-    font-weight: 600;
-    line-height: 0.92;
-    letter-spacing: -0.04em;
-    color: var(--text);
-  }
-  .rv-lead { max-width: 34ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); }
-  .rv-scope { margin: 24px 0 0; padding: 12px 16px; border-left: 4px solid var(--copper); background: var(--surface); font-size: 15px; line-height: 1.6; color: var(--text-soft); }
-  .rv-scope b { color: var(--text); }
-
-  .rv-section { margin-top: 56px; }
-  .rv-section > h2, .rv-h2 {
-    margin: 0 0 6px;
-    font-family: var(--display);
-    font-size: clamp(28px, 3.6vw, 40px);
-    font-weight: 600;
-    line-height: 1.05;
-    letter-spacing: -0.028em;
-    color: var(--text);
-  }
-  .rv-sub { margin: 0 0 20px; max-width: 60ch; font-size: 16px; color: var(--text-soft); }
-  .rv-small { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-soft); }
-  .rv-cite { margin-top: 18px; }
-  .rv-cite-url { overflow-wrap: anywhere; }
-  /* A link label moves to the next line in one piece; only a label wider than the column wraps */
-  .rv-more { display: inline-block; max-width: 100%; font-weight: 600; }
-
-  /* Layout: tribunal card beside the pathway */
-  .rv-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; margin-top: 32px; }
-  .rv-aside { position: sticky; top: 112px; }
-  @media (max-width: 960px) { .rv-layout { grid-template-columns: minmax(0, 1fr); } .rv-aside { position: static; order: -1; } }
-
-  .rv-id { padding: 20px; border: 1px solid var(--border); border-top: 3px solid var(--line); background: var(--surface-raised); }
-  .rv-id__abbr { margin: 0; font-family: var(--display); font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: var(--copper); }
-  .rv-id__name { margin: 6px 0 0; font-family: var(--reading); font-size: 18px; font-weight: 600; line-height: 1.3; color: var(--text); }
-  .rv-id__state { margin: 2px 0 0; font-size: 14px; color: var(--text-soft); }
-  .rv-id__quick { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--rule); font-size: 15px; }
-  .rv-id__quick li { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
-  .rv-id__quick li:first-child a { font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
-  @media (max-width: 960px) {
-    .rv-id { position: relative; }
-    .rv-id .jx-map { position: absolute; top: 18px; right: 16px; width: 104px; margin: 0; }
-    .rv-id__abbr, .rv-id__name, .rv-id__state { margin-right: 120px; }
-  }
-
-  /* Legend */
-  .rv-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 22px; padding: 10px 0 0; border-top: 3px solid var(--line); font-size: 14px; font-weight: 600; }
-  .rv-legend span { display: inline-flex; align-items: center; gap: 7px; }
-  .rv-legend i { width: 12px; height: 12px; display: inline-block; }
-
-  /* The flowchart */
-  .rv-flow { list-style: none; margin: 0; padding: 0; position: relative; }
-  .rv-step { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; padding-bottom: 18px; }
-  .rv-step::before { content: ""; position: absolute; left: 25px; top: 52px; bottom: 0; width: 2px; background: var(--rule); }
-  .rv-step__num {
-    display: flex; align-items: flex-start; justify-content: center;
-    height: 52px; padding-top: 9px;
-    border-radius: 999px 999px 2px 2px;
-    background: var(--strand); color: #FFFFFF;
-    font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1;
-  }
-  .rv-step__card { padding: 16px 18px 18px; border: 1px solid var(--border); border-left: 4px solid var(--strand); background: var(--surface-raised); }
-  .rv-step__head { display: flex; align-items: center; gap: 10px; }
-  .rv-step__head h3 { flex: 1; margin: 0; font-family: var(--reading); font-size: clamp(19px, 2vw, 22px); font-weight: 600; line-height: 1.25; color: var(--text); }
-  .rv-icon { width: 24px; height: 24px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-  .rv-step__head .rv-icon { color: var(--strand); }
-  .rv-tag { padding: 2px 10px 3px; border-radius: 999px; background: var(--strand-bg); color: var(--strand); font-size: 12.5px; font-weight: 600; }
-  .rv-step__text { margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: var(--text); }
-  .rv-step__note { margin: 6px 0 0; font-size: 14.5px; color: var(--text-soft); }
-  .rv-step__state { margin-top: 12px; padding: 10px 12px; background: var(--strand-bg); font-size: 15px; line-height: 1.55; color: var(--text); }
-  .rv-step__state b { font-family: var(--display); font-weight: 600; color: var(--strand); }
-  .rv-fee { display: inline-block; margin-top: 6px; }
-  .rv-conf { font-weight: 600; }
-  .rv-after { list-style: none; margin: 4px 0 0; padding: 0; }
-  .rv-after li { padding: 4px 0; }
-  .rv-after li + li { border-top: 1px solid var(--rule); }
-  .rv-after__k { font-weight: 600; }
-  /* Off-ramp after the conference */
-  .rv-branch { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; padding-bottom: 18px; }
-  .rv-branch::before { content: ""; position: absolute; left: 25px; top: 0; bottom: 0; width: 2px; background: var(--rule); }
-  .rv-branch__card { grid-column: 2; position: relative; margin-left: 28px; padding: 10px 14px; border: 2px dashed var(--strand-right); font-size: 15px; color: var(--text); }
-  .rv-branch__card::before { content: ""; position: absolute; left: -30px; top: 50%; width: 28px; border-top: 2px dashed var(--strand-right); }
-  .rv-branch__card p { margin: 0; }
-  .rv-branch__card b { color: color-mix(in srgb, var(--strand-right) 82%, #000); }
-  /* Phones: after the base rules, so the branch line lines up with the steps */
-  @media (max-width: 560px) {
-    .rv-step, .rv-branch { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
-    .rv-step::before, .rv-branch::before { left: 16px; top: 42px; }
-    .rv-branch::before { top: 0; }
-    .rv-step__num { height: 42px; padding-top: 8px; font-size: 18px; }
-    .rv-step__card { padding: 14px 14px 16px; }
-    .rv-step__head { flex-wrap: wrap; row-gap: 6px; }
-    .rv-step__head h3 { flex: 1 1 calc(100% - 34px); }
-    .rv-tag { margin-left: 34px; }
-    .rv-step__state { margin-left: -4px; margin-right: -4px; }
-    .rv-branch__card { margin-left: 18px; }
-    .rv-branch__card::before { left: -20px; width: 18px; }
-  }
-  .s-right    { --strand: var(--strand-right);    --strand-bg: var(--strand-right-bg); }
-  .s-timeline { --strand: var(--strand-timeline); --strand-bg: var(--strand-timeline-bg); }
-  .s-decision { --strand: var(--strand-decision); --strand-bg: var(--strand-decision-bg); }
-  .s-keystone { --strand: var(--strand-keystone); --strand-bg: var(--strand-keystone-bg); }
-  .s-keystone .rv-step__head h3 { color: var(--strand-keystone); }
-  .rv-tag, .rv-step__state b { color: color-mix(in srgb, var(--strand) 86%, #000); }
-
-
-  /* Contact */
-  .rv-contact { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-  .rv-contact__item { padding: 16px; border-top: 3px solid var(--line); background: var(--surface-raised); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
-  .rv-contact__item .rv-icon { color: var(--copper); }
-  .rv-contact__item h3 { margin: 8px 0 6px; font-family: var(--display); font-size: 17px; font-weight: 600; }
-  .rv-contact__item ul { list-style: none; margin: 0; padding: 0; }
-  .rv-contact__item li { padding: 3px 0; }
-  .rv-contact__item li span { display: block; font-size: 13.5px; color: var(--text-soft); }
-  .rv-contact__item p { margin: 0; }
-  /* Contact links stacked line by line: at least 24px tall each (WCAG 2.5.8) */
-  .rv-contact__item p a { display: inline-block; padding-block: 3px; }
-  .rv-contact__item:first-child li a { font-family: var(--display); font-size: 19px; font-weight: 600; }
-  @media (max-width: 960px) { .rv-contact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 520px) { .rv-contact { grid-template-columns: minmax(0, 1fr); } }
-  .rv-everyone { margin: 14px 0 0; padding: 12px 16px; background: var(--surface); font-size: 15px; line-height: 1.6; }
-
-  /* Sources */
-  #sources .rv-s > p { margin: 14px 0 0; font-size: 15px; }
-  .rv-src { margin: 8px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
-  .rv-checked { font-size: 14px; color: var(--text-soft); }
-
-  .rv-end { margin: 56px 0 72px; }
-
-
-  .rv-id .jx-map { margin: 0 0 14px; }
-  .rv-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .rv-split > div { padding: 16px; border-top: 3px solid var(--line); background: var(--surface-raised); }
-  .rv-split h3 { margin: 0 0 6px; font-family: var(--display); font-size: 18px; font-weight: 600; }
-  .rv-split p { margin: 0; font-size: 15px; line-height: 1.55; }
-  .rv-wait .jx-s p { margin: 0; padding: 14px 16px; border-left: 4px solid var(--strand-timeline); background: var(--strand-timeline-bg); font-size: 16px; line-height: 1.6; }
-  @media (max-width: 640px) { .rv-split { grid-template-columns: minmax(0, 1fr); } }
-  .lk-crumbs { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
-  .lk-crumbs ol { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 0; padding: 0; list-style: none; }
-  .lk-crumbs li + li::before { content: "/"; margin-right: 8px; }
-  @media print { .lk-crumbs { display: none; } }
-
-  /* Calmer steps (Dec 2026): one border per step; colour sits on the number only. */
-  .rv-step__card { border-left-width: 1px; border-left-color: var(--border); }
-  .rv-step__head .rv-icon { color: var(--text-soft); }
-  .rv-tag { padding: 0; background: none; border-radius: 0; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
-  .rv-tag, .rv-step__state b { color: var(--text-soft); }
-  .rv-step__state { margin-top: 10px; padding: 0; background: none; }
-  .rv-step__state b { margin-right: 4px; }
-  .rv-contact { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
-  @media (max-width: 640px) { .rv-tag { margin-left: 34px; } .rv-step__state { margin-left: 0; margin-right: 0; } }
-
-  /* Privacy pathways (Dec 2026): a checklist inside a step, and an aside without a map. */
-  .rv-step__list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
-  .rv-step__list li { padding: 10px 0 0; border-top: 1px solid var(--rule); font-size: 15.5px; line-height: 1.55; }
-  .rv-step__list li:first-child { border-top: 0; padding-top: 0; }
-  .rv-step__list b { display: block; font-family: var(--display); font-weight: 600; color: var(--text); }
-  .rv-id--plain :is(.rv-id__abbr, .rv-id__name, .rv-id__state) { margin-right: 0; }
-  .jx-state[for="jx-cth"] .jx-state__abbr { text-align: center; line-height: 1.25; }
-  /* A place can word a step its own way: hide the usual words when that place is chosen (see variants()) */
-  @supports selector(:has(*)) {
-    .jx:has(#jx-cth:checked) [data-xs~="cth"],
-    .jx:has(#jx-vic:checked) [data-xs~="vic"],
-    .jx:has(#jx-nsw:checked) [data-xs~="nsw"],
-    .jx:has(#jx-qld:checked) [data-xs~="qld"],
-    .jx:has(#jx-wa:checked) [data-xs~="wa"],
-    .jx:has(#jx-sa:checked) [data-xs~="sa"],
-    .jx:has(#jx-tas:checked) [data-xs~="tas"],
-    .jx:has(#jx-act:checked) [data-xs~="act"],
-    .jx:has(#jx-nt:checked) [data-xs~="nt"] { display: none; }
-  }
-  /* Web addresses that only matter on paper (css/pathway-print.css shows them) */
-  @media screen { .lk-print-only { display: none !important; } }
-  .rv-id__limit { margin: 16px 0 0; padding: 2px 0 2px 12px; border-left: 4px solid var(--strand-keystone); font-size: 15px; line-height: 1.5; }
-  .rv-id__limit b { display: block; font-family: var(--display); font-weight: 600; color: var(--text); }
-  .jx-health { margin: 8px 0 0; }
-</style>
+<link rel="stylesheet" href="/css/jurisdictions.css?v=20261221c">
+<link rel="stylesheet" href="/css/pathway-print.css?v=20261221f" media="print">
+<link rel="stylesheet" href="/css/pathway.css?v=20261221c">
 </head>
 <body>
 <div class="lk-print-head" aria-hidden="true">
@@ -336,16 +151,20 @@
       <p class="rv-status" data-version="privacy-complaint">Legal Pathway · Alpha 0.1</p>
       <h1 id="rv-title">Making a Privacy Complaint</h1>
       <p class="rv-lead">Think a business or government agency mishandled your personal information? How to complain, and who can help, wherever you are in Australia.</p>
-      <p class="rv-scope"><b>General information, not legal advice.</b> Some time limits are short. Check yours below. Checked 20&nbsp;December 2026. <a href="/legal/#before-you-rely">Read before you rely on this</a>.</p>
+      <p class="rv-scope"><b>General information, not legal advice.</b> Some time limits are short. Check yours below. <span class="lk-nb">Checked 20&nbsp;December 2026.</span> <a href="/legal/#before-you-rely">Read before you rely on this</a>.</p>
       <p class="lk-print-row"><button type="button" class="lk-print-btn" data-lk-print>Print this pathway</button></p>
     </section>
   </div>
 
-  <div class="jx-intro">
+  <div class="jx-intro jx-intro--notes">
+  <div class="jx-ask">
   <h2 class="jx-title" id="jx-title">Who handled your information?</h2>
   <p class="jx-hint">Choose who you are complaining about. For a state or territory government agency, choose its government, even if you live somewhere else. Many businesses come under the federal Privacy Act, wherever they are.</p>
-  <p class="jx-hint jx-health"><b>Is it about health information?</b> A different body may handle it. Step 1 says where.</p>
-  <p class="jx-hint jx-route"><b>Refused access to your information, or a request to correct it?</b> If the decision was made under FOI or right to information law, see <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>. If it was made under privacy law, use the steps below. Check your decision letter for time limits.</p>
+  </div>
+  <div class="jx-notes">
+  <p class="jx-note jx-health"><b>Is it about health information?</b> A different body may handle it. Step 1 says where.</p>
+  <p class="jx-note jx-route"><b>Refused access to your information, or a request to correct it?</b> If the decision was made under FOI or right to information law, see <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>. If it was made under privacy law, use the steps below. Check your decision letter for time limits.</p>
+  </div>
 </div>
 <fieldset class="jx-states" aria-describedby="jx-title">
   <legend class="visually-hidden">Who handled your information?</legend>
@@ -406,9 +225,9 @@
           <p class="rv-sub">Most complaints follow these steps. Some places skip one.</p>
           <div class="rv-legend" aria-label="What the colours mean">
             <span><i style="background:var(--strand-right)"></i>Right</span>
-            <span><i style="background:var(--strand-keystone)"></i>Keystone</span>
-            <span><i style="background:var(--strand-timeline)"></i>Timeline</span>
             <span><i style="background:var(--strand-decision)"></i>Decision</span>
+            <span><i style="background:var(--strand-timeline)"></i>Timeline</span>
+            <span><i style="background:var(--strand-keystone)"></i>Keystone</span>
           </div>
           <ol class="rv-flow" data-pv>
       <li class="rv-step s-decision">
@@ -416,7 +235,7 @@
         <div class="rv-step__card">
           <div class="rv-step__head"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><h3 id="step-1"><span class="visually-hidden">Step 1:&nbsp;</span>Check who it is</h3><span class="rv-tag">Decision</span></div>
           <p class="rv-step__text">Your complaint is about whoever handled your information. Which rules apply depends on who they are, and sometimes on the kind of information.</p>
-          <div class="rv-step__state jx-s" data-s="cth"><b>Business or federal</b> Australian Government agencies, private health services, and businesses and not-for-profits with yearly turnover over $3&nbsp;million. Most smaller businesses are not covered. <a class="jx-more" href="https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act/rights-and-responsibilities" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Who is covered<span class="visually-hidden">&nbsp;by the Privacy Act, on the OAIC website</span></a><br>A private employer’s records about its own staff are often exempt. <a class="jx-more" href="https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/employment" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Staff records<span class="visually-hidden">&nbsp;on the OAIC website</span></a></div><div class="rv-step__state jx-s" data-s="vic"><b>VIC</b> Victorian public sector organisations, under the Privacy and Data Protection Act 2014. <a class="jx-more" href="https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;about who OVIC covers</span></a><br><b>Health information is different.</b> Complaints about it go to the Health Complaints Commissioner, not OVIC. <a class="jx-more" href="https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/health-records-complaints" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Health records complaints<span class="visually-hidden">&nbsp;on the VCAT website</span></a></div><div class="rv-step__state jx-s" data-s="nsw"><b>NSW</b> NSW public sector agencies, under the Privacy and Personal Information Protection Act 1998. Health information they hold comes under the Health Records and Information Privacy Act 2002. The steps are the same. <a class="jx-more" href="https://www.ipc.nsw.gov.au/node/2813" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;in the IPC fact sheet on your review rights</span></a><br>A private health service in NSW? You can complain to the NSW Privacy Commissioner or the OAIC. <a class="jx-more" href="https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;about complaints on the IPC website</span></a></div><div class="rv-step__state jx-s" data-s="qld"><b>QLD</b> Queensland government agencies, under the Information Privacy Act 2009. <a class="jx-more" href="https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the OIC website</span></a></div><div class="rv-step__state jx-s" data-s="wa"><b>WA</b> WA public entities, such as departments, local governments and the Police Force, under the Privacy and Responsible Information Sharing Act 2024. It covers what happened on or after 1 July 2026. <a class="jx-more" href="https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the OIC WA website</span></a></div><div class="rv-step__state jx-s" data-s="sa"><b>SA</b> South Australia has no privacy law for its agencies. They must follow a government instruction instead. Councils and universities are not covered by it. <a class="jx-more" href="https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the State Records website</span></a></div><div class="rv-step__state jx-s" data-s="tas"><b>TAS</b> Tasmanian public authorities, under the Personal Information Protection Act 2004. <a class="jx-more" href="https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the Ombudsman Tasmania website</span></a></div><div class="rv-step__state jx-s" data-s="act"><b>ACT</b> ACT public sector agencies, under the Information Privacy Act 2014. Since 1 July 2024 the ACT Human Rights Commission handles these complaints, not the OAIC. <a class="jx-more" href="https://www.hrc.act.gov.au/news-and-events/news/commission-to-take-on-act-privacy-commissioner-role-from-1-july-2024" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;about the change on the ACT Human Rights Commission website</span></a><br>Health records come under a different law. The Commission handles those too. <a class="jx-more" href="https://www.hrc.act.gov.au/health" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Health records<span class="visually-hidden">&nbsp;on the ACT Human Rights Commission website</span></a></div><div class="rv-step__state jx-s" data-s="nt"><b>NT</b> NT public sector organisations, including councils, under the Information Act 2002. <a class="jx-more" href="https://infocomm.nt.gov.au/complaints-and-appeals" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the Information Commissioner NT website</span></a></div>
+          <div class="rv-step__state jx-s" data-s="cth"><b>Business or federal</b> Australian Government agencies, private health services, and businesses and not-for-profits with yearly turnover over $3&nbsp;million. Most smaller businesses are not covered. <a class="jx-more" href="https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act/rights-and-responsibilities" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Who is covered<span class="visually-hidden">&nbsp;by the Privacy Act, on the OAIC website</span></a><br>A private employer’s records about its own staff are often exempt. <a class="jx-more" href="https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/employment" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Staff records<span class="visually-hidden">&nbsp;on the OAIC website</span></a></div><div class="rv-step__state jx-s" data-s="vic"><b>VIC</b> Victorian public sector organisations, under the Privacy and Data Protection Act 2014. <a class="jx-more" href="https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;about who OVIC covers</span></a><br><b>Health information is different.</b> Complaints about it go to the Health Complaints Commissioner, not OVIC. <a class="jx-more" href="https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/health-records-complaints" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Health records complaints<span class="visually-hidden">&nbsp;on the VCAT website</span></a></div><div class="rv-step__state jx-s" data-s="nsw"><b>NSW</b> NSW public sector agencies, under the Privacy and Personal Information Protection Act 1998. Health information they hold comes under the Health Records and Information Privacy Act 2002. The steps are the same. <a class="jx-more" href="https://www.ipc.nsw.gov.au/node/2813" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;in the IPC fact sheet on your review rights</span></a><br>A private health service in NSW? You can complain to the NSW Privacy Commissioner or the OAIC. <a class="jx-more" href="https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;about complaints on the IPC website</span></a></div><div class="rv-step__state jx-s" data-s="qld"><b>QLD</b> Queensland government agencies, under the Information Privacy Act 2009. <a class="jx-more" href="https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the OIC website</span></a></div><div class="rv-step__state jx-s" data-s="wa"><b>WA</b> WA public entities, such as departments, local governments and the Police Force, under the Privacy and Responsible Information Sharing Act 2024. It covers what happened on or after 1 July 2026. <a class="jx-more" href="https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the OIC WA website</span></a></div><div class="rv-step__state jx-s" data-s="sa"><b>SA</b> South Australia has no general privacy Act for its government agencies. They must follow a government instruction instead, called the Information Privacy Principles Instruction. Councils and universities are not covered by it. Other laws may also apply. <a class="jx-more" href="https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the State Records website</span></a></div><div class="rv-step__state jx-s" data-s="tas"><b>TAS</b> Tasmanian public authorities, under the Personal Information Protection Act 2004. <a class="jx-more" href="https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the Ombudsman Tasmania website</span></a></div><div class="rv-step__state jx-s" data-s="act"><b>ACT</b> ACT public sector agencies, under the Information Privacy Act 2014. Since 1 July 2024 the ACT Human Rights Commission handles these complaints, not the OAIC. <a class="jx-more" href="https://www.hrc.act.gov.au/news-and-events/news/commission-to-take-on-act-privacy-commissioner-role-from-1-july-2024" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;about the change on the ACT Human Rights Commission website</span></a><br>Health records come under a different law. The Commission handles those too. <a class="jx-more" href="https://www.hrc.act.gov.au/health" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Health records<span class="visually-hidden">&nbsp;on the ACT Human Rights Commission website</span></a></div><div class="rv-step__state jx-s" data-s="nt"><b>NT</b> NT public sector organisations, including councils, under the Information Act 2002. <a class="jx-more" href="https://infocomm.nt.gov.au/complaints-and-appeals" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Read more<span class="visually-hidden">&nbsp;on the Information Commissioner NT website</span></a></div>
         </div>
       </li>
       <li class="rv-step s-right">
@@ -488,7 +307,7 @@
       <p class="rv-id__name">Office of the Victorian Information Commissioner</p>
       <p class="rv-id__state">Victoria</p>
       <ul class="rv-id__quick">
-        <li><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><a href="tel:1300006842">1300 006 842</a></li>
+        <li><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><a href="tel:1300006842">1300 00 6842</a></li>
         <li><a href="https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OVIC website</span></a></li>
         <li><a href="#regulator-contact">All contact details<span class="visually-hidden"> for OVIC</span></a></li>
         <li><a href="https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">The law<span class="visually-hidden">&nbsp;on the official website: Privacy and Data Protection Act 2014 (Vic)</span></a></li>
@@ -576,8 +395,8 @@
     <section class="rv-section" id="regulator-contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact the regulator</h2>
       <p class="rv-sub">Staff can explain the process. They cannot give legal advice.</p>
-      <div class="jx-s" data-s="cth"><p class="jx-fallback">OAIC, Businesses and Australian Government agencies</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1300363992">1300 363 992</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OAIC website</span></a></p></div></div></div><div class="jx-s" data-s="vic"><p class="jx-fallback">OVIC, Victoria</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1300006842">1300 006 842</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OVIC website</span></a></p></div></div></div><div class="jx-s" data-s="nsw"><p class="jx-fallback">IPC, New South Wales</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1800472679">1800 472 679</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the IPC website</span></a></p></div></div></div><div class="jx-s" data-s="qld"><p class="jx-fallback">OIC, Queensland</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:0732347373">(07) 3234 7373</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OIC website</span></a></p></div></div></div><div class="jx-s" data-s="wa"><p class="jx-fallback">OIC WA, Western Australia</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:0865517888">(08) 6551 7888</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:info@oic.wa.gov.au">info@oic.wa.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OIC WA website</span></a></p></div></div></div><div class="jx-s" data-s="sa"><p class="jx-fallback">Privacy Committee, South Australia</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:PrivacyCommittee@sa.gov.au">PrivacyCommittee@sa.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://archives.sa.gov.au/privacy-committee/making-a-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the Privacy Committee website</span></a></p></div></div></div><div class="jx-s" data-s="tas"><p class="jx-fallback">Ombudsman, Tasmania</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1800001170">1800 001 170</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the Ombudsman website</span></a></p></div></div></div><div class="jx-s" data-s="act"><p class="jx-fallback">ACT HRC, Australian Capital Territory</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:0262052222">(02) 6205 2222</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:human.rights@act.gov.au">human.rights@act.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the ACT HRC website</span></a></p></div></div></div><div class="jx-s" data-s="nt"><p class="jx-fallback">Information Commissioner NT, Northern Territory</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1800005610">1800 005 610</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:infocomm@nt.gov.au">infocomm@nt.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://infocomm.nt.gov.au/complaints-and-appeals" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the Information Commissioner NT website</span></a></p></div></div></div>
-      <p class="rv-everyone"><b>Need an interpreter?</b> TIS National: <a href="tel:131450">131 450</a>. <b>Deaf, hard of hearing or speech difficulty?</b> National Relay Service: Speak and Listen <a href="tel:1300555727">1300 555 727</a>, TTY <a href="tel:133677">133 677</a>, or <a href="tel:1800555677">1800 555 677</a> to call an 1800 number. Then ask for the regulator&rsquo;s number.</p>
+      <div class="jx-s" data-s="cth"><p class="jx-fallback">OAIC, Businesses and Australian Government agencies</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1300363992">1300 363 992</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OAIC website</span></a></p></div></div></div><div class="jx-s" data-s="vic"><p class="jx-fallback">OVIC, Victoria</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1300006842">1300 00 6842</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OVIC website</span></a></p></div></div></div><div class="jx-s" data-s="nsw"><p class="jx-fallback">IPC, New South Wales</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1800472679">1800 472 679</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the IPC website</span></a></p></div></div></div><div class="jx-s" data-s="qld"><p class="jx-fallback">OIC, Queensland</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:0732347373">(07) 3234 7373</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OIC website</span></a></p></div></div></div><div class="jx-s" data-s="wa"><p class="jx-fallback">OIC WA, Western Australia</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:0865517888">(08) 6551 7888</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:info@oic.wa.gov.au">info@oic.wa.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the OIC WA website</span></a></p></div></div></div><div class="jx-s" data-s="sa"><p class="jx-fallback">Privacy Committee, South Australia</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:PrivacyCommittee@sa.gov.au">PrivacyCommittee@sa.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://archives.sa.gov.au/privacy-committee/making-a-privacy-complaint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the Privacy Committee website</span></a></p></div></div></div><div class="jx-s" data-s="tas"><p class="jx-fallback">Ombudsman, Tasmania</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1800001170">1800 001 170</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the Ombudsman website</span></a></p></div></div></div><div class="jx-s" data-s="act"><p class="jx-fallback">ACT HRC, Australian Capital Territory</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:0262052222">(02) 6205 2222</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:human.rights@act.gov.au">human.rights@act.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the ACT HRC website</span></a></p></div></div></div><div class="jx-s" data-s="nt"><p class="jx-fallback">Information Commissioner NT, Northern Territory</p><div class="rv-contact"><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg><h3>Phone</h3><ul><li><a href="tel:1800005610">1800 005 610</a> <span>Enquiries</span></li></ul></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:infocomm@nt.gov.au">infocomm@nt.gov.au</a></p></div><div class="rv-contact__item"><svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Online</h3><p><a href="https://infocomm.nt.gov.au/complaints-and-appeals" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">How to complain<span class="visually-hidden">&nbsp;on the Information Commissioner NT website</span></a></p></div></div></div>
+      <p class="rv-everyone"><span class="rv-ev"><b>Need an interpreter?</b> TIS National: <a href="tel:131450">131 450</a>.</span> <span class="rv-ev"><b>Deaf, hard of hearing or speech difficulty?</b> National Relay Service: Speak and Listen <a href="tel:1300555727">1300 555 727</a>, TTY <a href="tel:133677">133 677</a>, or <a href="tel:1800555677">1800 555 677</a> to call an 1800 number. Then ask for the regulator&rsquo;s number.</span></p>
     </section>
 
     <section class="rv-section jx-sources" id="sources" aria-labelledby="sources-title">
@@ -644,6 +463,6 @@
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/components.js?v=20261220-privacy1"></script>
 <script src="/js/pathway-print.js?v=20261220a" defer></script>
-<script src="/js/pathway-views.js?v=20261220a" defer></script>
+<script src="/js/pathway-views.js?v=20261221a" defer></script>
 </body>
 </html>

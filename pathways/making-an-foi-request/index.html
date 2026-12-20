@@ -3,7 +3,7 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' 'sha256-g6oj65eUxrQBUSWSJsoPgIv62TlqqLaFIVKWTJOk/Pg=' 'sha256-k3Q5fv4i+IdoE/w375L+KRQlwlE9/KtC84YaCJNKUnQ=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' 'sha256-k3Q5fv4i+IdoE/w375L+KRQlwlE9/KtC84YaCJNKUnQ=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -99,18 +99,23 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261221-find1">
+<link rel="stylesheet" href="/css/style.css?v=20261221-fit2">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
-<link rel="stylesheet" href="/css/jurisdictions.css?v=20261221a">
-<link rel="stylesheet" href="/css/pathway-print.css?v=20261221d" media="print">
+<link rel="stylesheet" href="/css/jurisdictions.css?v=20261221c">
+<link rel="stylesheet" href="/css/pathway-print.css?v=20261221f" media="print">
 <style>
   /* ═══════════════════════════════════════════════════════
-     Page-specific styles — pathways/making-an-foi-request only
+     Page-specific styles — pathways/making-an-foi-request only.
+     The parts every pathway shares (hero, notice, controls, legend, tiles,
+     steps, tags) are in /css/pathway.css. This block keeps what is this
+     page's own, and the rules its printed page is built on.
      Shared tokens, nav and footer live in /css/style.css.
      This block only adds the FOI pathway's own components
      (tiles grid, step view, view-toggle, supporting cards).
      ═══════════════════════════════════════════════════════ */
 
+  /* Hero: these rules now shape the printed page only. On screen the part is styled by css/pathway.css, shared with every pathway. */
+  @media print {
   /* ── Hero ── */
   .foi-hero {
     max-width: 1100px;
@@ -139,9 +144,12 @@
     line-height: 1.8;
     max-width: 620px;
   }
+  }
   .foi-doi { margin-top: 18px; }
   .foi-doi img { display: block; }
 
+  /* The notice under the title: these rules now shape the printed page only. On screen the part is styled by css/pathway.css, shared with every pathway. */
+  @media print {
   /* ── Scope banner ── */
   .foi-scope {
     max-width: 1100px;
@@ -159,6 +167,7 @@
     line-height: 1.7;
   }
   .foi-scope-inner strong { color: var(--text); font-weight: 600; }
+  }
 
   /* ── Section wrapper ── */
   .foi-section {
@@ -183,104 +192,10 @@
     margin-bottom: 16px;
   }
 
-  /* ── Legend ── */
-  .foi-legend {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    padding: 14px 18px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    margin-top: 8px;
-  }
-  .foi-legend-item {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--text-soft);
-    letter-spacing: 0.02em;
-  }
-  .foi-legend-swatch {
-    width: 12px;
-    height: 12px;
-    border-radius: 3px;
-    flex-shrink: 0;
-  }
-  .sw-right    { background: var(--strand-right); }
-  .sw-timeline { background: var(--strand-timeline); }
-  .sw-decision { background: var(--strand-decision); }
-  .sw-keystone { background: var(--strand-keystone); }
+  /* The legend, the view switch and the print button are shared parts now: css/pathway.css */
 
-  /* ── View toggle (Tiles <-> Step-by-step) ── */
-  .foi-view-switch-wrap {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    margin-top: 8px;
-  }
-  .foi-view-switch-label {
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--text-muted);
-    font-weight: 500;
-  }
-  .foi-view-switch {
-    display: flex;
-    background: var(--surface-raised);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 4px;
-    gap: 2px;
-  }
-  .foi-view-switch input {
-    position: absolute;
-    opacity: 0;
-    pointer-events: none;
-  }
-  .foi-view-switch label {
-    font-family: 'Lexend Deca', sans-serif;
-    font-size: 13px;
-    font-weight: 500;
-    padding: 7px 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    color: var(--text-soft);
-    transition: background 0.2s ease, color 0.2s ease;
-  }
-  .foi-view-switch label:hover { background: var(--bg); }
-  .foi-view-switch input:checked + label {
-    background: var(--copper);
-    color: #fff;
-  }
-  .foi-view-switch input:focus-visible + label {
-    outline: 3px solid var(--teal);
-    outline-offset: 2px;
-  }
-
-  .foi-print-btn {
-    font-family: 'Lexend Deca', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
-    color: var(--text-muted);
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 7px 14px;
-    cursor: pointer;
-    transition: border-color 0.2s ease, color 0.2s ease;
-  }
-  .foi-print-btn:hover { border-color: var(--teal); color: var(--teal); }
-  .foi-print-btn:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
-
-  /* View visibility, driven by data-view on <main> */
-  .foi-pathway[data-view="tiles"]    .foi-view-timeline { display: none; }
-  .foi-pathway[data-view="timeline"] .foi-view-tiles    { display: none; }
-
+  /* Tiles: these rules now shape the printed page only. On screen the part is styled by css/pathway.css, shared with every pathway. */
+  @media print {
   /* ── Tiles grid ── */
   .foi-tiles-grid {
     display: grid;
@@ -369,81 +284,11 @@
 
   /* Neutral process tiles — no semantic colour, no tag, plain neutral border */
   .foi-tile.s-process  .foi-tile-icon { color: var(--text-muted); }
+  }
+  /* The printed page shows these tiles. On screen, js/pathway-views.js builds the tiles from the steps. */
+  @media screen { .foi-view-tiles { display: none; } }
 
-  /* ── Step-by-step view ── */
-  .foi-timeline {
-    list-style: none;
-    margin-top: 16px;
-  }
-  .foi-step {
-    display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 18px;
-    position: relative;
-    padding-bottom: 26px;
-  }
-  .foi-step:not(:last-child)::before {
-    content: "";
-    position: absolute;
-    left: 23px;
-    top: 52px;
-    bottom: 0;
-    width: 2px;
-    background: var(--border);
-  }
-  .foi-step-num {
-    width: 48px;
-    height: 48px;
-    border-radius: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Literata', Georgia, serif;
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--text-muted);
-    position: relative;
-    z-index: 1;
-  }
-  .foi-step--keystone .foi-step-num {
-    background: var(--strand-keystone);
-    color: #fff;
-    border-color: var(--strand-keystone);
-  }
-  .foi-step-content { padding-top: 2px; }
-  .foi-step-head {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 6px;
-    flex-wrap: wrap;
-  }
-  .foi-step-icon { width: 30px; height: 30px; flex-shrink: 0; }
-  .foi-step-icon svg { width: 100%; height: 100%; display: block; }
-  .foi-step-title {
-    font-family: 'Literata', Georgia, serif;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--text);
-    line-height: 1.25;
-  }
-  .foi-step-sentence {
-    color: var(--text-soft);
-    font-size: 16px;
-    line-height: 1.7;
-    margin-bottom: 12px;
-  }
-  .foi-step-detail {
-    background: var(--bg);
-    border-left: 3px solid var(--border);
-    border-radius: 0 8px 8px 0;
-    padding: 14px 18px;
-    font-size: 15px;
-    line-height: 1.7;
-    color: var(--text-soft);
-  }
+  /* The step-by-step view is a shared part now: css/pathway.css */
   .foi-formula {
     background: var(--surface-raised);
     border: 1px dashed var(--strand-keystone);
@@ -482,36 +327,6 @@
   .foi-step-option.opt-review  { border-left: 3px solid var(--teal); }
   .foi-step-option.opt-correct { border-left: 3px solid var(--strand-decision); }
 
-  /* Semantic colouring — step view (4-colour master key) */
-  .foi-step--right    .foi-step-icon { color: var(--strand-right); }
-  .foi-step--right    .foi-step-tag  { background: var(--strand-right-bg); color: var(--strand-right); }
-  .foi-step--right    .foi-step-detail { border-left-color: var(--strand-right); }
-
-  /* Neutral process steps — no semantic colour, no tag */
-  .foi-step--process  .foi-step-icon { color: var(--text-muted); }
-
-  .foi-step--keystone .foi-step-icon { color: var(--strand-keystone); }
-  .foi-step--keystone .foi-step-tag  { background: rgba(201,74,56,0.16); color: var(--strand-keystone); }
-  .foi-step--keystone .foi-step-title { color: var(--strand-keystone); }
-  .foi-step--keystone .foi-step-detail { border-left-color: var(--strand-keystone); background: var(--strand-keystone-bg); }
-
-  .foi-step--timeline .foi-step-icon { color: var(--strand-timeline); }
-  .foi-step--timeline .foi-step-tag  { background: var(--strand-timeline-bg); color: var(--strand-timeline); }
-  .foi-step--timeline .foi-step-detail { border-left-color: var(--strand-timeline); }
-
-  .foi-step--decision .foi-step-icon { color: var(--strand-decision); }
-  .foi-step--decision .foi-step-tag  { background: var(--strand-decision-bg); color: var(--strand-decision); }
-  .foi-step--decision .foi-step-detail { border-left-color: var(--strand-decision); }
-
-  .foi-step-tag {
-    font-family: 'Lexend Deca', sans-serif;
-    font-size: 10px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    font-weight: 500;
-    padding: 3px 10px;
-    border-radius: 4px;
-  }
 
   /* ── Supporting cards (accuracy layer) ── */
   .foi-keystone-card {
@@ -824,30 +639,6 @@
      one-page printed pathway is exactly as before. */
   @media screen {
     .foi-hero, .foi-scope, .foi-section { max-width: var(--max); padding-left: var(--gutter); padding-right: var(--gutter); }
-    .foi-hero { padding-top: 40px; }
-    .foi-status {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px 12px;
-      border-radius: 999px;
-      background: var(--copper);
-      color: #FFFFFF;
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.01em;
-      text-transform: none;
-    }
-    .foi-hero h1 {
-      margin-top: 16px;
-      font-family: var(--display);
-      font-weight: 600;
-      font-size: clamp(44px, 7vw, 100px);
-      line-height: 0.92;
-      letter-spacing: -0.035em;
-      word-spacing: normal;
-    }
-    .foi-lead { margin-top: 18px; max-width: 62ch; font-size: clamp(18px, 1.5vw, 20px); color: var(--text); }
-    .foi-scope-inner { border-radius: 0; border: 0; border-left: 6px solid var(--copper); }
     .foi-section { padding-top: clamp(40px, 5vw, 56px); }
     .foi-section-label {
       font-size: 15px;
@@ -858,64 +649,22 @@
     .foi-section h2 {
       font-family: var(--display);
       font-weight: 600;
-      font-size: clamp(28px, 3.2vw, 40px);
-      line-height: 1.08;
-      letter-spacing: -0.025em;
+      font-size: clamp(28px, 3.6vw, 40px);
+      line-height: 1.05;
+      letter-spacing: -0.028em;
       word-spacing: normal;
     }
-    /* Legend: the same square keys as the homepage */
-    .foi-legend { border: 0; border-top: 2px solid var(--line); border-radius: 0; background: transparent; padding: 16px 0 0; gap: 10px 24px; }
-    .foi-legend-item { font-size: 15px; color: var(--text); letter-spacing: 0; }
-    .foi-legend-swatch { width: 14px; height: 14px; border-radius: 0; }
-    /* Controls: pills */
-    .foi-view-switch-label { font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--text-soft); }
-    .foi-view-switch { border: 2px solid var(--line); border-radius: 999px; background: transparent; }
-    .foi-view-switch label { border-radius: 999px; font-size: 15px; padding: 8px 18px; }
-    .foi-print-btn, .foi-mail-btn {
+    .foi-mail-btn {
       min-height: 44px;
       padding: 0 20px;
       border-radius: 999px;
       font-size: 15px;
       font-weight: 500;
     }
-    .foi-print-btn { border: 2px solid var(--line); background: transparent; color: var(--text); }
-    .foi-print-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
     .foi-mail-btn { display: inline-flex; align-items: center; }
     /* Tiles and steps: square panels; the strand colour stays on the left edge */
-    .foi-tile, .foi-step-detail, .foi-formula, .foi-step-option, .foi-keystone-card, .foi-mini-card,
+    .foi-formula, .foi-step-option, .foi-keystone-card, .foi-mini-card,
     .foi-notes-card, .foi-how-card, .foi-feedback, .foi-rationale, .foi-doc-chip, .foi-ph { border-radius: 0; }
-    .foi-tag, .foi-step-tag {
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 500;
-      letter-spacing: 0.01em;
-      text-transform: none;
-    }
-    /* Step numbers sit in a small arch, as on the homepage */
-    .foi-tile-num {
-      padding: 6px 10px 3px;
-      border-radius: 18px 18px 0 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--display);
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-    }
-    .foi-tile.s-keystone .foi-tile-num { background: var(--strand-keystone); color: #FFFFFF; }
-    .foi-step-num {
-      height: 54px;
-      padding-top: 6px;
-      border: 0;
-      border-radius: 24px 24px 0 0;
-      background: var(--surface);
-      color: var(--text);
-      font-family: var(--display);
-      font-size: 20px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-    }
-    .foi-step:not(:last-child)::before { top: 54px; }
     .foi-mc-label, .foi-rationale-label, .foi-version-grid dt {
       font-size: 13.5px;
       font-weight: 500;
@@ -947,12 +696,7 @@
     .jx-glance__map .jx-map { max-width: 150px; }
   }
 </style>
-<noscript>
-  <style media="screen">
-    .foi-view-switch-wrap, .foi-pathway[data-view] .foi-view-tiles { display: none; }
-    .foi-pathway[data-view] .foi-view-timeline { display: block; }
-  </style>
-</noscript>
+<link rel="stylesheet" href="/css/pathway.css?v=20261221c" media="screen">
 </head>
 <body>
 
@@ -988,7 +732,7 @@
   <!-- ─── Scope banner ─── -->
   <section class="foi-scope" aria-label="Scope and disclaimer">
     <div class="foi-scope-inner">
-      <strong>General information, not legal advice.</strong> Each government has its own FOI law. Checked 8 December 2026, but fees, time limits and contacts change, so check the official site before you act. <a href="/legal/#before-you-rely">Read before you rely on this</a>.
+      <strong>General information, not legal advice.</strong> Each government has its own FOI law. <span class="lk-nb">Checked 8&nbsp;December 2026</span>, but fees, time limits and contacts change, so check the official site before you act. <a href="/legal/#before-you-rely">Read before you rely on this</a>.
     </div>
   </section>
 
@@ -1116,47 +860,28 @@
           <div><dt>Decision due</dt><dd>30 days</dd></div>
           <div><dt>Help</dt><dd>Information Commis&shy;sioner NT<small><a href="tel:1800005610">1800 005 610</a></small></dd></div>
           <div><dt>If you are refused</dt><dd><small><a href="/pathways/challenging-an-foi-decision/#nt">How review works</a><noscript> Choose NT on the next page.</noscript></small></dd></div>
-        </dl></div></div>
+        </dl></div>
+    <p class="lk-print-row"><button type="button" class="lk-print-btn" id="foi-print-btn" data-lk-print>Print this pathway</button></p></div>
     </div>
   </section>
 
-  <!-- ─── Legend ─── -->
-  <section class="foi-section foi-print-hide" aria-label="Pathway strand legend">
-    <p class="foi-section-label">Reading the pathway</p>
-    <h2>What the colours mean</h2>
-    <div class="foi-legend" role="img" aria-label="Legend: each step is colour-coded by the kind of step it is">
-      <div class="foi-legend-item"><span class="foi-legend-swatch sw-right"></span>Right</div>
-      <div class="foi-legend-item"><span class="foi-legend-swatch sw-decision"></span>Decision</div>
-      <div class="foi-legend-item"><span class="foi-legend-swatch sw-timeline"></span>Timeline</div>
-      <div class="foi-legend-item"><span class="foi-legend-swatch sw-keystone"></span>Keystone</div>
-    </div>
-  </section>
-
-  <!-- ─── View toggle ─── -->
-  <section class="foi-section foi-print-hide" aria-labelledby="foi-view-label">
-    <p class="foi-section-label">Choose your view</p>
-    <h2 id="foi-view-label">The FOI pathway</h2>
-    <div class="foi-view-switch-wrap">
-      <span class="foi-view-switch-label" id="foi-view-switch-label">View as</span>
-      <div class="foi-view-switch" role="radiogroup" aria-labelledby="foi-view-switch-label">
-        <input type="radio" name="foi-view" id="foi-v-tiles" value="tiles" checked>
-        <label for="foi-v-tiles">Tiles</label>
-        <input type="radio" name="foi-view" id="foi-v-timeline" value="timeline">
-        <label for="foi-v-timeline">Step-by-step</label>
+  <!-- ─── Pathway: the same parts as every pathway page. js/pathway-views.js builds the view switch
+       and the on-screen tiles from the steps. The tiles written out here are for the printed page. ─── -->
+  <section class="foi-section" aria-labelledby="flow-title">
+    <div class="foi-pathway" data-pv-root>
+      <h2 class="rv-h2 foi-print-hide" id="flow-title">The pathway</h2>
+      <div class="rv-legend" aria-label="What the colours mean">
+        <span><i style="background:var(--strand-right)"></i>Right</span>
+        <span><i style="background:var(--strand-decision)"></i>Decision</span>
+        <span><i style="background:var(--strand-timeline)"></i>Timeline</span>
+        <span><i style="background:var(--strand-keystone)"></i>Keystone</span>
       </div>
-      <button type="button" class="foi-print-btn" id="foi-print-btn" data-lk-print>Print this pathway</button>
-    </div>
-  </section>
 
-  <!-- ─── Pathway (tiles + step views) ─── -->
-  <section class="foi-section">
-    <div class="foi-pathway" data-view="tiles">
-
-      <!-- TILES VIEW -->
+      <!-- TILES FOR PRINT -->
       <div class="foi-tiles-grid foi-view-tiles" aria-label="FOI request pathway, tile view">
 
         <article class="foi-tile s-right" aria-labelledby="t1-title">
-          <div class="foi-tile-num">01</div>
+          <div class="foi-tile-num">1</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="32" cy="34" r="9"/>
@@ -1171,7 +896,7 @@
         </article>
 
         <article class="foi-tile s-decision" aria-labelledby="t2-title">
-          <div class="foi-tile-num">02</div>
+          <div class="foi-tile-num">2</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <line x1="32" y1="56" x2="32" y2="38"/>
@@ -1187,7 +912,7 @@
         </article>
 
         <article class="foi-tile s-process" aria-labelledby="t3-title">
-          <div class="foi-tile-num">03</div>
+          <div class="foi-tile-num">3</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <path d="M8 54 L56 54"/>
@@ -1204,7 +929,7 @@
         </article>
 
         <article class="foi-tile s-keystone" aria-labelledby="t4-title">
-          <div class="foi-tile-num">04</div>
+          <div class="foi-tile-num">4</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 10 L40 10 L52 22 L52 54 L12 54 Z"/>
@@ -1220,7 +945,7 @@
         </article>
 
         <article class="foi-tile s-process" aria-labelledby="t5-title">
-          <div class="foi-tile-num">05</div>
+          <div class="foi-tile-num">5</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <rect x="8" y="16" width="48" height="32" rx="2"/>
@@ -1232,7 +957,7 @@
         </article>
 
         <article class="foi-tile s-timeline" aria-labelledby="t6-title">
-          <div class="foi-tile-num">06</div>
+          <div class="foi-tile-num">6</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="32" cy="32" r="22"/>
@@ -1247,7 +972,7 @@
         </article>
 
         <article class="foi-tile s-decision" aria-labelledby="t7-title">
-          <div class="foi-tile-num">07</div>
+          <div class="foi-tile-num">7</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <path d="M10 8 L38 8 L50 20 L50 56 L10 56 Z"/>
@@ -1264,7 +989,7 @@
         </article>
 
         <article class="foi-tile s-decision" aria-labelledby="t8-title">
-          <div class="foi-tile-num">08</div>
+          <div class="foi-tile-num">8</div>
           <div class="foi-tile-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
               <line x1="32" y1="56" x2="32" y2="12"/>
@@ -1282,34 +1007,31 @@
       </div>
 
       <!-- STEP-BY-STEP VIEW -->
-      <ol class="foi-timeline foi-view-timeline" aria-label="FOI request pathway, step-by-step view">
+      <ol class="rv-flow foi-view-timeline" data-pv aria-label="FOI request pathway, step-by-step view">
 
-        <li class="foi-step foi-step--right">
-          <div class="foi-step-num">01</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-right">
+          <span class="rv-step__num" aria-hidden="true">1</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <circle cx="24" cy="22" r="7"/>
                   <path d="M11 50 C11 38 17 34 24 34 C31 34 37 38 37 50"/>
                   <path d="M44 18 C44 13 48 11 51 11 C55 11 58 14 58 18 C58 22 54 23 51 26 L51 30"/>
                   <circle cx="51" cy="36" r="1.5" fill="currentColor" stroke="none"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Name the concern</h3>
-              <span class="foi-step-tag">Right</span>
+              <h3 id="step-1"><span class="visually-hidden">Step 1:&nbsp;</span>Name the concern</h3>
+              <span class="rv-tag">Right</span>
             </div>
-            <p class="foi-step-sentence">What happened? What record would show it?</p>
-            <div class="foi-step-detail">FOI is for documents &mdash; not questions, complaints or appeals. Work out what you want to know, then ask for the records that would show it.</div>
+            <p class="rv-step__text">What happened? What record would show it?</p>
+            <div class="rv-step__note">FOI is for documents &mdash; not questions, complaints or appeals. Work out what you want to know, then ask for the records that would show it.</div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--decision">
-          <div class="foi-step-num">02</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-decision">
+          <span class="rv-step__num" aria-hidden="true">2</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <path d="M32 56 L32 38"/>
                   <path d="M32 38 L18 18"/>
                   <path d="M32 38 L46 18"/>
@@ -1317,21 +1039,19 @@
                   <circle cx="46" cy="18" r="3" fill="currentColor" stroke="none"/>
                   <circle cx="32" cy="56" r="3" fill="currentColor" stroke="none"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Choose pathway</h3>
-              <span class="foi-step-tag">Decision</span>
+              <h3 id="step-2"><span class="visually-hidden">Step 2:&nbsp;</span>Choose pathway</h3>
+              <span class="rv-tag">Decision</span>
             </div>
-            <p class="foi-step-sentence">FOI gets documents. Review challenges decisions. Correction fixes records.</p>
-            <div class="foi-step-detail">Documents you don&rsquo;t have &rarr; FOI. A record that&rsquo;s wrong about you &rarr; correction. Disagree with a decision &rarr; review. The wrong pathway wastes time.</div>
+            <p class="rv-step__text">FOI gets documents. Review challenges decisions. Correction fixes records.</p>
+            <div class="rv-step__note">Documents you don&rsquo;t have &rarr; FOI. A record that&rsquo;s wrong about you &rarr; correction. Disagree with a decision &rarr; review. The wrong pathway wastes time.</div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--process">
-          <div class="foi-step-num">03</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-process">
+          <span class="rv-step__num" aria-hidden="true">3</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <path d="M6 54 L58 54"/>
                   <path d="M8 22 L32 8 L56 22"/>
                   <path d="M12 22 L12 50"/>
@@ -1341,82 +1061,74 @@
                   <line x1="36" y1="26" x2="36" y2="50"/>
                   <line x1="44" y1="26" x2="44" y2="50"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Find the agency</h3>
+              <h3 id="step-3"><span class="visually-hidden">Step 3:&nbsp;</span>Find the agency</h3>
             </div>
-            <p class="foi-step-sentence">Send it to the body most likely to hold the documents.</p>
-            <div class="foi-step-detail">Pick the most likely record-holder &mdash; department, regulator, public authority or minister&rsquo;s office. Don&rsquo;t send the same broad request to everyone.</div><div class="jx-line" data-s="cth"><b>Federal</b> Search the agency’s website for “FOI”. Most list an FOI email address. </div><div class="jx-line" data-s="vic"><b>VIC</b> OVIC’s guide helps you find the right agency and its FOI contact. <a class="jx-more" href="https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the OVIC website</span></a></div><div class="jx-line" data-s="nsw"><b>NSW</b> Check the agency’s website first. Much is published or released informally, without an application. <a class="jx-more" href="https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the IPC website</span></a></div><div class="jx-line" data-s="qld"><b>QLD</b> Many agencies give out common documents without an application. <a class="jx-more" href="https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the OIC website</span></a></div><div class="jx-line" data-s="wa"><b>WA</b> Ask the agency first. Many documents are given out without an FOI application. </div><div class="jx-line" data-s="sa"><b>SA</b> Agencies publish an Information Statement that shows what they hold. </div><div class="jx-line" data-s="tas"><b>TAS</b> Ask the authority first. Much is given out without a formal application. </div><div class="jx-line" data-s="act"><b>ACT</b> Check the ACT Government’s open access information first. <a class="jx-more" href="https://www.act.gov.au/directorates-and-agencies/access-act-government-information" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the ACT Ombudsman website</span></a></div><div class="jx-line" data-s="nt"><b>NT</b> Talk to the organisation first about whether you need an application. </div>
+            <p class="rv-step__text">Send it to the body most likely to hold the documents.</p>
+            <div class="rv-step__note">Pick the most likely record-holder &mdash; department, regulator, public authority or minister&rsquo;s office. Don&rsquo;t send the same broad request to everyone.</div><div class="jx-line" data-s="cth"><b>Federal</b> Search the agency’s website for “FOI”. Most list an FOI email address. </div><div class="jx-line" data-s="vic"><b>VIC</b> OVIC’s guide helps you find the right agency and its FOI contact. <a class="jx-more" href="https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the OVIC website</span></a></div><div class="jx-line" data-s="nsw"><b>NSW</b> Check the agency’s website first. Much is published or released informally, without an application. <a class="jx-more" href="https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the IPC website</span></a></div><div class="jx-line" data-s="qld"><b>QLD</b> Many agencies give out common documents without an application. <a class="jx-more" href="https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the OIC website</span></a></div><div class="jx-line" data-s="wa"><b>WA</b> Ask the agency first. Many documents are given out without an FOI application. </div><div class="jx-line" data-s="sa"><b>SA</b> Agencies publish an Information Statement that shows what they hold. </div><div class="jx-line" data-s="tas"><b>TAS</b> Ask the authority first. Much is given out without a formal application. </div><div class="jx-line" data-s="act"><b>ACT</b> Check the ACT Government’s open access information first. <a class="jx-more" href="https://www.act.gov.au/directorates-and-agencies/access-act-government-information" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Find out how<span class="visually-hidden">&nbsp;about finding the agency on the ACT Ombudsman website</span></a></div><div class="jx-line" data-s="nt"><b>NT</b> Talk to the organisation first about whether you need an application. </div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--keystone">
-          <div class="foi-step-num">04</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-keystone">
+          <span class="rv-step__num" aria-hidden="true">4</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <path d="M12 10 L40 10 L52 22 L52 54 L12 54 Z"/>
                   <path d="M40 10 L40 22 L52 22"/>
                   <line x1="18" y1="30" x2="46" y2="30"/>
                   <line x1="18" y1="38" x2="46" y2="38"/>
                   <line x1="18" y1="46" x2="36" y2="46"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Frame request</h3>
-              <span class="foi-step-tag">Keystone</span>
+              <h3 id="step-4"><span class="visually-hidden">Step 4:&nbsp;</span>Frame request</h3>
+              <span class="rv-tag">Keystone</span>
             </div>
-            <p class="foi-step-sentence">Ask for document types, topics and dates.</p>
-            <div class="foi-step-detail">
+            <p class="rv-step__text">Ask for document types, topics and dates.</p>
+            <div class="rv-step__note">
               The quality of the request affects everything that follows. Use this shape:
               <div class="foi-formula">Documents about <span class="foi-ph">topic</span>, including <span class="foi-ph">document types</span>, between <span class="foi-ph">start date</span> and <span class="foi-ph">end date</span>.</div>
             </div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--process">
-          <div class="foi-step-num">05</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-process">
+          <span class="rv-step__num" aria-hidden="true">5</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <rect x="8" y="16" width="48" height="32" rx="2"/>
                   <path d="M10 19 L32 36 L54 19"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Send request</h3>
+              <h3 id="step-5"><span class="visually-hidden">Step 5:&nbsp;</span>Send request</h3>
             </div>
-            <p class="foi-step-sentence">Use the FOI email or portal. Keep proof of what you sent.</p>
-            <div class="foi-step-detail">Most requests go by the agency&rsquo;s FOI portal or email. You can also post or hand-deliver a written request to the agency&rsquo;s published address. The time limit usually starts when the agency receives a valid request. Keep five things in one folder: date lodged, confirmation, exact wording sent, attachments and any charges notice.</div><div class="jx-line" data-s="cth"><b>Federal</b> In writing, by email, the agency’s online form or post. Say it is a request under the FOI Act, describe the documents and give an address for replies.<br><b class="jx-k">Fee</b> Free to apply. Processing charges can apply, but never for your own personal information.</div><div class="jx-line" data-s="vic"><b>VIC</b> In writing, by email or the agency’s form. Some agencies take requests through the Victorian online FOI portal.<br><b class="jx-k">Fee</b> $34.50. It rises each 1 July. The agency can waive or reduce it if paying would cause you hardship.</div><div class="jx-line" data-s="nsw"><b>NSW</b> In writing. Say it is an access application under the GIPA Act, include your name and a postal or email address, and pay the fee.<br><b class="jx-k">Fee</b> $30. Agencies can waive or reduce fees. Processing charges are $30 an hour, and the first 20 hours are free for your own personal information.</div><div class="jx-line" data-s="qld"><b>QLD</b> In writing, online or on the form. Give an address for notices, and proof of identity if you want personal information.<br><b class="jx-k">Fee</b> $59.60 from 1 July 2026. It cannot be waived. There is no fee if every document contains your personal information.</div><div class="jx-line" data-s="wa"><b>WA</b> In writing, with enough detail to find the documents and an Australian address.<br><b class="jx-k">Fee</b> $30, unless you only want your own personal information, which is free.</div><div class="jx-line" data-s="sa"><b>SA</b> In writing. Say it is under the FOI Act and give an Australian address. Many agencies use the online form at sa.gov.au.<br><b class="jx-k">Fee</b> $44.70 from 1 July 2026. If you hold a concession card, or paying would cause you financial hardship, tell the agency. It must then waive the fee.</div><div class="jx-line" data-s="tas"><b>TAS</b> In writing and signed. Say what you have already tried, because a formal application is the last resort.<br><b class="jx-k">Fee</b> $49.00 from 1 July 2026. It can be waived, for example if you cannot afford it.</div><div class="jx-line" data-s="act"><b>ACT</b> Online form, email or post. Give enough detail and an email or postal address, and ID if you want personal information.<br><b class="jx-k">Fee</b> Free to apply. Processing charges are rare, and never for your own personal information.</div><div class="jx-line" data-s="nt"><b>NT</b> In writing, with your name, an address, enough detail and proof of identity.<br><b class="jx-k">Fee</b> $30, unless you only want your own personal information. Processing fees may apply.</div>
+            <p class="rv-step__text">Use the FOI email or portal. Keep proof of what you sent.</p>
+            <div class="rv-step__note">Most requests go by the agency&rsquo;s FOI portal or email. You can also post or hand-deliver a written request to the agency&rsquo;s published address. The time limit usually starts when the agency receives a valid request. Keep five things in one folder: date lodged, confirmation, exact wording sent, attachments and any charges notice.</div><div class="jx-line" data-s="cth"><b>Federal</b> In writing, by email, the agency’s online form or post. Say it is a request under the FOI Act, describe the documents and give an address for replies.<br><b class="jx-k">Fee</b> Free to apply. Processing charges can apply, but never for your own personal information.</div><div class="jx-line" data-s="vic"><b>VIC</b> In writing, by email or the agency’s form. Some agencies take requests through the Victorian online FOI portal.<br><b class="jx-k">Fee</b> $34.50. It rises each 1 July. The agency can waive or reduce it if paying would cause you hardship.</div><div class="jx-line" data-s="nsw"><b>NSW</b> In writing. Say it is an access application under the GIPA Act, include your name and a postal or email address, and pay the fee.<br><b class="jx-k">Fee</b> $30. Agencies can waive or reduce fees. Processing charges are $30 an hour, and the first 20 hours are free for your own personal information.</div><div class="jx-line" data-s="qld"><b>QLD</b> In writing, online or on the form. Give an address for notices, and proof of identity if you want personal information.<br><b class="jx-k">Fee</b> $59.60 from 1 July 2026. It cannot be waived. There is no fee if every document contains your personal information.</div><div class="jx-line" data-s="wa"><b>WA</b> In writing, with enough detail to find the documents and an Australian address.<br><b class="jx-k">Fee</b> $30, unless you only want your own personal information, which is free.</div><div class="jx-line" data-s="sa"><b>SA</b> In writing. Say it is under the FOI Act and give an Australian address. Many agencies use the online form at sa.gov.au.<br><b class="jx-k">Fee</b> $44.70 from 1 July 2026. If you hold a concession card, or paying would cause you financial hardship, tell the agency. It must then waive the fee.</div><div class="jx-line" data-s="tas"><b>TAS</b> In writing and signed. Say what you have already tried, because a formal application is the last resort.<br><b class="jx-k">Fee</b> $49.00 from 1 July 2026. It can be waived, for example if you cannot afford it.</div><div class="jx-line" data-s="act"><b>ACT</b> Online form, email or post. Give enough detail and an email or postal address, and ID if you want personal information.<br><b class="jx-k">Fee</b> Free to apply. Processing charges are rare, and never for your own personal information.</div><div class="jx-line" data-s="nt"><b>NT</b> In writing, with your name, an address, enough detail and proof of identity.<br><b class="jx-k">Fee</b> $30, unless you only want your own personal information. Processing fees may apply.</div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--timeline">
-          <div class="foi-step-num">06</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-timeline">
+          <span class="rv-step__num" aria-hidden="true">6</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <circle cx="32" cy="34" r="22"/>
                   <line x1="32" y1="34" x2="32" y2="20"/>
                   <line x1="32" y1="34" x2="42" y2="40"/>
                   <line x1="28" y1="8" x2="36" y2="8"/>
                   <line x1="32" y1="6" x2="32" y2="12"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Wait or respond</h3>
-              <span class="foi-step-tag">Timeline</span>
+              <h3 id="step-6"><span class="visually-hidden">Step 6:&nbsp;</span>Wait or respond</h3>
+              <span class="rv-tag">Timeline</span>
             </div>
-            <p class="foi-step-sentence">The agency may ask you to clarify, narrow, respond to consultation or deal with charges.</p>
-            <div class="foi-step-detail">These are normal mid-process steps, not refusals. They may pause or extend the clock. Respond promptly to keep things moving.</div><div class="jx-line" data-s="cth"><b>Federal</b> 30 days. It can be extended, for example to consult other people or if you agree.</div><div class="jx-line" data-s="vic"><b>VIC</b> 30 days. Consultation can add up to 15 days, and you can agree to up to 30 more.</div><div class="jx-line" data-s="nsw"><b>NSW</b> 20 working days. Consulting someone or getting archived records can add up to 15 working days. You can also agree to give the agency more time.</div><div class="jx-line" data-s="qld"><b>QLD</b> 25 business days, with extensions in some cases, such as consulting a third party.</div><div class="jx-line" data-s="wa"><b>WA</b> 45 days, or longer if you agree or the Information Commissioner allows.</div><div class="jx-line" data-s="sa"><b>SA</b> 30 days. No decision in that time counts as a refusal.</div><div class="jx-line" data-s="tas"><b>TAS</b> 20 working days after your application is accepted. Consulting a third party can add time.</div><div class="jx-line" data-s="act"><b>ACT</b> 30 working days after the agency gets your request. The Act adds time in some cases, for example when the agency consults someone else or asks you to clarify. Check the due date in your acknowledgement.</div><div class="jx-line" data-s="nt"><b>NT</b> 30 days, which can be extended in some cases.</div>
+            <p class="rv-step__text">The agency may ask you to clarify, narrow, respond to consultation or deal with charges.</p>
+            <div class="rv-step__note">These are normal mid-process steps, not refusals. They may pause or extend the clock. Respond promptly to keep things moving.</div><div class="jx-line" data-s="cth"><b>Federal</b> 30 days. It can be extended, for example to consult other people or if you agree.</div><div class="jx-line" data-s="vic"><b>VIC</b> 30 days. Consultation can add up to 15 days, and you can agree to up to 30 more.</div><div class="jx-line" data-s="nsw"><b>NSW</b> 20 working days. Consulting someone or getting archived records can add up to 15 working days. You can also agree to give the agency more time.</div><div class="jx-line" data-s="qld"><b>QLD</b> 25 business days, with extensions in some cases, such as consulting a third party.</div><div class="jx-line" data-s="wa"><b>WA</b> 45 days, or longer if you agree or the Information Commissioner allows.</div><div class="jx-line" data-s="sa"><b>SA</b> 30 days. No decision in that time counts as a refusal.</div><div class="jx-line" data-s="tas"><b>TAS</b> 20 working days after your application is accepted. Consulting a third party can add time.</div><div class="jx-line" data-s="act"><b>ACT</b> 30 working days after the agency gets your request. The Act adds time in some cases, for example when the agency consults someone else or asks you to clarify. Check the due date in your acknowledgement.</div><div class="jx-line" data-s="nt"><b>NT</b> 30 days, which can be extended in some cases.</div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--decision">
-          <div class="foi-step-num">07</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-decision">
+          <span class="rv-step__num" aria-hidden="true">7</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <path d="M10 8 L38 8 L50 20 L50 56 L10 56 Z"/>
                   <path d="M38 8 L38 20 L50 20"/>
                   <line x1="16" y1="30" x2="34" y2="30"/>
@@ -1424,21 +1136,19 @@
                   <circle cx="42" cy="46" r="7"/>
                   <path d="M38 46 L41 49 L46 43"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Read decision</h3>
-              <span class="foi-step-tag">Decision</span>
+              <h3 id="step-7"><span class="visually-hidden">Step 7:&nbsp;</span>Read decision</h3>
+              <span class="rv-tag">Decision</span>
             </div>
-            <p class="foi-step-sentence">Check the schedule, redactions, reasons and review rights.</p>
-            <div class="foi-step-detail">If the agency gives you a schedule of documents, use it to check which documents it found and what it released or withheld. Read the reasons and the review rights in the decision.</div>
+            <p class="rv-step__text">Check the schedule, redactions, reasons and review rights.</p>
+            <div class="rv-step__note">If the agency gives you a schedule of documents, use it to check which documents it found and what it released or withheld. Read the reasons and the review rights in the decision.</div>
           </div>
         </li>
 
-        <li class="foi-step foi-step--decision">
-          <div class="foi-step-num">08</div>
-          <div class="foi-step-content">
-            <div class="foi-step-head">
-              <div class="foi-step-icon" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <li class="rv-step s-decision">
+          <span class="rv-step__num" aria-hidden="true">8</span>
+          <div class="rv-step__card">
+            <div class="rv-step__head">
+              <svg class="rv-icon rv-icon--64" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
                   <line x1="32" y1="42" x2="32" y2="56"/>
                   <path d="M32 42 L32 10"/>
                   <path d="M24 18 L32 10 L40 18"/>
@@ -1447,12 +1157,11 @@
                   <path d="M32 34 L50 34"/>
                   <path d="M42 26 L50 34 L42 42"/>
                 </svg>
-              </div>
-              <h3 class="foi-step-title">Choose next step</h3>
-              <span class="foi-step-tag">Decision</span>
+              <h3 id="step-8"><span class="visually-hidden">Step 8:&nbsp;</span>Choose next step</h3>
+              <span class="rv-tag">Decision</span>
             </div>
-            <p class="foi-step-sentence">Accept, seek review, ask for correction or use the records.</p>
-            <div class="foi-step-detail">
+            <p class="rv-step__text">Accept, seek review, ask for correction or use the records.</p>
+            <div class="rv-step__note">
               Three common paths:
               <div class="foi-step-options">
                 <span class="foi-step-option opt-accept">Accept and use records</span>
@@ -1706,20 +1415,6 @@
 <script>
 (function () {
   'use strict';
-  var pathway = document.querySelector('.foi-pathway');
-  var viewRadios = document.querySelectorAll('input[name="foi-view"]');
-  for (var v = 0; v < viewRadios.length; v++) {
-    viewRadios[v].addEventListener('change', function (e) {
-      if (e.target.checked && pathway) pathway.setAttribute('data-view', e.target.value);
-    });
-  }
-  // The print button is handled by /js/pathway-print.js ([data-lk-print])
-})();
-</script>
-
-<script>
-(function () {
-  'use strict';
   var names = {"cth": "the federal government", "vic": "Victoria", "nsw": "New South Wales", "qld": "Queensland", "wa": "Western Australia", "sa": "South Australia", "tas": "Tasmania", "act": "Australian Capital Territory", "nt": "Northern Territory"};
   var live = document.getElementById('jx-announce');
   function pick(v, announce) {
@@ -1766,6 +1461,7 @@
 </script>
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/pathway-print.js?v=20261220a" defer></script>
+<script src="/js/pathway-views.js?v=20261221a" defer></script>
 <script src="/js/components.js?v=20261220-privacy1"></script>
 
 </body>

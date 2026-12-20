@@ -682,6 +682,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   align-items: center;
   gap: 40px 56px;
 }
+/* On a phone the pathway choices follow sooner: less empty space under the opening */
+@media (max-width: 760px) { .home-hero { padding-bottom: 28px; } }
 .home-hero__text { flex: 1.3 1 520px; min-width: 0; }
 .home-hero h1 {
   font-family: var(--display);
@@ -1047,15 +1049,13 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
     }
 
     /* Pills sized by padding: half the trimmed space goes back into the padding */
-    :root :is(.pill, .soon, .skip-link, .legal-tag, .pw-tag, .scattered-chip, .foi-tag, .foi-status, .foi-view-switch label, .trb-tag, .rv-tag) { text-box: trim-both cap alphabetic; }
-    :root :is(.pill, .soon, .foi-status) { display: inline-block; }
+    :root :is(.pill, .soon, .skip-link, .legal-tag, .pw-tag, .scattered-chip, .foi-tag) { text-box: trim-both cap alphabetic; }
+    :root :is(.pill, .soon) { display: inline-block; }
     :root :is(.pill, .soon, .legal-tag) { padding-block: calc(1px + (1lh - 1cap) / 2); }
     :root .skip-link { padding-block: calc(12px + (1lh - 1cap) / 2); }
     :root .pw-tag { padding-block: calc(2.4px + (1lh - 1cap) / 2); }
     :root .scattered-chip { padding-block: calc(6.4px + (1lh - 1cap) / 2); }
     :root .foi-tag { padding-block: calc(3px + (1lh - 1cap) / 2); }
-    :root .foi-status { padding-block: calc(2px + (1lh - 1cap) / 2); }
-    :root .foi-view-switch label { padding-block: calc(8px + (1lh - 1cap) / 2); }
     :root :is(.trb-tag, .rv-tag) { padding-block: calc(2.5px + (1lh - 1cap) / 2); }
 
     /* Buttons centre their own content */
@@ -1108,9 +1108,9 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 :root .s-keystone :is(.trb-step__num, .rv-step__num) { background: var(--keystone-fill); }
 :root .s-keystone .foi-tag.foi-tag { color: var(--keystone-ink); }
 /* Copper text: labels, statuses and fallbacks */
-:root :is(.lk-section-label, .foi-section-label, .trb-status, .rv-status, .jx-fallback, .label-copper, .scenario-label, .poc-label) { color: var(--copper-ink); }
+:root :is(.lk-section-label, .foi-section-label, .trb-status, .rv-status, .foi-status, .jx-fallback, .label-copper, .scenario-label, .poc-label) { color: var(--copper-ink); }
 /* Strand tags, state names and keystone headings on the three pathways */
-:root :is(.trb-tag, .rv-tag, .trb-step__state b, .rv-step__state b, .jx-line b:first-child) { color: var(--strand-ink, var(--copper-ink)); }
+:root :is(.trb-step__state b, .rv-step__state b, .jx-line b:first-child) { color: var(--strand-ink, var(--copper-ink)); }
 :root :is(.foi-step--right, .foi-step--timeline, .foi-step--decision) .foi-step-tag { color: var(--strand-ink); }
 :root .s-keystone :is(.trb-step__head, .rv-step__head) h3 { color: var(--keystone-ink); }
 :root .trb-branch__card b { color: var(--teal-ink); }
@@ -1122,7 +1122,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 :root :is(.foi-step--keystone .foi-step-tag, .foi-ph) { background: var(--strand-keystone-bg); }
 /* Fills behind white text */
 :root :is(.pill--live, .soon--live) { border-color: var(--copper-fill); background: var(--copper-fill); }
-:root .tagline-tags .t-yours, :root .foi-status { background: var(--copper-fill); }
+:root .tagline-tags .t-yours { background: var(--copper-fill); }
 :root .pdf-label + a.pdf-btn { border-color: var(--copper-fill); background: var(--copper-fill); }
 :root .foi-view-switch input:checked + label, :root :is(.trb-state, .trb-topic):has(input:checked) { border-color: var(--copper-fill); background: var(--copper-fill); }
 :root .foi-mail-btn { border-color: var(--teal-fill); background: var(--teal-fill); }
@@ -1146,8 +1146,9 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 /* Text on a colour fill takes --on-fill: white by day, dark by night. These rules
    reach the pathway pages' own styles too */
 :root :is(.trb-state:has(input:checked), .trb-topic:has(input:checked), .jx-state:has(input:checked), .foi-view-switch input:checked + label,
-  .trb-step__num, .rv-step__num, .foi-step--keystone .foi-step-num, .foi-tile.s-keystone .foi-tile-num,
-  .foi-mail-btn, .foi-mail-btn:hover, .foi-status) { color: var(--on-fill); }
+  .foi-step--keystone .foi-step-num, .foi-tile.s-keystone .foi-tile-num,
+  .foi-mail-btn, .foi-mail-btn:hover) { color: var(--on-fill); }
+:root :is(.trb-step__num, .rv-step__num) { color: var(--on-fill); }
 :root :is(.trb-state, .jx-state):has(input:checked) :is(.trb-state__shape, .jx-state__shape) { fill: var(--on-fill); }
 
 /* A DOI badge in real text, in the badge's two-part shape: it stays sharp at any zoom and
@@ -1329,6 +1330,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
   .gloss-section > h2 { position: sticky; top: 92px; align-self: start; }
 }
 .gloss dt { scroll-margin-top: 84px; }
+.gloss dd { text-wrap: balance; }
 .gloss > div:has(> dt:target) { background: var(--surface); }
 
 /* The end of the page: the no-match message and the invitation to suggest a word, in the
@@ -1493,56 +1495,13 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 .foi-journey .step__num { background: var(--surface); }
 .foi-journey + .foi-more { margin-top: 32px; }
 
-/* ============================================================
-   Pathway views: Tiles / Step-by-step (js/pathway-views.js)
-   Matches the Making an FOI Request page. The tiles are an
-   at-a-glance map built from the steps; each opens its step.
-   ============================================================ */
-.pv-switch-wrap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 4px 0 18px; }
-.pv-switch-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-soft); font-weight: 500; }
-.pv-switch { display: flex; background: var(--surface-raised); border: 1px solid var(--border); border-radius: 8px; padding: 4px; gap: 2px; }
-.pv-switch input { position: absolute; opacity: 0; pointer-events: none; }
-.pv-switch label { font-family: 'Lexend Deca', sans-serif; font-size: 13px; font-weight: 500; padding: 7px 16px; border-radius: 6px; cursor: pointer; color: var(--text-soft); }
-.pv-switch label:hover { background: var(--bg); }
-.pv-switch input:checked + label { background: color-mix(in srgb, var(--copper) 78%, #000); color: #fff; }
-:root[data-theme="dark"] .pv-switch input:checked + label { background: var(--copper); }
-:root[data-theme="dark"] .pv-switch input:checked + label { color: #1A140F; }
-.pv-switch input:focus-visible + label { outline: 3px solid var(--teal); outline-offset: 2px; }
-/* Target size (WCAG 2.5.5): the view switch and the breadcrumb links get a clickable area 44px tall. The look does not change. */
-.pv-switch label, .lk-crumbs a { position: relative; }
-.pv-switch label::after { content: ""; position: absolute; inset: -4px 0; }
+/* Break lines at b/* Breadcrumb links: the hit area is 44px tall (WCAG 2.5.5) though the text is not */
+.lk-crumbs a { position: relative; }
 .lk-crumbs a::after { content: ""; position: absolute; inset: -12px 0; }
-[data-pv-view="tiles"] ol[data-pv] { display: none; }
-[data-pv-view="steps"] .pv-tiles { display: none; }
-.pv-tiles { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-@media (max-width: 760px) { .pv-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pv-tiles > li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
-.pv-tiles > li { display: flex; }
-.pv-tile { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 38px 14px 16px; min-height: 230px; background: var(--surface-raised); border: 1px solid var(--border); border-left: 4px solid var(--strand, var(--border)); border-radius: 12px; color: var(--text); text-decoration: none; }
-.pv-tile:hover { border-color: var(--strand, var(--teal)); }
-.pv-tile:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
-.pv-tile__num { position: absolute; top: 12px; left: 14px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: var(--text-soft); background: var(--surface); padding: 2px 9px; border-radius: 10px; }
-.pv-tile__icon { width: 48px; height: 48px; margin-bottom: 12px; color: var(--strand, var(--copper)); }
-.pv-tile__icon svg { width: 100%; height: 100%; display: block; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.pv-tile__title { font-family: 'Literata', Georgia, serif; font-size: 17px; font-weight: 700; line-height: 1.25; margin-bottom: 8px; }
-.pv-tile__text { flex: 1; font-size: 14px; line-height: 1.55; color: var(--text-soft); margin-bottom: 12px; }
-.pv-tile__tag { font-family: 'Lexend Deca', sans-serif; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; padding: 3px 10px; border-radius: 4px; background: var(--strand-bg, var(--surface)); color: color-mix(in srgb, var(--strand, var(--text)) 58%, #000); }
-:root[data-theme="dark"] .pv-tile__tag { color: var(--text); }
-:root[data-theme="dark"] .pv-tile.s-keystone .pv-tile__title { color: var(--text); }
-.pv-tile.s-keystone { border-left-width: 6px; background: var(--strand-keystone-bg); }
-.pv-tile.s-keystone .pv-tile__title { color: color-mix(in srgb, var(--strand-keystone) 62%, #000); }
-.pv-tile.s-right    { --strand: var(--strand-right);    --strand-bg: var(--strand-right-bg); }
-.pv-tile.s-timeline { --strand: var(--strand-timeline); --strand-bg: var(--strand-timeline-bg); }
-.pv-tile.s-decision { --strand: var(--strand-decision); --strand-bg: var(--strand-decision-bg); }
-.pv-tile.s-keystone { --strand: var(--strand-keystone); --strand-bg: var(--strand-keystone-bg); }
-@media (max-width: 520px) { .pv-tiles { gap: 8px; } .pv-tile { min-height: 0; padding: 34px 10px 12px; } .pv-tile__icon { width: 36px; height: 36px; } .pv-tile__title { font-size: 15.5px; } .pv-tile__text { font-size: 13.5px; } }
-@media print { .pv-switch-wrap, .pv-tiles { display: none !important; } [data-pv-view] ol[data-pv] { display: block !important; } }
-.pv-tile.s-keystone .pv-tile__tag { background: var(--surface-raised); color: color-mix(in srgb, var(--strand-keystone) 55%, #000); }
-:root[data-theme="dark"] .pv-tile.s-keystone .pv-tile__tag { background: var(--surface); color: var(--text); }
-/* A step that doesn't happen in the chosen state or territory */
-.pv-tile.is-skipped { background: var(--surface); border-style: dashed; border-left-style: solid; border-left-color: var(--border); }
-.pv-tile.is-skipped .pv-tile__icon { color: var(--text-soft); }
-.pv-tile.is-skipped .pv-tile__text, .pv-tile.is-skipped .pv-tile__tag { display: none; }
-.pv-tile__skip { flex: 1; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--text); }
 
-/* Break lines at better places: avoids a lone word or a split phrase on the last line */
+etter places: avoids a lone word or a split phrase on the last line */
 p, li, dd, dt { text-wrap: pretty; }
+/* Short display copy wraps into even lines, so no heading or card line strands a single word */
+h1, h2, h3, h4, summary, figcaption, .page-head__lede, .section-lead, .index__main p { text-wrap: balance; }
+/* A phone number is one thing: it never splits across two lines. Nor does a short dated phrase marked .lk-nb. */
+a[href^="tel:"], .lk-nb { white-space: nowrap; }

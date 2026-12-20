@@ -8,6 +8,12 @@
 .trb-topics legend { margin: 0 0 8px; padding: 0; font-size: 14px; font-weight: 600; color: var(--text-soft); }
 .trb-topics__opt { margin-inline-start: 6px; font-weight: 400; }
 .trb-topics__list { display: flex; flex-wrap: wrap; gap: 6px; }
+/* On a phone the labels differ too much in length to wrap tidily: two even columns, with "General steps" across the top */
+@media (max-width: 560px) {
+  .trb-topics__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trb-topic { justify-content: center; text-align: center; }
+  .trb-topic:first-child { grid-column: 1 / -1; }
+}
 .trb-topic {
   position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px;
   border: 2px solid var(--border); background: var(--surface-raised); color: var(--text);
