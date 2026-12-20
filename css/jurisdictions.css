@@ -3,9 +3,17 @@
    blocks marked data-s="cth|vic|nsw|qld|wa|sa|tas|act|nt". Works without
    JavaScript. Without :has() support, every place's details show. */
 
-.jx-intro { max-width: var(--max); margin: 32px auto 0; padding: 0 var(--gutter); }
-.jx-title { margin: 0 0 4px; font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: var(--text); }
-.jx-hint { margin: 0; max-width: 78ch; font-size: 14.5px; line-height: 1.5; color: var(--text-soft); }
+/* Above the picker: the question and what to choose. Where a page has "is this the right pathway?"
+   notes, they sit beside the question on a wide screen, set apart by a rule, and under it on a phone.
+   The question is the one thing to act on, so it is the largest; the notes are quieter. */
+.jx-intro { max-width: var(--max); margin: 36px auto 0; padding: 0 var(--gutter) 6px; }
+.jx-intro--notes { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: 14px 56px; align-items: start; }
+.jx-notes { display: grid; gap: 12px; margin: 4px 0 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--rule); }
+.jx-note { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--text-soft); }
+.jx-note b { display: block; font-weight: 600; color: var(--text); }
+@media (max-width: 860px) { .jx-intro--notes { grid-template-columns: minmax(0, 1fr); } .jx-notes { margin-top: 2px; } }
+.jx-title { margin: 0 0 6px; font-family: var(--display); font-size: clamp(22px, 2.2vw, 26px); font-weight: 600; line-height: 1.2; letter-spacing: -0.015em; color: var(--text); text-wrap: balance; }
+.jx-hint { margin: 0; max-width: 64ch; font-size: 16px; line-height: 1.55; color: var(--text-soft); }
 /* A routing note above the picker: is this the right pathway? Hidden in print with the rest of the intro. */
 .jx-route { margin: 8px 0 0; }
 .jx-states {
@@ -16,8 +24,8 @@
   margin: 0 auto;
   padding: 10px var(--gutter);
   border: 0;
-  border-bottom: 1px solid var(--rule);
-  background: var(--bg);
+  /* The rule under the picker is drawn inside the gutters, so it lines up with the page's content */
+  background: linear-gradient(var(--rule), var(--rule)) var(--gutter) 100% / calc(100% - 2 * var(--gutter)) 1px no-repeat var(--bg);
 }
 .jx-states__list { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; }
 .jx-state { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; min-height: 76px; padding: 8px 4px 7px; border: 2px solid var(--border); background: var(--surface-raised); color: var(--text); cursor: pointer; }
@@ -31,7 +39,7 @@
 @media (max-width: 760px) {
   .jx-title { font-size: 19px; }
   .jx-hint { font-size: 14px; }
-  .jx-states { position: static; border-bottom: 0; }
+  .jx-states { position: static; background: var(--bg); }
   .jx-states__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .jx-state { flex-direction: row; justify-content: center; min-height: 0; gap: 6px; padding: 6px 4px; }
   .jx-state__shape { width: 24px; height: 24px; }

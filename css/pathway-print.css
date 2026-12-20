@@ -87,7 +87,7 @@
 
 /* Site chrome, controls and the sections that do not go on paper */
 :root :is(#lk-nav, #lk-mobile-menu, #lk-footer, .site-header, .site-footer, .lk-nav, .lk-footer, .lk-mobile-menu, .lk-mobile-overlay,
-  .skip-link, #cg-banner, .lk-print-btn, .foi-print-btn,
+  .skip-link, #cg-banner, .lk-print-btn, .foi-print-btn, .pv-switch-wrap, .pv-tiles,
   .jx-intro, .jx-states, .trb-states,
   .trb-legend, .rv-legend, .trb-sub, .rv-sub, .trb-step__note, .rv-step__note,
   .trb-icon, .rv-icon, .foi-doi, .foi-print-hide, .foi-print-identity, .foi-view-timeline,

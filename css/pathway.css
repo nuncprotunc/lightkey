@@ -11,8 +11,11 @@
 
 :is(.rv-wrap, .trb-wrap) { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 :is(.rv-hero, .trb-hero) { padding-top: 44px; }
-:is(.rv-status, .trb-status) { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--copper); }
-:is(.rv-hero, .trb-hero) h1 {
+/* Making an FOI Request: its hero and notice are their own page-width blocks */
+.foi-hero { max-width: var(--max); margin: 0 auto; padding: 44px var(--gutter) 0; }
+.foi-scope { max-width: var(--max); margin: 24px auto 0; padding: 0 var(--gutter); }
+:is(.rv-status, .trb-status, .foi-status) { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--copper); }
+:is(.rv-hero, .trb-hero, .foi-hero) h1 {
   margin: 0;
   font-family: var(--display);
   font-size: clamp(44px, 7vw, 92px);
@@ -21,9 +24,10 @@
   letter-spacing: -0.04em;
   color: var(--text);
 }
-:is(.rv-lead, .trb-lead) { max-width: 34ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); }
-:is(.rv-scope, .trb-scope) { margin: 24px 0 0; padding: 12px 16px; border-left: 4px solid var(--copper); background: var(--surface); font-size: 15px; line-height: 1.6; color: var(--text-soft); }
-:is(.rv-scope, .trb-scope) b { color: var(--text); }
+:is(.rv-lead, .trb-lead, .foi-lead) { max-width: 52ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); text-wrap: balance; }
+:is(.rv-scope, .trb-scope) { margin: 24px 0 0; }
+:is(.rv-scope, .trb-scope, .foi-scope-inner) { padding: 12px 16px; border-left: 4px solid var(--copper); background: var(--surface); font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+:is(.rv-scope, .trb-scope) b, .foi-scope-inner strong { font-weight: 600; color: var(--text); }
 
 :is(.rv-section, .trb-section) { margin-top: 56px; }
 :is(.rv-section, .trb-section) > h2, :is(.rv-h2, .trb-h2) {
@@ -35,7 +39,7 @@
   letter-spacing: -0.028em;
   color: var(--text);
 }
-:is(.rv-sub, .trb-sub) { margin: 0 0 20px; max-width: 60ch; font-size: 16px; color: var(--text-soft); }
+:is(.rv-sub, .trb-sub) { margin: 0 0 20px; max-width: 76ch; font-size: 16px; color: var(--text-soft); text-wrap: balance; }
 :is(.rv-small, .trb-small) { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-soft); }
 :is(.rv-cite, .trb-cite) { margin-top: 18px; }
 :is(.rv-cite-url, .trb-cite-url) { overflow-wrap: anywhere; }
@@ -46,6 +50,22 @@
 :is(.rv-layout, .trb-layout) { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; margin-top: 32px; }
 :is(.rv-aside, .trb-aside) { position: sticky; top: 112px; }
 @media (max-width: 960px) { :is(.rv-layout, .trb-layout) { grid-template-columns: minmax(0, 1fr); } :is(.rv-aside, .trb-aside) { position: static; order: -1; } }
+/* On a wide screen the side card sits beside the steps themselves, its top edge level with step 1
+   (or the first row of tiles). The heading, the intro, the controls and the legend run the full
+   width above both. Subgrid lines the two up without moving anything in the HTML. */
+@media screen and (min-width: 961px) {
+  @supports (grid-template-rows: subgrid) {
+    :is(.rv-layout, .trb-layout) { grid-template-rows: repeat(4, auto) 1fr; gap: 0 40px; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main), :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section { grid-column: 1 / -1; grid-row: 1 / -1; display: grid; grid-template-columns: subgrid; grid-template-rows: subgrid; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section > * { grid-column: 1 / -1; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section > :is(.rv-h2, .trb-h2) { grid-row: 1; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section > :is(.rv-sub, .trb-sub) { grid-row: 2; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section > .pv-switch-wrap { grid-row: 3; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section > :is(.rv-legend, .trb-legend) { grid-row: 4; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-main, .trb-main) > section > :is(.rv-flow, .trb-flow, .pv-tiles) { grid-column: 1; grid-row: 5; }
+    :is(.rv-layout, .trb-layout) > :is(.rv-aside, .trb-aside) { grid-column: 2; grid-row: 5; align-self: start; }
+  }
+}
 
 :is(.rv-id, .trb-id) { padding: 20px; border: 1px solid var(--border); border-top: 3px solid var(--line); background: var(--surface-raised); }
 :is(.rv-id__abbr, .trb-id__abbr) { margin: 0; font-family: var(--display); font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: var(--copper); }
@@ -61,9 +81,10 @@
 }
 
 /* Legend */
-:is(.rv-legend, .trb-legend) { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 22px; padding: 10px 0 0; border-top: 3px solid var(--line); font-size: 14px; font-weight: 600; }
-:is(.rv-legend, .trb-legend) span { display: inline-flex; align-items: center; gap: 7px; }
-:is(.rv-legend, .trb-legend) i { width: 12px; height: 12px; display: inline-block; }
+:is(.rv-legend, .trb-legend) { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 22px; padding: 14px 0 0; border-top: 3px solid var(--line); font-size: 15px; font-weight: 600; color: var(--text); }
+:is(.rv-legend, .trb-legend) span { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+:is(.rv-legend, .trb-legend) i { flex: none; width: 13px; height: 13px; display: inline-block; }
+@media (max-width: 480px) { :is(.rv-legend, .trb-legend) { display: grid; grid-template-columns: repeat(2, max-content); gap: 8px 32px; } }
 
 /* The flowchart */
 :is(.rv-flow, .trb-flow) { list-style: none; margin: 0; padding: 0; position: relative; }
@@ -81,9 +102,12 @@
 :is(.rv-step__head, .trb-step__head) h3 { flex: 1; margin: 0; font-family: var(--reading); font-size: clamp(19px, 2vw, 22px); font-weight: 600; line-height: 1.25; color: var(--text); }
 :is(.rv-icon, .trb-icon) { width: 24px; height: 24px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 :is(.rv-step__head, .trb-step__head) :is(.rv-icon, .trb-icon) { color: var(--strand); }
-:is(.rv-tag, .trb-tag) { padding: 2px 10px 3px; border-radius: 999px; background: var(--strand-bg); color: var(--strand); font-size: 12.5px; font-weight: 600; }
+/* The kind of step (Right, Decision, Timeline, Keystone): the legend's square key, then the word.
+   The same on a step, on a tile and on the homepage. No capitals, no pill. */
+:is(.rv-tag, .trb-tag, .pv-tile__tag) { display: inline-flex; align-items: center; gap: 0.5em; padding: 0; border-radius: 0; background: none; color: var(--text); font: 600 13.5px/1.3 var(--body); letter-spacing: 0; text-transform: none; white-space: nowrap; }
+:is(.rv-tag, .trb-tag, .pv-tile__tag)::before { content: ""; flex: none; width: 0.82em; height: 0.82em; background: var(--strand, var(--copper)); }
 :is(.rv-step__text, .trb-step__text) { margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: var(--text); }
-:is(.rv-step__note, .trb-step__note) { margin: 6px 0 0; font-size: 14.5px; color: var(--text-soft); }
+:is(.rv-step__note, .trb-step__note) { margin: 6px 0 0; font-size: 14.5px; line-height: 1.55; color: var(--text-soft); }
 :is(.rv-step__state, .trb-step__state) { margin-top: 12px; padding: 10px 12px; background: var(--strand-bg); font-size: 15px; line-height: 1.55; color: var(--text); }
 :is(.rv-step__state, .trb-step__state) b { font-family: var(--display); font-weight: 600; color: var(--strand); }
 :is(.rv-fee, .trb-fee) { display: inline-block; margin-top: 6px; }
@@ -117,8 +141,10 @@
 .s-timeline { --strand: var(--strand-timeline); --strand-bg: var(--strand-timeline-bg); }
 .s-decision { --strand: var(--strand-decision); --strand-bg: var(--strand-decision-bg); }
 .s-keystone { --strand: var(--strand-keystone); --strand-bg: var(--strand-keystone-bg); }
+/* The keystone step: its number, its title and a tinted ground, in the step view and on its tile */
 .s-keystone :is(.rv-step__head, .trb-step__head) h3 { color: var(--strand-keystone); }
-:is(.rv-tag, .trb-tag), :is(.rv-step__state, .trb-step__state) b { color: color-mix(in srgb, var(--strand) 86%, #000); }
+@media screen { .s-keystone > :is(.rv-step__card, .trb-step__card) { background: var(--strand-keystone-bg); } }
+:is(.rv-step__state, .trb-step__state) b { color: color-mix(in srgb, var(--strand) 86%, #000); }
 
 
 /* Contact */
@@ -140,7 +166,7 @@
 /* Sources */
 #sources :is(.rv-s, .trb-s) > p { margin: 14px 0 0; font-size: 15px; }
 :is(.rv-src, .trb-src) { margin: 8px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
-:is(.rv-checked, .trb-checked) { font-size: 14px; color: var(--text-soft); }
+:is(.rv-checked, .trb-checked) { max-width: 82ch; font-size: 14px; color: var(--text-soft); }
 
 :is(.rv-end, .trb-end) { margin: 56px 0 72px; }
 
@@ -160,8 +186,7 @@
 /* Calmer steps (Dec 2026): one border per step; colour sits on the number only. */
 :is(.rv-step__card, .trb-step__card) { border-left-width: 1px; border-left-color: var(--border); }
 :is(.rv-step__head, .trb-step__head) :is(.rv-icon, .trb-icon) { color: var(--text-soft); }
-:is(.rv-tag, .trb-tag) { padding: 0; background: none; border-radius: 0; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
-:is(.rv-tag, .trb-tag), :is(.rv-step__state, .trb-step__state) b { color: var(--text-soft); }
+:is(.rv-step__state, .trb-step__state) b { color: var(--text-soft); }
 :is(.rv-step__state, .trb-step__state) { margin-top: 10px; padding: 0; background: none; }
 :is(.rv-step__state, .trb-step__state) b { margin-right: 4px; }
 :is(.rv-contact, .trb-contact) { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
@@ -192,3 +217,72 @@
 :is(.rv-id__limit, .trb-id__limit) { margin: 16px 0 0; padding: 2px 0 2px 12px; border-left: 4px solid var(--strand-keystone); font-size: 15px; line-height: 1.5; }
 :is(.rv-id__limit, .trb-id__limit) b { display: block; font-family: var(--display); font-weight: 600; color: var(--text); }
 .jx-health { margin: 8px 0 0; }
+
+/* ── View controls: "View as" [Tiles | Step-by-step] [Print this pathway], on one row ──────────
+   js/pathway-views.js builds the switch and the tiles from the steps on the page, and brings the
+   print button into the row. Pill controls, sentence case, as on the rest of the site. */
+.pv-switch-wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 14px; margin: 0 0 20px; }
+.pv-switch-label { font-size: 15px; font-weight: 500; color: var(--text-soft); }
+.pv-switch { display: flex; gap: 2px; padding: 4px; border: 2px solid var(--line); border-radius: 999px; background: transparent; }
+.pv-switch input { position: absolute; opacity: 0; pointer-events: none; }
+.pv-switch label { position: relative; display: inline-flex; align-items: center; min-height: 36px; padding: 0 18px; border-radius: 999px; font: 500 15px/1.2 var(--body); color: var(--text); cursor: pointer; }
+/* The hit area is 44px tall (WCAG 2.5.5) though the pill is 36px */
+.pv-switch label::after { content: ""; position: absolute; inset: -4px 0; }
+.pv-switch label:hover { background: var(--surface); }
+.pv-switch input:checked + label { background: var(--copper-fill); color: var(--on-fill); }
+.pv-switch input:focus-visible + label { outline: 3px solid var(--teal); outline-offset: 2px; }
+.pv-switch-wrap :is(.lk-print-btn, .foi-print-btn) { min-height: 48px; }
+@media print { .pv-switch-wrap, .pv-tiles { display: none !important; } [data-pv-view] ol[data-pv] { display: block !important; } }
+
+/* ── Tiles: the steps at a glance ─────────────────────────────────────────────────────────────── */
+[data-pv-view="tiles"] ol[data-pv] { display: none; }
+[data-pv-view="steps"] .pv-tiles { display: none; }
+.pv-tiles { list-style: none; margin: 0 0 8px; padding: 0; display: grid; align-content: start; align-self: start; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .pv-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pv-tiles > li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+.pv-tiles > li { display: flex; }
+.pv-tile { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 52px 14px 16px; min-height: 236px; background: var(--surface-raised); border: 1px solid var(--border); border-left: 4px solid var(--strand, var(--border)); border-radius: 0; color: var(--text); text-decoration: none; }
+.pv-tile:hover { border-color: var(--strand, var(--teal)); }
+.pv-tile:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+/* The step number: a small arch in the strand's colour, the step view's number in miniature */
+.pv-tile__num { position: absolute; top: 12px; left: 12px; display: flex; align-items: flex-start; justify-content: center; width: 30px; height: 30px; padding-top: 6px; border-radius: 999px 999px 2px 2px; background: var(--strand-fill, var(--stone-ink)); color: var(--on-fill); font: 600 15px/1 var(--display); }
+.pv-tile__icon { width: 48px; height: 48px; margin-bottom: 12px; color: var(--strand, var(--copper)); }
+.pv-tile__icon svg { width: 100%; height: 100%; display: block; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.pv-tile__title { font-family: var(--reading); font-size: 17px; font-weight: 700; line-height: 1.25; margin-bottom: 8px; text-wrap: balance; }
+.pv-tile__text { flex: 1; font-size: 14px; line-height: 1.55; color: var(--text-soft); margin-bottom: 14px; }
+.pv-tile.s-right    { --strand: var(--strand-right);    --strand-bg: var(--strand-right-bg);    --strand-fill: var(--teal-fill); }
+.pv-tile.s-timeline { --strand: var(--strand-timeline); --strand-bg: var(--strand-timeline-bg); --strand-fill: var(--copper-fill); }
+.pv-tile.s-decision { --strand: var(--strand-decision); --strand-bg: var(--strand-decision-bg); --strand-fill: var(--stone-ink); }
+.pv-tile.s-keystone { --strand: var(--strand-keystone); --strand-bg: var(--strand-keystone-bg); --strand-fill: var(--keystone-fill); }
+.pv-tile.s-keystone { background: var(--strand-keystone-bg); }
+.pv-tile.s-keystone .pv-tile__title { color: var(--keystone-ink); }
+@media (max-width: 520px) { .pv-tiles { gap: 8px; } .pv-tile { min-height: 0; padding: 48px 10px 14px; } .pv-tile__icon { width: 36px; height: 36px; } .pv-tile__title { font-size: 15.5px; } .pv-tile__text { font-size: 13.5px; } }
+/* A step the chosen place skips: dimmed, and it says where to go */
+.pv-tile.is-skipped { background: var(--surface); border-style: dashed; border-left-style: solid; border-left-color: var(--border); }
+.pv-tile.is-skipped .pv-tile__icon { color: var(--text-soft); }
+.pv-tile.is-skipped .pv-tile__text, .pv-tile.is-skipped .pv-tile__tag { display: none; }
+.pv-tile__skip { flex: 1; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--text); }
+
+/* ── Small parts shared by every pathway ───────────────────────────────────────────────────── */
+/* Icons drawn on a 64-unit grid (Making an FOI Request) weigh the same as the 24-unit ones */
+.rv-icon--64 { stroke-width: 4.2; }
+.pv-tile__icon svg.pv-icon--64 { stroke-width: 3.7; }
+/* Lines of text in a step stay a readable length, even where the card is wide */
+@media screen { :is(.rv-step__card, .trb-step__card) > :is(p, div, ul):not(.rv-step__head, .trb-step__head) { max-width: 82ch; text-wrap: pretty; } }
+/* A step with no kind (it is simply the next thing to do): a plain arch, no colour, no tag */
+:root .s-process > :is(.rv-step__num, .trb-step__num) { background: var(--surface); box-shadow: inset 0 0 0 1px var(--border); color: var(--text); }
+.pv-tile.s-process .pv-tile__num { background: var(--bg); box-shadow: inset 0 0 0 1px var(--border); color: var(--text); }
+/* A place's own line inside a step reads like the step's other lines, with no band behind it */
+:is(.rv-step__card, .trb-step__card) > .jx-line { margin-top: 10px; padding: 0; background: none; }
+:is(.rv-step__card, .trb-step__card) > .jx-line b:first-child { margin-right: 4px; }
+/* No intro line under the heading: the controls keep their distance from it */
+:is(.rv-h2, .trb-h2) + .pv-switch-wrap { margin-top: 16px; }
+/* Interpreter and relay numbers: two questions side by side, each with its answer under it */
+@media screen {
+  :is(.rv-everyone, .trb-everyone) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px 40px; padding: 16px 18px; }
+  :is(.rv-ev, .trb-ev) b { display: block; margin-bottom: 2px; color: var(--text); }
+}
+@media screen and (max-width: 720px) { :is(.rv-everyone, .trb-everyone) { grid-template-columns: minmax(0, 1fr); } }
+/* After a Data Breach: on a phone the help card follows the steps (the steps are the task; "Who can help" repeats the number) */
+@media (max-width: 960px) { .bd :is(.rv-aside, .trb-aside) { order: 0; margin-top: 4px; } }
+/* Sources: lines a comfortable length */
+#sources :is(p, .rv-cite, .trb-cite), :is(.rv-end, .trb-end) p { max-width: 82ch; }
