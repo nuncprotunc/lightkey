@@ -1330,7 +1330,6 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
   .gloss-section > h2 { position: sticky; top: 92px; align-self: start; }
 }
 .gloss dt { scroll-margin-top: 84px; }
-.gloss dd { text-wrap: balance; }
 .gloss > div:has(> dt:target) { background: var(--surface); }
 
 /* The end of the page: the no-match message and the invitation to suggest a word, in the
