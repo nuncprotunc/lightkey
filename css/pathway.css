@@ -1,0 +1,194 @@
+/* LightKey pathway pages: the one set of styles every pathway page shares.
+
+   Before this file, each pathway page carried its own private copy of these rules in a
+   <style> block, and the copies drifted apart. Now a pathway page links this file and
+   keeps only what is truly its own. Change a shared part here, once.
+
+   Class names: the tribunal page uses the prefix "trb-" and the others use "rv-" for the
+   same parts, so each rule names both. scripts/check-pathway-parts.js opens every pathway
+   page and fails if a shared part looks different from one page to the next. */
+:is(.rv-hero, .trb-hero) .foi-doi { margin-top: 18px; }
+
+:is(.rv-wrap, .trb-wrap) { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+:is(.rv-hero, .trb-hero) { padding-top: 44px; }
+:is(.rv-status, .trb-status) { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--copper); }
+:is(.rv-hero, .trb-hero) h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(44px, 7vw, 92px);
+  font-weight: 600;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  color: var(--text);
+}
+:is(.rv-lead, .trb-lead) { max-width: 34ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); }
+:is(.rv-scope, .trb-scope) { margin: 24px 0 0; padding: 12px 16px; border-left: 4px solid var(--copper); background: var(--surface); font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+:is(.rv-scope, .trb-scope) b { color: var(--text); }
+
+:is(.rv-section, .trb-section) { margin-top: 56px; }
+:is(.rv-section, .trb-section) > h2, :is(.rv-h2, .trb-h2) {
+  margin: 0 0 6px;
+  font-family: var(--display);
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.028em;
+  color: var(--text);
+}
+:is(.rv-sub, .trb-sub) { margin: 0 0 20px; max-width: 60ch; font-size: 16px; color: var(--text-soft); }
+:is(.rv-small, .trb-small) { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--text-soft); }
+:is(.rv-cite, .trb-cite) { margin-top: 18px; }
+:is(.rv-cite-url, .trb-cite-url) { overflow-wrap: anywhere; }
+/* A link label moves to the next line in one piece; only a label wider than the column wraps */
+:is(.rv-more, .trb-more) { display: inline-block; max-width: 100%; font-weight: 600; }
+
+/* Layout: tribunal card beside the pathway */
+:is(.rv-layout, .trb-layout) { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; margin-top: 32px; }
+:is(.rv-aside, .trb-aside) { position: sticky; top: 112px; }
+@media (max-width: 960px) { :is(.rv-layout, .trb-layout) { grid-template-columns: minmax(0, 1fr); } :is(.rv-aside, .trb-aside) { position: static; order: -1; } }
+
+:is(.rv-id, .trb-id) { padding: 20px; border: 1px solid var(--border); border-top: 3px solid var(--line); background: var(--surface-raised); }
+:is(.rv-id__abbr, .trb-id__abbr) { margin: 0; font-family: var(--display); font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: var(--copper); }
+:is(.rv-id__name, .trb-id__name) { margin: 6px 0 0; font-family: var(--reading); font-size: 18px; font-weight: 600; line-height: 1.3; color: var(--text); }
+:is(.rv-id__state, .trb-id__state) { margin: 2px 0 0; font-size: 14px; color: var(--text-soft); }
+:is(.rv-id__quick, .trb-id__quick) { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--rule); font-size: 15px; }
+:is(.rv-id__quick, .trb-id__quick) li { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+:is(.rv-id__quick, .trb-id__quick) li:first-child a { font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+@media (max-width: 960px) {
+  :is(.rv-id, .trb-id) { position: relative; }
+  :is(.rv-id, .trb-id) .jx-map { position: absolute; top: 18px; right: 16px; width: 104px; margin: 0; }
+  :is(.rv-id__abbr, .trb-id__abbr), :is(.rv-id__name, .trb-id__name), :is(.rv-id__state, .trb-id__state) { margin-right: 120px; }
+}
+
+/* Legend */
+:is(.rv-legend, .trb-legend) { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 22px; padding: 10px 0 0; border-top: 3px solid var(--line); font-size: 14px; font-weight: 600; }
+:is(.rv-legend, .trb-legend) span { display: inline-flex; align-items: center; gap: 7px; }
+:is(.rv-legend, .trb-legend) i { width: 12px; height: 12px; display: inline-block; }
+
+/* The flowchart */
+:is(.rv-flow, .trb-flow) { list-style: none; margin: 0; padding: 0; position: relative; }
+:is(.rv-step, .trb-step) { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; padding-bottom: 18px; }
+:is(.rv-step, .trb-step)::before { content: ""; position: absolute; left: 25px; top: 52px; bottom: 0; width: 2px; background: var(--rule); }
+:is(.rv-step__num, .trb-step__num) {
+  display: flex; align-items: flex-start; justify-content: center;
+  height: 52px; padding-top: 9px;
+  border-radius: 999px 999px 2px 2px;
+  background: var(--strand); color: #FFFFFF;
+  font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1;
+}
+:is(.rv-step__card, .trb-step__card) { padding: 16px 18px 18px; border: 1px solid var(--border); border-left: 4px solid var(--strand); background: var(--surface-raised); }
+:is(.rv-step__head, .trb-step__head) { display: flex; align-items: center; gap: 10px; }
+:is(.rv-step__head, .trb-step__head) h3 { flex: 1; margin: 0; font-family: var(--reading); font-size: clamp(19px, 2vw, 22px); font-weight: 600; line-height: 1.25; color: var(--text); }
+:is(.rv-icon, .trb-icon) { width: 24px; height: 24px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+:is(.rv-step__head, .trb-step__head) :is(.rv-icon, .trb-icon) { color: var(--strand); }
+:is(.rv-tag, .trb-tag) { padding: 2px 10px 3px; border-radius: 999px; background: var(--strand-bg); color: var(--strand); font-size: 12.5px; font-weight: 600; }
+:is(.rv-step__text, .trb-step__text) { margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: var(--text); }
+:is(.rv-step__note, .trb-step__note) { margin: 6px 0 0; font-size: 14.5px; color: var(--text-soft); }
+:is(.rv-step__state, .trb-step__state) { margin-top: 12px; padding: 10px 12px; background: var(--strand-bg); font-size: 15px; line-height: 1.55; color: var(--text); }
+:is(.rv-step__state, .trb-step__state) b { font-family: var(--display); font-weight: 600; color: var(--strand); }
+:is(.rv-fee, .trb-fee) { display: inline-block; margin-top: 6px; }
+:is(.rv-conf, .trb-conf) { font-weight: 600; }
+:is(.rv-after, .trb-after) { list-style: none; margin: 4px 0 0; padding: 0; }
+:is(.rv-after, .trb-after) li { padding: 4px 0; }
+:is(.rv-after, .trb-after) li + li { border-top: 1px solid var(--rule); }
+:is(.rv-after__k, .trb-after__k) { font-weight: 600; }
+/* Off-ramp after the conference */
+:is(.rv-branch, .trb-branch) { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; padding-bottom: 18px; }
+:is(.rv-branch, .trb-branch)::before { content: ""; position: absolute; left: 25px; top: 0; bottom: 0; width: 2px; background: var(--rule); }
+:is(.rv-branch__card, .trb-branch__card) { grid-column: 2; position: relative; margin-left: 28px; padding: 10px 14px; border: 2px dashed var(--strand-right); font-size: 15px; color: var(--text); }
+:is(.rv-branch__card, .trb-branch__card)::before { content: ""; position: absolute; left: -30px; top: 50%; width: 28px; border-top: 2px dashed var(--strand-right); }
+:is(.rv-branch__card, .trb-branch__card) p { margin: 0; }
+:is(.rv-branch__card, .trb-branch__card) b { color: color-mix(in srgb, var(--strand-right) 82%, #000); }
+/* Phones: after the base rules, so the branch line lines up with the steps */
+@media (max-width: 560px) {
+  :is(.rv-step, .trb-step), :is(.rv-branch, .trb-branch) { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+  :is(.rv-step, .trb-step)::before, :is(.rv-branch, .trb-branch)::before { left: 16px; top: 42px; }
+  :is(.rv-branch, .trb-branch)::before { top: 0; }
+  :is(.rv-step__num, .trb-step__num) { height: 42px; padding-top: 8px; font-size: 18px; }
+  :is(.rv-step__card, .trb-step__card) { padding: 14px 14px 16px; }
+  :is(.rv-step__head, .trb-step__head) { flex-wrap: wrap; row-gap: 6px; }
+  :is(.rv-step__head, .trb-step__head) h3 { flex: 1 1 calc(100% - 34px); }
+  :is(.rv-tag, .trb-tag) { margin-left: 34px; }
+  :is(.rv-step__state, .trb-step__state) { margin-left: -4px; margin-right: -4px; }
+  :is(.rv-branch__card, .trb-branch__card) { margin-left: 18px; }
+  :is(.rv-branch__card, .trb-branch__card)::before { left: -20px; width: 18px; }
+}
+.s-right    { --strand: var(--strand-right);    --strand-bg: var(--strand-right-bg); }
+.s-timeline { --strand: var(--strand-timeline); --strand-bg: var(--strand-timeline-bg); }
+.s-decision { --strand: var(--strand-decision); --strand-bg: var(--strand-decision-bg); }
+.s-keystone { --strand: var(--strand-keystone); --strand-bg: var(--strand-keystone-bg); }
+.s-keystone :is(.rv-step__head, .trb-step__head) h3 { color: var(--strand-keystone); }
+:is(.rv-tag, .trb-tag), :is(.rv-step__state, .trb-step__state) b { color: color-mix(in srgb, var(--strand) 86%, #000); }
+
+
+/* Contact */
+:is(.rv-contact, .trb-contact) { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+:is(.rv-contact__item, .trb-contact__item) { padding: 16px; border-top: 3px solid var(--line); background: var(--surface-raised); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+:is(.rv-contact__item, .trb-contact__item) :is(.rv-icon, .trb-icon) { color: var(--copper); }
+:is(.rv-contact__item, .trb-contact__item) h3 { margin: 8px 0 6px; font-family: var(--display); font-size: 17px; font-weight: 600; }
+:is(.rv-contact__item, .trb-contact__item) ul { list-style: none; margin: 0; padding: 0; }
+:is(.rv-contact__item, .trb-contact__item) li { padding: 3px 0; }
+:is(.rv-contact__item, .trb-contact__item) li span { display: block; font-size: 13.5px; color: var(--text-soft); }
+:is(.rv-contact__item, .trb-contact__item) p { margin: 0; }
+/* Contact links stacked line by line: at least 24px tall each (WCAG 2.5.8) */
+:is(.rv-contact__item, .trb-contact__item) p a { display: inline-block; padding-block: 3px; }
+:is(.rv-contact__item, .trb-contact__item):first-child li a { font-family: var(--display); font-size: 19px; font-weight: 600; }
+@media (max-width: 960px) { :is(.rv-contact, .trb-contact) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { :is(.rv-contact, .trb-contact) { grid-template-columns: minmax(0, 1fr); } }
+:is(.rv-everyone, .trb-everyone) { margin: 14px 0 0; padding: 12px 16px; background: var(--surface); font-size: 15px; line-height: 1.6; }
+
+/* Sources */
+#sources :is(.rv-s, .trb-s) > p { margin: 14px 0 0; font-size: 15px; }
+:is(.rv-src, .trb-src) { margin: 8px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+:is(.rv-checked, .trb-checked) { font-size: 14px; color: var(--text-soft); }
+
+:is(.rv-end, .trb-end) { margin: 56px 0 72px; }
+
+
+:is(.rv-id, .trb-id) .jx-map { margin: 0 0 14px; }
+:is(.rv-split, .trb-split) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+:is(.rv-split, .trb-split) > div { padding: 16px; border-top: 3px solid var(--line); background: var(--surface-raised); }
+:is(.rv-split, .trb-split) h3 { margin: 0 0 6px; font-family: var(--display); font-size: 18px; font-weight: 600; }
+:is(.rv-split, .trb-split) p { margin: 0; font-size: 15px; line-height: 1.55; }
+:is(.rv-wait, .trb-wait) .jx-s p { margin: 0; padding: 14px 16px; border-left: 4px solid var(--strand-timeline); background: var(--strand-timeline-bg); font-size: 16px; line-height: 1.6; }
+@media (max-width: 640px) { :is(.rv-split, .trb-split) { grid-template-columns: minmax(0, 1fr); } }
+.lk-crumbs { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
+.lk-crumbs ol { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 0; padding: 0; list-style: none; }
+.lk-crumbs li + li::before { content: "/"; margin-right: 8px; }
+@media print { .lk-crumbs { display: none; } }
+
+/* Calmer steps (Dec 2026): one border per step; colour sits on the number only. */
+:is(.rv-step__card, .trb-step__card) { border-left-width: 1px; border-left-color: var(--border); }
+:is(.rv-step__head, .trb-step__head) :is(.rv-icon, .trb-icon) { color: var(--text-soft); }
+:is(.rv-tag, .trb-tag) { padding: 0; background: none; border-radius: 0; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+:is(.rv-tag, .trb-tag), :is(.rv-step__state, .trb-step__state) b { color: var(--text-soft); }
+:is(.rv-step__state, .trb-step__state) { margin-top: 10px; padding: 0; background: none; }
+:is(.rv-step__state, .trb-step__state) b { margin-right: 4px; }
+:is(.rv-contact, .trb-contact) { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+@media (max-width: 640px) { :is(.rv-tag, .trb-tag) { margin-left: 34px; } :is(.rv-step__state, .trb-step__state) { margin-left: 0; margin-right: 0; } }
+
+/* Privacy pathways (Dec 2026): a checklist inside a step, and an aside without a map. */
+:is(.rv-step__list, .trb-step__list) { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+:is(.rv-step__list, .trb-step__list) li { padding: 10px 0 0; border-top: 1px solid var(--rule); font-size: 15.5px; line-height: 1.55; }
+:is(.rv-step__list, .trb-step__list) li:first-child { border-top: 0; padding-top: 0; }
+:is(.rv-step__list, .trb-step__list) b { display: block; font-family: var(--display); font-weight: 600; color: var(--text); }
+:is(.rv-id--plain, .trb-id--plain) :is(:is(.rv-id__abbr, .trb-id__abbr), :is(.rv-id__name, .trb-id__name), :is(.rv-id__state, .trb-id__state)) { margin-right: 0; }
+/* Making a Privacy Complaint only: its first button reads "Business or federal", on two lines */
+.pc .jx-state[for="jx-cth"] .jx-state__abbr { text-align: center; line-height: 1.25; }
+/* A place can word a step its own way: hide the usual words when that place is chosen (see variants()) */
+@supports selector(:has(*)) {
+  .jx:has(#jx-cth:checked) [data-xs~="cth"],
+  .jx:has(#jx-vic:checked) [data-xs~="vic"],
+  .jx:has(#jx-nsw:checked) [data-xs~="nsw"],
+  .jx:has(#jx-qld:checked) [data-xs~="qld"],
+  .jx:has(#jx-wa:checked) [data-xs~="wa"],
+  .jx:has(#jx-sa:checked) [data-xs~="sa"],
+  .jx:has(#jx-tas:checked) [data-xs~="tas"],
+  .jx:has(#jx-act:checked) [data-xs~="act"],
+  .jx:has(#jx-nt:checked) [data-xs~="nt"] { display: none; }
+}
+/* Web addresses that only matter on paper (css/pathway-print.css shows them) */
+@media screen { .lk-print-only { display: none !important; } }
+:is(.rv-id__limit, .trb-id__limit) { margin: 16px 0 0; padding: 2px 0 2px 12px; border-left: 4px solid var(--strand-keystone); font-size: 15px; line-height: 1.5; }
+:is(.rv-id__limit, .trb-id__limit) b { display: block; font-family: var(--display); font-weight: 600; color: var(--text); }
+.jx-health { margin: 8px 0 0; }
