@@ -209,6 +209,8 @@ The legal page must describe what the site actually does. Check both together wh
 The accessibility statement on the legal page is a claim about the site as tested, with dates. Keep it true.
 
 - **Before publishing a change:** run `node scripts/check-a11y.js` (every page, both themes, desktop and phone, folds closed and open; on a Level AAA site it also checks that Relaxed reading keeps lines to 80 characters). For a small change, pass the changed pages, such as `node scripts/check-a11y.js /legal/`.
+- **The date of the automated tests.** A pass on every page writes its date to `scripts/a11y-last-run.json`. `scripts/check-dates.py`, which runs before every merge, fails if the statement shows a different date, or if any page changed after that pass. So the statement can only show the date of a real run, and it cannot fall behind the pages. `python3 scripts/check-dates.py --fix` copies the date into the statement.
+- **Target size.** Every link, button and switch that is not inside a sentence needs a clickable area at least 44 pixels tall (WCAG 2.5.5). axe-core does not test this at Level AAA. Measure new controls. To enlarge the area without changing the look, add an invisible `::after` as on `.pv-switch label` in `css/style.css`.
 - **Once a year, and after a major change:** repeat the hand checks the statement lists, then update both dates in the paragraph that begins "This is a claim about the site as it was tested".
 - **New outside services** (an embed, a widget, a font from elsewhere): test them before they go live, and say in the statement if they do not conform.
 
