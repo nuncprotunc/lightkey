@@ -222,7 +222,7 @@ The accessibility statement on the legal page is a claim about the site as teste
 
 - `python3 scripts/check-rules.py` fails if a page stops saying what a rule records. It also counts blank fields, rules not yet read in the Act itself, Acts with no version recorded, limits on a covered page that no rule holds, rules past their reread date and rules with a law change coming.
 - `--gaps` lists the blanks rule by rule. `--dump PAGE PLACE [TOPIC]` prints the text the check reads.
-- A blank (`null`) means not checked yet. It never means "no". Use `n/a` where a field does not apply.
+- A blank (`null`) means not checked yet. It never means "no". Use `n/a` where a field does not apply. Start a value with `Silent:` when the Act was read and says nothing. Write a discretion out in words. The check counts separately the blanks that matter most: a time limit with no answer on whether it can move or what happens if it is missed.
 - To change a rule: read the section in the Act, change the entry and its `checked` date, change every page in `used`, then run the check.
 - `covers` lists the pages whose time and money limits are all in the register. `not_yet` lists the pages still to do.
 - Readers never see this file. It changes no page and no PDF.

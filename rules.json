@@ -1,5 +1,5 @@
 {
- "about": "The one list of legal rules behind the LightKey pathways. One entry per rule, per place. The pages hold the wording; this file holds the facts the wording rests on and where each was checked. python3 scripts/check-rules.py fails if a page stops saying what a rule records, and lists every blank. A blank (null) means not checked yet, never 'no'. To change a rule: read the section in the Act, change the entry and its 'checked' date, change the pages, then run the check.",
+ "about": "The one list of legal rules behind the LightKey pathways. One entry per rule, per place. The pages hold the wording; this file holds the facts the wording rests on and where each was checked. python3 scripts/check-rules.py fails if a page stops saying what a rule records, and lists every blank. A blank (null) means not checked yet, never 'no'. 'n/a' means the field does not apply. A value starting 'Silent:' means the Act was read and says nothing. A discretion is written out in words. To change a rule: read the section in the Act, change the entry and its 'checked' date, change the pages, then run the check.",
  "fields": {
   "place": "cth, vic, nsw, qld, wa, sa, tas, act or nt",
   "kind": "time limit, money limit, gate (something that must happen first) or no step",
@@ -14,7 +14,8 @@
   "basis": "act (read in the Act itself), regulator (the regulator's page) or secondary",
   "checked": "The day it was last read against its source",
   "changes_on": "Optional. A known date the law changes",
-  "used": "Every page that states the rule, with the words that must stay on it"
+  "used": "Every page that states the rule, with the words that must stay on it",
+  "blank values": "null: not checked yet. n/a: does not apply. Silent: the Act was read and says nothing."
  },
  "reread_after_days": 183,
  "covers": [
@@ -861,7 +862,7 @@
    "force": "can",
    "period": "6 months",
    "starts": "From the day you are notified under section 45.",
-   "moves": null,
+   "moves": "Silent: section 46 gives no power to extend. Other laws were not checked.",
    "if_late": null,
    "review": "n/a",
    "law": "act-ip-2014",
@@ -1170,7 +1171,7 @@
    "period": "none",
    "starts": "When the Commissioner holds a conciliation. The offence needs a written direction to attend at a stated time and place.",
    "moves": "n/a",
-   "if_late": "Not attending after a written direction is an offence (maximum 50 penalty units), unless you have a reasonable excuse. The Act does not say what happens to the complaint.",
+   "if_late": "Not attending after a written direction is an offence (maximum 50 penalty units), unless you have a reasonable excuse. Section 44B is silent on the complaint itself, but the Commissioner may stop dealing with a complaint if you do not comply with a reasonable request or, without a reasonable excuse, do not cooperate (s 40(2)(a) and (b)).",
    "review": null,
    "law": "act-ip-2014",
    "section": "44B",
@@ -1180,12 +1181,37 @@
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
      "says": [
-      "If it holds a conciliation, you must go",
-      "it is an offence not to go, unless you have a reasonable excuse"
+      "If it holds one, you must attend",
+      "it is an offence not to attend, unless you have a reasonable excuse"
      ]
     }
    ],
-   "note": "Inserted on 13 September 2025 by A2025-22. Parties are the complainant and the respondent (s 44A)."
+   "note": "Inserted on 13 September 2025 by A2025-22. Parties are the complainant and the respondent (s 44A). The definition of conciliation in s 44A describes the parties taking part willingly, so whether a person can decline conciliation altogether is not settled here. The exact words of s 44A are still to be read. 'Tell the Commission as soon as you can' on the page is good practice, not a rule."
+  },
+  "act-conciliation-outcome": {
+   "place": "act",
+   "kind": "gate",
+   "what": "Whether you have to agree at a conciliation",
+   "who": "you and the agency",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "If conciliation ends without agreement, the Commissioner may stop dealing with the complaint (s 40(2)(d)). A notice that lets you go to court needs the Commissioner to be reasonably satisfied your privacy was interfered with (s 45).",
+   "law": "act-ip-2014",
+   "section": "44A, 44G",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "You do not have to agree to anything at a conciliation"
+     ]
+    }
+   ],
+   "note": "The parties decide the outcome (s 44A). A conciliation ends if agreement is reached, the parties agree to end it, a party withdraws or the Commissioner thinks it is unlikely to succeed (s 44G). Read in summaries of the official text; exact words still to be read."
   }
  }
 }

@@ -58,7 +58,7 @@ def main():
         print(page(args[1]).get((args[2], args[3] if len(args)>3 else None),'(nothing)')); return 0
     reg=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
     rules, laws = reg['rules'], reg['laws']
-    today=datetime.date.today(); bad=[]; gaps={}; notact=[]; due=[]; said={}
+    today=datetime.date.today(); bad=[]; gaps={}; notact=[]; due=[]; said={}; key={}
     for rid,r in rules.items():
         if r['law'] and r['law'] not in laws: bad.append(f"{rid}: law '{r['law']}' is not in the laws list")
         for u in r['used']:
@@ -70,6 +70,10 @@ def main():
                     bad.append(f"{rid}: {u['page']} ({place}) no longer says: {phrase}")
         blank=[f for f in NEED if r.get(f) in (None,'')]
         if blank: gaps[rid]=blank
+        # The blanks that matter most: a time limit with no answer on whether it can move or what happens if it is missed
+        if r.get('kind')=='time limit':
+            hard=[f for f in ('moves','if_late') if r.get(f) in (None,'')]
+            if hard: key[rid]=hard
         if r.get('basis')!='act': notact.append(rid)
         if r.get('checked'):
             age=(today-datetime.date.fromisoformat(r['checked'])).days
@@ -99,6 +103,10 @@ def main():
     print('  '+', '.join(f"{k}: {v}" for k,v in sorted(count.items(), key=lambda kv:-kv[1])))
     if '--gaps' in args:
         for rid,fs in gaps.items(): print(f"  {rid}: {', '.join(fs)}")
+    nlimits=sum(1 for r in rules.values() if r.get('kind')=='time limit')
+    print(f"Time limits with no answer on 'can it move' or 'what if you are late': {len(key)} of {nlimits}")
+    if '--gaps' in args:
+        for rid,fs in key.items(): print(f"  {rid}: {', '.join(fs)}")
     print(f"Rules not yet read against the Act itself: {len(notact)}")
     if '--gaps' in args: print('  '+', '.join(notact))
     print(f"Laws with no version recorded: {nlaws} of {len(laws)}")
