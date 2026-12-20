@@ -215,3 +215,14 @@ The accessibility statement on the legal page is a claim about the site as teste
 
 - **A place that words a step its own way.** When the usual heading or sentence of a step would mislead in one place (NSW privacy complaints start with an internal review, not a complaint to a regulator), give that place its own words: wrap the usual words in `<span data-xs="nsw">` and add `<span data-s="nsw">…</span>` beside them. `css/jurisdictions.css` shows the `data-s` span for the chosen place, a rule on the page hides the `data-xs` one, and `js/pathway-views.js` reads only what is shown, so the tiles follow. Never bend a place to fit a shared heading.
 - **Pathway views.** Every pathway offers "View as: Tiles / Step-by-step". On the review and tribunal pathways the tiles are built by `js/pathway-views.js` from the steps (`ol[data-pv]` inside `[data-pv-root]`), so edit the steps only. Tiles are an at-a-glance map; each opens its step. Steps carry one border, and colour sits on the step number.
+
+## Rules register
+
+`rules.json` is the one list of legal rules behind the pathways: one entry per rule, per place. The pages hold the wording. The register holds the facts the wording rests on (who acts, must or can, how long, from when, whether it can move, what happens if you are late, whether it can be reviewed, the section) and where and when each was checked. `laws` holds each Act once, with the version that was read.
+
+- `python3 scripts/check-rules.py` fails if a page stops saying what a rule records. It also counts blank fields, rules not yet read in the Act itself, Acts with no version recorded, limits on a covered page that no rule holds, rules past their reread date and rules with a law change coming.
+- `--gaps` lists the blanks rule by rule. `--dump PAGE PLACE [TOPIC]` prints the text the check reads.
+- A blank (`null`) means not checked yet. It never means "no". Use `n/a` where a field does not apply.
+- To change a rule: read the section in the Act, change the entry and its `checked` date, change every page in `used`, then run the check.
+- `covers` lists the pages whose time and money limits are all in the register. `not_yet` lists the pages still to do.
+- Readers never see this file. It changes no page and no PDF.
