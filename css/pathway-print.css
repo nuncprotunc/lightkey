@@ -608,7 +608,7 @@
 :root:has(main.pc):has(#jx-tas:checked) { --lk-k-wide: 1.455; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-tas:checked) body { page: lk-pc-tas; }
 @page lk-pc-tas { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-act:checked) { --lk-k-wide: 1.307; --lk-k-narrow: 1.479; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-act:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.479; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-act:checked) body { page: lk-pc-act; }
 @page lk-pc-act { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-nt:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
