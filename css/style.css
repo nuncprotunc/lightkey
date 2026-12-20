@@ -1504,6 +1504,10 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 :root[data-theme="dark"] .pv-switch input:checked + label { background: var(--copper); }
 :root[data-theme="dark"] .pv-switch input:checked + label { color: #1A140F; }
 .pv-switch input:focus-visible + label { outline: 3px solid var(--teal); outline-offset: 2px; }
+/* Target size (WCAG 2.5.5): the view switch and the breadcrumb links get a clickable area 44px tall. The look does not change. */
+.pv-switch label, .lk-crumbs a { position: relative; }
+.pv-switch label::after { content: ""; position: absolute; inset: -4px 0; }
+.lk-crumbs a::after { content: ""; position: absolute; inset: -12px 0; }
 [data-pv-view="tiles"] ol[data-pv] { display: none; }
 [data-pv-view="steps"] .pv-tiles { display: none; }
 .pv-tiles { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
