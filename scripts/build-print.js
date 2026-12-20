@@ -37,6 +37,7 @@ try {
 }
 const root = path.resolve(__dirname, '..');
 const origin = 'https://lightkey.test';
+const LIVE = 'https://lightkey.org';   // where a printed link to another LightKey page must lead
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.json': 'application/json' };
 const sheet = path.join(root, 'css/pathway-print.css');
 const START = '/* print-scale:start */', END = '/* print-scale:end */';
@@ -83,6 +84,13 @@ async function open(ctx, page, choice) {
   const p = await ctx.newPage();
   await p.goto(`${origin}/pathways/${page.path}/`);
   for (const id of choice.pick) await p.locator(id).check({ force: true });
+  // The page is served here from a made-up address, so a link to another LightKey page would be
+  // printed pointing at it. Point each one at the live site (rule 14 in scripts/print-rules.js).
+  await p.evaluate(live => {
+    for (const a of document.querySelectorAll('a[href]')) {
+      if (a.origin === location.origin) a.setAttribute('href', live + a.pathname + a.search + a.hash);
+    }
+  }, LIVE);
   await p.emulateMedia({ media: 'print' });
   return p;
 }

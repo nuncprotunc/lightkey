@@ -40,11 +40,23 @@
   var tiles = document.createElement('ol');
   tiles.className = 'pv-tiles';
   tiles.setAttribute('aria-label', 'Steps at a glance. Choose a step to read it in full.');
+  // The words of a heading or sentence as shown now. A place can word a step its
+  // own way (spans marked data-s / data-xs, shown and hidden by CSS for the place
+  // chosen), so read only what is displayed, and leave out screen-reader-only text.
+  function shownText(el) {
+    if (!el) return '';
+    var out = '';
+    Array.prototype.forEach.call(el.childNodes, function (n) {
+      if (n.nodeType === 3) { out += n.textContent; return; }
+      if (n.nodeType !== 1 || n.classList.contains('visually-hidden')) return;
+      if (getComputedStyle(n).display === 'none') return;
+      out += n.textContent;
+    });
+    return out.replace(/\s+/g, ' ').trim();
+  }
+  var retitle = [];
   steps.forEach(function (li, i) {
     var h3 = li.querySelector('h3[id]');
-    var title = h3.cloneNode(true);
-    var hidden = title.querySelectorAll('.visually-hidden');
-    for (var k = 0; k < hidden.length; k++) hidden[k].remove();
     var text = li.querySelector('[class$="step__text"]');
     var tag = li.querySelector('[class$="-tag"]');
     var icon = li.querySelector('svg');
@@ -59,8 +71,12 @@
       '<span class="pv-tile__title"></span>' +
       '<span class="pv-tile__text"></span>' +
       (tag ? '<span class="pv-tile__tag"></span>' : '');
-    a.querySelector('.pv-tile__title').textContent = title.textContent.trim();
-    a.querySelector('.pv-tile__text').textContent = firstSentence(text ? text.textContent : '');
+    var setWords = function () {
+      a.querySelector('.pv-tile__title').textContent = shownText(h3);
+      a.querySelector('.pv-tile__text').textContent = firstSentence(shownText(text));
+    };
+    setWords();
+    retitle.push(setWords);
     if (tag) a.querySelector('.pv-tile__tag').textContent = tag.textContent.trim();
     if (icon) {
       var ic = icon.cloneNode(true);
@@ -101,7 +117,7 @@
     });
   }
   document.addEventListener('change', function (e) {
-    if (e.target && e.target.name === 'jx') markSkips();
+    if (e.target && e.target.name === 'jx') { markSkips(); retitle.forEach(function (f) { f(); }); }
   });
   markSkips();
 

@@ -90,7 +90,7 @@ Do these in order, for every release (a corrections release such as Alpha 0.1.1 
 1. **`versions.json`.** Change `version` (and `year`, if the release falls in a new year) in the GlassCase master and copy the file to LightKey and jayspudvilas.com.
 2. **Pages.** Run `python3 scripts/publish-text.py --write` on all three sites. It sets the version labels, the item's title and meta tags, every "Cite as" line, the Work page citations and summaries, the README lines and `PUBLISHING.md` from `versions.json`. Then run `python3 scripts/check-versions.py` on all three and fix what it still lists.
 3. **What the check cannot see.** Search all three repos for the old version and change by hand the feedback email subjects, where the version is URL-encoded (`Alpha%200.2`).
-4. **Printouts.** For a pathway, run `node scripts/build-print.js --only=<pathway>` and then `python3 scripts/pdf-contrast.py print/<pathway>/*.pdf`. Every PDF must name the new version. Bump `pathway-print.css?v=` if the scales changed.
+4. **Printouts.** For a pathway, run `node scripts/build-print.js --only=<pathway>` and then `python3 scripts/pdf-contrast.py print/<pathway>/*.pdf`. Every PDF must name the new version. The build points every link to another LightKey page at lightkey.org and fails if one leads to the address the pages were served from while printing (rule 13 in `scripts/print-rules.js`). Bump `pathway-print.css?v=` if the scales changed.
 5. **Corrections.** If the release fixes mistakes, list them on `/corrections/` under the rules in "Corrections" above. Name the version that carries the fixes and link to its Zenodo record page (`zenodo.org/records/<id>`). A version DOI fails the version check, which allows only all-versions DOIs.
 6. **Dates.** For every page that changed, set the "Last updated" line on the page (the corrections page included), its JSON-LD `dateModified`, and its `lastmod` in the sitemap. Change a "Checked" date only if the page was checked against its sources again. `python3 scripts/check-dates.py` finds any date older than the page's last change of text, and `--fix` sets them. It also runs on GitHub for every pull request. Mark a new "Last updated" line with `data-updated="self"`, or `data-updated="/page"` when it gives another page's date (a card on an index).
 7. **Publish the sites.** Commit, open a PR and merge on each site that changed, then check the live pages.
@@ -175,6 +175,13 @@ effect. Before a statement of law goes on a page, check it in this order:
 6. **Currency.** Check amendments, commencement and transitional provisions
    against the authorised text (Federal Register of Legislation or the
    state's own register), not only AustLII.
+7. **The regulator's page is not the provision.** A regulator's plain-English
+   page can lag the Act, or be an old copy. In December 2026 two were caught
+   before publication: a Queensland page still describing the pre-July 2025
+   rule on when a privacy complaint can go to the OIC, and an OAIC page still
+   describing ACT privacy complaints the OAIC stopped handling on 1 July 2024.
+   For every time limit, gate ("you must first…") and regulator named on a
+   page, read the section itself, and confirm who the regulator is today.
 
 Pages explain how a process generally works. They never apply the law to a
 reader's own facts or tell a reader what to do in their own case. If a
@@ -206,4 +213,5 @@ The accessibility statement on the legal page is a claim about the site as teste
 - **New outside services** (an embed, a widget, a font from elsewhere): test them before they go live, and say in the statement if they do not conform.
 
 
+- **A place that words a step its own way.** When the usual heading or sentence of a step would mislead in one place (NSW privacy complaints start with an internal review, not a complaint to a regulator), give that place its own words: wrap the usual words in `<span data-xs="nsw">` and add `<span data-s="nsw">…</span>` beside them. `css/jurisdictions.css` shows the `data-s` span for the chosen place, a rule on the page hides the `data-xs` one, and `js/pathway-views.js` reads only what is shown, so the tiles follow. Never bend a place to fit a shared heading.
 - **Pathway views.** Every pathway offers "View as: Tiles / Step-by-step". On the review and tribunal pathways the tiles are built by `js/pathway-views.js` from the steps (`ol[data-pv]` inside `[data-pv-root]`), so edit the steps only. Tiles are an at-a-glance map; each opens its step. Steps carry one border, and colour sits on the step number.
