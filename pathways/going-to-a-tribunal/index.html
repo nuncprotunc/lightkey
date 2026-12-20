@@ -65,16 +65,17 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261206">
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261221-find1">
+<link rel="stylesheet" href="/css/style.css?v=20261221-fit1">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
-<link rel="stylesheet" href="/css/tribunal-cases.css?v=20261220a">
-<link rel="stylesheet" href="/css/pathway-print.css?v=20261221d" media="print">
-<link rel="stylesheet" href="/css/pathway.css?v=20261221a">
+<link rel="stylesheet" href="/css/tribunal-cases.css?v=20261221a">
+<link rel="stylesheet" href="/css/pathway-print.css?v=20261221e" media="print">
+<link rel="stylesheet" href="/css/pathway.css?v=20261221b">
 <style>
   /* Going to a tribunal: only what this page does not share with the other pathways (the rest is css/pathway.css) */
 
   /* State toggle: a silhouette of each state */
-  .trb-states { position: sticky; top: 0; z-index: 20; margin: 36px calc(var(--gutter) * -1) 0; padding: 10px var(--gutter); border: 0; background: var(--bg); border-bottom: 1px solid var(--rule); }
+  /* The rule under the buttons is drawn inside the gutters, so it lines up with the page's content (as on the other pathways) */
+  .trb-states { position: sticky; top: 0; z-index: 20; margin: 36px calc(var(--gutter) * -1) 0; padding: 10px var(--gutter); border: 0; background: linear-gradient(var(--rule), var(--rule)) var(--gutter) 100% / calc(100% - 2 * var(--gutter)) 1px no-repeat var(--bg); }
   .trb-states legend { float: left; width: 100%; margin: 0 0 8px; padding: 0; font-size: 14px; font-weight: 600; color: var(--text-soft); }
   .trb-states__list { clear: both; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
   .trb-state { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px 7px; border: 2px solid var(--border); background: var(--surface-raised); cursor: pointer; color: var(--text); }
@@ -89,6 +90,8 @@
     .trb-states__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .trb-state { flex-direction: row; justify-content: center; gap: 6px; padding: 6px 4px; }
     .trb-state__shape { width: 24px; height: 24px; }
+    /* On a phone the buttons scroll away with the page, as on the other pathways: a sticky bar would cover too much of a small screen */
+    .trb-states { position: static; background: var(--bg); }
   }
 
   /* The state buttons stick to the top of this page, so the side card sits lower than on the other pathways */

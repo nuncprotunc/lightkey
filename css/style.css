@@ -682,6 +682,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   align-items: center;
   gap: 40px 56px;
 }
+/* On a phone the pathway choices follow sooner: less empty space under the opening */
+@media (max-width: 760px) { .home-hero { padding-bottom: 28px; } }
 .home-hero__text { flex: 1.3 1 520px; min-width: 0; }
 .home-hero h1 {
   font-family: var(--display);
