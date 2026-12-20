@@ -6,6 +6,8 @@
 .jx-intro { max-width: var(--max); margin: 32px auto 0; padding: 0 var(--gutter); }
 .jx-title { margin: 0 0 4px; font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: var(--text); }
 .jx-hint { margin: 0; max-width: 78ch; font-size: 14.5px; line-height: 1.5; color: var(--text-soft); }
+/* A routing note above the picker: is this the right pathway? Hidden in print with the rest of the intro. */
+.jx-route { margin: 8px 0 0; }
 .jx-states {
   position: sticky;
   top: 0;
