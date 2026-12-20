@@ -166,7 +166,7 @@
 /* Sources */
 #sources :is(.rv-s, .trb-s) > p { margin: 14px 0 0; font-size: 15px; }
 :is(.rv-src, .trb-src) { margin: 8px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
-:is(.rv-checked, .trb-checked) { max-width: 82ch; font-size: 14px; color: var(--text-soft); }
+:is(.rv-checked, .trb-checked) { max-width: 76ch; font-size: 14px; color: var(--text-soft); }
 
 :is(.rv-end, .trb-end) { margin: 56px 0 72px; }
 
@@ -267,7 +267,7 @@
 .rv-icon--64 { stroke-width: 4.2; }
 .pv-tile__icon svg.pv-icon--64 { stroke-width: 3.7; }
 /* Lines of text in a step stay a readable length, even where the card is wide */
-@media screen { :is(.rv-step__card, .trb-step__card) > :is(p, div, ul):not(.rv-step__head, .trb-step__head) { max-width: 82ch; text-wrap: pretty; } }
+@media screen { :is(.rv-step__card, .trb-step__card) > :is(p, div, ul):not(.rv-step__head, .trb-step__head) { max-width: 74ch; text-wrap: pretty; } }
 /* A step with no kind (it is simply the next thing to do): a plain arch, no colour, no tag */
 :root .s-process > :is(.rv-step__num, .trb-step__num) { background: var(--surface); box-shadow: inset 0 0 0 1px var(--border); color: var(--text); }
 .pv-tile.s-process .pv-tile__num { background: var(--bg); box-shadow: inset 0 0 0 1px var(--border); color: var(--text); }
@@ -285,4 +285,9 @@
 /* After a Data Breach: on a phone the help card follows the steps (the steps are the task; "Who can help" repeats the number) */
 @media (max-width: 960px) { .bd :is(.rv-aside, .trb-aside) { order: 0; margin-top: 4px; } }
 /* Sources: lines a comfortable length */
-#sources :is(p, .rv-cite, .trb-cite), :is(.rv-end, .trb-end) p { max-width: 82ch; }
+#sources :is(p, .rv-cite, .trb-cite), :is(.rv-end, .trb-end) p { max-width: 76ch; }
+/* Callouts and running text elsewhere on a pathway page keep the same readable measure */
+@media screen {
+  .foi-section > :is(p, ul, ol) { max-width: 76ch; }
+  :is(.trb-tips li, .trb-attend__card p, .rv-split p, .rv-contact__item p, .trb-contact__item p) { text-wrap: balance; }
+}

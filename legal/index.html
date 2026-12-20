@@ -124,7 +124,7 @@
     border-top: 1px solid var(--rule);
   }
   .legal-glance li:first-child { border-top: 0; }
-  .legal-glance li p { font-size: 17px; line-height: 1.6; text-wrap: pretty; }
+  .legal-glance li p { font-size: 17px; line-height: 1.6; text-wrap: balance; }
   .legal-glance li a { justify-self: start; padding: 6px 0; font-size: 15px; font-weight: 500; white-space: nowrap; }
   .legal-toc__list { margin-top: 16px; border-top: 3px solid var(--line); display: grid; column-gap: 32px; }
   .legal-toc a {
@@ -213,6 +213,8 @@
   .legal-section p { margin-bottom: 16px; }
   .legal-section ul { margin-bottom: 16px; padding-left: 22px; }
   .legal-section li { margin-bottom: 6px; }
+  /* Running text keeps a readable line length; tables and diagrams still use the full column */
+  .legal-body :is(p, li):not(td *, th *, .flow *, .legal-glance *) { max-width: 70ch; }
   .legal-a11y-callout { margin-bottom: 16px; padding: 20px 24px; border-left: 6px solid var(--teal); background: var(--teal-light); }
   .legal-a11y-callout p { margin: 0; font-size: 18px; font-weight: 500; line-height: 1.6; }
   #before-you-rely { border-left-color: var(--strand-keystone); background: var(--strand-keystone-bg); }

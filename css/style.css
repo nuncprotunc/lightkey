@@ -1328,6 +1328,7 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
   .gloss-section > h2 { position: sticky; top: 92px; align-self: start; }
 }
 .gloss dt { scroll-margin-top: 84px; }
+.gloss dd { text-wrap: balance; }
 .gloss > div:has(> dt:target) { background: var(--surface); }
 
 /* The end of the page: the no-match message and the invitation to suggest a word, in the
@@ -1448,7 +1449,7 @@ main .corr-log li li + li { margin-top: 8px; }
 .flow .flow__line::before { content: ""; position: absolute; right: -1px; top: -7px; border-style: solid; border-width: 6px 0 6px 9px; border-color: transparent transparent transparent var(--flow-accent); }
 .flow .flow__gate { position: absolute; left: 50%; top: -9px; width: 3px; height: 16px; margin-left: -1.5px; background: var(--text); }
 .flow .flow__line::after { content: ""; position: absolute; top: -6px; left: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--flow-accent); opacity: 0; }
-.legal-section .flow .flow__note { margin: 14px 0 0; max-width: none; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
+.legal-section .flow .flow__note { margin: 14px 0 0; max-width: 76ch; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
 @media (prefers-reduced-motion: no-preference) {
   .flow.is-playing .flow__line::after { animation: flow-go 1.1s ease-in-out forwards; }
   .flow.is-playing .flow__route--if .flow__line::after { animation-name: flow-stop; }
@@ -1498,5 +1499,7 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 
 etter places: avoids a lone word or a split phrase on the last line */
 p, li, dd, dt { text-wrap: pretty; }
+/* Short display copy wraps into even lines, so no heading or card line strands a single word */
+h1, h2, h3, h4, summary, figcaption, .page-head__lede, .section-lead, .index__main p { text-wrap: balance; }
 /* A phone number is one thing: it never splits across two lines. Nor does a short dated phrase marked .lk-nb. */
 a[href^="tel:"], .lk-nb { white-space: nowrap; }
