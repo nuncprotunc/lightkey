@@ -76,6 +76,13 @@ TESTS=[
  ("'n/a' on a time limit with no reason", setf('tas-ombudsman-6-months','review','n/a'), "n/a with no reason"),
 ]
 
+# Mistakes the check is known NOT to catch. These fields are prose the check cannot read against the page.
+# If the check ever starts catching one, move it up into TESTS.
+KNOWN_GAPS=[
+ ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later.")),
+ ("Must changed to can in the register only", setf('act-conciliation-attend','force','can')),
+]
+
 def main():
     fails=0
     clean=cr.check(REG)['bad']
@@ -85,6 +92,9 @@ def main():
         bad=broken(change); hit=[b for b in bad if want in b]
         ok=bool(hit); fails+=not ok
         print(('PASS' if ok else 'FAIL'),name, '' if ok else f"(the check said: {bad[:2] or 'nothing'})")
-    print(f"\n{len(TESTS)+1-fails} of {len(TESTS)+1} tests passed.")
+    for name,change in KNOWN_GAPS:
+        caught=bool(broken(change))
+        print(('NOW CAUGHT (move it into TESTS)' if caught else 'KNOWN GAP, not caught'),name)
+    print(f"\n{len(TESTS)+1-fails} of {len(TESTS)+1} tests passed. {len(KNOWN_GAPS)} known gaps listed above.")
     return 1 if fails else 0
 if __name__=='__main__': sys.exit(main())

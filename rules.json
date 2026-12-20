@@ -11,7 +11,7 @@
   "if_late": "What happens if the time is missed",
   "review": "Whether the decision can be reviewed, and where",
   "law / section": "The Act (a key in laws) and the section",
-  "basis": "act (read in the Act itself), regulator (the regulator's page) or secondary",
+  "basis": "act (read in the law itself: an Act, rules, a registered code or a proclamation; 'laws' says which kind), regulator (the regulator's page) or secondary",
   "checked": "The day it was last read against its source",
   "changes_on": "Optional. A known date the law changes",
   "used": "Every page that states the rule, with the words that must stay on it",
@@ -120,9 +120,9 @@
    "title": "Administrative Review Tribunal Act 2024 (Cth)",
    "kind": "Act",
    "url": "https://www.legislation.gov.au/C2024A00040/latest/text",
-   "version_read": null,
+   "version_read": "Compilation No. 6, 27 November 2026",
    "read_on": "2026-12-20",
-   "how": "Not read. Section headings seen (s 18 When to apply, s 19 Tribunal may extend period) and the ART extension-of-time form, which cites s 19."
+   "how": "Sections 18 and 19 read on the Federal Register of Legislation, first in compilation No. 5 and then in the current compilation No. 6. Section 102 was not read."
   },
   "cth-art-rules-2024": {
    "title": "Administrative Review Tribunal Rules 2024 (Cth)",
@@ -135,10 +135,18 @@
   "cth-cr-code-2025": {
    "title": "Privacy (Credit Reporting) Code 2025",
    "kind": "Registered code",
-   "url": null,
-   "version_read": null,
+   "url": "https://www.legislation.gov.au/F2025L00385",
+   "version_read": "As made 24 March 2025 (F2025L00385), the latest version",
    "read_on": "2026-12-20",
-   "how": "Not opened. Named by an outside audit as the source of the 5 business days."
+   "how": "Schedule 2 section 17 read on the Federal Register of Legislation."
+  },
+  "wa-pris-proclamation-2-2026": {
+   "title": "Privacy and Responsible Information Sharing Act 2024 Commencement Proclamation (No. 2) 2026 (WA)",
+   "kind": "Proclamation",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s56144.html",
+   "version_read": "As made, SL 2026/203, published 1 October 2026",
+   "read_on": "2026-12-20",
+   "how": "Clause 2 read in the official HTML version."
   }
  },
  "rules": {
@@ -212,11 +220,11 @@
    "force": "can",
    "period": "28 days (usual)",
    "starts": "From getting the determination.",
-   "moves": "Yes: the ART may extend the period (ART Act s 19).",
-   "if_late": "You need the ART to extend the time. Apply for an extension with your application.",
+   "moves": "Yes: the ART may extend the period if that is reasonable in all the circumstances, even after it has ended (ART Act s 19(2), (3)). Not where the application could be, or was refused to be, reinstated under s 102 (s 19(4)).",
+   "if_late": "Apply to the ART to extend the period (ART Act s 19(1)). It may give others a chance to oppose (s 19(5) to (7)).",
    "review": "n/a: this is the review step",
    "law": "cth-privacy-1988",
-   "section": "96",
+   "section": "Privacy Act 96(1)(c); ART Act 18, 19",
    "basis": "regulator",
    "checked": "2026-12-20",
    "used": [
@@ -232,8 +240,8 @@
    "note": "Section 96 was read in the Act for which decisions the ART can review. The 28 days and the fee come from the ART website. Section 96 itself sets no time limit. A decision under s 41 not to investigate is not in the s 96 list.",
    "evidence": {
     "section": "Privacy Act s 96(1)(c), read in the Act.",
-    "period": "ART Rules, general rule of 28 days after notice (search extract, rules not read).",
-    "moves": "ART Act s 19 heading and the ART's own extension-of-time form. The text of s 19 was not read."
+    "period": "The ART Act leaves the period to the rules, which cannot end it before 28 days after the decision is made (s 18(1), (3)). The rules themselves (r 5) were not read: a search extract says the period ends 28 days after notice is given.",
+    "moves": "ART Act s 19, read in the Act."
    }
   },
   "cth-tort-limit": {
@@ -809,11 +817,14 @@
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 3,
      "says": [
-      "The Privacy Committee's process sets no time limit"
+      "The Privacy Committee does not list a deadline for making a complaint"
+     ],
+     "card": [
+      "No deadline is listed"
      ]
     }
    ],
-   "note": "The Committee's page states no time limit. That is all the page supports, so the pathway says the process sets none."
+   "note": "The Committee's page gives several response times but no deadline for making a complaint. A page being silent does not prove that no deadline exists anywhere, so the pathway says only that none is listed."
   },
   "sa-no-tribunal": {
    "place": "sa",
@@ -1103,7 +1114,7 @@
    "starts": "From finding out.",
    "moves": "Discretion: the Commissioner may refuse a late complaint.",
    "if_late": "The Commissioner may reject the complaint. A rejected complaint cannot be made again on the same matter, with limited exceptions (s 106(5)).",
-   "review": "Appeal to the Supreme Court on a question of law only, within 60 days after the decision (s 129). No other review (s 154).",
+   "review": "Appeal to the Supreme Court on a question of law only, within 60 days after the decision (s 129). No other review (s 154). An appealable decision is a decision of the Commissioner under the Act, or a decision of the Tribunal in the jurisdiction given by s 113A(1) (s 129(4)).",
    "law": "nt-info-2002",
    "section": "106(3)(d)",
    "basis": "act",
@@ -1132,7 +1143,7 @@
    "starts": "When you have both the Commissioner's notice and the mediator's certificate. After a dismissal: from that notice.",
    "moves": "Silent: section 112A gives no power to extend. The NTCAT Act was not checked.",
    "if_late": null,
-   "review": "The Commissioner must refer the complaint if the application is made (s 112A(5)). A decision of the Commissioner or of NTCAT can be appealed to the Supreme Court on a question of law only, within 60 days (s 129).",
+   "review": "The Commissioner must refer the complaint if the application is made (s 112A(5)). A decision of the Commissioner or of NTCAT can be appealed to the Supreme Court on a question of law only, within 60 days (s 129). An appealable decision is a decision of the Commissioner under the Act, or a decision of the Tribunal in the jurisdiction given by s 113A(1) (s 129(4)).",
    "law": "nt-info-2002",
    "section": "112A(1), (3), (4), (5)",
    "basis": "act",
@@ -1178,7 +1189,7 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": "Appeal to the Supreme Court on a question of law only, within 60 days after the decision (s 129).",
+   "review": "Appeal to the Supreme Court on a question of law only, within 60 days after the decision (s 129). An appealable decision is a decision of the Commissioner under the Act, or a decision of the Tribunal in the jurisdiction given by s 113A(1) (s 129(4)).",
    "law": "nt-info-2002",
    "section": "115(4)(b)",
    "basis": "act",
@@ -1263,13 +1274,13 @@
    "who": "the credit reporting body",
    "force": "must",
    "period": "5 business days",
-   "starts": "Counted back from the day the ban ends.",
+   "starts": "Counted back from the end of the ban period: not less than 5 business days before it.",
    "moves": "n/a: a minimum notice period, not a time that can be extended",
    "if_late": null,
    "review": "n/a: a duty on the credit reporting body, not a decision",
    "law": "cth-cr-code-2025",
-   "section": null,
-   "basis": "regulator",
+   "section": "Schedule 2, section 17(7)",
+   "basis": "act",
    "used": [
     {
      "page": "pathways/after-a-data-breach/index.html",
@@ -1282,9 +1293,9 @@
    ],
    "checked": "2026-12-20",
    "open": {
-    "section": "Section 20K does not hold the 5 business days. An outside audit points to the Privacy (Credit Reporting) Code 2025 s 17(7). Read the code.",
     "if_late": "What follows if the body gives the notice late or not at all? Check the code and the complaint route."
-   }
+   },
+   "note": "The notice must give the end date, your right to extend and what is needed to support the fraud allegation (s 17(7))."
   },
   "sa-committee-25-days": {
    "place": "sa",
@@ -1323,9 +1334,9 @@
    "moves": "n/a",
    "if_late": "n/a",
    "review": "n/a: a commencement date, not a decision",
-   "law": "wa-pris-2024",
-   "section": null,
-   "basis": "secondary",
+   "law": "wa-pris-proclamation-2-2026",
+   "section": "PRIS Act s 2; proclamation cl 2(a)",
+   "basis": "act",
    "checked": "2026-12-20",
    "changes_on": "2027-01-01",
    "used": [
@@ -1338,10 +1349,7 @@
      ]
     }
    ],
-   "note": "The sentence goes out of date on 1 January 2027. Reread the Act and reword it then. The source of the date was not recorded here.",
-   "open": {
-    "section": "Division 6 (ss 57 to 75) had not come into operation in the version in force from 1 July 2026 and starts on a day fixed by proclamation (s 2). The proclamation fixing 1 January 2027 has not been read. Lead: Commencement Proclamation (No. 2) 2026."
-   }
+   "note": "Part 2 Division 6 and Division 10 Subdivision 4 come into operation on 1 January 2027 (cl 2(a)). The sentence on the page goes out of date that day: reword it then."
   },
   "act-conciliation-attend": {
    "place": "act",
@@ -1548,6 +1556,33 @@
     "moves": "Not found in s 90.",
     "if_late": "Not found in s 90."
    }
+  },
+  "cth-credit-ban-pass-on": {
+   "place": "cth",
+   "kind": "gate",
+   "what": "Passing a ban request to the other credit reporting bodies",
+   "who": "the credit reporting body",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a: a duty on the credit reporting body, not a decision",
+   "law": "cth-cr-code-2025",
+   "section": "Schedule 2, section 17(4)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/after-a-data-breach/index.html",
+     "place": "all",
+     "step": 4,
+     "says": [
+      "Ask one credit reporting body to pass your request to the other two. It must do so"
+     ]
+    }
+   ],
+   "note": "If you consent, the first body must give your request to each body you name as soon as reasonably practicable, and each treats it as made to it directly."
   }
  }
 }
