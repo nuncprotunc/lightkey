@@ -38,7 +38,7 @@ function fileFor(u) { const p = decodeURIComponent(u.split(/[?#]/)[0]); for (con
 const LONG = process.argv.includes('--long');   // also list running text whose lines pass about 110 characters
 const only = process.argv.slice(2).find(a => !a.startsWith('--')) || '';
 const site = (fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').match(/<loc>https?:\/\/[^/]+/) || [''])[0].replace('<loc>', '');
-const PAGES = [...fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(site, '') || '/').concat(['/404.html']).filter(p => /(\/|\.html)$/.test(p) && p.includes(only));
+const PAGES = [...fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(site, '') || '/').concat(['/404.html']).filter(p => (!/\.[a-z0-9]{2,5}$/i.test(p) || /\.html$/.test(p)) && p.includes(only));
 const WIDTHS = [320, 390, 768, 1024, 1280, 1920];
 
 function measure(opts) {
@@ -75,7 +75,11 @@ function measure(opts) {
     // A short last line is ordinary in running text that fills its column. It is a fault in a heading, and in a
     // short block held to a narrow measure while there is room beside it: two lines "in the middle of nowhere".
     const room = el.parentElement ? el.parentElement.clientWidth - parseFloat(getComputedStyle(el.parentElement).paddingLeft) - parseFloat(getComputedStyle(el.parentElement).paddingRight) : 0;
-    const squeezed = max < 0.72 * room && max < 600;
+    // "held to a narrow measure": the block has a max-width that is doing the holding, and its column is much wider
+    const own = el.getBoundingClientRect().width, cap = parseFloat(cs.maxWidth);
+    // A whole column held to one reading width (an article page) is a column, not a squeeze: compare with the widest block beside it
+    const beside = Math.max(0, ...[...el.parentElement.children].filter(c => c !== el).map(c => c.getBoundingClientRect().width));
+    const squeezed = cap > 0 && own >= cap - 2 && own < 0.72 * room && own < 0.72 * beside;
     if (opts.strand && last < Math.min(0.28 * max, 190) && (heading || (w.length <= 3 && squeezed))) say('last line is a stranded word or two', el, Math.round(last) + 'px of ' + Math.round(max) + 'px');
     // A boxed notice or callout fills its column on purpose (scripts/check-widths.js asks for that), so its lines are not measured here
     let boxed = false;
