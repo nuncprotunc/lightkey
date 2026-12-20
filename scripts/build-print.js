@@ -85,7 +85,7 @@ async function open(ctx, page, choice) {
   await p.goto(`${origin}/pathways/${page.path}/`);
   for (const id of choice.pick) await p.locator(id).check({ force: true });
   // The page is served here from a made-up address, so a link to another LightKey page would be
-  // printed pointing at it. Point each one at the live site (rule 14 in scripts/print-rules.js).
+  // printed pointing at it. Point each one at the live site (rule 13 in scripts/print-rules.js).
   await p.evaluate(live => {
     for (const a of document.querySelectorAll('a[href]')) {
       if (a.origin === location.origin) a.setAttribute('href', live + a.pathname + a.search + a.hash);

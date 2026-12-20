@@ -277,6 +277,8 @@
 :root main.jx > .foi-hero { grid-column: 1; grid-row: 1; }
 :root main.jx > .foi-scope { grid-column: 1; grid-row: 2; margin-top: calc(2.2 * var(--mm)); }
 :root .foi-scope-inner { padding: calc(1.4 * var(--mm)) calc(2.4 * var(--mm)); border: 0; border-left: calc(1.5 * var(--pt)) solid #9A5530; border-radius: 0; background: #F3ECE2; font-size: calc(7.5 * var(--pt)); line-height: 1.4; }
+/* This column is too narrow to hold the dated phrase and its comma on one line, so here it may wrap. */
+:root .foi-scope-inner .lk-nb { white-space: normal; }
 :root main.jx > .foi-section:has(.jx-glance) { grid-column: 2; grid-row: 1 / span 2; }
 :root .jx-glance {
   display: grid; grid-template-columns: calc(24 * var(--mm)) minmax(0, 1fr); column-gap: calc(3.4 * var(--mm)); align-items: start;

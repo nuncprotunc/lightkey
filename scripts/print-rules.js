@@ -27,6 +27,10 @@
                     another LightKey page leads to lightkey.org, never to the
                     made-up address the build serves the pages from.
 
+   14. Line starts  No line starts with a comma, a full stop or another closing
+                    mark. (PDFs only. It happens when a no-wrap run, such as a
+                    phone number, ends a line and its punctuation sits outside it.)
+
    Where a rule looks for words on a sheet, it compares letters only, so line
    breaks and spacing in the PDF do not matter. */
 const path = require('node:path');
@@ -130,7 +134,7 @@ const facts = p => p.evaluate(() => {
 async function read(pdf) {
   const { getDocument } = await load();
   const doc = await getDocument({ data: new Uint8Array(pdf), verbosity: 0 }).promise;
-  const sheets = [], links = [];
+  const sheets = [], links = [], stray = [];
   let smallest = 99, fill = 1;
   for (let i = 1; i <= doc.numPages; i++) {
     const page = await doc.getPage(i);
@@ -138,6 +142,13 @@ async function read(pdf) {
     sheets.push(squash(items.map(t => t.str).join('')));
     for (const a of await page.getAnnotations()) if (a.url) links.push(a.url);
     for (const t of items) smallest = Math.min(smallest, Math.hypot(t.transform[0], t.transform[1]));
+    // A run of text that starts a line with a comma, a full stop or another closing mark
+    for (const t of items) {
+      if (!/^[,.;:!?)](\s|$)/.test(t.str.trim())) continue;
+      const x = t.transform[4], y = t.transform[5], size = Math.hypot(t.transform[0], t.transform[1]);
+      const before = items.some(u => u !== t && Math.abs(u.transform[5] - y) < size * 0.5 && u.transform[4] < x && u.transform[4] + u.width > x - size * 2);
+      if (!before) stray.push(`sheet ${i}: "${t.str.trim().slice(0, 28)}"`);
+    }
     if (i === doc.numPages && i > 1) {
       // Text other than the running head and page number
       const [, , , height] = page.view;
@@ -147,13 +158,13 @@ async function read(pdf) {
       fill = (height - lowest) / height;
     }
   }
-  return { sheets, smallest, fill, links };
+  return { sheets, smallest, fill, links, stray };
 }
 
 // Every rule; returns what failed, in words
 async function check(pdf, f, want) {
   const problems = [];
-  const { sheets, smallest, fill, links } = await read(pdf);
+  const { sheets, smallest, fill, links, stray } = await read(pdf);
   const n = sheets.length;
   // Where an element starts and ends: the first and last of its runs of text
   // that appear exactly once in the PDF, so no other words can be mistaken for
@@ -191,6 +202,7 @@ async function check(pdf, f, want) {
   for (const u of new Set(links)) {
     if (/^https?:\/\/(?!lightkey\.org\/)[^/]*(\.test|\.localhost|localhost|127\.0\.0\.1)(:\d+)?\//.test(u)) problems.push(`a link leads to the build address, not the live site: ${u}`);
   }
+  for (const t of stray) problems.push(`a line starts with punctuation, ${t}`);
   for (const t of f.faint) problems.push(`hard to read at ${t.ratio}:1 (needs ${t.need}:1): "${t.text}" is ${t.ink} on ${t.ground}`);
   if (want.tagged) {
     const raw = pdf.toString('latin1');
