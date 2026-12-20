@@ -587,7 +587,7 @@
 :root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) { --lk-k-wide: 1.379; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) body { page: lk-rv-nt; }
 @page lk-rv-nt { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-cth:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.451; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-cth:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.447; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-cth:checked) body { page: lk-pc-cth; }
 @page lk-pc-cth { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Businesses and Australian Government agencies"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-vic:checked) { --lk-k-wide: 1.351; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
