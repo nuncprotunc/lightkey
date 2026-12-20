@@ -1481,6 +1481,10 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 
 /* Wayfinding: the home page's "Find your pathway" list and the FOI hub (Dec 2026). */
 .find-more, .foi-more { margin: 24px 0 0; }
+/* The pathway finder ends just above a tinted band. Give its last line the same room below as the band has above its own heading. */
+#find { padding-bottom: clamp(48px, 6vw, 80px); }
+/* In the dark theme the band's tone sat too close to the page's, so the two sections read as one. */
+@media screen { :root[data-theme="dark"] .pathway { background: #2A2119; } }
 .foi-journey .step { padding-bottom: 28px; }
 .foi-journey .step__detail { padding-bottom: 0; }
 .foi-journey__path { margin: 16px 0 18px; font-size: 15px; color: var(--text-soft); }
