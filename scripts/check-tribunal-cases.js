@@ -34,12 +34,16 @@ async function openGuide(browser, enabled) {
     }
   });
   if (enabled) await context.addInitScript(() => localStorage.setItem('analytics_consent', 'accepted:2026-11-30'));
+  // The checks read the steps, so open each page in step-by-step view rather than tiles
+  await context.addInitScript(() => sessionStorage.setItem('lk-pathway-view', 'steps'));
   const page = await context.newPage();
   return { context, page, outbound };
 }
 
 const STATES = ['vic', 'nsw', 'qld', 'wa', 'sa', 'tas', 'act', 'nt'];
-const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discrimination'];
+const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discrimination', 'privacy'];
+// Topics where a state's cases never reach its tribunal, so the tribunal's own steps are hidden
+const NO_TRIBUNAL = ['tas renting', 'sa privacy', 'tas privacy', 'act privacy'];
 
 (async () => {
   const browser = await playwright.chromium.launch();
@@ -73,7 +77,7 @@ const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discriminatio
     assert.match(await page.locator('#trb-announce').textContent(), /^Showing NTCAT, Northern Territory\. Renting\. Notes added to steps 1 and 2\.$/);
 
     // Every state and topic: the summary names exactly the steps that carry a note,
-    // and every link in a note or callout opens safely in a new tab
+    // and every outside link in a note or callout opens safely in a new tab
     let combos = 0;
     for (const st of STATES) {
       await page.locator(`#st-${st}`).check({ force: true });
@@ -85,21 +89,22 @@ const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discriminatio
         assert.ok(steps.length || routes, `${st} ${t} adds nothing`);
         assert.ok(routes <= 1, `${st} ${t} shows ${routes} callouts`);
         const stepsShown = await page.locator('.trb-layout').isVisible();
-        const want = !stepsShown ? 'The TASCAT steps are not shown, because these cases do not start at TASCAT.'
+        const want = !stepsShown ? sum.match(/^The [A-Z]+ steps are not shown, because these (cases|complaints) (do not start at|do not go to|go to court instead)[^.]*\.$/)?.[0]
           : !steps.length ? '' : steps.length === 1 ? `Notes added to step ${steps[0]}.`
           : `Notes added to steps ${steps.slice(0, -1).join(', ')} and ${steps.at(-1)}.`;
         assert.equal(sum, want, `${st} ${t}`);
-        // Only Tasmanian renting hides the tribunal's own steps; every callout says which cases the steps cover
-        assert.equal(stepsShown, !(st === 'tas' && t === 'renting'), `${st} ${t} steps`);
+        // Only cases that never reach the tribunal hide its own steps; every callout says which cases the steps cover
+        assert.equal(stepsShown, !NO_TRIBUNAL.includes(`${st} ${t}`), `${st} ${t} steps`);
         if (routes) assert.equal(await page.locator('.trb-route:visible .trb-route__steps').count(), 1, `${st} ${t} closing line`);
-        for (const a of await page.locator('.trb-case-note:visible a, .trb-route:visible a').all()) {
+        // (a link to another LightKey page opens in the same tab, like the site's other cross-links)
+        for (const a of await page.locator('.trb-case-note:visible a[href^="http"], .trb-route:visible a[href^="http"]').all()) {
           assert.equal(await a.getAttribute('target'), '_blank');
           assert.equal(await a.getAttribute('aria-describedby'), 'new-tab-note');
         }
         combos++;
       }
     }
-    assert.equal(combos, 40);
+    assert.equal(combos, STATES.length * TOPICS.length);
 
     // An old shared case link opens on its topic, then the address drops it
     await page.goto(guide + '?s=wa&case=renting&issue=park#case-wa-renting-park');
@@ -122,7 +127,7 @@ const TOPICS = ['renting', 'money', 'guardianship', 'government', 'discriminatio
     assert.equal(await plain.page.locator('.trb-layout').isVisible(), true);
     assert.equal(await plain.page.locator('.trb-case-note:visible').count(), 3);
     await plain.context.close();
-    console.log('Topic row, keyboard, kept topic, all 40 state and topic notes, privacy, old links and no-script passed.');
+    console.log('Topic row, keyboard, kept topic, all 48 state and topic notes, privacy, old links and no-script passed.');
   } finally {
     await browser.close();
   }

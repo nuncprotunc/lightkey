@@ -62,11 +62,14 @@
   .trb:has(#c-money:checked) [data-c="money"],
   .trb:has(#c-guardianship:checked) [data-c="guardianship"],
   .trb:has(#c-government:checked) [data-c="government"],
-  .trb:has(#c-discrimination:checked) [data-c="discrimination"] { display: revert; }
+  .trb:has(#c-discrimination:checked) [data-c="discrimination"],
+  .trb:has(#c-privacy:checked) [data-c="privacy"] { display: revert; }
   /* Tasmanian renting disputes start with the Commissioner or the court, never TASCAT,
      so TASCAT's steps, hearings, time limits and contacts would mislead. They come back
      with General steps. */
   .trb:has(#st-tas:checked):has(#c-renting:checked) :is(.trb-layout, #apply-for, #hearing, #late, #tribunal-contact) { display: none !important; }
+  /* South Australian, Tasmanian and ACT privacy complaints never reach the tribunal, so its steps would mislead. */
+  .trb:is(:has(#st-sa:checked), :has(#st-tas:checked), :has(#st-act:checked)):has(#c-privacy:checked) :is(.trb-layout, #apply-for, #hearing, #late, #tribunal-contact) { display: none !important; }
 }
 
 @media (forced-colors: active) {

@@ -23,6 +23,9 @@
                     WCAG 2.2 AAA asks. Checked twice: here, from the colours
                     the page prints with, and by scripts/pdf-contrast.py from
                     the finished PDFs.
+   13. Links        Every link in the PDF leads to a real address. A link to
+                    another LightKey page leads to lightkey.org, never to the
+                    made-up address the build serves the pages from.
 
    Where a rule looks for words on a sheet, it compares letters only, so line
    breaks and spacing in the PDF do not matter. */
@@ -127,12 +130,13 @@ const facts = p => p.evaluate(() => {
 async function read(pdf) {
   const { getDocument } = await load();
   const doc = await getDocument({ data: new Uint8Array(pdf), verbosity: 0 }).promise;
-  const sheets = [];
+  const sheets = [], links = [];
   let smallest = 99, fill = 1;
   for (let i = 1; i <= doc.numPages; i++) {
     const page = await doc.getPage(i);
     const items = (await page.getTextContent()).items.filter(t => t.str.trim());
     sheets.push(squash(items.map(t => t.str).join('')));
+    for (const a of await page.getAnnotations()) if (a.url) links.push(a.url);
     for (const t of items) smallest = Math.min(smallest, Math.hypot(t.transform[0], t.transform[1]));
     if (i === doc.numPages && i > 1) {
       // Text other than the running head and page number
@@ -143,13 +147,13 @@ async function read(pdf) {
       fill = (height - lowest) / height;
     }
   }
-  return { sheets, smallest, fill };
+  return { sheets, smallest, fill, links };
 }
 
 // Every rule; returns what failed, in words
 async function check(pdf, f, want) {
   const problems = [];
-  const { sheets, smallest, fill } = await read(pdf);
+  const { sheets, smallest, fill, links } = await read(pdf);
   const n = sheets.length;
   // Where an element starts and ends: the first and last of its runs of text
   // that appear exactly once in the PDF, so no other words can be mistaken for
@@ -184,6 +188,9 @@ async function check(pdf, f, want) {
   if (want.head) for (let i = 1; i < n; i++) if (!sheets[i].includes(squash(want.head))) problems.push(`sheet ${i + 1} has no running head`);
   if (want.numbered) for (let i = 0; i < n; i++) if (!sheets[i].includes(squash(`Page ${i + 1} of ${n}`))) problems.push(`sheet ${i + 1} has no page number`);
   if (f.state && !sheets[0].includes(squash(`?s=${f.state}`))) problems.push('the address on sheet 1 has no state');
+  for (const u of new Set(links)) {
+    if (/^https?:\/\/(?!lightkey\.org\/)[^/]*(\.test|\.localhost|localhost|127\.0\.0\.1)(:\d+)?\//.test(u)) problems.push(`a link leads to the build address, not the live site: ${u}`);
+  }
   for (const t of f.faint) problems.push(`hard to read at ${t.ratio}:1 (needs ${t.need}:1): "${t.text}" is ${t.ink} on ${t.ground}`);
   if (want.tagged) {
     const raw = pdf.toString('latin1');
