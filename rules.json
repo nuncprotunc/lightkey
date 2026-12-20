@@ -15,7 +15,10 @@
   "checked": "The day it was last read against its source",
   "changes_on": "Optional. A known date the law changes",
   "used": "Every page that states the rule, with the words that must stay on it",
-  "blank values": "null: not checked yet. n/a: does not apply. Silent: the Act was read and says nothing."
+  "blank values": "null: not checked yet, with its question in 'open'. n/a: does not apply (on a time limit, 'n/a: why'). Silent: the provision read gives no answer. That is not a finding that no law gives one: see other_law.",
+  "other_law": "Required beside every Silent value. Field -> the question about other laws that is still open, or 'n/a: why no other law could matter'. A provision's silence is something read. Whether another enactment supplies the power is a separate conclusion.",
+  "field_basis": "Optional. Field -> act, regulator or secondary, where one field rests on a weaker source than the rule's own basis.",
+  "status": "Worked out by check-rules.py for starts, moves, if_late, review and section: verified, provision_silent, guidance_only, unresolved or not_applicable."
  },
  "reread_after_days": 183,
  "covers": [
@@ -127,10 +130,10 @@
   "cth-art-rules-2024": {
    "title": "Administrative Review Tribunal Rules 2024 (Cth)",
    "kind": "Rules",
-   "url": null,
-   "version_read": null,
+   "url": "https://www.legislation.gov.au/F2024L01179",
+   "version_read": "As made, registered 18 September 2024 (F2024L01179), shown as the latest version",
    "read_on": "2026-12-20",
-   "how": "Not read. A search extract of the rules as made says the general period ends 28 days after notice is given."
+   "how": "Sections 5 and 6 read in the as-made text on the Federal Register of Legislation."
   },
   "cth-cr-code-2025": {
    "title": "Privacy (Credit Reporting) Code 2025",
@@ -179,6 +182,14 @@
    "read_on": "2026-12-20",
    "how": "Rule 13 read in the official PDF on the official site, in a browser.",
    "kind": "Rules"
+  },
+  "vic-vcat-act-1998": {
+   "title": "Victorian Civil and Administrative Tribunal Act 1998 (Vic)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-20",
+   "how": "Section 148 read on AustLII, an unofficial consolidation, and checked against the Supreme Court of Victoria guide 'Appealing a VCAT decision'. Not read in the authorised version.",
+   "kind": "Act"
   }
  },
  "rules": {
@@ -251,13 +262,13 @@
    "who": "you",
    "force": "can",
    "period": "28 days (usual)",
-   "starts": "From getting the determination.",
+   "starts": "From being given written notice of the determination. If you are given a statement of reasons, from getting that statement (ART Rules s 5(3), (4)).",
    "moves": "Yes: the ART may extend the period if that is reasonable in all the circumstances, even after it has ended (ART Act s 19(2), (3)). Not where the application could be, or was refused to be, reinstated under s 102 (s 19(4)).",
    "if_late": "Apply to the ART to extend the period (ART Act s 19(1)). It may give others a chance to oppose (s 19(5) to (7)).",
    "review": "n/a: this is the review step",
    "law": "cth-privacy-1988",
-   "section": "Privacy Act 96(1)(c); ART Act 18, 19",
-   "basis": "regulator",
+   "section": "Privacy Act 96(1)(c); ART Act 18, 19; ART Rules 5",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
@@ -269,10 +280,10 @@
      ]
     }
    ],
-   "note": "Section 96 was read in the Act for which decisions the ART can review. The 28 days and the fee come from the ART website. Section 96 itself sets no time limit. A decision under s 41 not to investigate is not in the s 96 list.",
+   "note": "Section 96 was read in the Act for which decisions the ART can review; it sets no time limit itself. The 28 days is in the ART Rules, read as made. The fee comes from the ART website. A decision under s 41 not to investigate is not in the s 96 list.",
    "evidence": {
     "section": "Privacy Act s 96(1)(c), read in the Act.",
-    "period": "The ART Act leaves the period to the rules, which cannot end it before 28 days after the decision is made (s 18(1), (3)). The rules themselves (r 5) were not read: a search extract says the period ends 28 days after notice is given.",
+    "period": "ART Rules 2024 s 5(3): the period starts on the day the decision is made and ends 28 days after the day the applicant is given written notice of it. The ART Act lets the rules set the period, and they cannot end it sooner than 28 days after the decision is made (s 18(1), (3)).",
     "moves": "ART Act s 19, read in the Act."
    }
   },
@@ -437,7 +448,7 @@
    "starts": "From finding out.",
    "moves": "Yes: the agency may allow a later date. Nothing in s 53 makes it.",
    "if_late": "Unless the agency allows a later date, the application is out of time (s 53(3)(d)).",
-   "review": null,
+   "review": "NCAT cannot review an agency's refusal to accept a late application. Its power under s 55 depends on an internal review application having been made, with findings (CCM v Western Sydney University [2019] NSWCATAP 103 at [88], following BQ v Commissioner of Police; applied in EJE v Department of Education [2023] NSWCATAD 132 at [3] and [55]). NCAT can decide whether the application was in fact late, that is, when you first became aware (EN v University of Technology, Sydney [2009] NSWADT 50 at [23]; the Appeal Panel upheld such a finding in CCM at [87]). EJE at [51] says that question does not fall to the Tribunal, then answers it anyway.",
    "law": "nsw-ppip-1998",
    "section": "53(3)(d)",
    "basis": "act",
@@ -448,17 +459,19 @@
      "step": 3,
      "says": [
       "within 6 months of finding out",
-      "The agency can allow longer"
+      "The agency can allow longer",
+      "If it refuses, NCAT cannot review the refusal",
+      "NCAT can decide whether you were in fact late"
      ],
      "card": [
       "6 months from finding out"
      ]
     }
    ],
-   "open": {
-    "review": "Can NCAT review a refusal to accept a late application? Section 55(1) opens NCAT to a person who has made an application under s 53 and is not satisfied with the findings or with the action the agency took on it. Whether a late application the agency would not accept counts is a case-law question. Not read."
-   },
-   "note": "Read in the Act. The application must be in writing, addressed to the agency, give an address in Australia for notices and be lodged within 6 months of first becoming aware (s 53(3)). The IPC fact sheet says an Australian postal or email address will do, which is what step 2 says."
+   "note": "Read in the Act. The application must be in writing, addressed to the agency, give an address in Australia for notices and be lodged within 6 months of first becoming aware (s 53(3)). The IPC fact sheet says an Australian postal or email address will do, which is what step 2 says. Judicial review of a refusal in the Supreme Court is reported as a possible route in a Crown Solicitor's Office guide. The address given for that guide no longer loads, so it was not read: a research question, not on the page.",
+   "evidence": {
+    "review": "The three decisions were read on AustLII on 21 December 2026. CCM is an Appeal Panel decision; EN and EJE are first-instance decisions. The Crown Solicitor's Office newsletter of June 2023 calls the first proposition settled."
+   }
   },
   "nsw-review-60-days": {
    "place": "nsw",
@@ -484,7 +497,10 @@
      ]
     }
    ],
-   "note": "Read in the Act. The review must be finished as soon as is reasonably practicable. If it is not finished within 60 days of the agency receiving the application, you may apply to NCAT (s 53(6))."
+   "note": "Read in the Act. The review must be finished as soon as is reasonably practicable. If it is not finished within 60 days of the agency receiving the application, you may apply to NCAT (s 53(6)).",
+   "other_law": {
+    "moves": "n/a: the 60 days is not a limit on you. It is the point after which you may go to NCAT, so nothing needs extending. No law was found that lets the agency extend its own time; none was looked for beyond the PPIP Act and the NCAT Rules."
+   }
   },
   "nsw-ncat-28-days": {
    "place": "nsw",
@@ -1082,7 +1098,7 @@
    "force": "can",
    "period": "6 months",
    "starts": "From the day you are notified under section 45.",
-   "moves": "Silent: section 46 gives no power to extend. Other laws were not checked.",
+   "moves": "Silent: section 46 gives no power to extend.",
    "if_late": null,
    "review": "n/a: this is the court step itself. Appeal from its order is a separate question (act-court-cap).",
    "law": "act-ip-2014",
@@ -1108,6 +1124,9 @@
    "note": "The Act says 'a court'. 'ACT Magistrates Court' comes from the Commission's own page.",
    "open": {
     "if_late": "Section 46 gives no power to extend. Can the court extend under another law? ACT limitation and court procedure laws not read. Until answered, treat the 6 months as firm."
+   },
+   "other_law": {
+    "moves": "Can the court extend the 6 months under another law, such as the Court Procedures Rules 2006 (ACT) or the Limitation Act 1985 (ACT)? Not read. Until answered, treat the 6 months as firm."
    }
   },
   "act-court-cap": {
@@ -1201,7 +1220,7 @@
    "force": "can",
    "period": "28 days",
    "starts": "When you have both the Commissioner's notice and the mediator's certificate. After a dismissal: from that notice.",
-   "moves": "Silent: section 112A gives no power to extend. NTCAT has a general power to extend a time limit set by another Act for doing something in relation to a proceeding (NTCAT Act s 68; NTCAT Rules r 13). The words read do not settle whether it reaches this request.",
+   "moves": "Silent: section 112A gives no power to extend.",
    "if_late": null,
    "review": "The Commissioner must refer the complaint if the application is made (s 112A(5)). A decision of the Commissioner or of NTCAT can be appealed to the Supreme Court on a question of law only, within 60 days (s 129). An appealable decision is a decision of the Commissioner under the Act, or a decision of the Tribunal in the jurisdiction given by s 113A(1) (s 129(4)).",
    "law": "nt-info-2002",
@@ -1237,6 +1256,9 @@
    ],
    "open": {
     "if_late": "The 28 days is for a request made to the Commissioner, before any NTCAT proceeding exists. Does NTCAT’s power to extend (NTCAT Act s 68; NTCAT Rules r 13) reach it? Not settled by the words read. Until answered, treat the 28 days as firm."
+   },
+   "other_law": {
+    "moves": "NTCAT may extend a time limit set by another Act for doing something in relation to a proceeding (NTCAT Act s 68; NTCAT Rules r 13). Does that reach a request made to the Commissioner before any proceeding exists? Not settled by the words read. Until answered, treat the 28 days as firm."
    }
   },
   "nt-ntcat-cap": {
@@ -1441,7 +1463,7 @@
   "act-conciliation-outcome": {
    "place": "act",
    "kind": "gate",
-   "what": "Whether you have to agree at a conciliation",
+   "what": "Whether you have to settle at a conciliation",
    "who": "you and the agency",
    "force": "can",
    "period": "none",
@@ -1458,11 +1480,11 @@
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 5,
      "says": [
-      "You do not have to agree to anything at a conciliation"
+      "You do not have to agree to a settlement"
      ]
     }
    ],
-   "note": "The parties decide the outcome (s 44A). A conciliation ends if agreement is reached, the parties agree to end it, a party withdraws or the Commissioner thinks it is unlikely to succeed (s 44G). Read in summaries of the official text; exact words still to be read."
+   "note": "The parties take part willingly and decide the outcome (s 44A). A conciliation ends if agreement is reached, the parties agree to end it, a party withdraws or the Commissioner thinks it is unlikely to succeed (s 44G). Read in summaries of republication R13. The exact words could not be read again on 21 December 2026: the ACT legislation site refuses connections from overseas. An outside review read the current official PDF the same day and reports ss 44A and 44G to the same effect. The page claims only that you need not settle, which both readings support."
   },
   "tas-amendment-20-days": {
    "place": "tas",
@@ -1472,7 +1494,7 @@
    "force": "must",
    "period": "20 working days",
    "starts": "From the date the notice of the decision is given (s 17F).",
-   "moves": "Silent: section 18(5A) gives no power to extend. Other laws were not checked.",
+   "moves": "Silent: section 18(5A) gives no power to extend.",
    "if_late": null,
    "review": "No tribunal step (tas-no-tribunal).",
    "law": "tas-pip-2004",
@@ -1494,6 +1516,9 @@
    "note": "Found by an outside review on 20 December 2026 and confirmed in the Act. Part 3A (ss 17A to 17I) covers requests to amend personal information. After a refusal a person can also require a notation at any time (s 17G).",
    "open": {
     "if_late": "Section 18(5A) gives no power to extend. Does any other law let the Ombudsman take a late complaint about a refused correction?"
+   },
+   "other_law": {
+    "moves": "Does the Ombudsman Act 1978 (Tas) or any other law let the Ombudsman take a late complaint about a refused correction? Not read. Until answered, treat the 20 working days as firm."
    }
   },
   "tas-agency-first": {
@@ -1647,7 +1672,7 @@
   "vic-ovic-reply-90-days": {
    "place": "vic",
    "kind": "time limit",
-   "what": "Replying when OVIC asks you for something",
+   "what": "Giving OVIC a substantive response when it asks",
    "who": "OVIC",
    "force": "can",
    "period": "90 days",
@@ -1664,14 +1689,15 @@
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 5,
      "says": [
-      "If you do not reply within 90 days, OVIC can dismiss your complaint"
+      "give a meaningful answer within 90 days",
+      "OVIC can dismiss your complaint if you do not"
      ]
     }
    ],
    "open": {
     "review": "Can a dismissal under s 64 be reviewed? Not found in the sections read (62 to 66, 71 and 77). The rest of Part 3 was not read."
    },
-   "note": "The Act speaks of no substantive response within 90 days of a request."
+   "note": "The Act speaks of no substantive response within 90 days of a request (s 64). The page says 'a meaningful answer' so that an acknowledgement with nothing in it is not mistaken for a response."
   },
   "vic-ovic-decline-90-days": {
    "place": "vic",
@@ -1705,7 +1731,7 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "Appeal to the Supreme Court of Victoria on a question of law only, and only with the court's leave. It goes to the Court of Appeal if the President or a Vice President constituted VCAT for the order, alone or with others, and to the Trial Division in any other case (VCAT Act s 148(1)). Apply for leave within 28 days of the order, or of written reasons where they were asked for after oral reasons (s 148(2), (4)). The Trial Division gives leave only if the appeal has a real prospect of success (s 148(2A)) and may extend time (s 148(5)). After leave, the appeal must be started within 14 days (s 148(3)).",
    "law": "vic-pdp-2014",
    "section": "77(1)(a)(iii)",
    "basis": "act",
@@ -1719,10 +1745,13 @@
      ]
     }
    ],
-   "open": {
-    "review": "What is the appeal route from a VCAT order? Lead: Victorian Civil and Administrative Tribunal Act 1998 s 148. Not read: the VCAT site cannot be reached from where the checks were run."
+   "note": "Compensation not exceeding $100,000 for loss or damage, including injury to feelings or humiliation.",
+   "field_basis": {
+    "review": "secondary"
    },
-   "note": "Compensation not exceeding $100,000 for loss or damage, including injury to feelings or humiliation."
+   "evidence": {
+    "review": "VCAT Act s 148 read on AustLII, an unofficial consolidation, not in the authorised version. It matches the Supreme Court of Victoria guide 'Appealing a VCAT decision' (Trial Division for a Member, Senior Member or Deputy President; Court of Appeal for the President or a Vice President; question of law; leave; 28 days) and VCAT's own page on appeals. The guide does not mention the written-reasons rule in s 148(4)."
+   }
   },
   "nsw-review-14-days": {
    "place": "nsw",
@@ -1748,7 +1777,11 @@
      ]
     }
    ],
-   "note": "As soon as practicable, and in any event within 14 days, after the review is completed."
+   "note": "As soon as practicable, and in any event within 14 days, after the review is completed.",
+   "other_law": {
+    "moves": "n/a: the 14 days is a duty on the agency. Your own time runs from the day you are told the result (r 24(4)(a1)), so nothing needs extending for you.",
+    "if_late": "Can a late notice be raised with the Privacy Commissioner, who must be kept informed of internal reviews (s 54)? Not read beyond s 54."
+   }
   }
  }
 }

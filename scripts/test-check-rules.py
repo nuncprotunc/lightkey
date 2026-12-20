@@ -41,6 +41,12 @@ def blank(rid,field,keep_question=False):
 def question_on_filled(rid,field):
     def f(rules,reg): rules[rid].setdefault('open',{})[field]='left over'
     return f
+def drop_other_law(rid,field):
+    def f(rules,reg): (rules[rid].get('other_law') or {}).pop(field,None)
+    return f
+def other_law_on(rid,field):
+    def f(rules,reg): rules[rid].setdefault('other_law',{})[field]='left over'
+    return f
 def page_loses(path,place,words):
     """The page itself changes: these words disappear from one place's text."""
     def f(rules,reg):
@@ -74,6 +80,9 @@ TESTS=[
  ("A blank with no question recorded", blank('vic-vcat-referral','if_late'), "blank with no question"),
  ("A question left on a field that now has a value", question_on_filled('wa-sat-review','moves'), "has a value"),
  ("'n/a' on a time limit with no reason", setf('tas-ombudsman-6-months','review','n/a'), "n/a with no reason"),
+ ("A Silent value with no question about other laws", drop_other_law('act-court-6-months','moves'), "Silent with nothing in 'other_law'"),
+ ("A question about other laws left on a field that is not Silent", other_law_on('wa-sat-review','moves'), "is not a Silent value"),
+ ("A field basis that is not allowed", setf('vic-vcat-cap','field_basis',{'review':'hearsay'}), "field_basis"),
 ]
 
 # Mistakes the check is known NOT to catch. These fields are prose the check cannot read against the page.

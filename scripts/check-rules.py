@@ -26,6 +26,19 @@ VOID = {'br','img','input','meta','link','hr','wbr','source','col','area','base'
 MENTION = re.compile(r"\$\d[\d,]*|\b\d+\s+(?:business |working |calendar )?(?:days?|weeks?|months?|years?)\b")
 NEED = ['who','force','period','starts','moves','if_late','review','law','section','basis','checked']
 PLACES = {'cth','vic','nsw','qld','wa','sa','tas','act','nt','all'}
+STATUS_FIELDS = ['starts','moves','if_late','review','section']
+def status(r, f):
+    """How firmly one field of a rule is established. Five states:
+    verified          read in the law itself (an Act, rules, a registered code, a proclamation or a published decision)
+    provision_silent  the provision read gives no answer; whether another law does is recorded in 'other_law'
+    guidance_only     rests on a regulator's page or a secondary source
+    unresolved        blank, with its question in 'open'
+    not_applicable    the field has no meaning for this rule ('n/a: why')"""
+    v = r.get(f)
+    if v in (None, ''): return 'unresolved'
+    if str(v).startswith('n/a'): return 'not_applicable'
+    if str(v).startswith('Silent:'): return 'provision_silent'
+    return 'verified' if (r.get('field_basis') or {}).get(f, r.get('basis')) == 'act' else 'guidance_only'
 KINDS = {'time limit','money limit','gate','no step'}
 FORCES = {'must','should','can','n/a'}
 BASES = {'act','regulator','secondary'}
@@ -115,6 +128,16 @@ def check(reg, today=None):
             if not (r.get('open') or {}).get(f): bad.append(f"{rid}: '{f}' is blank with no question in 'open'")
         for f in (r.get('open') or {}):
             if r.get(f) not in (None,''): bad.append(f"{rid}: 'open' has a question for '{f}', but '{f}' has a value")
+        # 'Silent:' means only that the provision read gives no answer. It is not a finding that no law does.
+        # So each one carries the question about other laws, or the reason no other law could matter.
+        for f in STATUS_FIELDS:
+            silent=str(r.get(f) or '').startswith('Silent:')
+            has=bool((r.get('other_law') or {}).get(f))
+            if silent and not has: bad.append(f"{rid}: '{f}' is Silent with nothing in 'other_law' (the question about other laws, or 'n/a: why')")
+            if has and not silent: bad.append(f"{rid}: 'other_law' has an entry for '{f}', but '{f}' is not a Silent value")
+        for f,b in (r.get('field_basis') or {}).items():
+            if f not in STATUS_FIELDS+['period']: bad.append(f"{rid}: 'field_basis' names '{f}', which is not a field it can describe")
+            if b not in BASES: bad.append(f"{rid}: field_basis '{b}' for '{f}' is not one of {sorted(BASES)}")
         if r.get('kind')=='time limit':   # on a time limit, 'does not apply' needs its reason
             for f in ('starts','moves','if_late','review','section'):
                 if r.get(f)=='n/a': bad.append(f"{rid}: '{f}' is n/a with no reason (write 'n/a: why')")
@@ -163,6 +186,14 @@ def main():
         for rid,fs in f['key'].items(): print(f"  {rid}: {', '.join(fs)}")
     print(f"Rules resting on a regulator's page or a secondary source: {len(f['notact'])}")
     if show: print('  '+', '.join(f['notact']))
+    tally={}
+    for r in rules.values():
+        for x in STATUS_FIELDS: tally[status(r,x)]=tally.get(status(r,x),0)+1
+    print('Field status ('+', '.join(STATUS_FIELDS)+'): '+', '.join(f"{k} {tally.get(k,0)}" for k in ('verified','provision_silent','guidance_only','unresolved','not_applicable')))
+    if show:
+        print('  provision_silent means the provision read gives no answer. The question about other laws:')
+        for rid,r in rules.items():
+            for x,q in (r.get('other_law') or {}).items(): print(f"    {rid} / {x}: {q}")
     print(f"Rules recorded but not on any page yet: {len(f['offpage'])}")
     if show and f['offpage']: print('  '+', '.join(f['offpage']))
     print(f"Laws with no version recorded: {sum(1 for l in laws.values() if not l.get('version_read'))} of {len(laws)}")
