@@ -530,7 +530,7 @@
 :root:has(main.trb):has(#st-nt:checked):has(#c-discrimination:checked) { --lk-k-wide: 1.319; --lk-k-narrow: 1.203; --lk-k-rows: 1.299; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-discrimination:checked) body { page: lk-trb-nt-discrimination; }
 @page lk-trb-nt-discrimination { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for discrimination"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-nt:checked):has(#c-privacy:checked) { --lk-k-wide: 1.399; --lk-k-narrow: 1.211; --lk-k-rows: 1.09; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-nt:checked):has(#c-privacy:checked) { --lk-k-wide: 1.399; --lk-k-narrow: 1.211; --lk-k-rows: 1.375; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-privacy:checked) body { page: lk-trb-nt-privacy; }
 @page lk-trb-nt-privacy { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for a privacy complaint"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.jx:not(.rv)):has(#jx-cth:checked) { --lk-k-wide: 1.415; --lk-k-narrow: 1.479; } /* two sheets landscape, two sheets portrait, prints portrait */
@@ -584,22 +584,22 @@
 :root:has(main.rv.jx:not(.pc)):has(#jx-act:checked) { --lk-k-wide: 1.455; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc)):has(#jx-act:checked) body { page: lk-rv-act; }
 @page lk-rv-act { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) { --lk-k-wide: 1.379; --lk-k-narrow: 1.427; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) { --lk-k-wide: 1.379; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) body { page: lk-rv-nt; }
 @page lk-rv-nt { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-cth:checked) { --lk-k-wide: 1.351; --lk-k-narrow: 1.503; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-cth:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.451; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-cth:checked) body { page: lk-pc-cth; }
 @page lk-pc-cth { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Businesses and Australian Government agencies"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-vic:checked) { --lk-k-wide: 1.351; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-vic:checked) body { page: lk-pc-vic; }
 @page lk-pc-vic { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-nsw:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-nsw:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-nsw:checked) body { page: lk-pc-nsw; }
 @page lk-pc-nsw { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-qld:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.475; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-qld:checked) body { page: lk-pc-qld; }
 @page lk-pc-qld { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Queensland"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-wa:checked) { --lk-k-wide: 1.455; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-wa:checked) { --lk-k-wide: 1.375; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-wa:checked) body { page: lk-pc-wa; }
 @page lk-pc-wa { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-sa:checked) { --lk-k-wide: 1.423; --lk-k-narrow: 1.163; } /* two sheets landscape, one sheet portrait, prints portrait */
