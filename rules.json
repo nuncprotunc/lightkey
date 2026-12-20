@@ -39,25 +39,25 @@
   "vic-pdp-2014": {
    "title": "Privacy and Data Protection Act 2014 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014",
-   "version_read": null,
+   "version_read": "Version 034, authorised, effective 30 September 2026",
    "read_on": "2026-12-20",
-   "how": "Not opened. Rules rest on OVIC and VCAT pages and AustLII extracts.",
+   "how": "Sections 62 to 66, 71 and 77 read page by page in the authorised PDF on the official site, in a browser.",
    "kind": "Act"
   },
   "nsw-ppip-1998": {
    "title": "Privacy and Personal Information Protection Act 1998 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133",
-   "version_read": null,
+   "version_read": "Current version for 30 September 2026 to date",
    "read_on": "2026-12-20",
-   "how": "Not opened: the NSW legislation site refused the tools used. Rules rest on IPC fact sheets.",
+   "how": "Sections 53, 54 and 55 read in the whole-Act view on the official site, in a browser.",
    "kind": "Act"
   },
   "nsw-ncat-rules-2014": {
    "title": "Civil and Administrative Tribunal Rules 2014 (NSW)",
-   "url": null,
-   "version_read": null,
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026",
+   "version_read": "Current version for 27 May 2022 to date",
    "read_on": "2026-12-20",
-   "how": "Rule 24 read in the amending rule as made, not in the rules as in force.",
+   "how": "Rules 24 and 25 read in the rules as in force, in the whole view on the official site, in a browser.",
    "kind": "Rules"
   },
   "qld-ip-2009": {
@@ -87,9 +87,9 @@
   "tas-pip-2004": {
    "title": "Personal Information Protection Act 2004 (Tas)",
    "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046",
-   "version_read": "Current version on the official site; the authorised version listed there is dated 5 September 2024",
+   "version_read": "Version current from 30 August 2024 to date",
    "read_on": "2026-12-20",
-   "how": "Sections 17A to 22 read in the whole-Act view on the official site.",
+   "how": "Sections 17A to 22 read in the whole-Act view on the official site. Section 18 read again in a browser.",
    "kind": "Act"
   },
   "act-ip-2014": {
@@ -110,10 +110,10 @@
   },
   "wa-sat-rules-2004": {
    "title": "State Administrative Tribunal Rules 2004 (WA)",
-   "url": null,
-   "version_read": "Official version as at 16 August 2025",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s34305.html",
+   "version_read": "Version 02-o0-00, current from 2 October 2026",
    "read_on": "2026-12-20",
-   "how": "Rules 9 and 10 read in the official PDF.",
+   "how": "Rules 9 and 10 read in the current HTML version on the official site, in a browser. First read in the official version as at 16 August 2025.",
    "kind": "Rules"
   },
   "cth-art-act-2024": {
@@ -147,6 +147,38 @@
    "version_read": "As made, SL 2026/203, published 1 October 2026",
    "read_on": "2026-12-20",
    "how": "Clause 2 read in the official HTML version."
+  },
+  "nsw-cat-act-2013": {
+   "title": "Civil and Administrative Tribunal Act 2013 (NSW)",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2013-002",
+   "version_read": "Current version for 30 July 2026 to date",
+   "read_on": "2026-12-20",
+   "how": "Sections 32, 41, 80 and 81 and Schedule 3 clause 15 read in the whole-Act view on the official site, in a browser.",
+   "kind": "Act"
+  },
+  "qld-qcat-act-2009": {
+   "title": "Queensland Civil and Administrative Tribunal Act 2009 (Qld)",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-023",
+   "version_read": "Reprint current from 22 October 2026",
+   "read_on": "2026-12-20",
+   "how": "Sections 61, 142, 143, 150 and 151 read in the whole-Act view on the official site, in a browser.",
+   "kind": "Act"
+  },
+  "nt-ntcat-act-2014": {
+   "title": "Northern Territory Civil and Administrative Tribunal Act 2014 (NT)",
+   "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014",
+   "version_read": "As in force at 1 August 2025 (reprint REPN043)",
+   "read_on": "2026-12-20",
+   "how": "Sections 68, 140 and 141 read in the official PDF on the official site, in a browser.",
+   "kind": "Act"
+  },
+  "nt-ntcat-rules-2016": {
+   "title": "Northern Territory Civil and Administrative Tribunal Rules 2016 (NT)",
+   "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-RULES-2016",
+   "version_read": "As in force at 19 June 2026",
+   "read_on": "2026-12-20",
+   "how": "Rule 13 read in the official PDF on the official site, in a browser.",
+   "kind": "Rules"
   }
  },
  "rules": {
@@ -282,7 +314,7 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "vic-pdp-2014",
-   "section": null,
+   "section": "62(1)(c), (h)",
    "basis": "regulator",
    "checked": "2026-12-20",
    "used": [
@@ -294,10 +326,7 @@
      ]
     }
    ],
-   "open": {
-    "section": "The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 62(1)(c)."
-   },
-   "note": "The 28 days is OVIC practice. The 45 days to reach OVIC keeps running while you wait (vic-ovic-45-days), which step 3 says."
+   "note": "Read in the Act. OVIC may decline a complaint if you have not complained to the organisation (s 62(1)(c)), or if the organisation is dealing with it adequately or has not had an adequate opportunity to (s 62(1)(h)). The Act gives no number of days: the 28 days is OVIC practice, which is why the basis stays regulator. The 45 days to reach OVIC keeps running while you wait (vic-ovic-45-days), which step 3 says."
   },
   "vic-ovic-45-days": {
    "place": "vic",
@@ -307,12 +336,12 @@
    "force": "can",
    "period": "45 days",
    "starts": "From when you find out, not from when the organisation answers.",
-   "moves": "Discretion: OVIC may decline a later complaint.",
-   "if_late": "OVIC may decline the complaint.",
-   "review": "If OVIC declines, it gives you a notice and you can ask for VCAT (vic-vcat-referral).",
+   "moves": "Discretion: OVIC may decline a complaint made more than 45 days after you became aware. It does not have to.",
+   "if_late": "OVIC may decline the complaint, by notice.",
+   "review": "If OVIC declines, it must do so by notice within 90 days of the complaint being lodged (s 62(1); vic-ovic-decline-90-days). You then have 60 days to require referral to VCAT (s 62(4); vic-vcat-referral).",
    "law": "vic-pdp-2014",
-   "section": "62",
-   "basis": "regulator",
+   "section": "62(1)(d)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
@@ -327,7 +356,7 @@
      ]
     }
    ],
-   "note": "The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 62(1)(d) rather than s 62 alone."
+   "note": "Read in the Act. The 45 days is a ground on which OVIC may decline, not a bar."
   },
   "vic-vcat-referral": {
    "place": "vic",
@@ -337,12 +366,12 @@
    "force": "can",
    "period": "60 days",
    "starts": "From getting OVIC's notice.",
-   "moves": "No: OVIC cannot extend the 60 days.",
-   "if_late": null,
-   "review": null,
+   "moves": "No. The sections read give no power to extend the 60 days, and OVIC says it has none.",
+   "if_late": "OVIC may dismiss the complaint. After a dismissal no further action can be taken on it under the Act (s 62(6) and (8), and the matching parts of ss 66 and 71).",
+   "review": "On a referral VCAT hears the complaint itself and can make orders (s 77). OVIC must refer if you ask in time (s 62(5)). The sections read (62 to 66, 71 and 77) give no review of a dismissal for a late request.",
    "law": "vic-pdp-2014",
-   "section": "71",
-   "basis": "regulator",
+   "section": "62(4), 66(3), 71(3)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
@@ -350,7 +379,9 @@
      "step": 7,
      "says": [
       "60 days from getting OVIC's notice",
-      "OVIC cannot extend the 60 days"
+      "OVIC cannot extend the 60 days",
+      "If you miss them, OVIC can dismiss your complaint",
+      "Nothing more can then be done about it under this Act"
      ]
     },
     {
@@ -362,11 +393,39 @@
      "topic": "privacy"
     }
    ],
-   "note": "From OVIC's guide for respondents and the VCAT page. An outside review says a referral right also arises under s 62(4) (complaint declined) and s 66(3) (conciliation inappropriate), as well as s 71(3). To be read in the Act.",
-   "open": {
-    "if_late": "What follows a missed 60 days? OVIC says it cannot extend. Is any other route left? The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser.",
-    "review": "Is a referral a fresh hearing of the complaint, and can a refusal to refer be reviewed? The Victorian Act has not been opened: its site refuses the tools used. To be read in a browser."
+   "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page.",
+   "evidence": {
+    "moves": "OVIC, 'Privacy complaints at OVIC: guide for respondents', read in a browser on 20 December 2026."
    }
+  },
+  "vic-ovic-notice": {
+   "place": "vic",
+   "kind": "gate",
+   "what": "When OVIC gives the notice that opens the way to VCAT",
+   "who": "OVIC",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "The notice is what lets you require referral to VCAT (vic-vcat-referral).",
+   "law": "vic-pdp-2014",
+   "section": "62, 66, 71",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 6,
+     "says": [
+      "OVIC gives you a notice in three cases",
+      "It declines your complaint",
+      "It decides conciliation is not reasonably possible",
+      "Or conciliation fails"
+     ]
+    }
+   ],
+   "note": "Three cases: OVIC declines to entertain the complaint (s 62), decides conciliation is not reasonably possible (s 66), or conciliation fails (s 71). OVIC lists the same three on its step 3 page."
   },
   "nsw-review-6-months": {
    "place": "nsw",
@@ -376,12 +435,12 @@
    "force": "must",
    "period": "6 months",
    "starts": "From finding out.",
-   "moves": "Yes: the agency can allow longer, but does not have to.",
-   "if_late": null,
+   "moves": "Yes: the agency may allow a later date. Nothing in s 53 makes it.",
+   "if_late": "Unless the agency allows a later date, the application is out of time (s 53(3)(d)).",
    "review": null,
    "law": "nsw-ppip-1998",
-   "section": null,
-   "basis": "regulator",
+   "section": "53(3)(d)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
@@ -397,10 +456,9 @@
     }
    ],
    "open": {
-    "if_late": "If the agency will not accept a late application, can anything be done? The NSW Act has not been opened: its site refuses the tools used. To be read in a browser.",
-    "review": "Can NCAT review a refusal to accept a late application? The NSW Act has not been opened: its site refuses the tools used. To be read in a browser.",
-    "section": "The NSW Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 53(3)(d)."
-   }
+    "review": "Can NCAT review a refusal to accept a late application? Section 55(1) opens NCAT to a person who has made an application under s 53 and is not satisfied with the findings or with the action the agency took on it. Whether a late application the agency would not accept counts is a case-law question. Not read."
+   },
+   "note": "Read in the Act. The application must be in writing, addressed to the agency, give an address in Australia for notices and be lodged within 6 months of first becoming aware (s 53(3)). The IPC fact sheet says an Australian postal or email address will do, which is what step 2 says."
   },
   "nsw-review-60-days": {
    "place": "nsw",
@@ -409,13 +467,13 @@
    "who": "the agency",
    "force": "should",
    "period": "60 days",
-   "starts": "From your application.",
-   "moves": null,
+   "starts": "From the day the agency receives your application.",
+   "moves": "Silent: nothing in s 53 extends the 60 days or postpones the right to go to NCAT.",
    "if_late": "You can apply to NCAT without waiting for the result.",
    "review": "NCAT (nsw-ncat-28-days).",
    "law": "nsw-ppip-1998",
-   "section": null,
-   "basis": "regulator",
+   "section": "53(6)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
@@ -426,10 +484,7 @@
      ]
     }
    ],
-   "open": {
-    "moves": "Does anything postpone the right to go to NCAT after 60 days? The NSW Act has not been opened: its site refuses the tools used. To be read in a browser.",
-    "section": "The NSW Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 53(6) and (8)."
-   }
+   "note": "Read in the Act. The review must be finished as soon as is reasonably practicable. If it is not finished within 60 days of the agency receiving the application, you may apply to NCAT (s 53(6))."
   },
   "nsw-ncat-28-days": {
    "place": "nsw",
@@ -439,12 +494,12 @@
    "force": "can",
    "period": "28 days",
    "starts": "From being told the result. With no result after 60 days: from the end of the 60 days, or from the result if that comes later.",
-   "moves": null,
-   "if_late": null,
+   "moves": "Yes: NCAT may extend the time, on application or of its own motion, even after it has run out (Civil and Administrative Tribunal Act 2013 s 41; r 24(3)).",
+   "if_late": "The application is out of time unless NCAT extends it. NCAT may refuse.",
    "review": "n/a: this is the review step",
    "law": "nsw-ncat-rules-2014",
-   "section": "r 24",
-   "basis": "secondary",
+   "section": "r 24(3), (4)(a1)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
@@ -452,7 +507,9 @@
      "step": 7,
      "says": [
       "within 28 days of being told it",
-      "28 days from the end of the 60 days, or from the result if that comes later"
+      "28 days from the end of the 60 days, or from the result if that comes later",
+      "You can ask NCAT for more time",
+      "NCAT can say no"
      ]
     },
     {
@@ -464,11 +521,10 @@
      "topic": "privacy"
     }
    ],
-   "open": {
-    "moves": "Can NCAT extend the 28 days? Lead: Civil and Administrative Tribunal Act 2013 s 41. Not read.",
-    "if_late": "What must a late applicant show? Not read."
-   },
-   "note": "Rule 24 was read only in the amending rule as made. Read the rules as in force before relying on this."
+   "note": "Rule 24 read in the rules as in force. Section 41 states no test for an extension: the factors come from case law, not read. The IPC fact sheet warns that NCAT may refuse a late application.",
+   "evidence": {
+    "moves": "Civil and Administrative Tribunal Act 2013 (NSW) s 41, current version for 30 July 2026 to date (nsw-cat-act-2013)."
+   }
   },
   "nsw-ncat-cap": {
    "place": "nsw",
@@ -480,23 +536,25 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "Internal appeal to an NCAT Appeal Panel: as of right on a question of law, otherwise with leave (Civil and Administrative Tribunal Act 2013 ss 32(1)(a) and 80(2)(b)), within 28 days of being notified of the decision or given reasons, whichever is later (r 25(4)(c)). Schedule 3 clause 15 does not take these decisions out.",
    "law": "nsw-ppip-1998",
-   "section": null,
-   "basis": "regulator",
+   "section": "55(2)(a), (4), (4A)",
+   "basis": "act",
    "checked": "2026-12-20",
    "used": [
     {
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 7,
      "says": [
-      "up to $40,000"
+      "up to $40,000",
+      "but only if you lost money or suffered psychological or physical harm",
+      "NCAT cannot order compensation for what an agency did while the person was a convicted inmate"
      ]
     }
    ],
-   "open": {
-    "review": "What is the appeal route from an NCAT order? Leads: Civil and Administrative Tribunal Act 2013 ss 32 and 80 and Schedule 3. Not read.",
-    "section": "The NSW Act has not been opened: its site refuses the tools used. To be read in a browser. Lead: s 55(2)(a), (4) and (4A). The $40,000 may be conditional."
+   "note": "Damages only if NCAT is satisfied you suffered financial loss, or psychological or physical harm, because of the conduct (s 55(4)). No damages where the application is about an agency’s conduct towards a convicted inmate while they were one, including an application by a former inmate, relative, friend or associate (s 55(4A)).",
+   "evidence": {
+    "review": "Civil and Administrative Tribunal Act 2013 (NSW) and NCAT Rules r 25, read on the official site (nsw-cat-act-2013, nsw-ncat-rules-2014)."
    }
   },
   "qld-agency-45": {
@@ -643,7 +701,7 @@
     }
    ],
    "open": {
-    "review": "Can a refusal to extend be reviewed? Not found in the sections read."
+    "review": "Can a refusal to extend be reviewed? Not found in the sections read. Lead: QCAT may extend a time limit fixed by an enabling Act for the start of a proceeding, even after it has passed, unless that would cause prejudice that costs or damages cannot remedy (QCAT Act s 61). Whether that reaches the 20 business days for asking the OIC to refer is not settled by the words read."
    },
    "note": "Once asked in time, the OIC must refer the complaint to QCAT within 20 business days (s 176(1))."
   },
@@ -657,7 +715,7 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
+   "review": "Appeal to QCAT’s appeal tribunal where no judicial member sat: as of right on a question of law, with leave on a question of fact or of mixed law and fact (QCAT Act s 142). Apply or appeal within 28 days of the relevant day (s 143). From the appeal tribunal: to the Court of Appeal, on a question of law and with leave (s 150).",
    "law": "qld-ip-2009",
    "section": "178(a)(v)",
    "basis": "act",
@@ -671,10 +729,10 @@
      ]
     }
    ],
-   "open": {
-    "review": "What is the appeal route from a QCAT order, and is leave needed? QCAT Act not read."
-   },
-   "note": "For loss or damage, including injury to feelings or humiliation."
+   "note": "For loss or damage, including injury to feelings or humiliation.",
+   "evidence": {
+    "review": "Queensland Civil and Administrative Tribunal Act 2009, reprint current from 22 October 2026 (qld-qcat-act-2009)."
+   }
   },
   "wa-oic-wait": {
    "place": "wa",
@@ -779,7 +837,8 @@
      "step": 7,
      "says": [
       "within 28 days of the notice",
-      "That includes a decision to decline your complaint"
+      "That includes a decision to decline your complaint",
+      "You can ask SAT for more time"
      ]
     },
     {
@@ -791,10 +850,10 @@
      "topic": "privacy"
     }
    ],
-   "note": "The extension power is not on the page yet. It needs a link to the SAT Rules for the sources list first.",
+   "note": "The 28 days comes from the SAT Rules, not the PRIS Act. The extension power is on the page from 20 December 2026, with a link to the rules.",
    "evidence": {
     "period": "SAT Rules r 9: 28 days. The PRIS Act itself states no time (s 105).",
-    "moves": "SAT Rules r 10, official version as at 16 August 2025."
+    "moves": "SAT Rules r 10, version 02-o0-00, current from 2 October 2026."
    }
   },
   "sa-no-limit": {
@@ -886,7 +945,8 @@
       "6 months from finding out"
      ]
     }
-   ]
+   ],
+   "note": "Section 18(5) read again in a browser. The Ombudsman’s own page says six months from an alleged breach. The Act says from when the complainant first became aware of the matter. The page follows the Act."
   },
   "tas-no-tribunal": {
    "place": "tas",
@@ -1141,7 +1201,7 @@
    "force": "can",
    "period": "28 days",
    "starts": "When you have both the Commissioner's notice and the mediator's certificate. After a dismissal: from that notice.",
-   "moves": "Silent: section 112A gives no power to extend. The NTCAT Act was not checked.",
+   "moves": "Silent: section 112A gives no power to extend. NTCAT has a general power to extend a time limit set by another Act for doing something in relation to a proceeding (NTCAT Act s 68; NTCAT Rules r 13). The words read do not settle whether it reaches this request.",
    "if_late": null,
    "review": "The Commissioner must refer the complaint if the application is made (s 112A(5)). A decision of the Commissioner or of NTCAT can be appealed to the Supreme Court on a question of law only, within 60 days (s 129). An appealable decision is a decision of the Commissioner under the Act, or a decision of the Tribunal in the jurisdiction given by s 113A(1) (s 129(4)).",
    "law": "nt-info-2002",
@@ -1176,7 +1236,7 @@
     }
    ],
    "open": {
-    "if_late": "Section 112A gives no power to extend or to accept a late application. Does any other law? NTCAT Act not read."
+    "if_late": "The 28 days is for a request made to the Commissioner, before any NTCAT proceeding exists. Does NTCAT’s power to extend (NTCAT Act s 68; NTCAT Rules r 13) reach it? Not settled by the words read. Until answered, treat the 28 days as firm."
    }
   },
   "nt-ntcat-cap": {
@@ -1482,13 +1542,13 @@
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 4,
      "says": [
-      "in writing, using the Commissioner's complaint form",
+      "in writing, using the Commissioner's Privacy Complaint Application form",
       "Give your name and an address for replies",
       "Say what you did to get the organisation to fix it, and what came of it"
      ]
     }
    ],
-   "note": "In writing in a form approved by the Commissioner, with: your name, the respondent, the matter complained of, details and outcomes of attempts to have the organisation resolve it, the reasons and an address for correspondence. The Commissioner’s forms page lists a Privacy Complaint Application and a Complaint Lodgement Form; which is the approved form for this step is still to be confirmed in a browser. Found by an outside review on 20 December 2026 and confirmed in the Act."
+   "note": "In writing in a form approved by the Commissioner, with: your name, the respondent, the matter complained of, details and outcomes of attempts to have the organisation resolve it, the reasons and an address for correspondence. The Commissioner’s complaints page lists three approved forms, one of them for a privacy complaint. On the forms page that form is the Privacy Complaint Application. Confirmed in a browser on 20 December 2026."
   },
   "nt-commissioner-90-days": {
    "place": "nt",
@@ -1583,6 +1643,112 @@
     }
    ],
    "note": "If you consent, the first body must give your request to each body you name as soon as reasonably practicable, and each treats it as made to it directly."
+  },
+  "vic-ovic-reply-90-days": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Replying when OVIC asks you for something",
+   "who": "OVIC",
+   "force": "can",
+   "period": "90 days",
+   "starts": "From OVIC's request to you.",
+   "moves": "Discretion: OVIC may dismiss, it does not have to. Section 64 gives no power to extend the 90 days.",
+   "if_late": "OVIC may dismiss the complaint. No further action can then be taken on it under the Act.",
+   "review": null,
+   "law": "vic-pdp-2014",
+   "section": "64",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 5,
+     "says": [
+      "If you do not reply within 90 days, OVIC can dismiss your complaint"
+     ]
+    }
+   ],
+   "open": {
+    "review": "Can a dismissal under s 64 be reviewed? Not found in the sections read (62 to 66, 71 and 77). The rest of Part 3 was not read."
+   },
+   "note": "The Act speaks of no substantive response within 90 days of a request."
+  },
+  "vic-ovic-decline-90-days": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "How long OVIC has to decline a complaint",
+   "who": "OVIC",
+   "force": "can",
+   "period": "90 days",
+   "starts": "From the day the complaint is lodged (s 62(1)).",
+   "moves": null,
+   "if_late": null,
+   "review": "If OVIC declines, you can require referral to VCAT within 60 days of the notice (vic-vcat-referral).",
+   "law": "vic-pdp-2014",
+   "section": "62(1)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [],
+   "open": {
+    "moves": "Not found in s 62.",
+    "if_late": "What follows if OVIC has not declined within 90 days? Not found in s 62."
+   },
+   "note": "Not on the page yet."
+  },
+  "vic-vcat-cap": {
+   "place": "vic",
+   "kind": "money limit",
+   "what": "The most VCAT can order in compensation",
+   "who": "VCAT",
+   "force": "can",
+   "period": "$100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": null,
+   "law": "vic-pdp-2014",
+   "section": "77(1)(a)(iii)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
+     "says": [
+      "up to $100,000"
+     ]
+    }
+   ],
+   "open": {
+    "review": "What is the appeal route from a VCAT order? Lead: Victorian Civil and Administrative Tribunal Act 1998 s 148. Not read: the VCAT site cannot be reached from where the checks were run."
+   },
+   "note": "Compensation not exceeding $100,000 for loss or damage, including injury to feelings or humiliation."
+  },
+  "nsw-review-14-days": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Telling you the result of the internal review",
+   "who": "the agency",
+   "force": "must",
+   "period": "14 days",
+   "starts": "From finishing the review.",
+   "moves": "Silent: s 53(8) gives no way to extend.",
+   "if_late": "Silent: s 53 sets no consequence. The NCAT clock runs from the day you are told the result (r 24(4)(a1); nsw-ncat-28-days), so a late notice does not shorten your time.",
+   "review": "NCAT (nsw-ncat-28-days).",
+   "law": "nsw-ppip-1998",
+   "section": "53(8)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 4,
+     "says": [
+      "tell you the result in writing within 14 days of finishing"
+     ]
+    }
+   ],
+   "note": "As soon as practicable, and in any event within 14 days, after the review is completed."
   }
  }
 }

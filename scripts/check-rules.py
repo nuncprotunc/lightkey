@@ -107,7 +107,7 @@ def check(reg, today=None):
                     bad.append(f"{rid}: {u['page']} ({place}, outside the steps) does not say: {phrase}")
             words=' | '.join(norm(p) for p in u['says']+u.get('card',[]))
             for n in numbers:
-                if not re.search(r'(?<![\d,$])'+re.escape(n)+r'(?![\d,])', words):
+                if not re.search(r'(?<![\d,$])'+re.escape(n)+r'(?!\d|,\d)', words):
                     bad.append(f"{rid}: the period '{r['period']}' is not in what {u['page']} ({place}) is recorded as saying")
         blank=[f for f in NEED if r.get(f) in (None,'')]
         if blank: gaps[rid]=blank
