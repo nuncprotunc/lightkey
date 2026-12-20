@@ -590,16 +590,16 @@
 :root:has(main.pc):has(#jx-cth:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.447; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-cth:checked) body { page: lk-pc-cth; }
 @page lk-pc-cth { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Businesses and Australian Government agencies"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-vic:checked) { --lk-k-wide: 1.351; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-vic:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-vic:checked) body { page: lk-pc-vic; }
 @page lk-pc-vic { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-nsw:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-nsw:checked) { --lk-k-wide: 1.239; --lk-k-narrow: 1.427; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-nsw:checked) body { page: lk-pc-nsw; }
 @page lk-pc-nsw { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-qld:checked) { --lk-k-wide: 1.283; --lk-k-narrow: 1.475; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-qld:checked) body { page: lk-pc-qld; }
 @page lk-pc-qld { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Queensland"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.pc):has(#jx-wa:checked) { --lk-k-wide: 1.375; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.pc):has(#jx-wa:checked) { --lk-k-wide: 1.351; --lk-k-narrow: 1.559; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-wa:checked) body { page: lk-pc-wa; }
 @page lk-pc-wa { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-sa:checked) { --lk-k-wide: 1.423; --lk-k-narrow: 1.153; } /* two sheets landscape, one sheet portrait, prints portrait */
