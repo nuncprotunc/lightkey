@@ -1160,6 +1160,32 @@
     }
    ],
    "note": "The sentence goes out of date on 1 January 2027. Reread the Act and reword it then. The source of the date was not recorded here."
+  },
+  "act-conciliation-attend": {
+   "place": "act",
+   "kind": "gate",
+   "what": "Attending a conciliation",
+   "who": "you and the agency",
+   "force": "must",
+   "period": "none",
+   "starts": "When the Commissioner holds a conciliation. The offence needs a written direction to attend at a stated time and place.",
+   "moves": "n/a",
+   "if_late": "Not attending after a written direction is an offence (maximum 50 penalty units), unless you have a reasonable excuse. The Act does not say what happens to the complaint.",
+   "review": null,
+   "law": "act-ip-2014",
+   "section": "44B",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "If it holds a conciliation, you must go",
+      "it is an offence not to go, unless you have a reasonable excuse"
+     ]
+    }
+   ],
+   "note": "Inserted on 13 September 2025 by A2025-22. Parties are the complainant and the respondent (s 44A)."
   }
  }
 }
