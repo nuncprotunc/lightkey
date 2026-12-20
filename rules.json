@@ -80,9 +80,9 @@
   "tas-pip-2004": {
    "title": "Personal Information Protection Act 2004 (Tas)",
    "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046",
-   "version_read": null,
+   "version_read": "Current version on the official site; the authorised version listed there is dated 5 September 2024",
    "read_on": "2026-12-20",
-   "how": "Sections 18 to 22 read on the official site. The version date was not recorded."
+   "how": "Sections 17A to 22 read in the whole-Act view on the official site."
   },
   "act-ip-2014": {
    "title": "Information Privacy Act 2014 (ACT)",
@@ -97,6 +97,13 @@
    "version_read": "As in force at 1 June 2026",
    "read_on": "2026-12-20",
    "how": "Read on the official site."
+  },
+  "wa-sat-rules-2004": {
+   "title": "State Administrative Tribunal Rules 2004 (WA)",
+   "url": null,
+   "version_read": "Official version as at 16 August 2025",
+   "read_on": "2026-12-20",
+   "how": "Rules 9 and 10 read in the official PDF."
   }
  },
  "rules": {
@@ -288,7 +295,7 @@
      "topic": "privacy"
     }
    ],
-   "note": "From OVIC's guide for respondents and the VCAT page."
+   "note": "From OVIC's guide for respondents and the VCAT page. An outside review says a referral right also arises under s 62(4) (complaint declined) and s 66(3) (conciliation inappropriate), as well as s 71(3). To be read in the Act."
   },
   "nsw-review-6-months": {
    "place": "nsw",
@@ -634,7 +641,7 @@
    "force": "can",
    "period": "28 days",
    "starts": "From the notice of the OIC's decision.",
-   "moves": null,
+   "moves": "Yes: SAT may extend the time, even after it has passed (SAT Rules r 10).",
    "if_late": null,
    "review": "n/a: this is the review step",
    "law": "wa-pris-2024",
@@ -657,7 +664,8 @@
      ],
      "topic": "privacy"
     }
-   ]
+   ],
+   "note": "The extension power is not on the page yet. It needs a link to the SAT Rules for the sources list first."
   },
   "sa-no-limit": {
    "place": "sa",
@@ -721,12 +729,12 @@
    "who": "you",
    "force": "must",
    "period": "6 months",
-   "starts": "From finding out.",
-   "moves": "Yes: the Ombudsman can allow longer.",
+   "starts": "From when you first became aware of the matter.",
+   "moves": "Yes: the Ombudsman may allow any further period.",
    "if_late": null,
    "review": "No tribunal step (tas-no-tribunal).",
    "law": "tas-pip-2004",
-   "section": null,
+   "section": "18(5)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
@@ -738,8 +746,7 @@
       "6 months from finding out"
      ]
     }
-   ],
-   "note": "Sections 18 to 22 were read. The subsection holding the 6 months was not recorded."
+   ]
   },
   "tas-no-tribunal": {
    "place": "tas",
@@ -753,7 +760,7 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "tas-pip-2004",
-   "section": null,
+   "section": "18 to 22",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
@@ -770,7 +777,8 @@
      ],
      "topic": "privacy"
     }
-   ]
+   ],
+   "note": "Sections 18 to 22 give no tribunal or court review. The Ombudsman advises and may recommend; the advice is tabled in Parliament (s 22)."
   },
   "act-agency-first": {
    "place": "act",
@@ -944,10 +952,10 @@
    "period": "12 months",
    "starts": "From finding out.",
    "moves": "Discretion: the Commissioner may refuse a late complaint.",
-   "if_late": "The Commissioner may refuse the complaint.",
+   "if_late": "The Commissioner may reject the complaint. A rejected complaint cannot be made again on the same matter, with limited exceptions (s 106(5)).",
    "review": null,
    "law": "nt-info-2002",
-   "section": "106",
+   "section": "106(3)(d)",
    "basis": "act",
    "checked": "2026-12-20",
    "used": [
@@ -969,7 +977,7 @@
    "force": "can",
    "period": "28 days",
    "starts": "When you have both the Commissioner's notice and the mediator's certificate. After a dismissal: from that notice.",
-   "moves": null,
+   "moves": "Silent: section 112A gives no power to extend. The NTCAT Act was not checked.",
    "if_late": null,
    "review": null,
    "law": "nt-info-2002",
@@ -1212,6 +1220,102 @@
     }
    ],
    "note": "The parties decide the outcome (s 44A). A conciliation ends if agreement is reached, the parties agree to end it, a party withdraws or the Commissioner thinks it is unlikely to succeed (s 44G). Read in summaries of the official text; exact words still to be read."
+  },
+  "tas-amendment-20-days": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Complaining about a refusal to correct your information",
+   "who": "you",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "From the date the notice of the decision is given (s 17F).",
+   "moves": "Silent: section 18(5A) gives no power to extend. Other laws were not checked.",
+   "if_late": null,
+   "review": "No tribunal step (tas-no-tribunal).",
+   "law": "tas-pip-2004",
+   "section": "18(5A)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "20 working days from the day it gives you its decision",
+      "20 working days if the agency refused to correct your information"
+     ]
+    }
+   ],
+   "note": "Found by an outside review on 20 December 2026 and confirmed in the Act. Part 3A (ss 17A to 17I) covers requests to amend personal information. After a refusal a person can also require a notation at any time (s 17G)."
+  },
+  "tas-agency-first": {
+   "place": "tas",
+   "kind": "gate",
+   "what": "Raising it with the agency first",
+   "who": "you",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-pip-2004",
+   "section": "18(1)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "If you are not satisfied with its answer, you can go to the Ombudsman"
+     ]
+    }
+   ],
+   "note": "A person may complain to the Ombudsman only after raising the matter with the custodian and not being satisfied with the response."
+  },
+  "nt-complaint-form": {
+   "place": "nt",
+   "kind": "gate",
+   "what": "The form a complaint to the Commissioner must take",
+   "who": "you",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": null,
+   "law": "nt-info-2002",
+   "section": "105",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "in writing, using the Commissioner's complaint form",
+      "Give your name and an address for replies",
+      "Say what you did to get the organisation to fix it, and what came of it"
+     ]
+    }
+   ],
+   "note": "In writing in a form approved by the Commissioner, with: your name, the respondent, the matter complained of, details and outcomes of attempts to have the organisation resolve it, the reasons and an address for correspondence. The Commissioner’s forms page lists a Privacy Complaint Application and a Complaint Lodgement Form; which is the approved form for this step is still to be confirmed in a browser. Found by an outside review on 20 December 2026 and confirmed in the Act."
+  },
+  "nt-commissioner-90-days": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "How long the Commissioner has to accept, reject or refer a complaint",
+   "who": "the Commissioner",
+   "force": "must",
+   "period": "90 days",
+   "starts": "From receiving the complaint.",
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": "nt-info-2002",
+   "section": "106(1)",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [],
+   "note": "Not on the page yet."
   }
  }
 }
