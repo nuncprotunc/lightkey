@@ -248,6 +248,7 @@
 :root .jx-health { display: none !important; }
 /* Short web addresses that are only useful on paper, where a link cannot be followed */
 :root span.lk-print-only { display: inline !important; }
+:root .lk-screen-only { display: none !important; }
 :root li.lk-print-only { display: list-item !important; }
 :root p.lk-print-only { display: block !important; margin: calc(1.6 * var(--mm)) 0 0; font-size: calc(7.5 * var(--pt)); line-height: 1.4; }
 /* The first time limit, on the regulator card */

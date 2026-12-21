@@ -358,7 +358,7 @@
       <div class="legal-a11y-callout" id="before-you-rely">
         <p><strong>Before you rely on a pathway</strong></p>
         <ul>
-          <li><strong>Check the date.</strong> Each pathway says when it was last checked. Laws, fees, time limits, forms and contact details can change after that date.</li>
+          <li><strong>Check the date and the light.</strong> Each pathway shows, beside its DOI, the day it was last checked. Where we can watch the laws it relies on, a light beside that date shows whether any of them has changed since (see <a href="#law-watch">how the light works</a>). Laws, fees, time limits, forms and contact details can change after that date.</li>
           <li><strong>Check the official source.</strong> Confirm each step with the agency, tribunal, regulator or court, or with the current legislation, before you act.</li>
           <li><strong>Follow your paperwork.</strong> If a notice, decision letter or official website says something different from LightKey, follow the official document.</li>
           <li><strong>Work out your own deadlines.</strong> Count time limits from your own paperwork, not from LightKey. Some cannot be extended. If a deadline is close, act now.</li>
@@ -412,6 +412,20 @@
       <p>Automated checks compare the recorded rules with the wording and figures in our guides. They catch certain mismatches, not every one. We also put deliberate errors into test copies to see whether the checks catch them.</p>
       <p>Some questions need more research. We record open questions in the register so they are looked into and not lost.</p>
       <p>These checks have limits. A rule can be stated the same way on every page and still be wrong. Reading the law takes judgement, and no automated check can show that a reading is correct.</p>
+      <h3 id="law-watch">How we keep pathways current: the law-watch light</h3>
+      <p>Each pathway shows, beside its DOI, the day it was last checked. Next to that date, a light shows whether any law the pathway relies on has changed since, for the state or territory you choose.</p>
+      <ul>
+        <li><strong>Green: No change to the law since.</strong> Every law the pathway relies on is still the version that was in force when we checked the pathway.</li>
+        <li><strong>Amber: The law has changed since.</strong> An official register shows a newer version of a law the pathway relies on. Most new versions change parts a pathway does not use, so amber means we are checking, not that the pathway is wrong. Once the change has been read, the light turns green and says the change has no effect on this pathway, or the pathway is corrected.</li>
+        <li><strong>Amber: Due for a fresh check.</strong> The pathway was last checked more than six months ago.</li>
+        <li><strong>Amber: We could not confirm the law this week.</strong> A register has not been read for a week, or the daily watch has not run for a week. The page works this out for itself, so a watch that has stopped never shows green.</li>
+        <li><strong>Red: Out of date in part.</strong> We have read a change and found that part of the pathway is wrong. The light says which part until the fix is live.</li>
+      </ul>
+      <p><strong>How it works.</strong> Each pathway lists the laws it relies on in its Sources section, state by state. Once a day, an automated job reads the official legislation register for each of those laws. It records the version in force and the day that version started or was published. If that day is later than the pathway&rsquo;s checked date, the light turns amber. The job runs on GitHub, names itself to each register and reads only public pages. Beside the light, the page says when the law was last watched.</p>
+      <p><strong>When the light turns amber.</strong> An AI tool reads what changed in the law against what the pathway says. It prepares either a correction or a note that the change does not affect the pathway. We approve it before the light changes.</p>
+      <p><strong>What the light does not tell you.</strong> Green does not mean a pathway is accurate, complete or right for your situation. It means only that no law the pathway relies on has a newer version. The light does not watch the web pages of regulators, tribunals and agencies, or fees, forms and contact details, because these have no version numbers. The checked date covers them. It does not watch court decisions. It cannot tell whether a change affects a pathway: that takes reading the change.</p>
+      <p><strong>Where there is no light.</strong> The New South Wales and ACT registers do not allow automated reading, and we do not try to get around that. For those places, and for rules that are not on a legislation register, the pathway shows its checked date without a light.</p>
+      <p>The light is an automated check. It is not a review by a lawyer.</p>
       <h3 id="ai">How we use AI</h3>
       <p>We use AI tools, including Claude by Anthropic, to help build, check and update this site. They review wording, readability, accessibility, code, privacy settings and the legal information on each page. They point out problems, suggest changes and make the changes we ask for.</p>
       <p>We decide what work is done, and we are responsible for what this site says. We check legal information against the law itself and against official court, tribunal and agency websites, not against what an AI tool says.</p>
@@ -494,6 +508,7 @@
 
 <h3 id="hosting">Hosting</h3>
 <p>One thing happens whatever you choose on the banner. This site is hosted by Cloudflare. That means Cloudflare&rsquo;s computers store the site and send its pages to you. To deliver each page, Cloudflare receives your IP address and the page you asked for, and it uses them to block attacks. Each time your browser asks for a page or a file, that is called a request. We can see totals, such as visits by country. We can also see a sample of single requests. Each one shows the time, the IP address, the country, the network, the browser and the page or file asked for. The sample covers ordinary requests as well as the ones Cloudflare blocks. Cloudflare sets no cookies on this site. The fonts, scripts and images come from this site itself, so unless you accept analytics, opening a page contacts no other service.</p>
+<p>Pages that show the law-watch light also load a small file from this site, law-status.json, which says when each law was last read. It holds nothing about you, and nothing is saved in your browser.</p>
 <p>Google (for analytics and email) and Cloudflare may process information outside Australia, including in the United States and the European Union. Their own policies and terms explain what they do with it:</p>
 <ul>
 <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Google Privacy Policy, for analytics</a></li>
@@ -672,6 +687,7 @@
 <caption>Privacy changes, newest first</caption>
 <thead><tr role="row"><th scope="col" role="columnheader">Date and change</th><th scope="col" role="columnheader">What it means for you</th></tr></thead>
 <tbody>
+<tr role="row"><th scope="row" role="rowheader"><b>21 December 2026</b><span class="legal-tag">What we do changed</span><span class="legal-what">Pathways now show a law-watch light. Pages that show it load a small file from this site, law-status.json, which says when each law was last read.</span></th><td role="cell" data-label="What it means for you">The file comes from this site and holds nothing about you. No other service is contacted, and nothing is saved in your browser.</td></tr>
 <tr role="row"><th scope="row" role="rowheader"><b>21 December 2026</b><span class="legal-tag">What we say changed</span><span class="legal-what">We now explain each technical idea in plain words before we name it. Examples are local storage, session storage, referrer, request and dashboard. Each one also has a Glossary entry. The Glossary now has separate entries for IP address and IP Australia.</span></th><td role="cell" data-label="What it means for you">Nothing about what the site collects or how it works changed. The notice should be easier to follow if these words are new to you.</td></tr>
 <tr role="row"><th scope="row" role="rowheader"><b>21 December 2026</b><span class="legal-tag">What we do changed</span><span class="legal-what"><span>Seven links on our FOI and privacy pages opened the tribunal pathway on a kind of case by putting it in the page address (for example <span class="lk-nb"><code>?case=privacy</code>).</span> The page removed it once it had opened, but by then our host had received it. This notice said the kind of case did not go into the address. Those links now carry it after the <code>#</code>, which browsers do not send.</span></span></th><td role="cell" data-label="What it means for you">If you followed one of those links on 20 or 21 December, Cloudflare received a page request that named the kind of case: a privacy complaint or a government decision. It no longer does. A link you saved in the old form still works, and still sends the kind of case when you open it.</td></tr>
 <tr role="row"><th scope="row" role="rowheader"><b>21 December 2026</b><span class="legal-tag">What we say changed</span><span class="legal-what">We corrected three statements that said the settings saved in your browser are never sent to us. The saved copies stay in your browser. The state or territory you pick also goes into the page address, which our host receives. We also stopped saying what will or will not appear in your browser history for a kind of case.</span></th><td role="cell" data-label="What it means for you">Nothing about how the site works changed. The table, the explanation and the item-by-item list now agree with the summary picture.</td></tr>
@@ -699,7 +715,7 @@
 
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/folds.js?v=20261207-flow" defer></script>
-    <script src="/js/components.js?v=20261221-rights1"></script>
+    <script src="/js/components.js?v=20261221-law"></script>
 
 </body>
 </html>
