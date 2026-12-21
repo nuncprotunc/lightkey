@@ -825,7 +825,8 @@
   :root .pull-quote { border-top: 3px solid var(--line); border-bottom: 1px solid var(--rule); }
 
   /* Cover */
-  :root .pos-cover { max-width: var(--max); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 64px; align-items: start; text-align: left; }
+  /* The cover lines up with the menu above it: the menu's box is --max wide with the gutter inside it */
+  :root .pos-cover { max-width: calc(var(--max) - 2 * var(--gutter)); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 64px; align-items: start; text-align: left; }
   :root .pos-cover > * { grid-column: 1; }
   :root .pos-cover .pos-mark { grid-column: 2; grid-row: 1 / span 8; align-self: center; width: 100%; max-width: 400px; height: auto; }
   :root #cover { padding-top: 40px; }
