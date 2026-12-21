@@ -79,14 +79,6 @@
    "since": null,
    "watched_from": "2026-12-21"
   },
-  "nt:pdf:12040": {
-   "register": "nt",
-   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12040",
-   "label": "File 0ea790750854",
-   "last_read": "2026-12-21",
-   "since": null,
-   "watched_from": "2026-12-21"
-  },
   "qld:act-2009-013": {
    "register": "qld",
    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-013",
@@ -126,14 +118,6 @@
    "register": "sa",
    "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/freedom-of-information-fees-and-charges-regulations-2018/current/2018.192.auth.pdf",
    "label": "File 92039a4108f7",
-   "last_read": "2026-12-21",
-   "since": null,
-   "watched_from": "2026-12-21"
-  },
-  "sa:pdf:south-australian-civil-and-administrative-tribunal-act-2013": {
-   "register": "sa",
-   "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/south-australian-civil-and-administrative-tribunal-act-2013/current/2013.59.auth.pdf",
-   "label": "File af5be64a47cf",
    "last_read": "2026-12-21",
    "since": null,
    "watched_from": "2026-12-21"

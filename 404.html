@@ -3,11 +3,11 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-BN32Ya4ZN2rTEatM+NS6Oaz2rLDBPv3Lwr8EqhhuCio=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('lightkey-theme')==='dark')d.setAttribute('data-theme','dark');if(localStorage.getItem('lightkey-reading')==='relaxed')d.setAttribute('data-reading','relaxed')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Page Not Found | LightKey</title>
+<title>Page not found | LightKey</title>
 <meta name="description" content="The page you're looking for doesn't exist. Navigate back to LightKey to find plain-language guides for Australian legal processes.">
 <meta name="author" content="LightKey — Jay Spudvilas (Jayden Spudvilas-Powell)">
 <meta name="robots" content="noindex, nofollow">
@@ -16,7 +16,7 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Page Not Found | LightKey">
+<meta property="og:title" content="Page not found | LightKey">
 <meta property="og:image" content="https://lightkey.org/og-image.png?v=20261206">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,7 +26,7 @@
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
 
-<link rel="stylesheet" href="/css/style.css?v=20261221-space">
+<link rel="stylesheet" href="/css/style.css?v=20261221-arrow">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 </head>
 <body>
@@ -40,26 +40,28 @@
   </noscript>
 </div>
 
-<main class="nf-main" id="main">
+<main class="nf-main" id="main" aria-labelledby="nf-title">
   <div class="nf-card">
-    <p class="nf-label">Error 404</p>
-    <h1 class="nf-title">Page Not Found</h1>
-    <p class="nf-copy">The page you're looking for doesn't exist. It may have been moved, renamed, or never existed. Try heading back to the homepage. If a link on this site brought you here, please tell us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>.</p>
-    <div class="nf-links">
-      <a href="/" class="btn btn-primary">Go to Homepage</a>
-      <a href="/" data-on-click="goBack" class="btn btn-secondary">Go Back</a>
-    </div>
-    <nav class="nf-more" aria-label="LightKey">
-      <a href="/">Home</a>
-      <a href="/foi/">Freedom of Information</a>
-      <a href="/privacy/">Privacy Rights</a>
-      <a href="/pathways/">Pathways</a>
-      <a href="/position/">Position Paper</a>
-      <a href="/glossary/">Glossary</a>
-      <a href="/corrections/">Corrections</a>
-      <a href="/legal/">Use, Privacy &amp; Legal</a>
-      <a href="https://glasscase.org">GlassCase</a>
+    <p class="nf-label">404 · Page not found</p>
+    <h1 id="nf-title" class="nf-title">This page doesn’t exist</h1>
+    <p class="nf-copy">
+      The page you’re looking for may have moved, or the address may be wrong.
+      These links go to each part of the site. If a link on this site brought you here, please tell us at <a href="mailto:research@glasscase.org">research@glasscase.org</a>.
+    </p>
+
+    <nav class="nf-links" aria-label="Helpful links">
+      <a class="btn btn-primary btn-compact" href="/">Home</a>
+      <a class="btn btn-secondary btn-compact" href="/foi/">Freedom of Information</a>
+      <a class="btn btn-secondary btn-compact" href="/privacy/">Privacy Rights</a>
+      <a class="btn btn-secondary btn-compact" href="/pathways/">Pathways</a>
+      <a class="btn btn-secondary btn-compact" href="/position/">Position Paper</a>
+      <a class="btn btn-secondary btn-compact" href="/glossary/">Glossary</a>
+      <a class="btn btn-secondary btn-compact" href="/corrections/">Corrections</a>
+      <a class="btn btn-secondary btn-compact" href="/legal/">Use, Privacy &amp; Legal</a>
+      <a class="btn btn-secondary btn-compact" href="https://glasscase.org">GlassCase</a>
     </nav>
+
+    <p class="nf-note">If you saved the old address, update your bookmark once you find the page.</p>
   </div>
   <svg class="mark" viewBox="6 5 88 88" aria-hidden="true" focusable="false">
       <path class="lk-m-glow" d="M29 85V46A21 21 0 0 1 71 46V85Z" fill="#F1D4AE"/>
@@ -74,7 +76,7 @@
 
 <div id="lk-footer"></div>
 
-<script src="/js/components.js?v=20261221-confirmed"></script>
+<script src="/js/components.js?v=20261221-read"></script>
 <script src="/js/main.js"></script>
 </body>
 </html>
