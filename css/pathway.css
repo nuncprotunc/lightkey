@@ -304,3 +304,18 @@
 .lk-changes li + li { margin-top: 8px; }
 .lk-changes__more { margin: 12px 0 0; }
 .lk-version .lk-end { margin: 40px 0 72px; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+
+/* Law watch (scripts/law-watch.py): a light beside the checked date. Green sits still. Amber and
+   red pulse twice when the page opens, then stop, and never move for people who ask for less motion. */
+:root { --lw-ok: #2E7D32; --lw-amber: #A35A00; --lw-red: #B3261E; }
+:root[data-theme="dark"] { --lw-ok: #7BD389; --lw-amber: #F0B44C; --lw-red: #FF8A80; }
+.law-watch__s { color: var(--text); }
+.law-watch__dot { display: inline-block; width: 10px; height: 10px; margin: 0 7px 0 4px; border-radius: 50%; background: var(--lw-ok); }
+:is(.law-watch--changed, .law-watch--due, .law-watch--unconfirmed) .law-watch__dot { background: var(--lw-amber); }
+.law-watch--red .law-watch__dot { background: var(--lw-red); }
+.law-watch--red { font-weight: 600; }
+@media (prefers-reduced-motion: no-preference) {
+  :is(.law-watch--changed, .law-watch--due, .law-watch--unconfirmed) .law-watch__dot { animation: lw-pulse 1.2s ease-out 2; --lw: var(--lw-amber); }
+  .law-watch--red .law-watch__dot { animation: lw-pulse 1.2s ease-out 2; --lw: var(--lw-red); }
+}
+@keyframes lw-pulse { from { box-shadow: 0 0 0 0 var(--lw); } to { box-shadow: 0 0 0 9px transparent; } }
