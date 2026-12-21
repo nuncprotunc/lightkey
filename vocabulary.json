@@ -45,10 +45,6 @@
    "class": "B",
    "entry": "g-conformance"
   },
-  "courtrooms": {
-   "class": "E",
-   "why": "court + rooms"
-  },
   "CYBER1": {
    "class": "E",
    "why": "a phone word: the hotline writes its number as 1300 CYBER1, with the digits beside it"
@@ -352,6 +348,10 @@
   "scramble": {
    "class": "E",
    "why": "everyday word, used as the plain explanation of encryption"
+  },
+  "courtroom": {
+   "class": "E",
+   "why": "court + rooms"
   }
  },
  "names": [
@@ -594,13 +594,9 @@
    "class": "A",
    "near": "can tell it came from"
   },
-  "Google Analytics property": {
-   "class": "A",
-   "near": "a separate set of visit records"
-  },
   "non-exclusive jurisdiction": {
    "class": "A",
-   "near": "does not stop a court somewhere else"
+   "near": "Other courts may also hear them"
   },
   "turnover": {
    "class": "B",
@@ -620,6 +616,10 @@
   "cognitive load": {
    "class": "B",
    "entry": "g-cognitive-load"
+  },
+  "different property": {
+   "class": "A",
+   "near": "each separate collection of data"
   }
  },
  "senses": {
@@ -635,17 +635,21 @@
   "limit": 9,
   "summaries": {
    "/position/#design": {
-    "by": "design-plain",
-    "why": "The lead paragraph says the same thing in plain words. The harder sentences sit under Evidence and sources and cite the research by name."
+    "by": "design-evidence-plain",
+    "covers": "The research the design rests on: two kinds of difficulty, which one LightKey reduces, and the two standards it follows.",
+    "why": "The main text of this section is plain. The harder sentences sit under Evidence and sources and cite the research by name. A plain paragraph opens that drawer. Added to the web page only."
    },
    "/position/#short:Legibility is not optional. It is infrastructure.": {
     "by": "action-plain",
-    "why": "The three recommendation cards are one long sentence each. A plain paragraph above them says the same three things. It was added to the web page only and is labelled as not part of the paper."
+    "covers": "All four recommendation cards: policymakers, legal aid and advocacy, accessibility advocates, researchers.",
+    "why": "Three of the four cards are one long sentence each. A plain paragraph above them gives all four. Added to the web page only."
    },
    "/pathways/making-an-foi-request/#short:For reviewers UDL design rationale": {
     "by": "udl-plain",
+    "covers": "The three principles, one example of each, and why the framework's numbering is left out.",
     "why": "Notes for accessibility reviewers, in their vocabulary. A plain summary opens the fold."
    }
-  }
+  },
+  "note": "A summary is recorded here only after someone has read it against the section and written down what it covers. The check measures the summary's reading level. It cannot tell whether the summary says the same thing as the section."
  }
 }
