@@ -190,6 +190,14 @@
    "read_on": "2026-12-20",
    "how": "Section 148 read on AustLII, an unofficial consolidation, and checked against the Supreme Court of Victoria guide 'Appealing a VCAT decision'. Not read in the authorised version.",
    "kind": "Act"
+  },
+  "nsw-gipa-2009": {
+   "title": "Government Information (Public Access) Act 2009 (NSW)",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-052",
+   "version_read": "Current version for 28 October 2026 to date",
+   "read_on": "2026-12-21",
+   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself.",
+   "kind": "Act"
   }
  },
  "rules": {
@@ -1782,6 +1790,171 @@
     "moves": "n/a: the 14 days is a duty on the agency. Your own time runs from the day you are told the result (r 24(4)(a1)), so nothing needs extending for you.",
     "if_late": "Can a late notice be raised with the Privacy Commissioner, who must be kept informed of internal reviews (s 54)? Not read beyond s 54."
    }
+  },
+  "nsw-gipa-extension-15": {
+   "place": "nsw",
+   "law": "nsw-gipa-2009",
+   "basis": "act",
+   "checked": "2026-12-22",
+   "kind": "time limit",
+   "what": "How much an agency can add to the 20 working days",
+   "who": "the agency",
+   "force": "can",
+   "period": "10 working days for each reason, 15 working days in all",
+   "starts": "Added to the decision period: 20 working days after the agency receives the application (s 57(1)).",
+   "moves": "Yes: by agreement with you, more than once (s 57(4)). The regulations can also provide for extensions (s 57(3)); not read.",
+   "if_late": "If the agency does not decide in time, it is taken to have refused to deal with the application, and the application fee is refunded (s 63(1)).",
+   "review": "Yes: a deemed refusal is reviewable under Part 5 (s 63(1), note).",
+   "section": "57(1) to (5), 63(1)",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "If the law requires the agency to consult someone, that can add up to 10 working days, and so can getting archived records, but no more than 15 working days in all"
+     ]
+    }
+   ],
+   "note": "Consultation counts only where the Act requires it (s 57(2)(a) and note). The agency must give notice of an extension within 5 working days of it (s 57(5))."
+  },
+  "nsw-gipa-internal-review-20": {
+   "place": "nsw",
+   "law": "nsw-gipa-2009",
+   "basis": "act",
+   "checked": "2026-12-22",
+   "kind": "time limit",
+   "what": "Applying for internal review",
+   "who": "you",
+   "force": "can",
+   "period": "20 working days",
+   "starts": "From when notice of the decision is given to you, or from a deemed refusal (s 83(1)). A posted notice is given when it is posted (s 126(2)).",
+   "moves": "Yes: the agency can agree to accept a late application (s 83(2)).",
+   "if_late": "Out of time unless the agency agrees to accept it (s 83(2)).",
+   "review": "n/a: this is a review step",
+   "section": "83, 126(2)",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 20 working days"
+     ]
+    }
+   ],
+   "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85)."
+  },
+  "nsw-gipa-ic-apply-40": {
+   "place": "nsw",
+   "law": "nsw-gipa-2009",
+   "basis": "act",
+   "checked": "2026-12-22",
+   "kind": "time limit",
+   "what": "Applying to the Information Commissioner for review",
+   "who": "you",
+   "force": "can",
+   "period": "40 working days",
+   "starts": "From when notice of the decision is given to you (s 90). A posted notice is given when it is posted (s 126(2)).",
+   "moves": "Silent: s 90 gives no power to accept a late application.",
+   "if_late": "Silent: s 90 does not say what happens to a late application.",
+   "other_law": {
+    "moves": "Whether the Government Information (Information Commissioner) Act 2009 or IPC practice allows a late application: not read.",
+    "if_late": "Whether the Commissioner can decline a late application under s 96: s 96 not read for this."
+   },
+   "review": "Yes: NCAT (ss 100, 101(2)).",
+   "section": "89, 90",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "or the Information Commissioner or NCAT within 40 working days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [
+      "Information Commissioner (IPC) within 40 working days"
+     ]
+    }
+   ],
+   "note": "An access applicant can go to the Commissioner without an internal review first (s 89(2)(a))."
+  },
+  "nsw-gipa-ic-review-40": {
+   "place": "nsw",
+   "law": "nsw-gipa-2009",
+   "basis": "act",
+   "checked": "2026-12-22",
+   "kind": "time limit",
+   "what": "How long the Information Commissioner has",
+   "who": "the Information Commissioner",
+   "force": "must",
+   "period": "40 working days",
+   "starts": "From when the Commissioner receives all the information it considers necessary (s 92A(1)), not from lodgement.",
+   "moves": "Yes: the Commissioner can extend it with your agreement, and must tell the agency (s 92A(2)).",
+   "if_late": "The Commissioner is taken to have made no recommendations (s 92A(3)).",
+   "review": "You can apply to NCAT within 20 working days after being told the review is complete, or within the original 40 working days if that ends later (s 101(1), (2)).",
+   "section": "92A",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [
+      "The Information Commissioner has 40 working days from getting everything it needs",
+      "It can take longer if you agree"
+     ]
+    }
+   ]
+  },
+  "nsw-gipa-ncat-40": {
+   "place": "nsw",
+   "law": "nsw-gipa-2009",
+   "basis": "act",
+   "checked": "2026-12-22",
+   "kind": "time limit",
+   "what": "Applying to NCAT for review of an access decision",
+   "who": "you",
+   "force": "can",
+   "period": "40 working days, or 20 working days after the Information Commissioner's review",
+   "starts": "40 working days from when notice of the decision is given to you (s 101(1)). If the Information Commissioner reviews the decision: up to 20 working days after you are told the review is complete, if that ends later (s 101(1), (2)). A posted notice is given when it is posted (s 126(2)).",
+   "moves": "Yes: NCAT may extend the time for a reasonable excuse, even after it has run out. The application to extend must be in writing unless NCAT dispenses with that (s 101(4) to (6)).",
+   "if_late": "Out of time unless NCAT extends it (s 101(4)).",
+   "review": "n/a: this is the review step",
+   "section": "101, 126(2)",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "NCAT within 40 working days after you're given the agency's decision",
+      "you can apply until 20 working days after you're told the review is finished, if that's later",
+      "Applying to NCAT during the Commissioner's review ends that review",
+      "NCAT can allow more time if you have a reasonable excuse"
+     ]
+    }
+   ],
+   "note": "s 101(3): applying to NCAT while the Commissioner is reviewing the decision ends the Commissioner's review. A person other than the access applicant must use internal review first while it is open (s 100(2))."
+  },
+  "qld-qcat-remote-10": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Applying to attend a QCAT hearing by phone or video (not a directions or guardianship hearing)",
+   "who": "you",
+   "force": "should",
+   "period": "10 business days",
+   "starts": "Before the proceeding. QCAT also says to apply as soon as possible after being told you must attend.",
+   "moves": "Not a fixed cut-off: a later request can still be made, but QCAT says it may not be able to consider it before the hearing.",
+   "if_late": "QCAT may not be able to consider the request before the hearing.",
+   "review": "n/a: a procedural request decided by the tribunal",
+   "law": "qld-qcat-act-2009",
+   "section": "n/a: no section, rule or practice direction found that sets the period; it is QCAT's own instruction",
+   "basis": "regulator",
+   "checked": "2026-12-22",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "QCAT's application page asks for at least 10 business days",
+      "apply anyway, but QCAT may not decide in time"
+     ]
+    }
+   ],
+   "note": "QCAT's 'Attending by telephone' page says at least three days. That conflict is recorded as sc-0001 in sources.json. LightKey gives the longer period, which satisfies both, and says whose instruction it is. Minor civil disputes apply in QCase instead."
   }
  }
 }

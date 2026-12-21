@@ -1,6 +1,6 @@
 {
  "about": "Every outside page (by a permanent ID that survives a change of address) LightKey's pathways cite in their Sources lists. title is the page's own title as read on title_read; role says what LightKey relies on the page for (apply: a form or how to apply; rule: a deadline, fee, time limit or review right; contact; explain: background), first set from keywords and to be confirmed by hand. scripts/sources.py renders the lists from this file and checks they agree; scripts/link-watch.py compares each page's title with it every week.",
- "schema": "See SOURCES-METHOD.md. Availability (what the link watch sees) is kept apart from substantive verification (whether a person has checked the page still supports what LightKey says); a successful automated check never changes substantive.",
+ "schema": "See SOURCES-METHOD.md. Availability (what the link watch sees) is kept apart from substantive verification (whether a person has checked the page still supports what LightKey says); a successful automated check never changes substantive. A source conflict (conflicts) is a third, separate thing: two working official sources that give different answers to the same proposition.",
  "sources": {
   "lk-0001": {
    "title": "Making a privacy complaint",
@@ -2159,12 +2159,23 @@
    "title_read": "2026-12-22",
    "title_read_by": "browser",
    "substantive": {
-    "status": "unverified",
-    "last_verified": null,
-    "method": null,
-    "note": null
+    "status": "verified",
+    "last_verified": "2026-12-22",
+    "method": "browser (Claude in Chrome, Jay's computer)",
+    "note": "Supports the process and the advice to prepare. See supports[0].note on 'the same day'."
    },
-   "published": null
+   "published": null,
+   "supports": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "act",
+     "claim": "Some civil disputes are listed for a conference and immediate determination; without agreement the case goes to a hearing, so be prepared.",
+     "quote": "If an agreement is not reached at a conference, the case will progress to a hearing.",
+     "read": "2026-12-22",
+     "read_by": "browser (Claude in Chrome, Jay's computer)",
+     "note": "The page does not itself say 'the same day'. That rests on the name of the process, a search engine's copy of lk-0067 (date unknown: 'a hearing, which usually takes place on the same day') and ACAT's 2021-22 annual review, page 35, which Jay reports describes a one-hour preliminary conference and a hearing later that day (not read by Claude). Historical support, not a promise about current listing practice."
+    }
+   ]
   },
   "lk-0066": {
    "title": "Review of ACT Government decisions",
@@ -2230,7 +2241,12 @@
     "method": null,
     "note": "404 since 21 December 2026 (in a browser too), though ACAT's own conferences page still links to it. It is the source for the 45-minute conference and same-day hearing before a different member; the parent page does not state those. Recheck; if still gone in January, find another source or take the detail out."
    },
-   "published": null
+   "published": null,
+   "retired": {
+    "on": "2026-12-22",
+    "reason": "404 (in a browser too), though ACAT's own conferences page still links to it. A search engine's copy, date unknown, still shows the 45-minute conference and a hearing that usually follows the same day. LightKey's line now rests on lk-0065 and no longer gives the length or a different member (Jay's approval, 22 December 2026).",
+    "superseded_by": "lk-0065"
+   }
   },
   "lk-0068": {
    "title": "ACAT fees",
@@ -4950,12 +4966,22 @@
    "title_read": "2026-12-22",
    "title_read_by": "browser",
    "substantive": {
-    "status": "unverified",
-    "last_verified": null,
-    "method": null,
-    "note": null
+    "status": "verified",
+    "last_verified": "2026-12-22",
+    "method": "browser (Claude in Chrome, Jay's computer)",
+    "note": "Supports usual telephone attendance at directions hearings and the Attendance Advice."
    },
-   "published": null
+   "published": null,
+   "supports": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "qld",
+     "claim": "Directions hearings are usually conducted by telephone; return the attendance advice QCAT sends.",
+     "quote": "Directions hearings are usually conducted by telephone",
+     "read": "2026-12-22",
+     "read_by": "browser (Claude in Chrome, Jay's computer)"
+    }
+   ]
   },
   "lk-0149": {
    "title": "Preparing for proceedings",
@@ -6571,7 +6597,8 @@
      "on": "2026-12-22",
      "by": "GPT review (automated)",
      "note": "Effective 1 February 2026. Specific practice area only. Do not generalise."
-    }
+    },
+    "Checked 22 December 2026: LightKey does not generalise from it. The only lines it can support are the guardianship ones, which say so; the general 'Missed the hearing?' line links VCAT's reviews and rehearings page."
    ]
   },
   "lk-0197": {
@@ -7243,6 +7270,187 @@
     "note": null
    },
    "published": null
+  },
+  "lk-0216": {
+   "title": "Attending by telephone",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/going-to-the-tribunal/attending-by-phone",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/going-to-the-tribunal/attending-by-phone",
+     "from": "2026-12-22",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 22 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-22",
+   "first_observed": "2026-12-22",
+   "title_read": "2026-12-22",
+   "title_read_by": "browser",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-22",
+    "method": "browser (Claude in Chrome, Jay's computer)",
+    "note": "Relied on only for the directions-hearing exemption. Page last updated 14 March 2023. Its three-day period for other hearings conflicts with lk-0217 (sc-0001); LightKey does not use the three days."
+   },
+   "published": null,
+   "supports": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "qld",
+     "claim": "No separate application is needed to attend a directions hearing by phone.",
+     "quote": "You do not need to make an application if you are attending a directions hearing.",
+     "read": "2026-12-22",
+     "read_by": "browser (Claude in Chrome, Jay's computer)"
+    }
+   ]
+  },
+  "lk-0217": {
+   "title": "Apply to attend a proceeding by telephone or video",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/applications/forms/our-online-services/apply-to-attend-a-proceeding-by-telephone",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/applications/forms/our-online-services/apply-to-attend-a-proceeding-by-telephone",
+     "from": "2026-12-22",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 22 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-22",
+   "first_observed": "2026-12-22",
+   "title_read": "2026-12-22",
+   "title_read_by": "browser",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-22",
+    "method": "browser (Claude in Chrome, Jay's computer)",
+    "note": "Page last updated 20 November 2024. Gives 10 business days, then 'less than 10 days' in the next sentence. Excludes directions hearings and guardianship hearings; minor civil disputes apply in QCase instead. Conflicts with lk-0216 (sc-0001). The same page is also served at https://www.qcat.qld.gov.au/resources/forms/our-online-services/apply-to-attend-a-proceeding-by-telephone, which is where QCAT's own 'Attending by telephone' page links (twice); same text and date, checked in a browser."
+   },
+   "published": null,
+   "supports": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "qld",
+     "claim": "Apply at least 10 business days before; a later request may not be considered before the hearing.",
+     "quote": "lodge your request at least 10 business days before the proceeding",
+     "read": "2026-12-22",
+     "read_by": "browser (Claude in Chrome, Jay's computer)"
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "qld",
+     "claim": "Directions hearings do not use this process.",
+     "quote": "if the proceeding is a directions hearing or a guardianship hearing, you do not need to use this process",
+     "read": "2026-12-22",
+     "read_by": "browser (Claude in Chrome, Jay's computer)"
+    }
+   ]
+  },
+  "lk-0218": {
+   "title": "Attending QCAT by phone (fact sheet, PDF)",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/__data/assets/pdf_file/0009/296343/Attending-by-phone.pdf",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/__data/assets/pdf_file/0009/296343/Attending-by-phone.pdf",
+     "from": "2026-12-22",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "explain",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 22 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-22",
+   "first_observed": "2026-12-22",
+   "title_read": "2026-12-22",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "automated fetch, summarised by a model; not opened in a browser",
+    "note": "The read reports 'Version 1.1 – October 2014', the three-day wording ('at least three days prior to the hearing') and, under More information, 'Practice Direction 2010/04 - Proceeding by remote conferencing'. Open it before relying on any of that."
+   },
+   "published": null,
+   "evidence_only": "sc-0001: the fact-sheet copy of the three-day guidance. It cites Practice Direction 2010/04, which Practice Direction No. 10 of 2022 revoked."
+  },
+  "lk-0219": {
+   "title": "QCAT Practice Direction No. 10 of 2022: Proceedings by remote conferencing",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/__data/assets/pdf_file/0005/746006/qcat-pd-10-of-2022.pdf",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/__data/assets/pdf_file/0005/746006/qcat-pd-10-of-2022.pdf",
+     "from": "2026-12-22",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 22 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-22",
+   "first_observed": "2026-12-22",
+   "title_read": "2026-12-22",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "automated fetch, summarised by a model; not read in full",
+    "note": "Effective 17 October 2022; revokes Practice Direction No. 4 of 2010. The summary found no number of days for applying to attend remotely. Read it in full before relying on that."
+   },
+   "published": null,
+   "evidence_only": "sc-0001: the current practice direction on remote attendance. No period for applying was found in it."
+  }
+ },
+ "conflicts": {
+  "sc-0001": {
+   "proposition": "How long before a QCAT hearing (other than a directions or guardianship hearing) to apply to attend by phone or video",
+   "sources": {
+    "lk-0216": "at least three days prior to the hearing (page last updated 14 March 2023)",
+    "lk-0217": "at least 10 business days before the proceeding; next sentence: less than 10 days (page last updated 20 November 2024)",
+    "lk-0218": "fact-sheet copy of the three-day wording (Version 1.1, October 2014, by an automated read), citing Practice Direction 2010/04"
+   },
+   "found": "2026-12-22",
+   "found_by": "GPT's review, passed on by Jay; both pages read in Jay's Chrome the same night",
+   "status": "open",
+   "lightkey_follows": "lk-0217, attributed to QCAT's application page and not presented as a rule. The longer period satisfies both pages. The page also says to apply as soon as possible.",
+   "law": "No statute, rule or practice direction found that sets either period. Practice Direction No. 10 of 2022 (lk-0219) sets none, from a model's summary; not read in full.",
+   "likely_explanation": "Not established. Most likely the three-day figure dates from at least 2014 and was carried into the 2023 page when the current application process took over: the fact sheet is a 2014 version citing a practice direction that Practice Direction No. 10 of 2022 lists among those it revokes, and the 2023 page links to the newer application page.",
+   "contacted": false,
+   "note": "Neither page is unavailable or changed, so the link watch and the wording fingerprints cannot see this. Both pages are high risk, so a change to either will be flagged as a substantive change.",
+   "raised": {
+    "with": "QCAT Registry (enquiries@qcat.qld.gov.au), drafted for Jay on 22 December 2026",
+    "sent": null,
+    "reply": null
+   }
   }
  }
 }

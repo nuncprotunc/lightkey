@@ -38,6 +38,22 @@ Roles were first set from keywords in the address and title (`"role_set_by": "ke
 
 **Propositions.** The legal propositions themselves (a time limit, who must act, what starts the clock, the law and section) live in `rules.json`, the existing rules register. A source links to the rules it supports, so one source can support several propositions and only the affected ones need re-checking when it changes. Mapping is being done incrementally, high-risk sources first.
 
+**What a source is relied on for (`supports`).** Not every proposition is a legal rule. "Directions hearings are usually conducted by telephone" is tribunal practice, not a time limit, so it has no place in `rules.json`. Those propositions are recorded on the source itself, in `supports`. Each entry names the page and place, the claim LightKey makes and a short quote from the source that carries it, with the date and method of the read. One page can support one claim and fail another. That's why the record is per claim, not per page.
+
+**Source conflicts (`conflicts`).** A third kind of problem, separate from availability and from a substantive change. Two working, official sources give different answers to the same proposition. Each page reads fine on its own and nothing changes, so neither the link watch nor the wording fingerprints can see it. It only shows up when a person puts two sources for one claim side by side. Each conflict records:
+
+- the proposition
+- what each source says
+- when it was found and by whom
+- any law that settles it
+- the most likely explanation, marked as not established until the publisher confirms it
+- what LightKey follows in the meantime, and why
+- whether the publisher has been told, and their reply
+
+`status` is `open`, `explained` (the publisher has said which applies) or `resolved` (the sources now agree). While a conflict is open, LightKey follows the reading that is safe under both sources, and says whose instruction it is. It doesn't present that reading as a rule. `scripts/sources.py` checks that each conflict names at least two real sources and says what LightKey follows.
+
+**Kept as evidence (`evidence_only`).** A source a page doesn't cite can stay in the register as evidence, for example for a conflict. It holds the reason, starting with the conflict's ID. These sources aren't flagged as uncited, and a page may not cite them while they carry the mark.
+
 ## How pages are watched
 
 - **When.** GitHub Actions runs `scripts/link-watch.py` weekly, at about 5:47 am on Tuesday, Melbourne time. It also runs on every pull request that changes a page, checking only the links on the changed pages.
@@ -79,6 +95,7 @@ Roles were first set from keywords in the address and title (`"role_set_by": "ke
 
 ## Changes to this method
 
+- **22 December 2026 (second change).** Added `supports`, `conflicts` and `evidence_only`. The first conflict, sc-0001, is QCAT's three days against its 10 business days for applying to attend by phone or video.
 - **22 December 2026.** First version. Baseline cohort recorded. Weekly observations start with the next run.
 - **Two seeded sets start the history.**
   - The first automated run, on 21 December 2026. It's classified as that first version of the checker saw things, so DOI redirects appear as "redirected, review required". VCAT's 404s are recorded as the domain-level outage they turned out to be.
