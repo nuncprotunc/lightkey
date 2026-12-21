@@ -13,5 +13,7 @@
 # address and per-commit previews) must stay out of search results.
 https://:host.jayspudvilas.workers.dev/*
   X-Robots-Tag: noindex
+/position/LightKey_Position_Paper_Dark.pdf
+  Link: <https://lightkey.org/position/LightKey_Position_Paper.pdf>; rel="canonical"
 /*.pdf
   ! Content-Security-Policy

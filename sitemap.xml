@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://lightkey.org/corrections/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -35,12 +35,6 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://lightkey.org/position/LightKey_Position_Paper_Dark.pdf</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lightkey.org/foi/</loc>
