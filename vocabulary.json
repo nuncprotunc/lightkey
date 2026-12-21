@@ -1,0 +1,655 @@
+{
+ "about": "Decisions about the unusual words, abbreviations and specialist phrases on this site, for WCAG 2.2 success criteria 3.1.3, 3.1.4 and 3.1.5. Read by scripts/check-vocabulary.py and scripts/check-reading.py. Classes: A explained where it is used (\"near\" quotes the explaining words, which must stay on the page). B in the glossary (\"entry\" is the glossary id). E ordinary, with the reason. A word not listed here and not in the glossary fails the check until someone decides.",
+ "reviewed": {
+  "date": "2026-12-21",
+  "by": "Claude (an AI tool), at Jay Spudvilas's request. Not a reading test with people."
+ },
+ "words": {
+  "abbreviation": {
+   "class": "E",
+   "why": "taught in primary school; the glossary heading says what it lists"
+  },
+  "aloud": {
+   "class": "E",
+   "why": "everyday word"
+  },
+  "archway": {
+   "class": "E",
+   "why": "describes the picture in the logo: arch + way"
+  },
+  "australasian": {
+   "class": "E",
+   "why": "part of the full name of AustLII; the entry explains it"
+  },
+  "braille": {
+   "class": "E",
+   "why": "the name of a reading system, widely known"
+  },
+  "cascading": {
+   "class": "E",
+   "why": "part of a full name (Cascading Style Sheets) that its own glossary entry explains"
+  },
+  "CERN": {
+   "class": "A",
+   "near": "the European physics laboratory"
+  },
+  "conciliate": {
+   "class": "B",
+   "entry": "g-conciliation"
+  },
+  "confidentiality": {
+   "class": "E",
+   "why": "an everyday word built from a common one (confidential)"
+  },
+  "conforms": {
+   "class": "B",
+   "entry": "g-conformance"
+  },
+  "CYBER1": {
+   "class": "E",
+   "why": "a phone word: the hotline writes its number as 1300 CYBER1, with the digits beside it"
+  },
+  "cybercrime": {
+   "class": "E",
+   "why": "cyber + crime; the sentence lists it with scams and identity theft"
+  },
+  "encrypted": {
+   "class": "B",
+   "entry": "g-encryption"
+  },
+  "encrypts": {
+   "class": "B",
+   "entry": "g-encryption"
+  },
+  "enquiries": {
+   "class": "E",
+   "why": "Australian spelling of inquiries: questions"
+  },
+  "enquiry": {
+   "class": "E",
+   "why": "Australian spelling of inquiry: a question"
+  },
+  "eprivacy": {
+   "class": "A",
+   "near": "cookie rules"
+  },
+  "erasure": {
+   "class": "A",
+   "near": "have it erased"
+  },
+  "expire": {
+   "class": "E",
+   "why": "everyday word, as on a use-by date"
+  },
+  "explainer": {
+   "class": "E",
+   "why": "explain + er: something that explains"
+  },
+  "extraneous": {
+   "class": "A",
+   "near": "(poor presentation)"
+  },
+  "freecall": {
+   "class": "E",
+   "why": "free + call, beside a phone number"
+  },
+  "glossary": {
+   "class": "E",
+   "why": "the name of the page; its first line says what it is"
+  },
+  "guideline": {
+   "class": "E",
+   "why": "everyday word (guidelines)"
+  },
+  "homepage": {
+   "class": "E",
+   "why": "home + page"
+  },
+  "hotline": {
+   "class": "E",
+   "why": "everyday word for a phone help line"
+  },
+  "hypertext": {
+   "class": "E",
+   "why": "part of a full name (HyperText Markup Language) that its own glossary entry explains"
+  },
+  "identifier": {
+   "class": "E",
+   "why": "part of a full name (Digital Object Identifier) that its own glossary entry explains"
+  },
+  "IIIC": {
+   "class": "E",
+   "why": "a Part number in the Privacy Act (Part IIIC), written as the Act writes it"
+  },
+  "inmate": {
+   "class": "E",
+   "why": "everyday word: a prisoner"
+  },
+  "intrinsic": {
+   "class": "A",
+   "near": "(inherent complexity)"
+  },
+  "K1026": {
+   "class": "E",
+   "why": "part of a post office box number"
+  },
+  "keyhole": {
+   "class": "E",
+   "why": "describes the picture in the logo: key + hole"
+  },
+  "landlines": {
+   "class": "E",
+   "why": "land + lines: home phones"
+  },
+  "lightkeymaking": {
+   "class": "E",
+   "why": "the print header sets the site name beside its tagline with no space between them in the code; shown only on paper"
+  },
+  "logins": {
+   "class": "E",
+   "why": "log + in"
+  },
+  "magnifiers": {
+   "class": "E",
+   "why": "magnify + er; given as an example beside screen readers"
+  },
+  "mailbox": {
+   "class": "E",
+   "why": "mail + box"
+  },
+  "mediator": {
+   "class": "B",
+   "entry": "g-mediation"
+  },
+  "ministerial": {
+   "class": "E",
+   "why": "of a minister; a label in a diagram of sources"
+  },
+  "mishandled": {
+   "class": "E",
+   "why": "mis + handled: handled wrongly"
+  },
+  "mismatches": {
+   "class": "E",
+   "why": "mis + matches"
+  },
+  "misuse": {
+   "class": "E",
+   "why": "mis + use"
+  },
+  "navigable": {
+   "class": "E",
+   "why": "able to be navigated; position paper wording, published"
+  },
+  "omitted": {
+   "class": "E",
+   "why": "everyday word: left out"
+  },
+  "overdue": {
+   "class": "E",
+   "why": "over + due"
+  },
+  "overloading": {
+   "class": "E",
+   "why": "over + loading"
+  },
+  "overwhelm": {
+   "class": "E",
+   "why": "everyday word"
+  },
+  "PECR": {
+   "class": "A",
+   "near": "Privacy and Electronic Communications Regulations"
+  },
+  "personalisation": {
+   "class": "A",
+   "near": "choose the ads you see"
+  },
+  "policymakers": {
+   "class": "E",
+   "why": "policy + makers"
+  },
+  "portability": {
+   "class": "A",
+   "near": "take a copy elsewhere"
+  },
+  "postpone": {
+   "class": "E",
+   "why": "everyday word: put off"
+  },
+  "procedural": {
+   "class": "A",
+   "near": "no evidence, no final orders"
+  },
+  "readability": {
+   "class": "E",
+   "why": "read + ability"
+  },
+  "reassesses": {
+   "class": "E",
+   "why": "re + assesses"
+  },
+  "reconsideration": {
+   "class": "E",
+   "why": "re + consideration; the tribunal's own name for the step"
+  },
+  "redetermine": {
+   "class": "E",
+   "why": "re + determine: decide again; the tribunal's own name for the application"
+  },
+  "refine": {
+   "class": "E",
+   "why": "everyday word: improve"
+  },
+  "renamed": {
+   "class": "E",
+   "why": "re + named"
+  },
+  "renter": {
+   "class": "E",
+   "why": "rent + er: a person who rents"
+  },
+  "reopen": {
+   "class": "E",
+   "why": "re + open"
+  },
+  "repayment": {
+   "class": "E",
+   "why": "re + payment"
+  },
+  "reuse": {
+   "class": "E",
+   "why": "re + use"
+  },
+  "reviewable": {
+   "class": "E",
+   "why": "review + able; the title of the tribunal's own list"
+  },
+  "reviewer": {
+   "class": "B",
+   "entry": "g-external-review"
+  },
+  "reworded": {
+   "class": "E",
+   "why": "re + worded"
+  },
+  "scalable": {
+   "class": "E",
+   "why": "part of a full name (Scalable Vector Graphics) that its own glossary entry explains"
+  },
+  "scammer": {
+   "class": "E",
+   "why": "scam + er; Scam is in the glossary"
+  },
+  "sender": {
+   "class": "E",
+   "why": "send + er"
+  },
+  "simplification": {
+   "class": "E",
+   "why": "simplify; position paper wording, published"
+  },
+  "suing": {
+   "class": "E",
+   "why": "everyday word: taking someone to court"
+  },
+  "teal": {
+   "class": "E",
+   "why": "a colour name, shown beside the colour"
+  },
+  "teletypewriter": {
+   "class": "E",
+   "why": "the full form of TTY; the entry explains it"
+  },
+  "tighter": {
+   "class": "E",
+   "why": "everyday word"
+  },
+  "timeframes": {
+   "class": "E",
+   "why": "time + frames"
+  },
+  "timetable": {
+   "class": "E",
+   "why": "time + table"
+  },
+  "tiredness": {
+   "class": "E",
+   "why": "tired + ness"
+  },
+  "U1991": {
+   "class": "E",
+   "why": "part of a post office box number"
+  },
+  "underfunded": {
+   "class": "E",
+   "why": "under + funded"
+  },
+  "unresolved": {
+   "class": "E",
+   "why": "un + resolved"
+  },
+  "untrue": {
+   "class": "E",
+   "why": "un + true"
+  },
+  "waive": {
+   "class": "B",
+   "entry": "g-fee-waiver"
+  },
+  "weekdays": {
+   "class": "E",
+   "why": "week + days"
+  },
+  "withheld": {
+   "class": "E",
+   "why": "everyday word: kept back"
+  },
+  "scramble": {
+   "class": "E",
+   "why": "everyday word, used as the plain explanation of encryption"
+  },
+  "courtroom": {
+   "class": "E",
+   "why": "court + rooms"
+  }
+ },
+ "names": [
+  "eCourts",
+  "Gmail",
+  "Lifeline",
+  "Locke",
+  "myGov",
+  "myVCAT",
+  "Westpoint"
+ ],
+ "phrases": {
+  "local storage": {
+   "class": "B",
+   "entry": "g-local-storage"
+  },
+  "session storage": {
+   "class": "B",
+   "entry": "g-session-storage"
+  },
+  "storage inspector": {
+   "class": "B",
+   "entry": "g-storage-inspector"
+  },
+  "cross-site tracking": {
+   "class": "B",
+   "entry": "g-cross-site-tracking"
+  },
+  "content blocker": {
+   "class": "B",
+   "entry": "g-content-blocker",
+   "also": [
+    "content blockers"
+   ]
+  },
+  "browser history": {
+   "class": "B",
+   "entry": "g-browser-history"
+  },
+  "page address": {
+   "class": "B",
+   "entry": "g-page-address"
+  },
+  "dashboard": {
+   "class": "B",
+   "entry": "g-dashboard"
+  },
+  "referrer": {
+   "class": "B",
+   "entry": "g-referrer"
+  },
+  "script": {
+   "class": "B",
+   "entry": "g-script",
+   "also": [
+    "scripts"
+   ]
+  },
+  "single requests": {
+   "class": "B",
+   "entry": "g-request"
+  },
+  "profiling": {
+   "class": "B",
+   "entry": "g-profiling"
+  },
+  "automated decisions": {
+   "class": "B",
+   "entry": "g-automated-decision"
+  },
+  "self-hosted": {
+   "class": "B",
+   "entry": "g-self-hosted"
+  },
+  "servers": {
+   "class": "B",
+   "entry": "g-server"
+  },
+  "JavaScript": {
+   "class": "B",
+   "entry": "g-javascript"
+  },
+  "third-party": {
+   "class": "B",
+   "entry": "g-third-party",
+   "also": [
+    "third party"
+   ]
+  },
+  "liable": {
+   "class": "B",
+   "entry": "g-liability",
+   "also": [
+    "liability"
+   ]
+  },
+  "warranty": {
+   "class": "B",
+   "entry": "g-warranty"
+  },
+  "fair dealing": {
+   "class": "B",
+   "entry": "g-fair-dealing"
+  },
+  "consumer guarantee": {
+   "class": "B",
+   "entry": "g-consumer-guarantee"
+  },
+  "determination": {
+   "class": "B",
+   "entry": "g-determination"
+  },
+  "interim order": {
+   "class": "B",
+   "entry": "g-interim-order",
+   "also": [
+    "interim orders"
+   ]
+  },
+  "regulator": {
+   "class": "B",
+   "entry": "g-regulator",
+   "also": [
+    "regulators"
+   ]
+  },
+  "bond": {
+   "class": "B",
+   "entry": "g-bond"
+  },
+  "interests of justice": {
+   "class": "B",
+   "entry": "g-interests-of-justice"
+  },
+  "administration orders": {
+   "class": "B",
+   "entry": "g-administration-order"
+  },
+  "vacant possession": {
+   "class": "B",
+   "entry": "g-vacant-possession"
+  },
+  "notice to vacate": {
+   "class": "B",
+   "entry": "g-notice-to-vacate"
+  },
+  "strata schemes": {
+   "class": "B",
+   "entry": "g-strata-scheme"
+  },
+  "tabled": {
+   "class": "B",
+   "entry": "g-tabled"
+  },
+  "lapses": {
+   "class": "B",
+   "entry": "g-lapse"
+  },
+  "the schedule": {
+   "class": "B",
+   "entry": "g-schedule"
+  },
+  "dismisses": {
+   "class": "B",
+   "entry": "g-dismiss"
+  },
+  "multi-factor authentication": {
+   "class": "B",
+   "entry": "g-multi-factor-authentication"
+  },
+  "breadcrumb": {
+   "class": "B",
+   "entry": "g-breadcrumb-links"
+  },
+  "as soon as practicable": {
+   "class": "B",
+   "entry": "g-as-soon-as-practicable"
+  },
+  "rehearing": {
+   "class": "B",
+   "entry": "g-rehearing",
+   "also": [
+    "reheard"
+   ]
+  },
+  "cognitive fatigue": {
+   "class": "B",
+   "entry": "g-cognitive-fatigue"
+  },
+  "neurodivergent": {
+   "class": "B",
+   "entry": "g-neurodivergent"
+  },
+  "assistive technology": {
+   "class": "B",
+   "entry": "g-assistive-technology"
+  },
+  "repository": {
+   "class": "B",
+   "entry": "g-repository",
+   "also": [
+    "repositories"
+   ]
+  },
+  "aggregate reports": {
+   "class": "A",
+   "near": "add everyone’s visits together"
+  },
+  "re-identify": {
+   "class": "A",
+   "near": "work out who a visitor is"
+  },
+  "de-identify": {
+   "class": "A",
+   "near": "remove the details that show it is about you"
+  },
+  "operating system": {
+   "class": "A",
+   "near": "such as Windows or iOS",
+   "pages": [
+    "/legal/"
+   ]
+  },
+  "device type": {
+   "class": "A",
+   "near": "phone, tablet or computer",
+   "pages": [
+    "/legal/"
+   ]
+  },
+  "legal basis": {
+   "class": "A",
+   "near": "what allows analytics"
+  },
+  "data protection authority": {
+   "class": "A",
+   "near": "the privacy regulator"
+  },
+  "digital signature": {
+   "class": "A",
+   "near": "can tell it came from"
+  },
+  "non-exclusive jurisdiction": {
+   "class": "A",
+   "near": "Other courts may also hear them"
+  },
+  "turnover": {
+   "class": "B",
+   "entry": "g-turnover"
+  },
+  "express": {
+   "class": "A",
+   "near": "stated outright",
+   "pages": [
+    "/legal/"
+   ]
+  },
+  "legal entity": {
+   "class": "A",
+   "near": "such as a company"
+  },
+  "cognitive load": {
+   "class": "B",
+   "entry": "g-cognitive-load"
+  },
+  "different property": {
+   "class": "A",
+   "near": "each separate collection of data"
+  }
+ },
+ "senses": {
+  "IP": {
+   "only_in": {
+    "IP address": "g-ip-address",
+    "IP Australia": "g-ip-australia",
+    "Intellectual property (IP)": "g-intellectual-property-ip"
+   }
+  }
+ },
+ "reading": {
+  "limit": 9,
+  "summaries": {
+   "/position/#design": {
+    "by": "design-evidence-plain",
+    "covers": "The research the design rests on: two kinds of difficulty, which one LightKey reduces, and the two standards it follows.",
+    "why": "The main text of this section is plain. The harder sentences sit under Evidence and sources and cite the research by name. A plain paragraph opens that drawer. Added to the web page only."
+   },
+   "/position/#short:Legibility is not optional. It is infrastructure.": {
+    "by": "action-plain",
+    "covers": "All four recommendation cards: policymakers, legal aid and advocacy, accessibility advocates, researchers.",
+    "why": "Three of the four cards are one long sentence each. A plain paragraph above them gives all four. Added to the web page only."
+   },
+   "/pathways/making-an-foi-request/#short:For reviewers UDL design rationale": {
+    "by": "udl-plain",
+    "covers": "The three principles, one example of each, and why the framework's numbering is left out.",
+    "why": "Notes for accessibility reviewers, in their vocabulary. A plain summary opens the fold."
+   }
+  },
+  "note": "A summary is recorded here only after someone has read it against the section and written down what it covers. The check measures the summary's reading level. It cannot tell whether the summary says the same thing as the section."
+ }
+}

@@ -62,7 +62,7 @@
       "description": "Australian law gives you rights. But if you cannot see the path to use them, do you really have them? A position paper on legibility as accountability infrastructure.",
       "url": "https://lightkey.org/position/",
       "datePublished": "2026-02-28",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-21",
       "inLanguage": "en-AU",
       "identifier": {
         "@type": "PropertyValue",
@@ -226,6 +226,7 @@
     color: var(--text); 
     line-height: 1.65; 
   }
+  .plain-summary { text-wrap: balance; }
   .pull-quote {
     font-family: 'Literata', Georgia, serif;
     font-size: 1.3rem; 
@@ -764,6 +765,8 @@
     .progress-bar { display: none; }
     .evidence-content { display: block !important; }
     .evidence-toggle { display: none; }
+    /* Reading aids were added to the web page after the paper was published. The PDFs stay as published. */
+    .plain-summary, .reading-aid { display: none !important; }
   }
 
   .pre-footer-meta {
@@ -1099,6 +1102,7 @@
     <div class="evidence-drawer">
       <button class="evidence-toggle" data-on-click="toggleEvidence" aria-expanded="false"><span class="chevron">▶</span> Evidence &amp; sources</button>
       <div class="evidence-content">
+        <p class="plain-summary" id="design-evidence-plain">In plain words: research on learning separates two kinds of difficulty. One comes from the subject itself. The other comes from how the subject is presented. LightKey leaves the first alone and cuts the second. It also follows the web accessibility guidelines and the idea of designing for as many people as possible.</p>
         <p>Cognitive load theory (<a href="https://doi.org/10.1023/A:1022193728205" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Sweller, van Merriënboer and Paas, 1998</a>) distinguishes intrinsic load (inherent complexity) from extraneous load (poor presentation). LightKey reduces extraneous load while preserving intrinsic complexity.</p>
         <p><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Web Content Accessibility Guidelines (WCAG) 2.2</a>, particularly the "understandable" principle, provides the accessibility foundation. Universal design aims for designs that as many people as possible can use, without needing changes.</p>
         <cite><a href="https://design.ncsu.edu/research/center-for-universal-design/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Center for Universal Design principles</a>; <a href="https://www.sciencedirect.com/science/article/abs/pii/0364021388900237" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Sweller (1988)</a>; <a href="https://doi.org/10.1023/A:1022193728205" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Sweller, van Merriënboer &amp; Paas (1998)</a>; Sweller, Ayres &amp; Kalyuga (2011); <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">WCAG 2.2</a>.</cite>
@@ -1161,6 +1165,7 @@
   <div class="spread-inner">
     <div class="section-label label-keystone">What needs to happen · Action</div>
     <h2><strong>Legibility is not optional. It is infrastructure.</strong></h2>
+    <p class="lead plain-summary" id="action-plain">In plain words: governments should make agencies publish clear guides next to the law. Legal aid services should give people a guide when they first ask for help. Access to justice should mean people can follow the process, not just get into the courtroom. Researchers should study whether clearer guides lead more people to use their rights. They should also check how many of the extra complaints have good grounds.</p>
     <div class="cta-grid">
       <div class="cta-card"><h3>Policymakers</h3><p>Require agencies to publish navigable pathway guides alongside legislation — not as PDFs buried in footers, but as structured, accessible resources.</p></div>
       <div class="cta-card"><h3>Legal aid &amp; advocacy</h3><p>Build legibility into intake. Clients should arrive with orientation, not just distress. Pathway guides and legal advice work together.</p></div>
@@ -1176,6 +1181,7 @@
   <section class="pre-footer-meta" aria-label="Citation and licence">
     <p class="meta-text" data-version-history><strong>Correction, 6 December 2026 (Version 1.2).</strong> An earlier version said a late agency faces no practical consequence; it can no longer charge for the request. It also described two studies as showing more than they do, and named the Australian Law Reform Commission as a source it did not cite. <a href="/corrections/#2026-12-06">All corrections</a>.</p>
     <p class="meta-text"><strong>Cite as:</strong> <span data-version="lightkey-position-paper" data-cite="aglc">Jayden Spudvilas-Powell, <em>When the Pathway Is the Barrier: A Position Paper from LightKey</em> (Position Paper, Version 1.2, Zenodo, 2026) &lt;https://doi.org/10.5281/zenodo.18814593&gt;.</span></p>
+    <p class="meta-text reading-aid" data-version-history><strong>Reading aid, 21&nbsp;December 2026.</strong> Two paragraphs that start &ldquo;In plain words&rdquo; were added to this web page. One sums up the research behind the design. The other sums up the four recommendations. They are not in the PDF versions.</p>
     <p class="meta-text"><strong>Licence:</strong> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">CC BY 4.0</a>. Not legal advice.</p>
   </section>
 </section>

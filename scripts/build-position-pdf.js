@@ -41,6 +41,8 @@ const SITE = {
     :root .pos-cover__meta { position: absolute; left: 0; right: 0; bottom: 0; max-width: none; margin: 0 auto; text-align: center; }
     .pre-footer-meta { padding: 0 var(--gutter) !important; max-width: 720px; }
     html, body { background: var(--bg) !important; }
+    /* Reading aids were added to the web page after the paper was published. The PDF stays as published. */
+    .plain-summary, .reading-aid { display: none !important; }
   `,
 };
 
