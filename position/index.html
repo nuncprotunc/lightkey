@@ -62,7 +62,7 @@
       "description": "Australian law gives you rights. But if you cannot see the path to use them, do you really have them? A position paper on legibility as accountability infrastructure.",
       "url": "https://lightkey.org/position/",
       "datePublished": "2026-02-28",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-21",
       "inLanguage": "en-AU",
       "identifier": {
         "@type": "PropertyValue",
@@ -226,6 +226,7 @@
     color: var(--text); 
     line-height: 1.65; 
   }
+  .plain-summary { text-wrap: balance; }
   .pull-quote {
     font-family: 'Literata', Georgia, serif;
     font-size: 1.3rem; 
@@ -764,6 +765,8 @@
     .progress-bar { display: none; }
     .evidence-content { display: block !important; }
     .evidence-toggle { display: none; }
+    /* Reading aids were added to the web page after the paper was published. The PDFs stay as published. */
+    .plain-summary, .reading-aid { display: none !important; }
   }
 
   .pre-footer-meta {
@@ -1069,7 +1072,7 @@
   <div class="spread-inner">
     <div class="section-label label-teal">How LightKey works · Design</div>
     <h2><strong>Complexity stays. Overwhelm doesn't.</strong></h2>
-    <p class="lead">Government processes are genuinely complex. Multiple pathways. Deadlines that shift. Decisions that depend on someone's judgement. LightKey does not hide this complexity. It makes it navigable.</p>
+    <p class="lead" id="design-plain">Government processes are genuinely complex. Multiple pathways. Deadlines that shift. Decisions that depend on someone's judgement. LightKey does not hide this complexity. It makes it navigable.</p>
     <div class="pathway-row" style="margin-bottom:calc(3rem - 22px);" tabindex="0" role="region" aria-label="The pathway, step by step">
       <div class="pw-step pw-teal">
         <span class="pw-label">Identify <br>your right</span>
@@ -1161,6 +1164,7 @@
   <div class="spread-inner">
     <div class="section-label label-keystone">What needs to happen · Action</div>
     <h2><strong>Legibility is not optional. It is infrastructure.</strong></h2>
+    <p class="lead plain-summary" id="action-plain">In plain words: agencies should publish clear step-by-step guides beside the law. Legal aid services should hand people a guide when they first ask for help. And access to justice should mean people can understand the process, not just get in the door.</p>
     <div class="cta-grid">
       <div class="cta-card"><h3>Policymakers</h3><p>Require agencies to publish navigable pathway guides alongside legislation — not as PDFs buried in footers, but as structured, accessible resources.</p></div>
       <div class="cta-card"><h3>Legal aid &amp; advocacy</h3><p>Build legibility into intake. Clients should arrive with orientation, not just distress. Pathway guides and legal advice work together.</p></div>
@@ -1176,6 +1180,7 @@
   <section class="pre-footer-meta" aria-label="Citation and licence">
     <p class="meta-text" data-version-history><strong>Correction, 6 December 2026 (Version 1.2).</strong> An earlier version said a late agency faces no practical consequence; it can no longer charge for the request. It also described two studies as showing more than they do, and named the Australian Law Reform Commission as a source it did not cite. <a href="/corrections/#2026-12-06">All corrections</a>.</p>
     <p class="meta-text"><strong>Cite as:</strong> <span data-version="lightkey-position-paper" data-cite="aglc">Jayden Spudvilas-Powell, <em>When the Pathway Is the Barrier: A Position Paper from LightKey</em> (Position Paper, Version 1.2, Zenodo, 2026) &lt;https://doi.org/10.5281/zenodo.18814593&gt;.</span></p>
+    <p class="meta-text reading-aid" data-version-history><strong>Reading aid, 21&nbsp;December 2026.</strong> The paragraph that starts &ldquo;In plain words&rdquo; was added to this web page to sum up the recommendations. It is not in the PDF versions.</p>
     <p class="meta-text"><strong>Licence:</strong> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">CC BY 4.0</a>. Not legal advice.</p>
   </section>
 </section>
