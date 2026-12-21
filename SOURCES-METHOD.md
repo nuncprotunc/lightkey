@@ -1,0 +1,85 @@
+# Sources register and link watch: method
+
+Internal notes on how LightKey records the official pages its pathways rely on, and how it watches them. This explains what the records can and can't show. It is not a published study.
+
+## What is recorded
+
+**The population.** The population is the outside pages cited in the Sources lists of LightKey's pathways (`ol.jx-src` and `ol.trb-src`). Each one is entered in `sources.json` under a permanent ID (`lk-0001` and so on). The ID stays the same when the page's address changes. The first 215 entries, recorded on 21 and 22 December 2026, are the **baseline cohort** (`"cohort": "baseline-2026-12"`). Any source added later records the date it was added as its cohort. GlassCase and jayspudvilas.com keep their own records in their own repositories, and every observation line names its site.
+
+This is **not** a sample of government websites. It is the set of pages one guide chose to cite, which brings two biases:
+
+- **Survivorship.** Every page existed and was judged useful when LightKey cited it.
+- **Selection.** It leans towards the jurisdictions and processes LightKey covers.
+
+Findings describe how stable the official sources behind an independent legal guide are. They don't describe how well agencies maintain their websites.
+
+**Each source records:**
+
+- title, publisher, jurisdiction and kind of authority (legislation, regulator guidance, tribunal or court guidance, government guidance, non-government service)
+- every address it has had, with dates and the reason for each change (`urls`)
+- the pages that cite it, and the rules in `rules.json` it supports (`rules`)
+- its role and risk level
+- two separate statuses, described next
+
+**Availability and accuracy are kept apart.**
+
+- *Availability* is what the link watch sees. It is in `link-status.json` and the observation files.
+- *Substantive verification* (`substantive`) is whether a person has checked that the page still supports what LightKey says, when they checked it and how.
+
+A successful automated check never changes `substantive`. A page can be available and out of date.
+
+**Risk.** Each source's role (`apply`, `rule`, `contact` or `explain`) sets its risk:
+
+- *High:* forms and how to apply (`apply`), deadlines, fees and review rights (`rule`)
+- *Medium:* contact details (`contact`)
+- *Low:* background explanation (`explain`)
+
+Roles were first set from keywords in the address and title (`"role_set_by": "keywords"`). They are confirmed by hand as each source is reviewed, starting with the high-risk ones.
+
+**Propositions.** The legal propositions themselves (a time limit, who must act, what starts the clock, the law and section) live in `rules.json`, the existing rules register. A source links to the rules it supports, so one source can support several propositions and only the affected ones need re-checking when it changes. Mapping is being done incrementally, high-risk sources first.
+
+## How pages are watched
+
+- **When.** GitHub Actions runs `scripts/link-watch.py` weekly, at about 5:47 am on Tuesday, Melbourne time. It also runs on every pull request that changes a page, checking only the links on the changed pages.
+- **How it identifies itself.** It names itself (`LinkWatch/1.0` with a link to the legal page), reads only public pages and follows robots.txt.
+- **What it never reads.** It never reads the NSW or ACT legislation registers, ParlInfo, LinkedIn or Jade. Those are checked by hand.
+- **Refusals.** A site that refuses is recorded as refusing. The checker never retries in disguise and never works around an access control.
+
+**Classes.** Every observation gets one class:
+
+| Class | Meaning |
+|---|---|
+| available | opened at the cited address |
+| redirected, verified | redirected to the same page, or a DOI that resolved |
+| redirected, review required | now at another address: update the link |
+| confirmed unavailable | 404 or 410, the site's address is gone, the site sends it to its home page, or the page says "not found" |
+| automated access refused | 401, 403, 429 or 999, robots.txt, or a bot-check page |
+| authentication required | the page now asks for a sign-in, even if it answers 200 |
+| temporary failure | a timeout, a 5xx error or a dropped connection |
+| domain-level outage | the site's own home page failed too. Recorded once in `incidents.jsonl` with the number of links affected, so one outage is never counted as many failures |
+| unverified | not read by the automated check (a site checked by hand only) |
+| title changed, review required | opened, but the title differs from the one in the register |
+| substantive change detected | the wording fingerprint of a high-risk page changed |
+| access refused | a refusal seen by a person in a browser (for example the Magistrates' Court of Victoria answered 403 to a browser outside Australia) |
+
+**The cause of a refusal is not inferred.** The observation records which service answered (`server`, for example Akamai), where the headers say so. That names the service, not the rule that triggered the refusal. A refusal from a cloud machine might be a location block, a block on data-centre networks or something else.
+
+**Wording fingerprints.** For high-risk pages the checker keeps a 16-character code made from the page's main content. It leaves out navigation, scripts, cookie banners and "last updated" stamps, and ignores case, spacing and punctuation. Only the code is kept, never the page. A change of words or numbers changes the code, and that is recorded for a person to review. A fingerprint can't tell a substantive change from a reworded sentence, so a person judges that. Nothing ever rewrites LightKey's guidance automatically.
+
+## The history
+
+- **Append-only files.** Every saving run adds one line per link to `observations/<year>.jsonl`. Unreadable and failed links are included, because a missing observation is itself recorded, never skipped or filled in from an earlier result. Whole-site outages go to `observations/incidents.jsonl`.
+- **Never rewritten.** The files are only ever added to and are committed to the repository, so they survive workflow reruns and the expiry of CI artifacts.
+- **Hand checks.** Checks done by hand in a browser are recorded in `links-by-hand.json`, with the date and result, and noted as browser observations. They are kept separate from automated observations so the two methods can be compared.
+- **Replacing a source's address.** Add a new entry to its `urls`. Set `until` and `reason` on the old one, and record whether the replacement supports the same proposition. Never delete the old address. A source that is no longer cited is marked `retired` with a date and reason, not deleted. The register's own history is in git.
+
+## Exporting
+
+`python3 scripts/sources.py --export` writes `sources.csv` (one row per source, with its previous addresses) and `observations.csv` (every observation). The exports aren't committed: they can be rebuilt from the JSON at any time.
+
+## Changes to this method
+
+- **22 December 2026.** First version. Baseline cohort recorded. Weekly observations start with the next run.
+- **Two seeded sets start the history.**
+  - The first automated run, on 21 December 2026. It's classified as that first version of the checker saw things, so DOI redirects appear as "redirected, review required". VCAT's 404s are recorded as the domain-level outage they turned out to be.
+  - The pages Claude read in Jay's Chrome on 22 December 2026, recorded with the method "browser". Those reads are also in `links-by-hand.json`.

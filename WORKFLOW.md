@@ -304,6 +304,16 @@ Both read the pages through `scripts/page-text.js` (Playwright), so they see fol
 - **The legal page shows its latest real change above the folded history.** The line marked `data-latest-change` is a copy of the newest "do changed" entry. After adding a history entry, run `python3 scripts/check-latest-change.py --write`; the plain command fails when the two differ.
 - **Search titles say what the page covers.** The `<title>` is written for someone who has never heard of the site. The heading on the page keeps its formal name, edition and version.
 
+## Sources register and link watch (22 December 2026)
+
+- **What it is.** `sources.json` is the register of every outside page the pathways cite in their Sources lists. Each source has a permanent ID, the page's own title, its publisher, its risk level and its history of addresses. `scripts/sources.py` shows each list item by its title and checks that the pages agree with the register. The checks workflow fails if they don't.
+- **Adding a source.** Add it to `sources.json` first, with the title read from the page, then run `python3 scripts/sources.py --apply`.
+- **Changing a source's address.** Add a new entry to its `urls`. Set `until` and `reason` on the old one, and record whether the new page supports the same proposition. Never delete the old address.
+- **A source no longer cited.** Mark it `retired` with a date and reason. Don't delete it.
+- **The weekly check.** `scripts/link-watch.py` runs every week and adds to `observations/`. Those files are only ever added to. Never edit or tidy them.
+- **What only a person can change.** A link check never changes a source's `substantive` status. That changes only when a person has read the page against what LightKey says, and records the date and how they checked.
+- **Method.** `SOURCES-METHOD.md` sets out the method and its limits. Update its change log when the method changes.
+
 ## Temporary notices (21 December 2026)
 
 - A notice that stops being true on a set day (a service's holiday closure, say) goes between `<!--until YYYY-MM-DD-->` and `<!--/until-->`, with `data-until="YYYY-MM-DD"` on its element. The date is the first day it no longer applies.
