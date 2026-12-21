@@ -19,6 +19,14 @@ Each link gets one state:
   python3 scripts/link-watch.py --strict        exit 1 if any link is broken (for pull requests)
   python3 scripts/link-watch.py --issue         open, update or close the "Links to check" issue (on GitHub)
 
+Every run that saves (--write) also appends one line per link to observations/<year>.jsonl, failures
+and unreadable links included, and one line per whole-site outage to observations/incidents.jsonl.
+Those files are only ever added to: they are the history (see SOURCES-METHOD.md). For pages
+sources.json marks high risk (forms, how to apply, deadlines, fees, review rights) it also keeps a
+fingerprint of the page's wording: a short code that changes when the words change. It keeps the
+code, never the page. A changed fingerprint is recorded for a person to review; it never changes a
+page and never counts as checking the page's substance.
+
 The issue is how the owner hears about a problem without any AI tool: GitHub emails the
 repository owner when it opens, and again when a new problem is added to it. It closes
 itself once every link works.
@@ -166,7 +174,47 @@ def robots_allows(url):
     return rp is None or rp.can_fetch("LinkWatch", url)
 
 
-def check(url):
+LOGIN = re.compile(r"\b(?:log ?in|sign ?in|login required|squiz matrix)\b", re.I)
+FURNITURE = re.compile(r"<(script|style|noscript|nav|header|footer|svg|template)\b.*?</\1>", re.I | re.S)
+STAMP = re.compile(r"\b(?:last (?:updated|modified|reviewed|changed)|page (?:updated|reviewed)|printed)\b[^<]{0,60}", re.I)
+
+
+def fingerprint(body):
+    """A short code for the wording of the page's main content. Navigation, scripts, cookie banners,
+    'last updated' stamps, case, spacing and punctuation are left out, so only a change of words or
+    numbers changes it. The page itself is not kept."""
+    import hashlib
+    m = re.search(r"<main\b.*?</main>", body, re.I | re.S) or re.search(r"<body\b.*?</body>", body, re.I | re.S)
+    part = FURNITURE.sub(" ", m.group(0) if m else body)
+    part = re.sub(r"<[^>]*(?:cookie|consent)[^>]*>.*?</div>", " ", part, flags=re.I | re.S)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", part))
+    text = STAMP.sub(" ", text).lower()
+    text = re.sub(r"[^\w$%]+", " ", text)
+    words = text.split()
+    return {"fp": hashlib.sha256(" ".join(words).encode()).hexdigest()[:16], "words": len(words)}
+
+
+def firewall(headers):
+    """Which service answered, where the headers say so. This names the service; it does not say why a
+    request was refused (by location, by kind of network or for some other reason)."""
+    if headers is None:
+        return None
+    h = {k.lower(): v for k, v in headers.items()}
+    server = h.get("server", "")
+    if "cf-ray" in h or "cloudflare" in server.lower():
+        return "Cloudflare"
+    if "akamai" in server.lower() or any(k.startswith("x-akamai") for k in h):
+        return "Akamai"
+    if "x-iinfo" in h or "incap" in " ".join(h.get("set-cookie", "").split()[:3]).lower():
+        return "Imperva"
+    if "x-amz-cf-id" in h:
+        return "Amazon CloudFront"
+    if "x-azure-ref" in h:
+        return "Azure Front Door"
+    return server or None
+
+
+def check(url, keep_fingerprint=False):
     out = {"url": url}
     host = urllib.parse.urlsplit(url).hostname
     if host in BY_HAND:
@@ -182,13 +230,20 @@ def check(url):
             out["final"] = r.geturl()
             kind = (r.headers.get("Content-Type") or "").split(";")[0].strip().lower()
             out["type"] = kind
+            out["server"] = firewall(r.headers)
             if "html" in kind:
-                out["title"] = title_of(r.read(400_000).decode("utf-8", "replace"))
+                body = r.read(400_000).decode("utf-8", "replace")
+                out["title"] = title_of(body)
+                if keep_fingerprint:
+                    out.update(fingerprint(body))
     except urllib.error.HTTPError as e:
         out["code"] = e.code
         out["final"] = e.geturl() or url
+        out["server"] = firewall(e.headers)
         if e.code in (404, 410):
             out.update(state="broken", why=f"the site answered {e.code} (page not found)")
+        elif e.code == 401:
+            out.update(state="login", why="the site asks for a sign-in (401)")
         else:
             out.update(state="unread", why=f"the site answered {e.code}")
     except urllib.error.URLError as e:
@@ -211,7 +266,9 @@ def check(url):
     if "state" in out:
         return out
     final, title = out["final"], out.get("title", "")
-    if title and CHALLENGE.search(title):
+    if title and LOGIN.search(title) or re.search(r"/(?:login|signin|sign-in)\b", urllib.parse.urlsplit(final).path, re.I):
+        out.update(state="login", why=f"the page now asks for a sign-in (\"{title}\")")
+    elif title and CHALLENGE.search(title):
         out.update(state="unread", why=f"the site showed a check for automated visitors (\"{title}\")")
     elif title and NOT_FOUND.search(title):
         out.update(state="broken", why=f"the page says \"{title}\"")
@@ -230,7 +287,7 @@ def check(url):
     return out
 
 
-def read(urls):
+def read(urls, high=frozenset()):
     by_host = {}
     for url in urls:
         by_host.setdefault(urllib.parse.urlsplit(url).hostname, []).append(url)
@@ -240,7 +297,7 @@ def read(urls):
         for i, url in enumerate(host_urls):
             if i:
                 time.sleep(PAUSE)
-            results.append(check(url))
+            results.append(check(url, url in high))
         # If a site's own home page is "not found" too, the site is down (VCAT was, overnight on
         # 21 December 2026): its 404s say nothing about our links, so they count as unread this week.
         if any(r.get("state") == "broken" and r.get("code") in (404, 410) for r in results):
@@ -253,7 +310,8 @@ def read(urls):
             if home.get("state") not in ("ok", "moved"):
                 for r in results:
                     if r.get("state") == "broken":
-                        r.update(state="unread", why="the whole site was down: even its home page was not found")
+                        r.update(state="unread", outage=True,
+                                 why="the whole site was down: even its home page was not found")
         return results
 
     results = {}
@@ -262,6 +320,48 @@ def read(urls):
             for r in batch:
                 results[r["url"]] = r
     return results
+
+
+CLASSES = {  # what each observation is called in observations/*.jsonl (SOURCES-METHOD.md explains each)
+    "available", "redirected, verified", "redirected, review required", "confirmed unavailable",
+    "automated access refused", "authentication required", "temporary failure", "domain-level outage",
+    "unverified", "title changed, review required", "substantive change detected",
+    "access refused"}    # the last one is for a refusal seen in a browser, by a person, not by this script
+
+
+def classify(r):
+    state, why = r.get("state"), r.get("why", "")
+    if state == "ok":
+        if r.get("fp_changed"):
+            return "substantive change detected"
+        return "redirected, verified" if r.get("hops") else "available"
+    if state == "moved":
+        return "redirected, review required"
+    if state == "broken":
+        return "confirmed unavailable"
+    if state == "login":
+        return "authentication required"
+    if state == "changed":
+        return "title changed, review required"
+    if state == "hand":
+        return "unverified"
+    if r.get("outage"):
+        return "domain-level outage"
+    if re.search(r"\b(401|403|429|999)\b|robots|automated visitors", why):
+        return "automated access refused"
+    return "temporary failure"
+
+
+def register():
+    """sources.json by address: every address a source has had, mapped to its permanent ID."""
+    if not SOURCES.exists():
+        return {}
+    by_url = {}
+    for sid, e in json.loads(SOURCES.read_text()).get("sources", {}).items():
+        for u in [e.get("url")] + [h.get("url") for h in e.get("urls", [])]:
+            if u:
+                by_url[u] = {**e, "id": sid}
+    return by_url
 
 
 def compare_titles(results, recorded):
@@ -295,7 +395,7 @@ def problems(links, today):
     now = datetime.date.fromisoformat(today)
     for url, r in sorted(links.items()):
         state, since = r.get("state"), r.get("since", today)
-        if state in ("broken", "moved", "changed"):
+        if state in ("broken", "login", "moved", "changed"):
             rows.append((state, url, r.get("why", ""), r.get("pages", []), since))
         elif state in ("unread", "hand"):
             last = (hand.get(url) or {}).get("checked")
@@ -312,6 +412,7 @@ def update_issue(links, today):
     what = {"broken": "Broken: the page has gone. Find where it went, or remove the link.",
             "moved": "Moved: the page has a new address. Change the link to it.",
             "changed": "Title changed: open the page and check it still says what we cite it for.",
+            "login": "Now behind a sign-in: the public can no longer open it. Find the public page, or remove the link.",
             "unread": f"Not checked for {HAND_AFTER} days or more, because the site refuses automated checks. "
                       "Open these in a browser, then record the date in links-by-hand.json."}
     open_issues = [i for i in github("GET", "/issues?state=open&per_page=100")
@@ -323,7 +424,7 @@ def update_issue(links, today):
             github("PATCH", f"/issues/{issue['number']}", {"state": "closed"})
         return
     lines = [f"@{owner} The weekly link check on {today} found {len(rows)} link{'s' if len(rows) != 1 else ''} to look at.", ""]
-    for state in ("broken", "moved", "changed", "unread"):
+    for state in ("broken", "login", "moved", "changed", "unread"):
         mine = [r for r in rows if r[0] == state]
         if not mine:
             continue
@@ -352,6 +453,29 @@ def update_issue(links, today):
                {"body": f"@{owner} {len(new)} more to look at:\n\n" + "\n".join(f"- {u}" for u in new)})
 
 
+def record_observations(results, today, method="link watch (GitHub Actions)"):
+    """Add this run to the history. One line per link, whatever happened, and one line per site that
+    was down. Never rewrites an earlier line."""
+    folder = ROOT / "observations"
+    folder.mkdir(exist_ok=True)
+    keep = ("source", "url", "class", "code", "final", "title", "fp", "fp_from", "words", "server", "why")
+    with open(folder / f"{today[:4]}.jsonl", "a", encoding="utf-8") as f:
+        for url in sorted(results):
+            r = results[url]
+            f.write(json.dumps({"date": today, "site": SITE, "method": method,
+                                **{k: r[k] for k in keep if r.get(k) is not None}}, ensure_ascii=False) + "\n")
+    down = {}
+    for r in results.values():
+        if r.get("outage"):
+            down.setdefault(urllib.parse.urlsplit(r["url"]).hostname, []).append(r["url"])
+    if down:
+        with open(folder / "incidents.jsonl", "a", encoding="utf-8") as f:
+            for host, urls in sorted(down.items()):
+                f.write(json.dumps({"date": today, "site": SITE, "host": host, "class": "domain-level outage",
+                                    "links_affected": len(urls), "method": method,
+                                    "note": "the site's own home page was not found as well"}) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--read", action="store_true", help="open the links (otherwise report from link-status.json)")
@@ -364,12 +488,25 @@ def main():
 
     today = datetime.date.today().isoformat()
     old = json.loads(STATUS.read_text()) if STATUS.exists() else {"links": {}}
-    recorded = json.loads(SOURCES.read_text()).get("sources", {}) if SOURCES.exists() else {}
+    recorded = register()
+    high = frozenset(u for u, e in recorded.items() if e.get("risk") == "high")
     links = outside_links(set(a.pages) if a.pages is not None else None)
 
     if a.read:
-        results = read(links)
+        results = read(links, high)
         compare_titles(results, recorded)
+        for url, r in results.items():
+            before = old["links"].get(url, {})
+            if r.get("fp") and before.get("fp") and r["fp"] != before["fp"]:
+                r.update(fp_changed=True, fp_before=before["fp"])
+            elif before.get("fp") and not r.get("fp"):
+                r["fp"] = before["fp"]      # not read this week: keep the last known code, marked as old
+                r["fp_from"] = before.get("fp_from", before.get("read"))
+            if r.get("fp") and "fp_from" not in r:
+                r["fp_from"] = today
+            r["class"] = classify(r)
+            if url in recorded:
+                r["source"] = recorded[url]["id"]
         for url, r in results.items():
             r["pages"] = links[url]
             before = old["links"].get(url, {})
@@ -382,7 +519,7 @@ def main():
     groups = {}
     for r in results.values():
         groups.setdefault(r.get("state", "unknown"), []).append(r)
-    order = ["broken", "moved", "changed", "unread", "hand", "ok"]
+    order = ["broken", "login", "moved", "changed", "unread", "hand", "ok"]
     lines = [f"Outside links: {len(results)} checked"
              + "".join(f", {len(groups.get(s, []))} {s}" for s in order if groups.get(s))]
     for state in order[:-2]:
@@ -410,6 +547,8 @@ def main():
         current = outside_links() if a.pages is not None else links
         keep = {u: keep[u] for u in sorted(keep) if u in current}
         STATUS.write_text(json.dumps({"read": today, "links": keep}, indent=1, ensure_ascii=False) + "\n")
+        if a.pages is None:
+            record_observations(results, today)
 
     if a.issue:
         update_issue(json.loads(STATUS.read_text())["links"], today)

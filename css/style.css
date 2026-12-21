@@ -1002,6 +1002,11 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .src-more > summary:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .src-more[open] > summary .src-more__show, .src-more:not([open]) > summary .src-more__hide { display: none; }
 .src-more > :is(.jx-src, .trb-src) { margin-top: 4px; }
+/* Each source shows the page's own title (a citation, so not in italics, which are harder to read).
+   Where a list mixes publishers, the publisher comes first in a softer colour, outside the link */
+:is(.jx-src, .trb-src) cite { font-style: normal; }
+:is(.jx-src, .trb-src) .src-pub { color: var(--text-soft); margin-right: 0.15em; }
+@media screen { :root :is(.jx-src, .trb-src) .src-pub { display: inline-block; vertical-align: top; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

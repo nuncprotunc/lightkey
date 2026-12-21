@@ -1,0 +1,1004 @@
+{
+ "https://adc.nt.gov.au/complaints/what-happens-next": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What happens next?",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://agd.nt.gov.au/attorney-general-and-justice/government-agencies-and-ntcat": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Government agencies and NTCAT",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://archives.sa.gov.au/privacy-committee/making-a-privacy-complaint": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Making a privacy complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/disputing-a-bond-claim": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Disputing a rental bond claim",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://consumeraffairs.tas.gov.au/topics/housing/renting/rental-maintenance-repairs-changes/requesting-repairs": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Request repairs to a rental property",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Office of the Information Commissioner NT",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/about-us/what-we-do": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What we do",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/complaints-and-appeals": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Complaints and appeals: overview",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/complaints-and-appeals/appeal-to-supreme-court": {
+  "checked": "2026-12-22",
+  "result": "temporary failure",
+  "title": "CHANGED: page now titled \"Referral to the Tribunal\"",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/complaints-and-appeals/complaints-to-the-information-commissioner": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Complaints to the Information Commissioner",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/complaints-and-appeals/internal-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Internal review",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/freedom-of-information/fees-and-charges": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fees and charges",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/freedom-of-information/make-an-access-application": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Make an access application",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/resources/forms": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Forms",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://infocomm.nt.gov.au/resources/guidelines/5.-privacy-protection/5-Privacy-Making-a-complaint.pdf": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Guideline 5: Privacy: making a complaint (PDF)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://make-a-privacy-complaint.ovic.vic.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Make a privacy complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://my.gov.au/en/services/living-arrangements/experiencing-crime-and-other-risks-online/what-to-do-if-things-go-wrong-online/recover-from-identity-theft-or-a-data-breach/replace-stolen-identity-documents": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Replace stolen identity documents",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://nt.gov.au/law/courts-and-tribunals/small-claims/how-to-make-a-small-claim": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to make a small claim",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://nt.gov.au/law/processes/adult-guardianship-and-orders": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Adult guardianship and orders",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://nt.gov.au/law/rights/freedom-of-information/what-happens-after-you-lodge-a-request": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What happens after you lodge a request",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-49b/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "FOI Guidelines: Section 49B",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-50/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "FOI Guidelines: Section 50",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-52/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "FOI Guidelines: Section 52",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Find and request access to information",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/freedom-of-information/for-the-public/foi-reviews/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "The FOI review process",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-1-complain-to-the-organisation/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Step 1: Complain to the organisation",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Step 2: Making a complaint to OVIC",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-3-how-ovic-handles-privacy-complaints/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Step 3: How OVIC handles privacy complaints",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://ovic.vic.gov.au/privacy/resources-for-organisations/privacy-complaints-at-ovic-guide-for-respondents/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Privacy complaints at OVIC: guide for respondents",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://sacat.sa.gov.au/applications-and-hearings/how-to-apply-to-sacat": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to apply to SACAT",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://tascat.tas.gov.au/occupational-and-disciplinary-stream/making-an-application": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Making an application: Occupational and Disciplinary Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-at-the-tribunal-once-i-lodge-an-applicationappeal-and-can-someone-represent-me": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What happens at the Tribunal once I lodge an application/appeal?",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-in-a-hearing-and-what-do-i-need-to-do-to-prepare-for-a-hearing": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What happens in a hearing and what do I need to do to prepare for a hearing?",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "ACAT home",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/__data/assets/pdf_file/0019/3004624/Practice-Note-1-of-2026-How-can-I-take-part-in-ACAT-proceedings-remotely-or-in-person.pdf": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Practice Note 1 of 2026: How can I take part in ACAT proceedings remotely or in person? (PDF)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Case types",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types/appeal-an-acat-decision": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Appeal an ACAT decision",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types/civil-disputes": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Civil disputes",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types/discrimination-cases": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Discrimination cases",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types/guardianship-and-management-of-property-cases": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Guardianship and management of property cases",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types/rental-disputes": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Rental property disputes",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/case-types/review-of-act-government-decisions": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Review of ACT Government decisions",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/conferences-and-mediation/conference-and-immediate-determination": {
+  "checked": "2026-12-22",
+  "result": "confirmed unavailable",
+  "title": "BROKEN (404)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/fees-and-forms/acat-fees": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "ACAT fees",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/general/accessibility": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Accessibility",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/general/contact-us": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Contact us",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/hearings": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Hearings",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/hearings/acat-orders": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "ACAT orders",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.acat.act.gov.au/what-to-expect/costs-or-expenses": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Costs or expenses",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.act.gov.au/directorates-and-agencies/access-act-government-information": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Access ACT Government information",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.cyber.gov.au/help-during-a-cybercrime": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Help during a cybercrime",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.cyber.gov.au/report": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Submit a report",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.environment.sa.gov.au/about-us/freedom-of-information/fees-and-charges": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fees and charges",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.equifax.com.au/eform/submit/credit-ban": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Place, Extend or Remove a ban on my Equifax credit report",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.experian.com.au/consumer/request-a-ban": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Place, extend or lift a ban on your credit report",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Complaints about breaches of privacy",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy/the-act-information-privacy-act": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "The ACT Information Privacy Act",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.hrc.act.gov.au/health": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Health Services Commissioner",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.hrc.act.gov.au/news-and-events/news/commission-to-take-on-act-privacy-commissioner-role-from-1-july-2024": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Commission to take on ACT Privacy Commissioner role from 1 July 2024",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.idcare.org/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "IDCARE",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Accessing NSW government information",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/mandatory-notification-data-breach-scheme-citizens": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Data breach information and the MNDB Scheme",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/node/2813": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fact sheet: Privacy complaints: your review rights",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/privacy/agencies/how-handle-internal-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to handle an internal review",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Making a privacy complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/resources/fact-sheet-processing-requests-personal-information": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fact sheet: Processing requests for personal information",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-review-rights-under-gipa-act": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fact sheet: Your review rights under the GIPA Act",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-right-access-government-information": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fact sheet: Your right to access government information in NSW",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ipc.nsw.gov.au/sites/default/files/2022-10/Fact_Sheet_Calculation_of_Time_and_the_GIPA_Act_October_2022.pdf": {
+  "checked": "2026-12-22",
+  "result": "confirmed unavailable",
+  "title": "BROKEN",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.magistratescourt.tas.gov.au/about_us/civil/residential_tenancy/tenants": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Rental disputes: information for tenants",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.magistratescourt.tas.gov.au/going_to_court/civil_disputes": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Civil disputes",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.mcv.vic.gov.au/civil-matters/federal-jurisdiction": {
+  "checked": "2026-12-22",
+  "result": "access refused",
+  "title": "UNREAD: 403 even in a browser outside Australia",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "OAIC home",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/oaic-annual-reports": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "OAIC annual reports",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/about-the-OAIC/our-regulatory-approach/guide-to-privacy-regulatory-action/chapter-1-privacy-complaint-handling-process": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Chapter 1: Privacy complaint handling process",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-to-make-a-freedom-of-information-request": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to make a freedom of information request",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/foi-guidelines/part-10-review-by-the-information-commissioner": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Part 10: Review by the Information Commissioner",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-4-charges-for-providing-access": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "FOI Guidelines Part 4: Charges for providing access",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/summary-of-the-freedom-of-information-review-process": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Summary of the freedom of information review process",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/what-decisions-can-the-administrative-review-tribunal-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What decisions can the Administrative Review Tribunal review?",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/government-agency-website-requirements/guide-to-the-access-of-information-page-on-an-agencys-website": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Guide to the access of information page on an agency's website",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/more-guidance/freedom-of-information-guide/part-b-key-features-of-the-freedom-of-information-act": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Part B: Key features of the Freedom of Information Act",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/how-to-access-government-information/make-a-freedom-of-information-request/what-charges-may-apply": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What charges may apply?",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/freedom-of-information/your-freedom-of-information-rights/freedom-of-information-reviews/information-commissioner-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Apply for an Information Commissioner review",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/news/media-centre/oaic-annual-report-shows-growing-demand-as-australians-engage-privacy-and-information-access-rights": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "OAIC annual report shows growing demand as Australians engage privacy and information access rights",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "APP Guidelines Chapter 1: APP 1 Open and transparent management of personal information",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/notifiable-data-breaches/about-the-notifiable-data-breaches-scheme": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "About the Notifiable Data Breaches scheme",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Part 4: Notifiable Data Breach (NDB) Scheme",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/privacy-complaints/how-we-investigate-and-resolve-your-complaint": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How we investigate and resolve your complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Before you lodge a privacy complaint with us",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/privacy-complaints/your-complaint-review-rights": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Your complaint review rights",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Small business",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act/rights-and-responsibilities": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Rights and responsibilities",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/fraud-and-your-credit-report": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fraud and your credit report",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/act-quickly-if-youre-affected-by-a-data-breach": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Act quickly if you're affected by a data breach",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/data-breach-support-and-resources": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Data breach support and resources",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/make-a-data-breach-complaint": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Make a data breach complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/respond-to-a-data-breach-notification": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Respond to a data breach notification",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/what-is-a-notifiable-data-breach": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What is a notifiable data breach?",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/employment": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Employment",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/statutory-tort-for-serious-invasions-of-privacy": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Statutory tort for serious invasions of privacy",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Office of the Information Commissioner Queensland",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to access information from Queensland government",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to make a privacy complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/community/qld-data-breach-scheme": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What is Queensland's data breach scheme",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/community/rti-internal-external-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "RTI review rights",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/government/privacy/privacy-complaints": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Privacy complaints",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/government/right-to-information/assess-new-rti-application": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Assessing a new RTI application",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/government/right-to-information/internal-external-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Internal and external review",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/guidelines/for-community-members/Information-sheets-privacy-principles/what-to-expect-when-you-bring-a-privacy-complaint-to-oic-a-guide-for-complainants": {
+  "checked": "2026-12-22",
+  "result": "confirmed unavailable",
+  "title": "BROKEN: replaced by /community/how-to-make-a-privacy-complaint \"How to make a privacy complaint\" (has the QCAT referral and 20 business days)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.oic.qld.gov.au/library/articles/Information-for-complainants-on-settlement-proposals": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Information for complainants on settlement proposals",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.act.gov.au/accountability-and-oversight/freedom-of-information/foi-complaints-and-reviews": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "FOI complaints and reviews",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.act.gov.au/accountability-and-oversight/freedom-of-information/how-to-access-government-information": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to access government information",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.act.gov.au/improving-the-act/freedom-of-information/access-government-information": {
+  "checked": "2026-12-22",
+  "result": "confirmed unavailable",
+  "title": "BROKEN: redirects to comomb.squiz.cloud (a CMS host that does not resolve). Working page: /accountability-and-oversight/freedom-of-information/how-to-access-government-information \"How to access government information\"",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.sa.gov.au/freedom-of-information/request-an-external-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Request an external review",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Ombudsman Tasmania",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Personal information protection complaints",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints/pipp-complaint-process": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "PIPP complaint process",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/contact": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Contact",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/personal-information-protection": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Personal information protection complaints",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/right-to-information": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Right to Information (RTI)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/right-to-information/right-to-information-faqs": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Right to Information FAQs",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.ombudsman.tas.gov.au/right-to-information/rti": {
+  "checked": "2026-12-22",
+  "result": "confirmed unavailable",
+  "title": "BROKEN (404)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.passports.gov.au/data-breaches": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Data breaches",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Queensland Civil and Administrative Tribunal",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/about-qcat/contact-us": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Contact us",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/about-qcat/contact-us/QCATEnquiries": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "QCAT Enquiries",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/applications": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Applications",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/applications/civil-dispute-process/preparing-for-proceeding": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Preparing for proceedings",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/consumers-traders-and-businesses/consumer-and-trader-dispute-process/consumer-and-trader-disputes": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Consumer and trader disputes",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/debt-disputes/debt-dispute-process": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Minor debt disputes",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Decision-making for adults with impaired capacity",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity/make-an-application/qcat-applications/appointment-1/appoint-a-guardian-or-administrator-or-both/form-10-application-checklist": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Form 10: Application process",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/non-urgent-tenancy-dispute/non-urgent-tenancy-dispute": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Non-urgent tenancy dispute",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/urgent-tenancy-dispute/urgent-tenancy-dispute": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Urgent tenancy dispute",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/review-of-government-agency-decisions/review-of-government-agency-decisions/review-decisions/other/other-review-matters": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Other review matters",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/right-to-information/preparing-for-proceedings": {
+  "checked": "2026-12-22",
+  "result": "redirected, review required",
+  "title": "MOVED to the civil disputes page: check",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Right to information and privacy complaints",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters/right-to-information-and-privacy/appeal-a-right-to-information-or-privacy-complaint-decision/appeal-a-right-to-information-or-privacy-complaint-decision": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Appeal a right to information or privacy complaint decision",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/going-to-the-tribunal": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Going to the tribunal",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/qcat-decisions/appealing-a-decision/appealing-a-qcat-decision": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Appealing a QCAT decision",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/qcat-decisions/decisions-by-default": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Decisions by default",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/resources/faqs": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Frequently asked questions",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/resources/forms/forms-general": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Forms: general",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.qcat.qld.gov.au/resources/request-reasons-for-a-decision": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Request reasons for a decision",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.rti.qld.gov.au/fees-and-charges": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fees and charges",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.scamwatch.gov.au/report-a-scam": {
+  "checked": "2026-12-22",
+  "result": "temporary failure",
+  "title": "UNREAD (connection reset from this network)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.scamwatch.gov.au/stop-check-protect": {
+  "checked": "2026-12-22",
+  "result": "temporary failure",
+  "title": "UNREAD (connection reset from this network)",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.servicesaustralia.gov.au/how-you-can-protect-your-personal-information-after-data-breach": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How you can protect your personal information after a data breach",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.talefin.com/consumer-portal/consumer-support": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Consumer Support",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "TASCAT home",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/administrative-stream": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Administrative Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/anti-discrimination": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Anti-Discrimination Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/civil-consumer/contact-us": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Contact us: Civil and Consumer Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/civil-consumer/making-an-application/types-of-applications": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Types of applications: Civil and Consumer Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/civil-consumer/what-happens-after-the-hearing": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "What happens after the hearing: Civil and Consumer Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/contact": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Contact",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/guardianship/new_fee_structure": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fees charged by the Tribunal: Guardianship Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/guardianship/process": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Making an application: Guardianship Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/health-practitioners/contact": {
+  "checked": "2026-12-22",
+  "result": "confirmed unavailable",
+  "title": "BROKEN: now behind a staff login",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.tascat.tas.gov.au/resource-and-planning/fees": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Fees: Resource and Planning Stream",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.wa.gov.au/government/privacy-and-responsible-information-sharing": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Privacy and Responsible Information Sharing",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.wa.gov.au/organisation/law-almanac/state-tribunals-boards-and-trusts": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "State tribunals, boards and trusts",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/apply-oic-wa-foi-external-review": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Apply to OIC WA for an FOI external review",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-timeframes-and-cost-office-of-the-information-commissioner": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "FOI timeframes and cost",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "How to make a privacy complaint",
+  "method": "browser (Claude in Chrome)"
+ },
+ "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/review-of-agency-decisions-office-of-the-information-commissioner": {
+  "checked": "2026-12-22",
+  "result": "available",
+  "title": "Review of agency decisions",
+  "method": "browser (Claude in Chrome)"
+ }
+}
