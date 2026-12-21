@@ -7358,8 +7358,16 @@
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "place": "qld",
-     "claim": "Directions hearings do not use this process.",
+     "claim": "Directions and guardianship hearings do not use this process; other parties are expected to attend in person.",
      "quote": "if the proceeding is a directions hearing or a guardianship hearing, you do not need to use this process",
+     "read": "2026-12-22",
+     "read_by": "browser (Claude in Chrome, Jay's computer)"
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "qld",
+     "claim": "Parties are expected to attend in person unless QCAT gives permission.",
+     "quote": "parties are expected to attend the tribunal in person to present their case",
      "read": "2026-12-22",
      "read_by": "browser (Claude in Chrome, Jay's computer)"
     }
@@ -7444,12 +7452,14 @@
    "lightkey_follows": "lk-0217, attributed to QCAT's application page and not presented as a rule. The longer period satisfies both pages. The page also says to apply as soon as possible.",
    "law": "No statute, rule or practice direction found that sets either period. Practice Direction No. 10 of 2022 (lk-0219) sets none, from a model's summary; not read in full.",
    "likely_explanation": "Not established. Most likely the three-day figure dates from at least 2014 and was carried into the 2023 page when the current application process took over: the fact sheet is a 2014 version citing a practice direction that Practice Direction No. 10 of 2022 lists among those it revokes, and the 2023 page links to the newer application page.",
-   "contacted": false,
+   "contacted": true,
    "note": "Neither page is unavailable or changed, so the link watch and the wording fingerprints cannot see this. Both pages are high risk, so a change to either will be flagged as a substantive change.",
    "raised": {
-    "with": "QCAT Registry (enquiries@qcat.qld.gov.au), drafted for Jay on 22 December 2026",
-    "sent": null,
-    "reply": null
+    "with": "QCAT Registry, through the QCAT general enquiry form",
+    "sent": "2026-12-21 23:52 Taipei (2026-12-22 01:52 Brisbane), by Jay",
+    "reference": null,
+    "reply": null,
+    "record": "Google Drive, 0710 GlassCase-Private: '2026-12-22 QCAT enquiry - phone attendance timeframes (LightKey)', with screenshots of the form and the confirmation"
    }
   }
  }
