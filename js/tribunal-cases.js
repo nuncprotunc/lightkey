@@ -38,7 +38,7 @@
   }
 
   // Keep the state in the address as ?s=, so a shared link or a printout opens on it.
-  // An old case link (?case=, ?issue=, #case-…) is tidied away: the topic stays off the address.
+  // A case link (#case-…, or the older ?case= and ?issue=) is tidied away: the topic stays off the address.
   function keep(v) {
     if (!history.replaceState) return;
     try {
@@ -71,18 +71,23 @@
   // Where to start: a state in the hash or the address, else the last one picked
   var url = new URL(location.href);
   var hash = url.hash.slice(1);
-  var old = /^case-([a-z]+)-([a-z]+)/.exec(hash);
+  // A link can open the page on a kind of case: #case-privacy, or the older #case-vic-privacy.
+  // A browser never sends the part after # to a server, so the topic is in no request.
+  // Our own links must use this form, never ?case=, which is sent (scripts/check-tribunal-cases.js).
+  var link = /^case-(?:([a-z]+)-)?([a-z]+)/.exec(hash);
+  var linkState = link && names[link[1]] ? link[1] : '';
+  var linkTopic = link ? (linkState || !link[1] ? link[2] : link[1]) : '';
   var start = names[hash] ? hash : url.searchParams.get('s');
-  if (!names[start] && old) start = old[1];
+  if (!names[start] && linkState) start = linkState;
   if (!names[start]) { try { start = localStorage.getItem('lightkey-state'); } catch (e) { start = ''; } }
   if (names[start]) document.getElementById('st-' + start).checked = true;
-  // An old shared case link opens on its topic
-  var topic = url.searchParams.get('case') || (old && old[2]);
+  // A case link opens on its topic. ?case= is read so links shared before 21 December 2026 still work.
+  var topic = linkTopic || url.searchParams.get('case');
   var topicRadio = topic && document.getElementById('c-' + topic);
   if (topicRadio) topicRadio.checked = true;
-  // A fresh visit keeps the clean address. A state that was asked for, or an old case link, is kept as ?s=.
+  // A fresh visit keeps the clean address. A state that was asked for, or a case link, is kept as ?s=.
   var cur = checked('trb-state');
-  if (cur && (names[start] || url.searchParams.has('case') || url.searchParams.has('issue'))) keep(cur);
+  if (cur && (names[start] || link || url.searchParams.has('case') || url.searchParams.has('issue'))) keep(cur);
 
   main.querySelectorAll('input[name="trb-state"]').forEach(function (r) {
     r.addEventListener('change', function () { if (r.checked) pickState(r.value, true); });
