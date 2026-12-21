@@ -1,0 +1,4680 @@
+{
+ "read": "2026-12-21",
+ "links": {
+  "https://adc.nt.gov.au/complaints/what-happens-next": {
+   "url": "https://adc.nt.gov.au/complaints/what-happens-next",
+   "code": 403,
+   "final": "https://adc.nt.gov.au/complaints/what-happens-next",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://agd.nt.gov.au/attorney-general-and-justice/government-agencies-and-ntcat": {
+   "url": "https://agd.nt.gov.au/attorney-general-and-justice/government-agencies-and-ntcat",
+   "code": 403,
+   "final": "https://agd.nt.gov.au/attorney-general-and-justice/government-agencies-and-ntcat",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://archives.sa.gov.au/privacy-committee/making-a-privacy-complaint": {
+   "url": "https://archives.sa.gov.au/privacy-committee/making-a-privacy-complaint",
+   "code": 200,
+   "final": "https://archives.sa.gov.au/privacy-committee/making-a-privacy-complaint",
+   "type": "text/html",
+   "title": "Making a Privacy Complaint | State Records of South Australia",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://auspost.com.au/cybersecurityincident": {
+   "url": "https://auspost.com.au/cybersecurityincident",
+   "code": 200,
+   "final": "https://auspost.com.au/cybersecurityincident",
+   "type": "text/html",
+   "title": "Cyber security incident | Australia Post",
+   "state": "ok",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://cloud.google.com/terms/data-processing-addendum/": {
+   "url": "https://cloud.google.com/terms/data-processing-addendum/",
+   "code": 200,
+   "final": "https://cloud.google.com/terms/data-processing-addendum/",
+   "type": "text/html",
+   "title": "Cloud Data Processing Addendum | Google Cloud",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/disputing-a-bond-claim": {
+   "url": "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/disputing-a-bond-claim",
+   "code": 403,
+   "final": "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/disputing-a-bond-claim",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://consumeraffairs.tas.gov.au/topics/housing/renting/rental-maintenance-repairs-changes/requesting-repairs": {
+   "url": "https://consumeraffairs.tas.gov.au/topics/housing/renting/rental-maintenance-repairs-changes/requesting-repairs",
+   "code": 403,
+   "final": "https://consumeraffairs.tas.gov.au/topics/housing/renting/rental-maintenance-repairs-changes/requesting-repairs",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://creativecommons.org/licenses/by/4.0/": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": 200,
+   "final": "https://creativecommons.org/licenses/by/4.0/",
+   "type": "text/html",
+   "title": "Deed - Attribution 4.0 International - Creative Commons",
+   "state": "ok",
+   "pages": [
+    "legal/index.html",
+    "pathways/after-a-data-breach/index.html",
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html",
+    "pathways/making-an-foi-request/index.html",
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://design.ncsu.edu/research/center-for-universal-design/": {
+   "url": "https://design.ncsu.edu/research/center-for-universal-design/",
+   "code": 200,
+   "final": "https://design.ncsu.edu/research/center-for-universal-design/",
+   "type": "text/html",
+   "title": "Center for Universal Design | College of Design",
+   "state": "ok",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://developer.mozilla.org/en-US/observatory/analyze?host=lightkey.org": {
+   "url": "https://developer.mozilla.org/en-US/observatory/analyze?host=lightkey.org",
+   "code": 200,
+   "final": "https://developer.mozilla.org/en-US/observatory/analyze?host=lightkey.org",
+   "type": "text/html",
+   "title": "Scan results - HTTP Observatory | MDN",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.1023/A:1022193728205": {
+   "url": "https://doi.org/10.1023/A:1022193728205",
+   "code": 200,
+   "final": "https://link.springer.com/article/10.1023/A:1022193728205?error=cookies_not_supported&code=738581b3-ec23-462d-80b4-4dc9257a5eae",
+   "type": "text/html",
+   "title": "Cognitive Architecture and Instructional Design | Educational Psychology Review | Springer Nature Link",
+   "hops": [
+    [
+     302,
+     "https://link.springer.com/10.1023/A:1022193728205"
+    ],
+    [
+     301,
+     "https://link.springer.com/article/10.1023/A:1022193728205"
+    ],
+    [
+     303,
+     "https://idp.springer.com/authorize?response_type=cookie&client_id=springerlink&redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1023%2FA%3A1022193728205"
+    ],
+    [
+     302,
+     "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1023%2FA%3A1022193728205&code=738581b3-ec23-462d-80b4-4dc9257a5eae"
+    ],
+    [
+     302,
+     "https://link.springer.com/article/10.1023/A:1022193728205?error=cookies_not_supported&code=738581b3-ec23-462d-80b4-4dc9257a5eae"
+    ]
+   ],
+   "state": "moved",
+   "why": "moved for good to https://link.springer.com/article/10.1023/A:1022193728205?error=cookies_not_supported&code=738581b3-ec23-462d-80b4-4dc9257a5eae",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.1207/s1532690xci0804_2": {
+   "url": "https://doi.org/10.1207/s1532690xci0804_2",
+   "code": 403,
+   "final": "https://www.tandfonline.com/doi/abs/10.1207/s1532690xci0804_2",
+   "state": "unread",
+   "why": "the site answered 403",
+   "hops": [
+    [
+     302,
+     "http://www.tandfonline.com/doi/abs/10.1207/s1532690xci0804_2"
+    ],
+    [
+     301,
+     "https://www.tandfonline.com/doi/abs/10.1207/s1532690xci0804_2"
+    ]
+   ],
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.5281/zenodo.18814593": {
+   "url": "https://doi.org/10.5281/zenodo.18814593",
+   "code": 200,
+   "final": "https://zenodo.org/records/24891379",
+   "type": "text/html",
+   "title": "When the Pathway Is the Barrier: A Position Paper from LightKey | Zenodo",
+   "hops": [
+    [
+     302,
+     "https://zenodo.org/doi/10.5281/zenodo.18814593"
+    ],
+    [
+     302,
+     "https://zenodo.org/records/24891379"
+    ]
+   ],
+   "state": "moved",
+   "why": "redirects to https://zenodo.org/records/24891379",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.5281/zenodo.20302674": {
+   "url": "https://doi.org/10.5281/zenodo.20302674",
+   "code": 200,
+   "final": "https://zenodo.org/records/25470214",
+   "type": "text/html",
+   "title": "Making an FOI Request: A LightKey Legal Pathway | Zenodo",
+   "hops": [
+    [
+     302,
+     "https://zenodo.org/doi/10.5281/zenodo.20302674"
+    ],
+    [
+     302,
+     "https://zenodo.org/records/25470214"
+    ]
+   ],
+   "state": "moved",
+   "why": "redirects to https://zenodo.org/records/25470214",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.5281/zenodo.24929564": {
+   "url": "https://doi.org/10.5281/zenodo.24929564",
+   "code": 200,
+   "final": "https://zenodo.org/records/25470819",
+   "type": "text/html",
+   "title": "Going to a Tribunal: A LightKey Legal Pathway | Zenodo",
+   "hops": [
+    [
+     302,
+     "https://zenodo.org/doi/10.5281/zenodo.24929564"
+    ],
+    [
+     302,
+     "https://zenodo.org/records/25470819"
+    ]
+   ],
+   "state": "moved",
+   "why": "redirects to https://zenodo.org/records/25470819",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.5281/zenodo.24931008": {
+   "url": "https://doi.org/10.5281/zenodo.24931008",
+   "code": 200,
+   "final": "https://zenodo.org/records/25470818",
+   "type": "text/html",
+   "title": "Challenging an FOI Decision: A LightKey Legal Pathway | Zenodo",
+   "hops": [
+    [
+     302,
+     "https://zenodo.org/doi/10.5281/zenodo.24931008"
+    ],
+    [
+     302,
+     "https://zenodo.org/records/25470818"
+    ]
+   ],
+   "state": "moved",
+   "why": "redirects to https://zenodo.org/records/25470818",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.5281/zenodo.25470805": {
+   "url": "https://doi.org/10.5281/zenodo.25470805",
+   "code": 200,
+   "final": "https://zenodo.org/records/25470806",
+   "type": "text/html",
+   "title": "After a Data Breach: A LightKey Legal Pathway | Zenodo",
+   "hops": [
+    [
+     302,
+     "https://zenodo.org/doi/10.5281/zenodo.25470805"
+    ],
+    [
+     302,
+     "https://zenodo.org/records/25470806"
+    ]
+   ],
+   "state": "moved",
+   "why": "redirects to https://zenodo.org/records/25470806",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://doi.org/10.5281/zenodo.25470809": {
+   "url": "https://doi.org/10.5281/zenodo.25470809",
+   "state": "unread",
+   "why": "the site did not answer in time",
+   "hops": [
+    [
+     302,
+     "https://zenodo.org/doi/10.5281/zenodo.25470809"
+    ]
+   ],
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://equalopportunity.sa.gov.au/complaints/complaint-process/south-australian-civil-and-administrative-tribunal": {
+   "url": "https://equalopportunity.sa.gov.au/complaints/complaint-process/south-australian-civil-and-administrative-tribunal",
+   "code": 200,
+   "final": "https://equalopportunity.sa.gov.au/complaints/complaint-process/south-australian-civil-and-administrative-tribunal",
+   "type": "text/html",
+   "title": "Referral to a Tribunal | Equal Opportunity SA",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://gdpr-info.eu/art-3-gdpr/": {
+   "url": "https://gdpr-info.eu/art-3-gdpr/",
+   "code": 200,
+   "final": "https://gdpr-info.eu/art-3-gdpr/",
+   "type": "text/html",
+   "title": "Art. 3 GDPR – Territorial scope - General Data Protection Regulation (GDPR)",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://gdpr-info.eu/art-6-gdpr/": {
+   "url": "https://gdpr-info.eu/art-6-gdpr/",
+   "code": 200,
+   "final": "https://gdpr-info.eu/art-6-gdpr/",
+   "type": "text/html",
+   "title": "Art. 6 GDPR – Lawfulness of processing - General Data Protection Regulation (GDPR)",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://github.com/nuncprotunc/lightkey": {
+   "url": "https://github.com/nuncprotunc/lightkey",
+   "code": 200,
+   "final": "https://github.com/nuncprotunc/lightkey",
+   "type": "text/html",
+   "title": "GitHub - nuncprotunc/lightkey: Making Law Accessible · GitHub",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://github.com/nuncprotunc/lightkey/blob/main/LICENSE": {
+   "url": "https://github.com/nuncprotunc/lightkey/blob/main/LICENSE",
+   "code": 200,
+   "final": "https://github.com/nuncprotunc/lightkey/blob/main/LICENSE",
+   "type": "text/html",
+   "title": "lightkey/LICENSE at main · nuncprotunc/lightkey · GitHub",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://github.com/nuncprotunc/lightkey/commit/36670ee9bc78ce4a8d9eb9aa094539d09b4445c4": {
+   "url": "https://github.com/nuncprotunc/lightkey/commit/36670ee9bc78ce4a8d9eb9aa094539d09b4445c4",
+   "code": 200,
+   "final": "https://github.com/nuncprotunc/lightkey/commit/36670ee9bc78ce4a8d9eb9aa094539d09b4445c4",
+   "type": "text/html",
+   "title": "Tribunal pathway: apply the accuracy audit, and keep the chosen state… · nuncprotunc/lightkey@36670ee · GitHub",
+   "state": "ok",
+   "pages": [
+    "corrections/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://github.com/nuncprotunc/lightkey/commit/7324a6cbc9d70eee00c166e726c221ccbc0f036d": {
+   "url": "https://github.com/nuncprotunc/lightkey/commit/7324a6cbc9d70eee00c166e726c221ccbc0f036d",
+   "code": 200,
+   "final": "https://github.com/nuncprotunc/lightkey/commit/7324a6cbc9d70eee00c166e726c221ccbc0f036d",
+   "type": "text/html",
+   "title": "Tribunal pathway: corrections from the 3 December audit · nuncprotunc/lightkey@7324a6c · GitHub",
+   "state": "ok",
+   "pages": [
+    "corrections/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://github.com/nuncprotunc/lightkey/commit/7d635bac35ddcc5260364a3924ff95287208bf43": {
+   "url": "https://github.com/nuncprotunc/lightkey/commit/7d635bac35ddcc5260364a3924ff95287208bf43",
+   "code": 200,
+   "final": "https://github.com/nuncprotunc/lightkey/commit/7d635bac35ddcc5260364a3924ff95287208bf43",
+   "type": "text/html",
+   "title": "FOI pathways: fix review routes and time limits; SEO and no-script fi… · nuncprotunc/lightkey@7d635ba · GitHub",
+   "state": "ok",
+   "pages": [
+    "corrections/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://github.com/nuncprotunc/lightkey/commits/main": {
+   "url": "https://github.com/nuncprotunc/lightkey/commits/main",
+   "code": 200,
+   "final": "https://github.com/nuncprotunc/lightkey/commits/main",
+   "type": "text/html",
+   "title": "Commits · nuncprotunc/lightkey · GitHub",
+   "state": "ok",
+   "pages": [
+    "corrections/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://humanrights.gov.au/complaints/complaint-areas/disability-discrimination": {
+   "url": "https://humanrights.gov.au/complaints/complaint-areas/disability-discrimination",
+   "code": 403,
+   "final": "https://humanrights.gov.au/complaints/complaint-areas/disability-discrimination",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/": {
+   "url": "https://infocomm.nt.gov.au/",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/about-us/what-we-do": {
+   "url": "https://infocomm.nt.gov.au/about-us/what-we-do",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/about-us/what-we-do",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/complaints-and-appeals": {
+   "url": "https://infocomm.nt.gov.au/complaints-and-appeals",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/complaints-and-appeals",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-a-privacy-complaint/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/complaints-and-appeals/appeal-to-supreme-court": {
+   "url": "https://infocomm.nt.gov.au/complaints-and-appeals/appeal-to-supreme-court",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/complaints-and-appeals/appeal-to-supreme-court",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/complaints-and-appeals/complaints-to-the-information-commissioner": {
+   "url": "https://infocomm.nt.gov.au/complaints-and-appeals/complaints-to-the-information-commissioner",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/complaints-and-appeals/complaints-to-the-information-commissioner",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/complaints-and-appeals/internal-review": {
+   "url": "https://infocomm.nt.gov.au/complaints-and-appeals/internal-review",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/complaints-and-appeals/internal-review",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/freedom-of-information/fees-and-charges": {
+   "url": "https://infocomm.nt.gov.au/freedom-of-information/fees-and-charges",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/freedom-of-information/fees-and-charges",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/freedom-of-information/make-an-access-application": {
+   "url": "https://infocomm.nt.gov.au/freedom-of-information/make-an-access-application",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/freedom-of-information/make-an-access-application",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/resources/forms": {
+   "url": "https://infocomm.nt.gov.au/resources/forms",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/resources/forms",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://infocomm.nt.gov.au/resources/guidelines/5.-privacy-protection/5-Privacy-Making-a-complaint.pdf": {
+   "url": "https://infocomm.nt.gov.au/resources/guidelines/5.-privacy-protection/5-Privacy-Making-a-complaint.pdf",
+   "code": 403,
+   "final": "https://infocomm.nt.gov.au/resources/guidelines/5.-privacy-protection/5-Privacy-Making-a-complaint.pdf",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner": {
+   "url": "https://ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner",
+   "state": "unread",
+   "why": "the site answered 403",
+   "hops": [
+    [
+     301,
+     "https://www.ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner"
+    ]
+   ],
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://lawcouncil.au/justice-project": {
+   "url": "https://lawcouncil.au/justice-project",
+   "code": 200,
+   "final": "https://lawcouncil.au/justice-project",
+   "type": "text/html",
+   "title": "Justice Project - Law Council of Australia",
+   "state": "ok",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://lawhandbook.sa.gov.au/ch34s01s02s02.php": {
+   "url": "https://lawhandbook.sa.gov.au/ch34s01s02s02.php",
+   "code": 200,
+   "final": "https://lawhandbook.sa.gov.au/ch34s01s02s02.php",
+   "type": "text/html",
+   "title": "Breaches of Privacy",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://lawhandbook.sa.gov.au/ch34s01s06.php": {
+   "url": "https://lawhandbook.sa.gov.au/ch34s01s06.php",
+   "code": 200,
+   "final": "https://lawhandbook.sa.gov.au/ch34s01s06.php",
+   "type": "text/html",
+   "title": "Statutory tort for serious invasions of privacy",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nsw.gov.au/view/html/inforce/current/act-1997-076": {
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1997-076",
+   "state": "hand",
+   "why": "the NSW register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133": {
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133",
+   "state": "hand",
+   "why": "the NSW register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-052": {
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-052",
+   "state": "hand",
+   "why": "the NSW register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nsw.gov.au/view/html/inforce/current/act-2013-002": {
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2013-002",
+   "state": "hand",
+   "why": "the NSW register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026": {
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026",
+   "state": "hand",
+   "why": "the NSW register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11606": {
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11606",
+   "code": 200,
+   "final": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11606",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12040": {
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12040",
+   "code": 200,
+   "final": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12040",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002": {
+   "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
+   "code": 200,
+   "final": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
+   "type": "text/html",
+   "title": "Northern Territory Legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014": {
+   "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014",
+   "code": 200,
+   "final": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014",
+   "type": "text/html",
+   "title": "Northern Territory Legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://localcourt.nsw.gov.au/about-us/jurisdictions0/civil-jurisdiction.html": {
+   "url": "https://localcourt.nsw.gov.au/about-us/jurisdictions0/civil-jurisdiction.html",
+   "code": 200,
+   "final": "https://localcourt.nsw.gov.au/about-us/jurisdictions0/civil-jurisdiction.html",
+   "type": "text/html",
+   "title": "Civil Jurisdiction | Local Court of New South Wales",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://localcourt.nt.gov.au/about-us/jurisdiction": {
+   "url": "https://localcourt.nt.gov.au/about-us/jurisdiction",
+   "code": 200,
+   "final": "https://localcourt.nt.gov.au/about-us/jurisdiction",
+   "type": "text/html",
+   "title": "Jurisdiction | NT Local Courts",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://make-a-privacy-complaint.ovic.vic.gov.au/": {
+   "url": "https://make-a-privacy-complaint.ovic.vic.gov.au/",
+   "code": 200,
+   "final": "https://make-a-privacy-complaint.ovic.vic.gov.au/",
+   "type": "text/html",
+   "title": "Make a privacy complaint - Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://mcv.vic.gov.au/civil-matters": {
+   "url": "https://mcv.vic.gov.au/civil-matters",
+   "code": 403,
+   "final": "https://mcv.vic.gov.au/civil-matters",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://my.gov.au/en/services/living-arrangements/experiencing-crime-and-other-risks-online/what-to-do-if-things-go-wrong-online/recover-from-identity-theft-or-a-data-breach/replace-stolen-identity-documents": {
+   "url": "https://my.gov.au/en/services/living-arrangements/experiencing-crime-and-other-risks-online/what-to-do-if-things-go-wrong-online/recover-from-identity-theft-or-a-data-breach/replace-stolen-identity-documents",
+   "code": 200,
+   "final": "https://my.gov.au/en/services/living-arrangements/experiencing-crime-and-other-risks-online/what-to-do-if-things-go-wrong-online/recover-from-identity-theft-or-a-data-breach/replace-stolen-identity-documents",
+   "type": "text/html",
+   "title": "Replace stolen identity documents | myGov",
+   "state": "ok",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/": {
+   "url": "https://ncat.nsw.gov.au/",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/",
+   "type": "text/html",
+   "title": "NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/case-types/administrative-review-and-regulation/privacy-of-personal-information.html": {
+   "url": "https://ncat.nsw.gov.au/case-types/administrative-review-and-regulation/privacy-of-personal-information.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/case-types/administrative-review-and-regulation/privacy-of-personal-information.html",
+   "type": "text/html",
+   "title": "Privacy of personal information | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/case-types/administrative-review-and-regulation/reviews-of-other-government-agency-decisions.html": {
+   "url": "https://ncat.nsw.gov.au/case-types/administrative-review-and-regulation/reviews-of-other-government-agency-decisions.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/case-types/administrative-review-and-regulation/reviews-of-other-government-agency-decisions.html",
+   "type": "text/html",
+   "title": "Reviews of other government agency decisions | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/case-types/anti-discrimination/anti-discrimination-complaints.html": {
+   "url": "https://ncat.nsw.gov.au/case-types/anti-discrimination/anti-discrimination-complaints.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/case-types/anti-discrimination/anti-discrimination-complaints.html",
+   "type": "text/html",
+   "title": "Anti-discrimination complaints | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/case-types/consumers-and-businesses/consumer-claims.html": {
+   "url": "https://ncat.nsw.gov.au/case-types/consumers-and-businesses/consumer-claims.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/case-types/consumers-and-businesses/consumer-claims.html",
+   "type": "text/html",
+   "title": "Consumer claims | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/case-types/guardianship/guardianship-orders.html": {
+   "url": "https://ncat.nsw.gov.au/case-types/guardianship/guardianship-orders.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/case-types/guardianship/guardianship-orders.html",
+   "type": "text/html",
+   "title": "Guardianship orders | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/case-types/housing-and-property/tenancy.html": {
+   "url": "https://ncat.nsw.gov.au/case-types/housing-and-property/tenancy.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/case-types/housing-and-property/tenancy.html",
+   "type": "text/html",
+   "title": "Tenancy and social housing | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/content/dcj/ctsd/ncat/ncat/about-ncat/contact-us.html": {
+   "url": "https://ncat.nsw.gov.au/content/dcj/ctsd/ncat/ncat/about-ncat/contact-us.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/about-ncat/contact-us.html",
+   "type": "text/html",
+   "title": "Contact us | NSW Civil and Administrative Tribunal",
+   "hops": [
+    [
+     302,
+     "http://ncat.nsw.gov.au/about-ncat/contact-us.html"
+    ],
+    [
+     301,
+     "https://ncat.nsw.gov.au/about-ncat/contact-us.html"
+    ]
+   ],
+   "state": "moved",
+   "why": "moved for good to https://ncat.nsw.gov.au/about-ncat/contact-us.html",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/documents/factsheets/ccd_factsheet_tenancy_and_social_housing.pdf": {
+   "url": "https://ncat.nsw.gov.au/documents/factsheets/ccd_factsheet_tenancy_and_social_housing.pdf",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/documents/factsheets/ccd_factsheet_tenancy_and_social_housing.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/documents/factsheets/ncat-factsheet-attending-hearings-telephone-or-video.pdf": {
+   "url": "https://ncat.nsw.gov.au/documents/factsheets/ncat-factsheet-attending-hearings-telephone-or-video.pdf",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/documents/factsheets/ncat-factsheet-attending-hearings-telephone-or-video.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/documents/factsheets/ncat_factsheet_federal_jurisdiction.pdf": {
+   "url": "https://ncat.nsw.gov.au/documents/factsheets/ncat_factsheet_federal_jurisdiction.pdf",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/documents/factsheets/ncat_factsheet_federal_jurisdiction.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/documents/guidelines/ncat_guideline_internal_appeals.pdf": {
+   "url": "https://ncat.nsw.gov.au/documents/guidelines/ncat_guideline_internal_appeals.pdf",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/documents/guidelines/ncat_guideline_internal_appeals.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/help-and-support/faqs/hearings-faqs.html": {
+   "url": "https://ncat.nsw.gov.au/help-and-support/faqs/hearings-faqs.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/help-and-support/faqs/hearings-faqs.html",
+   "type": "text/html",
+   "title": "Hearings FAQs | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/help-and-support/ncat-online-services-help.html": {
+   "url": "https://ncat.nsw.gov.au/help-and-support/ncat-online-services-help.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/help-and-support/ncat-online-services-help.html",
+   "type": "text/html",
+   "title": "NCAT Online Services Help | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/enforcing-ncat-orders/enforce-a-money-order.html": {
+   "url": "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/enforcing-ncat-orders/enforce-a-money-order.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/enforcing-ncat-orders/enforce-a-money-order.html",
+   "type": "text/html",
+   "title": "Enforce a money order | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/legal-costs.html": {
+   "url": "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/legal-costs.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/legal-costs.html",
+   "type": "text/html",
+   "title": "Legal costs | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/how-ncat-works/prepare-for-your-hearing/representation.html": {
+   "url": "https://ncat.nsw.gov.au/how-ncat-works/prepare-for-your-hearing/representation.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/how-ncat-works/prepare-for-your-hearing/representation.html",
+   "type": "text/html",
+   "title": "Representation | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/ncat/how-ncat-works/after-the-hearing/rights-and-obligations.html": {
+   "url": "https://ncat.nsw.gov.au/ncat/how-ncat-works/after-the-hearing/rights-and-obligations.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/rights-and-obligations.html",
+   "type": "text/html",
+   "title": "Your rights and obligations | NSW Civil and Administrative Tribunal",
+   "hops": [
+    [
+     302,
+     "http://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/rights-and-obligations.html"
+    ],
+    [
+     301,
+     "https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/rights-and-obligations.html"
+    ]
+   ],
+   "state": "moved",
+   "why": "moved for good to https://ncat.nsw.gov.au/how-ncat-works/after-the-hearing/rights-and-obligations.html",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ncat.nsw.gov.au/publications-and-resources/news-and-announcements/news/2026/ncat-fees-and-charges-from-1-july-2026.html": {
+   "url": "https://ncat.nsw.gov.au/publications-and-resources/news-and-announcements/news/2026/ncat-fees-and-charges-from-1-july-2026.html",
+   "code": 200,
+   "final": "https://ncat.nsw.gov.au/publications-and-resources/news-and-announcements/news/2026/ncat-fees-and-charges-from-1-july-2026.html",
+   "type": "text/html",
+   "title": "NCAT fees and charges from 1 July 2026 | NSW Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://nt.gov.au/law/courts-and-tribunals/small-claims/how-to-make-a-small-claim": {
+   "url": "https://nt.gov.au/law/courts-and-tribunals/small-claims/how-to-make-a-small-claim",
+   "code": 403,
+   "final": "https://nt.gov.au/law/courts-and-tribunals/small-claims/how-to-make-a-small-claim",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://nt.gov.au/law/processes/adult-guardianship-and-orders": {
+   "url": "https://nt.gov.au/law/processes/adult-guardianship-and-orders",
+   "code": 403,
+   "final": "https://nt.gov.au/law/processes/adult-guardianship-and-orders",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://nt.gov.au/law/rights/freedom-of-information/what-happens-after-you-lodge-a-request": {
+   "url": "https://nt.gov.au/law/rights/freedom-of-information/what-happens-after-you-lodge-a-request",
+   "code": 403,
+   "final": "https://nt.gov.au/law/rights/freedom-of-information/what-happens-after-you-lodge-a-request",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/": {
+   "url": "https://ntcat.nt.gov.au/",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/",
+   "type": "text/html",
+   "title": "NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/after-ntcat/how-challenge-ntcat-order": {
+   "url": "https://ntcat.nt.gov.au/after-ntcat/how-challenge-ntcat-order",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/after-ntcat/how-challenge-ntcat-order",
+   "type": "text/html",
+   "title": "How to Challenge a NTCAT Order | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/after-ntcat/how-enforce-ntcat-order": {
+   "url": "https://ntcat.nt.gov.au/after-ntcat/how-enforce-ntcat-order",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/after-ntcat/how-enforce-ntcat-order",
+   "type": "text/html",
+   "title": "How to Enforce an NTCAT Order | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/after-ntcat/when-you-can-expect-decision": {
+   "url": "https://ntcat.nt.gov.au/after-ntcat/when-you-can-expect-decision",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/after-ntcat/when-you-can-expect-decision",
+   "type": "text/html",
+   "title": "When You Can Expect a Decision | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/contact-us": {
+   "url": "https://ntcat.nt.gov.au/contact-us",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/contact-us",
+   "type": "text/html",
+   "title": "Contact | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/getting-started/fees": {
+   "url": "https://ntcat.nt.gov.au/getting-started/fees",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/getting-started/fees",
+   "type": "text/html",
+   "title": "Fees | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/getting-started/jurisdiction": {
+   "url": "https://ntcat.nt.gov.au/getting-started/jurisdiction",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/getting-started/jurisdiction",
+   "type": "text/html",
+   "title": "Jurisdiction | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/sites/default/files/is1.4_initiating_applications.pdf": {
+   "url": "https://ntcat.nt.gov.au/sites/default/files/is1.4_initiating_applications.pdf",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/sites/default/files/is1.4_initiating_applications.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/sites/default/files/is5.2_default_decisions.pdf": {
+   "url": "https://ntcat.nt.gov.au/sites/default/files/is5.2_default_decisions.pdf",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/sites/default/files/is5.2_default_decisions.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/sites/default/files/is7.1_challenging_an_ntcat_decision.pdf": {
+   "url": "https://ntcat.nt.gov.au/sites/default/files/is7.1_challenging_an_ntcat_decision.pdf",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/sites/default/files/is7.1_challenging_an_ntcat_decision.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/what-expect/appearing-telephone": {
+   "url": "https://ntcat.nt.gov.au/what-expect/appearing-telephone",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/what-expect/appearing-telephone",
+   "type": "text/html",
+   "title": "Appearing by Telephone | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/what-expect/hearings": {
+   "url": "https://ntcat.nt.gov.au/what-expect/hearings",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/what-expect/hearings",
+   "type": "text/html",
+   "title": "Hearings | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ntcat.nt.gov.au/what-expect/types-hearings": {
+   "url": "https://ntcat.nt.gov.au/what-expect/types-hearings",
+   "code": 200,
+   "final": "https://ntcat.nt.gov.au/what-expect/types-hearings",
+   "type": "text/html",
+   "title": "Types of Hearings | NTCAT | Northern Territory Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ombudsman.sa.gov.au/": {
+   "url": "https://ombudsman.sa.gov.au/",
+   "code": 200,
+   "final": "https://ombudsman.sa.gov.au/",
+   "type": "text/html",
+   "title": "Ombudsman SA | Ombudsman SA",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ombudsman.sa.gov.au/about-us/frequently-asked-questions": {
+   "url": "https://ombudsman.sa.gov.au/about-us/frequently-asked-questions",
+   "code": 200,
+   "final": "https://ombudsman.sa.gov.au/about-us/frequently-asked-questions",
+   "type": "text/html",
+   "title": "Frequently asked questions | Ombudsman SA",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ombudsman.sa.gov.au/freedom-of-information": {
+   "url": "https://ombudsman.sa.gov.au/freedom-of-information",
+   "code": 200,
+   "final": "https://ombudsman.sa.gov.au/freedom-of-information",
+   "type": "text/html",
+   "title": "Freedom of information | Ombudsman SA",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://orcid.org/0009-0000-0945-0380": {
+   "url": "https://orcid.org/0009-0000-0945-0380",
+   "code": 200,
+   "final": "https://orcid.org/0009-0000-0945-0380",
+   "type": "text/html",
+   "title": "ORCID",
+   "state": "ok",
+   "pages": [
+    "index.html",
+    "pathways/after-a-data-breach/index.html",
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/": {
+   "url": "https://ovic.vic.gov.au/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/",
+   "type": "text/html",
+   "title": "Office of the Victorian Information Commissioner – Freedom of Information | Privacy | Data Protection",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-17/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-17/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-17/",
+   "type": "text/html",
+   "title": "Section 17 – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-21/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-21/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-21/",
+   "type": "text/html",
+   "title": "Section 21 – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-49b/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-49b/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-49b/",
+   "type": "text/html",
+   "title": "Section 49B – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-50/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-50/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-50/",
+   "type": "text/html",
+   "title": "Section 50 – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-52/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-52/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/foi-guidelines/section-52/",
+   "type": "text/html",
+   "title": "Section 52 – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/for-the-public/find-and-request-access-to-information/",
+   "type": "text/html",
+   "title": "Find and request access to information – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/for-the-public/foi-reviews/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/for-the-public/foi-reviews/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/for-the-public/foi-reviews/",
+   "type": "text/html",
+   "title": "The FOI review process – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/freedom-of-information/make-your-request-online/": {
+   "url": "https://ovic.vic.gov.au/freedom-of-information/make-your-request-online/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/freedom-of-information/make-your-request-online/",
+   "type": "text/html",
+   "title": "Make your FOI request online – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-1-complain-to-the-organisation/": {
+   "url": "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-1-complain-to-the-organisation/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-1-complain-to-the-organisation/",
+   "type": "text/html",
+   "title": "Step 1: Complain to the Organisation – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/": {
+   "url": "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-2-making-a-complaint-to-ovic/",
+   "type": "text/html",
+   "title": "Step 2: Making a complaint to OVIC – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-3-how-ovic-handles-privacy-complaints/": {
+   "url": "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-3-how-ovic-handles-privacy-complaints/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/privacy/for-the-public/privacy-complaints/step-3-how-ovic-handles-privacy-complaints/",
+   "type": "text/html",
+   "title": "Step 3: How OVIC handles privacy complaints – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://ovic.vic.gov.au/privacy/resources-for-organisations/privacy-complaints-at-ovic-guide-for-respondents/": {
+   "url": "https://ovic.vic.gov.au/privacy/resources-for-organisations/privacy-complaints-at-ovic-guide-for-respondents/",
+   "code": 200,
+   "final": "https://ovic.vic.gov.au/privacy/resources-for-organisations/privacy-complaints-at-ovic-guide-for-respondents/",
+   "type": "text/html",
+   "title": "Privacy Complaints at OVIC – Guide for Respondents – Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3434196": {
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3434196",
+   "code": 403,
+   "final": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3434196",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://policies.google.com/privacy": {
+   "url": "https://policies.google.com/privacy",
+   "code": 200,
+   "final": "https://policies.google.com/privacy",
+   "type": "text/html",
+   "title": "Privacy Policy – Privacy & Terms – Google",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://request-an-foi-review.ovic.vic.gov.au/": {
+   "url": "https://request-an-foi-review.ovic.vic.gov.au/",
+   "code": 200,
+   "final": "https://request-an-foi-review.ovic.vic.gov.au/",
+   "type": "text/html",
+   "title": "Request an FOI Review - Office of the Victorian Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sacat.sa.gov.au/applications-and-hearings/how-to-apply-to-sacat": {
+   "url": "https://sacat.sa.gov.au/applications-and-hearings/how-to-apply-to-sacat",
+   "code": 200,
+   "final": "https://sacat.sa.gov.au/applications-and-hearings/how-to-apply-to-sacat",
+   "type": "text/html",
+   "title": "How to apply to SACAT | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sacat.sa.gov.au/case-type/guardianship/applying-to-sacat-for-a-guardianship-order": {
+   "url": "https://sacat.sa.gov.au/case-type/guardianship/applying-to-sacat-for-a-guardianship-order",
+   "code": 200,
+   "final": "https://sacat.sa.gov.au/case-type/guardianship/applying-to-sacat-for-a-guardianship-order",
+   "type": "text/html",
+   "title": "Applying to SACAT for a guardianship order | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sacat.sa.gov.au/housing-and-rentals": {
+   "url": "https://sacat.sa.gov.au/housing-and-rentals",
+   "code": 200,
+   "final": "https://sacat.sa.gov.au/housing-and-rentals",
+   "type": "text/html",
+   "title": "Housing and rentals | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sat.justice.wa.gov.au/B/building_and_construction.aspx": {
+   "url": "https://sat.justice.wa.gov.au/B/building_and_construction.aspx",
+   "code": 200,
+   "final": "https://sat.justice.wa.gov.au/B/building_and_construction.aspx",
+   "type": "text/html",
+   "title": "Building and Construction",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sat.justice.wa.gov.au/E/ecourts_portal_help.aspx": {
+   "url": "https://sat.justice.wa.gov.au/E/ecourts_portal_help.aspx",
+   "code": 200,
+   "final": "https://sat.justice.wa.gov.au/E/ecourts_portal_help.aspx",
+   "type": "text/html",
+   "title": "eCourts Portal Help",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sat.justice.wa.gov.au/E/enabling_legislation.aspx": {
+   "url": "https://sat.justice.wa.gov.au/E/enabling_legislation.aspx",
+   "code": 200,
+   "final": "https://sat.justice.wa.gov.au/E/enabling_legislation.aspx",
+   "type": "text/html",
+   "title": "Enabling legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sat.justice.wa.gov.au/F/fees.aspx": {
+   "url": "https://sat.justice.wa.gov.au/F/fees.aspx",
+   "code": 200,
+   "final": "https://sat.justice.wa.gov.au/F/fees.aspx",
+   "type": "text/html",
+   "title": "Fees",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://sat.justice.wa.gov.au/P/public_register.aspx": {
+   "url": "https://sat.justice.wa.gov.au/P/public_register.aspx",
+   "code": 200,
+   "final": "https://sat.justice.wa.gov.au/P/public_register.aspx",
+   "type": "text/html",
+   "title": "Public Register",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://search.ipaustralia.gov.au/trademarks/search/view/2622499": {
+   "url": "https://search.ipaustralia.gov.au/trademarks/search/view/2622499",
+   "code": 200,
+   "final": "https://search.ipaustralia.gov.au/trademarks/search/view/2622499",
+   "type": "text/html",
+   "title": "Trade Mark 2622499 | IP Australia | Trade Mark Search",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://tascat.tas.gov.au/occupational-and-disciplinary-stream/making-an-application": {
+   "url": "https://tascat.tas.gov.au/occupational-and-disciplinary-stream/making-an-application",
+   "code": 403,
+   "final": "https://tascat.tas.gov.au/occupational-and-disciplinary-stream/making-an-application",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-at-the-tribunal-once-i-lodge-an-applicationappeal-and-can-someone-represent-me": {
+   "url": "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-at-the-tribunal-once-i-lodge-an-applicationappeal-and-can-someone-represent-me",
+   "code": 403,
+   "final": "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-at-the-tribunal-once-i-lodge-an-applicationappeal-and-can-someone-represent-me",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-in-a-hearing-and-what-do-i-need-to-do-to-prepare-for-a-hearing": {
+   "url": "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-in-a-hearing-and-what-do-i-need-to-do-to-prepare-for-a-hearing",
+   "code": 403,
+   "final": "https://tascat.tas.gov.au/publications/fact-sheets/what-happens-in-a-hearing-and-what-do-i-need-to-do-to-prepare-for-a-hearing",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/": {
+   "url": "https://www.acat.act.gov.au/",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/__data/assets/pdf_file/0019/3004624/Practice-Note-1-of-2026-How-can-I-take-part-in-ACAT-proceedings-remotely-or-in-person.pdf": {
+   "url": "https://www.acat.act.gov.au/__data/assets/pdf_file/0019/3004624/Practice-Note-1-of-2026-How-can-I-take-part-in-ACAT-proceedings-remotely-or-in-person.pdf",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/__data/assets/pdf_file/0019/3004624/Practice-Note-1-of-2026-How-can-I-take-part-in-ACAT-proceedings-remotely-or-in-person.pdf",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types": {
+   "url": "https://www.acat.act.gov.au/case-types",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types/appeal-an-acat-decision": {
+   "url": "https://www.acat.act.gov.au/case-types/appeal-an-acat-decision",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types/appeal-an-acat-decision",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types/civil-disputes": {
+   "url": "https://www.acat.act.gov.au/case-types/civil-disputes",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types/civil-disputes",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types/discrimination-cases": {
+   "url": "https://www.acat.act.gov.au/case-types/discrimination-cases",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types/discrimination-cases",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types/guardianship-and-management-of-property-cases": {
+   "url": "https://www.acat.act.gov.au/case-types/guardianship-and-management-of-property-cases",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types/guardianship-and-management-of-property-cases",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types/rental-disputes": {
+   "url": "https://www.acat.act.gov.au/case-types/rental-disputes",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types/rental-disputes",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/case-types/review-of-act-government-decisions": {
+   "url": "https://www.acat.act.gov.au/case-types/review-of-act-government-decisions",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/case-types/review-of-act-government-decisions",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/conferences-and-mediation/conference-and-immediate-determination": {
+   "url": "https://www.acat.act.gov.au/conferences-and-mediation/conference-and-immediate-determination",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/conferences-and-mediation/conference-and-immediate-determination",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/fees-and-forms/acat-fees": {
+   "url": "https://www.acat.act.gov.au/fees-and-forms/acat-fees",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/fees-and-forms/acat-fees",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/general/accessibility": {
+   "url": "https://www.acat.act.gov.au/general/accessibility",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/general/accessibility",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/general/contact-us": {
+   "url": "https://www.acat.act.gov.au/general/contact-us",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/general/contact-us",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/hearings": {
+   "url": "https://www.acat.act.gov.au/hearings",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/hearings",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/hearings/acat-orders": {
+   "url": "https://www.acat.act.gov.au/hearings/acat-orders",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/hearings/acat-orders",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.acat.act.gov.au/what-to-expect/costs-or-expenses": {
+   "url": "https://www.acat.act.gov.au/what-to-expect/costs-or-expenses",
+   "code": 403,
+   "final": "https://www.acat.act.gov.au/what-to-expect/costs-or-expenses",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.act.gov.au/directorates-and-agencies/access-act-government-information": {
+   "url": "https://www.act.gov.au/directorates-and-agencies/access-act-government-information",
+   "code": 403,
+   "final": "https://www.act.gov.au/directorates-and-agencies/access-act-government-information",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.archives.sa.gov.au/__data/assets/pdf_file/0007/828871/Your-Right-To-Know-Brochure.pdf": {
+   "url": "https://www.archives.sa.gov.au/__data/assets/pdf_file/0007/828871/Your-Right-To-Know-Brochure.pdf",
+   "code": 200,
+   "final": "https://www.archives.sa.gov.au/__data/assets/pdf_file/0007/828871/Your-Right-To-Know-Brochure.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy": {
+   "url": "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy",
+   "code": 403,
+   "final": "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.art.gov.au/applying-review/other-decisions": {
+   "url": "https://www.art.gov.au/applying-review/other-decisions",
+   "code": 403,
+   "final": "https://www.art.gov.au/applying-review/other-decisions",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.austlii.edu.au": {
+   "url": "https://www.austlii.edu.au",
+   "code": 403,
+   "final": "https://www.austlii.edu.au",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.cloudflare.com/privacypolicy/": {
+   "url": "https://www.cloudflare.com/privacypolicy/",
+   "code": 200,
+   "final": "https://www.cloudflare.com/privacypolicy/",
+   "type": "text/html",
+   "title": "Cloudflare's Privacy Policy | Cloudflare",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.consumer.vic.gov.au/housing/renting/legal-and-dispute-support/resolving-disputes": {
+   "url": "https://www.consumer.vic.gov.au/housing/renting/legal-and-dispute-support/resolving-disputes",
+   "code": 200,
+   "final": "https://www.consumer.vic.gov.au/housing/renting/legal-and-dispute-support/resolving-disputes",
+   "type": "text/html",
+   "title": "Resolving renting disputes - Consumer Affairs Victoria",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.consumerprotection.wa.gov.au/appealing-commissioners-decision": {
+   "url": "https://www.consumerprotection.wa.gov.au/appealing-commissioners-decision",
+   "code": 200,
+   "final": "https://www.consumerprotection.wa.gov.au/appealing-commissioners-decision",
+   "type": "text/html",
+   "title": "Appealing a Commissioner's Decision - Consumer Protection - LGIRS",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.consumerprotection.wa.gov.au/commissioner-determinations-renting": {
+   "url": "https://www.consumerprotection.wa.gov.au/commissioner-determinations-renting",
+   "code": 200,
+   "final": "https://www.consumerprotection.wa.gov.au/commissioner-determinations-renting",
+   "type": "text/html",
+   "title": "Commissioner determinations for renting - Consumer Protection - LGIRS",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.consumerprotection.wa.gov.au/going-court-about-rental-property-issues": {
+   "url": "https://www.consumerprotection.wa.gov.au/going-court-about-rental-property-issues",
+   "code": 200,
+   "final": "https://www.consumerprotection.wa.gov.au/going-court-about-rental-property-issues",
+   "type": "text/html",
+   "title": "Going to court about rental property issues - Consumer Protection - LGIRS",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.courts.act.gov.au/magistrates/about-the-courts/areas-in-the-act-magistrates-court/civil-jurisdiction": {
+   "url": "https://www.courts.act.gov.au/magistrates/about-the-courts/areas-in-the-act-magistrates-court/civil-jurisdiction",
+   "code": 403,
+   "final": "https://www.courts.act.gov.au/magistrates/about-the-courts/areas-in-the-act-magistrates-court/civil-jurisdiction",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.courts.sa.gov.au/civil-cases/starting-civil-case/": {
+   "url": "https://www.courts.sa.gov.au/civil-cases/starting-civil-case/",
+   "code": 200,
+   "final": "https://www.courts.sa.gov.au/civil-cases/starting-civil-case/",
+   "type": "text/html",
+   "title": "Starting a civil case - CAA",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.cyber.gov.au/help-during-a-cybercrime": {
+   "url": "https://www.cyber.gov.au/help-during-a-cybercrime",
+   "state": "unread",
+   "why": "the site did not answer in time",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.cyber.gov.au/report": {
+   "url": "https://www.cyber.gov.au/report",
+   "code": 403,
+   "final": "https://www.cyber.gov.au/report",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.environment.sa.gov.au/about-us/freedom-of-information/fees-and-charges": {
+   "url": "https://www.environment.sa.gov.au/about-us/freedom-of-information/fees-and-charges",
+   "code": 200,
+   "final": "https://www.environment.sa.gov.au/about-us/freedom-of-information/fees-and-charges",
+   "type": "text/html",
+   "title": "Department for Environment and Water - Fees and charges",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.equifax.com.au/eform/submit/credit-ban": {
+   "url": "https://www.equifax.com.au/eform/submit/credit-ban",
+   "code": 200,
+   "final": "https://www.equifax.com.au/eform/submit/credit_ban03",
+   "type": "text/html",
+   "title": "Place, Extend or Remove a ban on my Equifax credit report03 | Equifax Australia",
+   "hops": [
+    [
+     301,
+     "https://www.equifax.com.au/eform/submit/credit_ban03"
+    ]
+   ],
+   "state": "moved",
+   "why": "moved for good to https://www.equifax.com.au/eform/submit/credit_ban03",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.experian.com.au/consumer/request-a-ban": {
+   "url": "https://www.experian.com.au/consumer/request-a-ban",
+   "code": 200,
+   "final": "https://www.experian.com.au/consumer/request-a-ban",
+   "type": "text/html",
+   "title": "",
+   "state": "ok",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy": {
+   "url": "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy",
+   "code": 403,
+   "final": "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy/the-act-information-privacy-act": {
+   "url": "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy/the-act-information-privacy-act",
+   "code": 403,
+   "final": "https://www.hrc.act.gov.au/complaints/complaints-about-breaches-of-privacy/the-act-information-privacy-act",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.hrc.act.gov.au/health": {
+   "url": "https://www.hrc.act.gov.au/health",
+   "code": 403,
+   "final": "https://www.hrc.act.gov.au/health",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.hrc.act.gov.au/news-and-events/news/commission-to-take-on-act-privacy-commissioner-role-from-1-july-2024": {
+   "url": "https://www.hrc.act.gov.au/news-and-events/news/commission-to-take-on-act-privacy-commissioner-role-from-1-july-2024",
+   "code": 403,
+   "final": "https://www.hrc.act.gov.au/news-and-events/news/commission-to-take-on-act-privacy-commissioner-role-from-1-july-2024",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.humanrights.vic.gov.au/complaints/what-you-need-to-know/": {
+   "url": "https://www.humanrights.vic.gov.au/complaints/what-you-need-to-know/",
+   "code": 200,
+   "final": "https://www.humanrights.vic.gov.au/complaints/what-you-need-to-know/",
+   "type": "text/html",
+   "title": "Our complaints process: What you need to know | Victorian Equal Opportunity and Human Rights Commission",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.idcare.org/": {
+   "url": "https://www.idcare.org/",
+   "code": 200,
+   "final": "https://www.idcare.org/",
+   "type": "text/html",
+   "title": "IDCARE Official Website | Identity Theft & Cyber Support",
+   "state": "ok",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/": {
+   "url": "https://www.ipc.nsw.gov.au/",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info": {
+   "url": "https://www.ipc.nsw.gov.au/information-access/citizens/access-nsw-govt-info",
+   "state": "unread",
+   "why": "the site did not answer in time",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/mandatory-notification-data-breach-scheme-citizens": {
+   "url": "https://www.ipc.nsw.gov.au/mandatory-notification-data-breach-scheme-citizens",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/mandatory-notification-data-breach-scheme-citizens",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/node/2813": {
+   "url": "https://www.ipc.nsw.gov.au/node/2813",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/node/2813",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/privacy/agencies/how-handle-internal-review": {
+   "url": "https://www.ipc.nsw.gov.au/privacy/agencies/how-handle-internal-review",
+   "state": "unread",
+   "why": "the site did not answer in time",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint": {
+   "url": "https://www.ipc.nsw.gov.au/privacy/citizens/make-complaint",
+   "state": "unread",
+   "why": "the site did not answer in time",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/resources/fact-sheet-processing-requests-personal-information": {
+   "url": "https://www.ipc.nsw.gov.au/resources/fact-sheet-processing-requests-personal-information",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/resources/fact-sheet-processing-requests-personal-information",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-review-rights-under-gipa-act": {
+   "url": "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-review-rights-under-gipa-act",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-review-rights-under-gipa-act",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-right-access-government-information": {
+   "url": "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-right-access-government-information",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/resources/fact-sheet-your-right-access-government-information",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ipc.nsw.gov.au/sites/default/files/2022-10/Fact_Sheet_Calculation_of_Time_and_the_GIPA_Act_October_2022.pdf": {
+   "url": "https://www.ipc.nsw.gov.au/sites/default/files/2022-10/Fact_Sheet_Calculation_of_Time_and_the_GIPA_Act_October_2022.pdf",
+   "code": 403,
+   "final": "https://www.ipc.nsw.gov.au/sites/default/files/2022-10/Fact_Sheet_Calculation_of_Time_and_the_GIPA_Act_October_2022.pdf",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legalaid.vic.gov.au/contracts": {
+   "url": "https://www.legalaid.vic.gov.au/contracts",
+   "code": 200,
+   "final": "https://www.legalaid.vic.gov.au/contracts",
+   "type": "text/html",
+   "title": "Contracts | Victoria Legal Aid",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legalaid.vic.gov.au/making-complaint-about-discrimination": {
+   "url": "https://www.legalaid.vic.gov.au/making-complaint-about-discrimination",
+   "code": 200,
+   "final": "https://www.legalaid.vic.gov.au/making-complaint-about-discrimination",
+   "type": "text/html",
+   "title": "Making a complaint about discrimination | Victoria Legal Aid",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.act.gov.au/a/2008-35/": {
+   "url": "https://www.legislation.act.gov.au/a/2008-35/",
+   "state": "hand",
+   "why": "the ACT register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.act.gov.au/a/2014-24/": {
+   "url": "https://www.legislation.act.gov.au/a/2014-24/",
+   "state": "hand",
+   "why": "the ACT register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.act.gov.au/a/2016-55/": {
+   "url": "https://www.legislation.act.gov.au/a/2016-55/",
+   "state": "hand",
+   "why": "the ACT register turns away automated readers: checked by hand",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au": {
+   "url": "https://www.legislation.gov.au",
+   "code": 200,
+   "final": "https://www.legislation.gov.au",
+   "type": "text/html",
+   "title": "Home Page - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/C2004A02562/latest/text": {
+   "url": "https://www.legislation.gov.au/C2004A02562/latest/text",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/C2004A02562/latest/text",
+   "type": "text/html",
+   "title": "Freedom of Information Act 1982 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/C2004A03712": {
+   "url": "https://www.legislation.gov.au/C2004A03712",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/C2004A03712",
+   "type": "text/html",
+   "title": "Privacy Act 1988 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/C2004A03712/latest/text": {
+   "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/C2004A03712/latest/text",
+   "type": "text/html",
+   "title": "Privacy Act 1988 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/C2024A00046/2024-10-14/text": {
+   "url": "https://www.legislation.gov.au/C2024A00046/2024-10-14/text",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/C2024A00046/2024-10-14/text",
+   "type": "text/html",
+   "title": "Appropriation Act (No. 6) 2023-2024 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/Current/C2015C00006": {
+   "url": "https://www.legislation.gov.au/Current/C2015C00006",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/Current/C2015C00006",
+   "type": "text/html",
+   "title": "Administrative Decisions (Judicial Review) Act 1977 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/Details/C2018A00153": {
+   "url": "https://www.legislation.gov.au/Details/C2018A00153",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/Details/C2018A00153",
+   "type": "text/html",
+   "title": "Modern Slavery Act 2018 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/Series/C1968A00063": {
+   "url": "https://www.legislation.gov.au/Series/C1968A00063",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/Series/C1968A00063",
+   "type": "text/html",
+   "title": "Copyright Act 1968 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/Series/C2004A00109": {
+   "url": "https://www.legislation.gov.au/Series/C2004A00109",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/Series/C2004A00109",
+   "type": "text/html",
+   "title": "Competition and Consumer Act 2010 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/Series/C2004A02562": {
+   "url": "https://www.legislation.gov.au/Series/C2004A02562",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/Series/C2004A02562",
+   "type": "text/html",
+   "title": "Freedom of Information Act 1982 - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "legal/index.html",
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.gov.au/terms-of-use": {
+   "url": "https://www.legislation.gov.au/terms-of-use",
+   "code": 200,
+   "final": "https://www.legislation.gov.au/terms-of-use",
+   "type": "text/html",
+   "title": "Terms governing the use of this website - Federal Register of Legislation",
+   "state": "ok",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-013": {
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-013",
+   "code": 200,
+   "final": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-013",
+   "type": "text/html",
+   "title": "View - Queensland Legislation - Queensland Government",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-014": {
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-014",
+   "code": 200,
+   "final": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-014",
+   "type": "text/html",
+   "title": "View - Queensland Legislation - Queensland Government",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-023": {
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-023",
+   "code": 200,
+   "final": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-023",
+   "type": "text/html",
+   "title": "View - Queensland Legislation - Queensland Government",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/south-australian-civil-and-administrative-tribunal-act-2013/current/2013.59.auth.pdf": {
+   "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/south-australian-civil-and-administrative-tribunal-act-2013/current/2013.59.auth.pdf",
+   "code": 200,
+   "final": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/south-australian-civil-and-administrative-tribunal-act-2013/current/2013.59.auth.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/freedom-of-information-fees-and-charges-regulations-2018/current/2018.192.auth.pdf": {
+   "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/freedom-of-information-fees-and-charges-regulations-2018/current/2018.192.auth.pdf",
+   "code": 200,
+   "final": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/freedom-of-information-fees-and-charges-regulations-2018/current/2018.192.auth.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Ffreedom+of+information+act+1991": {
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Ffreedom+of+information+act+1991",
+   "code": 200,
+   "final": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Ffreedom+of+information+act+1991",
+   "type": "text/html",
+   "title": "Freedom of Information Act 1991 | South Australian Legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fsouth+australian+civil+and+administrative+tribunal+act+2013": {
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fsouth+australian+civil+and+administrative+tribunal+act+2013",
+   "code": 200,
+   "final": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fsouth+australian+civil+and+administrative+tribunal+act+2013",
+   "type": "text/html",
+   "title": "South Australian Civil and Administrative Tribunal Act 2013 | South Australian Legislation",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046": {
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046",
+   "code": 200,
+   "final": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046",
+   "type": "text/html",
+   "title": "View - Tasmanian Legislation Online",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2009-070": {
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2009-070",
+   "code": 200,
+   "final": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2009-070",
+   "type": "text/html",
+   "title": "View - Tasmanian Legislation Online",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2020-024": {
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2020-024",
+   "code": 200,
+   "final": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2020-024",
+   "type": "text/html",
+   "title": "View - Tasmanian Legislation Online",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2009-070": {
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2009-070",
+   "code": 200,
+   "final": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2009-070",
+   "type": "text/html",
+   "title": "View - Tasmanian Legislation Online",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2020-024": {
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2020-024",
+   "code": 200,
+   "final": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2020-024",
+   "type": "text/html",
+   "title": "View - Tasmanian Legislation Online",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-036": {
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-036",
+   "code": 200,
+   "final": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-036",
+   "type": "text/html",
+   "title": "View - Tasmanian Legislation Online",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.vic.gov.au/in-force/acts/freedom-information-act-1982": {
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/freedom-information-act-1982",
+   "code": 200,
+   "final": "https://www.legislation.vic.gov.au/in-force/acts/freedom-information-act-1982",
+   "type": "text/html",
+   "title": "Freedom of Information Act 1982 | legislation.vic.gov.au",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014": {
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014",
+   "code": 200,
+   "final": "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014",
+   "type": "text/html",
+   "title": "Privacy and Data Protection Act 2014 | legislation.vic.gov.au",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.vic.gov.au/in-force/acts/victorian-civil-and-administrative-tribunal-act-1998": {
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/victorian-civil-and-administrative-tribunal-act-1998",
+   "code": 200,
+   "final": "https://www.legislation.vic.gov.au/in-force/acts/victorian-civil-and-administrative-tribunal-act-1998",
+   "type": "text/html",
+   "title": "Victorian Civil and Administrative Tribunal Act 1998 | legislation.vic.gov.au",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147470.html": {
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147470.html",
+   "code": 200,
+   "final": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147470.html",
+   "type": "text/html",
+   "title": "WALW - Privacy and Responsible Information Sharing Act 2024 - Home Page",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html": {
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html",
+   "code": 200,
+   "final": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html",
+   "type": "text/html",
+   "title": "WALW - Freedom of Information Act 1992 - Home Page",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9268.html": {
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9268.html",
+   "code": 200,
+   "final": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9268.html",
+   "type": "text/html",
+   "title": "WALW - State Administrative Tribunal Act 2004 - Home Page",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s34305.html": {
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s34305.html",
+   "code": 200,
+   "final": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s34305.html",
+   "type": "text/html",
+   "title": "WALW - State Administrative Tribunal Rules 2004 - Home Page",
+   "state": "ok",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.magistratescourt.tas.gov.au/about_us/civil/residential_tenancy/tenants": {
+   "url": "https://www.magistratescourt.tas.gov.au/about_us/civil/residential_tenancy/tenants",
+   "code": 403,
+   "final": "https://www.magistratescourt.tas.gov.au/about_us/civil/residential_tenancy/tenants",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.magistratescourt.tas.gov.au/going_to_court/civil_disputes": {
+   "url": "https://www.magistratescourt.tas.gov.au/going_to_court/civil_disputes",
+   "code": 403,
+   "final": "https://www.magistratescourt.tas.gov.au/going_to_court/civil_disputes",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.magistratescourt.wa.gov.au/C/consumer_trader_claims.aspx": {
+   "url": "https://www.magistratescourt.wa.gov.au/C/consumer_trader_claims.aspx",
+   "code": 200,
+   "final": "https://www.magistratescourt.wa.gov.au/C/consumer_trader_claims.aspx",
+   "type": "text/html",
+   "title": "Consumer/Trader Claims",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.mcv.vic.gov.au/civil-matters/federal-jurisdiction": {
+   "url": "https://www.mcv.vic.gov.au/civil-matters/federal-jurisdiction",
+   "code": 403,
+   "final": "https://www.mcv.vic.gov.au/civil-matters/federal-jurisdiction",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/": {
+   "url": "https://www.oaic.gov.au/",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html",
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/oaic-annual-reports": {
+   "url": "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/oaic-annual-reports",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/oaic-annual-reports",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/about-the-OAIC/our-regulatory-approach/guide-to-privacy-regulatory-action/chapter-1-privacy-complaint-handling-process": {
+   "url": "https://www.oaic.gov.au/about-the-OAIC/our-regulatory-approach/guide-to-privacy-regulatory-action/chapter-1-privacy-complaint-handling-process",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/about-the-OAIC/our-regulatory-approach/guide-to-privacy-regulatory-action/chapter-1-privacy-complaint-handling-process",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-to-make-a-freedom-of-information-request": {
+   "url": "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-to-make-a-freedom-of-information-request",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-to-make-a-freedom-of-information-request",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/foi-guidelines/part-10-review-by-the-information-commissioner": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/foi-guidelines/part-10-review-by-the-information-commissioner",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/foi-guidelines/part-10-review-by-the-information-commissioner",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-4-charges-for-providing-access": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-4-charges-for-providing-access",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-4-charges-for-providing-access",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/summary-of-the-freedom-of-information-review-process": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/summary-of-the-freedom-of-information-review-process",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/summary-of-the-freedom-of-information-review-process",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/what-decisions-can-the-administrative-review-tribunal-review": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/what-decisions-can-the-administrative-review-tribunal-review",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-reviews/what-decisions-can-the-administrative-review-tribunal-review",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/government-agency-website-requirements/guide-to-the-access-of-information-page-on-an-agencys-website": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/government-agency-website-requirements/guide-to-the-access-of-information-page-on-an-agencys-website",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/government-agency-website-requirements/guide-to-the-access-of-information-page-on-an-agencys-website",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/more-guidance/freedom-of-information-guide/part-b-key-features-of-the-freedom-of-information-act": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/more-guidance/freedom-of-information-guide/part-b-key-features-of-the-freedom-of-information-act",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/more-guidance/freedom-of-information-guide/part-b-key-features-of-the-freedom-of-information-act",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/how-to-access-government-information/make-a-freedom-of-information-request/what-charges-may-apply": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/how-to-access-government-information/make-a-freedom-of-information-request/what-charges-may-apply",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/how-to-access-government-information/make-a-freedom-of-information-request/what-charges-may-apply",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/freedom-of-information/your-freedom-of-information-rights/freedom-of-information-reviews/information-commissioner-review": {
+   "url": "https://www.oaic.gov.au/freedom-of-information/your-freedom-of-information-rights/freedom-of-information-reviews/information-commissioner-review",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/freedom-of-information/your-freedom-of-information-rights/freedom-of-information-reviews/information-commissioner-review",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/news/media-centre/oaic-annual-report-shows-growing-demand-as-australians-engage-privacy-and-information-access-rights": {
+   "url": "https://www.oaic.gov.au/news/media-centre/oaic-annual-report-shows-growing-demand-as-australians-engage-privacy-and-information-access-rights",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/news/media-centre/oaic-annual-report-shows-growing-demand-as-australians-engage-privacy-and-information-access-rights",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information": {
+   "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/notifiable-data-breaches/about-the-notifiable-data-breaches-scheme": {
+   "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/about-the-notifiable-data-breaches-scheme",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/about-the-notifiable-data-breaches-scheme",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme": {
+   "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/privacy-complaints/how-we-investigate-and-resolve-your-complaint": {
+   "url": "https://www.oaic.gov.au/privacy/privacy-complaints/how-we-investigate-and-resolve-your-complaint",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/privacy-complaints/how-we-investigate-and-resolve-your-complaint",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us": {
+   "url": "https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/privacy-complaints/your-complaint-review-rights": {
+   "url": "https://www.oaic.gov.au/privacy/privacy-complaints/your-complaint-review-rights",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/privacy-complaints/your-complaint-review-rights",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business": {
+   "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act/rights-and-responsibilities": {
+   "url": "https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act/rights-and-responsibilities",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act/rights-and-responsibilities",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/fraud-and-your-credit-report": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/fraud-and-your-credit-report",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/fraud-and-your-credit-report",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/act-quickly-if-youre-affected-by-a-data-breach": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/act-quickly-if-youre-affected-by-a-data-breach",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/act-quickly-if-youre-affected-by-a-data-breach",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/data-breach-support-and-resources": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/data-breach-support-and-resources",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/data-breach-support-and-resources",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/make-a-data-breach-complaint": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/make-a-data-breach-complaint",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/make-a-data-breach-complaint",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/respond-to-a-data-breach-notification": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/respond-to-a-data-breach-notification",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/respond-to-a-data-breach-notification",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/what-is-a-notifiable-data-breach": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/what-is-a-notifiable-data-breach",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/what-is-a-notifiable-data-breach",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/employment": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/employment",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/employment",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/statutory-tort-for-serious-invasions-of-privacy": {
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/statutory-tort-for-serious-invasions-of-privacy",
+   "code": 403,
+   "final": "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/statutory-tort-for-serious-invasions-of-privacy",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/": {
+   "url": "https://www.oic.qld.gov.au/",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government": {
+   "url": "https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/community/how-to-access-information-from-qld-government",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint": {
+   "url": "https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/community/how-to-make-a-privacy-complaint",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/community/qld-data-breach-scheme": {
+   "url": "https://www.oic.qld.gov.au/community/qld-data-breach-scheme",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/community/qld-data-breach-scheme",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/community/rti-internal-external-review": {
+   "url": "https://www.oic.qld.gov.au/community/rti-internal-external-review",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/community/rti-internal-external-review",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/government/privacy/privacy-complaints": {
+   "url": "https://www.oic.qld.gov.au/government/privacy/privacy-complaints",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/government/privacy/privacy-complaints",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/government/right-to-information/assess-new-rti-application": {
+   "url": "https://www.oic.qld.gov.au/government/right-to-information/assess-new-rti-application",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/government/right-to-information/assess-new-rti-application",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/government/right-to-information/internal-external-review": {
+   "url": "https://www.oic.qld.gov.au/government/right-to-information/internal-external-review",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/government/right-to-information/internal-external-review",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/guidelines/for-community-members/Information-sheets-privacy-principles/what-to-expect-when-you-bring-a-privacy-complaint-to-oic-a-guide-for-complainants": {
+   "url": "https://www.oic.qld.gov.au/guidelines/for-community-members/Information-sheets-privacy-principles/what-to-expect-when-you-bring-a-privacy-complaint-to-oic-a-guide-for-complainants",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/guidelines/for-community-members/Information-sheets-privacy-principles/what-to-expect-when-you-bring-a-privacy-complaint-to-oic-a-guide-for-complainants",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.qld.gov.au/library/articles/Information-for-complainants-on-settlement-proposals": {
+   "url": "https://www.oic.qld.gov.au/library/articles/Information-for-complainants-on-settlement-proposals",
+   "code": 403,
+   "final": "https://www.oic.qld.gov.au/library/articles/Information-for-complainants-on-settlement-proposals",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.wa.gov.au/": {
+   "url": "https://www.oic.wa.gov.au/",
+   "code": 200,
+   "final": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner",
+   "type": "text/html",
+   "title": "Office of the Information Commissioner",
+   "hops": [
+    [
+     301,
+     "https://www.wa.gov.au/organisation/office-of-the-information-commissioner"
+    ]
+   ],
+   "state": "moved",
+   "why": "moved for good to https://www.wa.gov.au/organisation/office-of-the-information-commissioner",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.oic.wa.gov.au/en-us/CustomerServiceCharter": {
+   "url": "https://www.oic.wa.gov.au/en-us/CustomerServiceCharter",
+   "code": 404,
+   "final": "https://www.oic.wa.gov.au/en-us/CustomerServiceCharter",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.act.gov.au/": {
+   "url": "https://www.ombudsman.act.gov.au/",
+   "code": 403,
+   "final": "https://www.ombudsman.act.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.act.gov.au/accountability-and-oversight/freedom-of-information/foi-complaints-and-reviews": {
+   "url": "https://www.ombudsman.act.gov.au/accountability-and-oversight/freedom-of-information/foi-complaints-and-reviews",
+   "code": 403,
+   "final": "https://www.ombudsman.act.gov.au/accountability-and-oversight/freedom-of-information/foi-complaints-and-reviews",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.act.gov.au/improving-the-act/freedom-of-information/access-government-information": {
+   "url": "https://www.ombudsman.act.gov.au/improving-the-act/freedom-of-information/access-government-information",
+   "code": 403,
+   "final": "https://www.ombudsman.act.gov.au/improving-the-act/freedom-of-information/access-government-information",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.sa.gov.au/freedom-of-information/request-an-external-review": {
+   "url": "https://www.ombudsman.sa.gov.au/freedom-of-information/request-an-external-review",
+   "code": 200,
+   "final": "https://www.ombudsman.sa.gov.au/freedom-of-information/request-an-external-review",
+   "type": "text/html",
+   "title": "Request an external review | Ombudsman SA",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/": {
+   "url": "https://www.ombudsman.tas.gov.au/",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints": {
+   "url": "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints/pipp-complaint-process": {
+   "url": "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints/pipp-complaint-process",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints/pipp-complaint-process",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/contact": {
+   "url": "https://www.ombudsman.tas.gov.au/contact",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/contact",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/personal-information-protection": {
+   "url": "https://www.ombudsman.tas.gov.au/personal-information-protection",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/personal-information-protection",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/right-to-information/right-to-information-faqs": {
+   "url": "https://www.ombudsman.tas.gov.au/right-to-information/right-to-information-faqs",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/right-to-information/right-to-information-faqs",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ombudsman.tas.gov.au/right-to-information/rti": {
+   "url": "https://www.ombudsman.tas.gov.au/right-to-information/rti",
+   "code": 403,
+   "final": "https://www.ombudsman.tas.gov.au/right-to-information/rti",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html",
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.passports.gov.au/data-breaches": {
+   "url": "https://www.passports.gov.au/data-breaches",
+   "state": "unread",
+   "why": "the site did not answer in time",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.publicadvocate.vic.gov.au/?catid=0&id=35": {
+   "url": "https://www.publicadvocate.vic.gov.au/?catid=0&id=35",
+   "code": 200,
+   "final": "https://www.publicadvocate.vic.gov.au/?catid=0&id=35",
+   "type": "text/html",
+   "title": "Applying to VCAT - Office of the Public Advocate",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/": {
+   "url": "https://www.qcat.qld.gov.au/",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/about-qcat/contact-us": {
+   "url": "https://www.qcat.qld.gov.au/about-qcat/contact-us",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/about-qcat/contact-us",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/about-qcat/contact-us/QCATEnquiries": {
+   "url": "https://www.qcat.qld.gov.au/about-qcat/contact-us/QCATEnquiries",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/about-qcat/contact-us/QCATEnquiries",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/applications": {
+   "url": "https://www.qcat.qld.gov.au/applications",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/applications",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/applications/civil-dispute-process/preparing-for-proceeding": {
+   "url": "https://www.qcat.qld.gov.au/applications/civil-dispute-process/preparing-for-proceeding",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/applications/civil-dispute-process/preparing-for-proceeding",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/consumers-traders-and-businesses/consumer-and-trader-dispute-process/consumer-and-trader-disputes": {
+   "url": "https://www.qcat.qld.gov.au/case-types/consumers-traders-and-businesses/consumer-and-trader-dispute-process/consumer-and-trader-disputes",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/consumers-traders-and-businesses/consumer-and-trader-dispute-process/consumer-and-trader-disputes",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/debt-disputes/debt-dispute-process": {
+   "url": "https://www.qcat.qld.gov.au/case-types/debt-disputes/debt-dispute-process",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/debt-disputes/debt-dispute-process",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity": {
+   "url": "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity/make-an-application/qcat-applications/appointment-1/appoint-a-guardian-or-administrator-or-both/form-10-application-checklist": {
+   "url": "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity/make-an-application/qcat-applications/appointment-1/appoint-a-guardian-or-administrator-or-both/form-10-application-checklist",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/decision-making-for-adults-with-impaired-capacity/make-an-application/qcat-applications/appointment-1/appoint-a-guardian-or-administrator-or-both/form-10-application-checklist",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/non-urgent-tenancy-dispute/non-urgent-tenancy-dispute": {
+   "url": "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/non-urgent-tenancy-dispute/non-urgent-tenancy-dispute",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/non-urgent-tenancy-dispute/non-urgent-tenancy-dispute",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/urgent-tenancy-dispute/urgent-tenancy-dispute": {
+   "url": "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/urgent-tenancy-dispute/urgent-tenancy-dispute",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/residential-tenancy-dispute-process/residential-tenancy-disputes/residential-tenancy-disputes/urgent-tenancy-dispute/urgent-tenancy-dispute",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/review-of-government-agency-decisions/review-of-government-agency-decisions/review-decisions/other/other-review-matters": {
+   "url": "https://www.qcat.qld.gov.au/case-types/review-of-government-agency-decisions/review-of-government-agency-decisions/review-decisions/other/other-review-matters",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/review-of-government-agency-decisions/review-of-government-agency-decisions/review-decisions/other/other-review-matters",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/right-to-information/preparing-for-proceedings": {
+   "url": "https://www.qcat.qld.gov.au/case-types/right-to-information/preparing-for-proceedings",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/right-to-information/preparing-for-proceedings",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters": {
+   "url": "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters/right-to-information-and-privacy/appeal-a-right-to-information-or-privacy-complaint-decision/appeal-a-right-to-information-or-privacy-complaint-decision": {
+   "url": "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters/right-to-information-and-privacy/appeal-a-right-to-information-or-privacy-complaint-decision/appeal-a-right-to-information-or-privacy-complaint-decision",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/case-types/right-to-information/right-to-information-and-privacy-matters/right-to-information-and-privacy/appeal-a-right-to-information-or-privacy-complaint-decision/appeal-a-right-to-information-or-privacy-complaint-decision",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/going-to-the-tribunal": {
+   "url": "https://www.qcat.qld.gov.au/going-to-the-tribunal",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/going-to-the-tribunal",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/qcat-decisions/appealing-a-decision/appealing-a-qcat-decision": {
+   "url": "https://www.qcat.qld.gov.au/qcat-decisions/appealing-a-decision/appealing-a-qcat-decision",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/qcat-decisions/appealing-a-decision/appealing-a-qcat-decision",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/qcat-decisions/decisions-by-default": {
+   "url": "https://www.qcat.qld.gov.au/qcat-decisions/decisions-by-default",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/qcat-decisions/decisions-by-default",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/resources/faqs": {
+   "url": "https://www.qcat.qld.gov.au/resources/faqs",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/resources/faqs",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/resources/forms/forms-general": {
+   "url": "https://www.qcat.qld.gov.au/resources/forms/forms-general",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/resources/forms/forms-general",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qcat.qld.gov.au/resources/request-reasons-for-a-decision": {
+   "url": "https://www.qcat.qld.gov.au/resources/request-reasons-for-a-decision",
+   "code": 403,
+   "final": "https://www.qcat.qld.gov.au/resources/request-reasons-for-a-decision",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.qhrc.qld.gov.au/legal/tribunals-in-queensland": {
+   "url": "https://www.qhrc.qld.gov.au/legal/tribunals-in-queensland",
+   "code": 403,
+   "final": "https://www.qhrc.qld.gov.au/legal/tribunals-in-queensland",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.rti.qld.gov.au/fees-and-charges": {
+   "url": "https://www.rti.qld.gov.au/fees-and-charges",
+   "code": 403,
+   "final": "https://www.rti.qld.gov.au/fees-and-charges",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/": {
+   "url": "https://www.sacat.sa.gov.au/",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/",
+   "type": "text/html",
+   "title": "South Australian Civil and Administrative Tribunal | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/__data/assets/pdf_file/0004/946750/FAQS-about-Guardianship-and-Administration-Hearings.pdf": {
+   "url": "https://www.sacat.sa.gov.au/__data/assets/pdf_file/0004/946750/FAQS-about-Guardianship-and-Administration-Hearings.pdf",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/__data/assets/pdf_file/0004/946750/FAQS-about-Guardianship-and-Administration-Hearings.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/__data/assets/pdf_file/0005/948092/Review-of-Freedom-of-Information-Determinations.pdf": {
+   "url": "https://www.sacat.sa.gov.au/__data/assets/pdf_file/0005/948092/Review-of-Freedom-of-Information-Determinations.pdf",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/__data/assets/pdf_file/0005/948092/Review-of-Freedom-of-Information-Determinations.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/about-sacat/contact-us": {
+   "url": "https://www.sacat.sa.gov.au/about-sacat/contact-us",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/about-sacat/contact-us",
+   "type": "text/html",
+   "title": "Contact us | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/applications-and-hearings/fees-and-charges/fee-waivers-and-exemptions": {
+   "url": "https://www.sacat.sa.gov.au/applications-and-hearings/fees-and-charges/fee-waivers-and-exemptions",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/applications-and-hearings/fees-and-charges/fee-waivers-and-exemptions",
+   "type": "text/html",
+   "title": "Fee waivers and exemptions | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/applications-and-hearings/hearings/conferences": {
+   "url": "https://www.sacat.sa.gov.au/applications-and-hearings/hearings/conferences",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/applications-and-hearings/hearings/conferences",
+   "type": "text/html",
+   "title": "Conferences | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/applications-and-hearings/hearings/expect-hearing": {
+   "url": "https://www.sacat.sa.gov.au/applications-and-hearings/hearings/expect-hearing",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/applications-and-hearings/hearings/expect-hearing",
+   "type": "text/html",
+   "title": "What to expect at a hearing | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/case-type/ROG/a-z-list-of-decisions-we-can-review": {
+   "url": "https://www.sacat.sa.gov.au/case-type/ROG/a-z-list-of-decisions-we-can-review",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/case-type/ROG/a-z-list-of-decisions-we-can-review",
+   "type": "text/html",
+   "title": "A-Z list of government decisions we can review | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/case-type/consent-to-medical-treatment/prescribed-medical-treatment": {
+   "url": "https://www.sacat.sa.gov.au/case-type/consent-to-medical-treatment/prescribed-medical-treatment",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/case-type/consent-to-medical-treatment/prescribed-medical-treatment",
+   "type": "text/html",
+   "title": "Prescribed medical treatment | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/applying-for-an-internal-review": {
+   "url": "https://www.sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/applying-for-an-internal-review",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/applying-for-an-internal-review",
+   "type": "text/html",
+   "title": "Applying for an internal review | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/types-of-sacat-decisions-that-can-be-reviewed": {
+   "url": "https://www.sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/types-of-sacat-decisions-that-can-be-reviewed",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/types-of-sacat-decisions-that-can-be-reviewed",
+   "type": "text/html",
+   "title": "Types of SACAT decisions that can be reviewed | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sacat.sa.gov.au/housing-and-rentals/common-disputes/end-of-tenancy-disputes": {
+   "url": "https://www.sacat.sa.gov.au/housing-and-rentals/common-disputes/end-of-tenancy-disputes",
+   "code": 200,
+   "final": "https://www.sacat.sa.gov.au/housing-and-rentals/common-disputes/end-of-tenancy-disputes",
+   "type": "text/html",
+   "title": "End of tenancy disputes | South Australian Civil and Administrative Tribunal",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/": {
+   "url": "https://www.sat.justice.wa.gov.au/",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/",
+   "type": "text/html",
+   "title": "State Administrative Tribunal (SAT)",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/A/appeals_from_sat_decisions.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/A/appeals_from_sat_decisions.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/A/appeals_from_sat_decisions.aspx",
+   "type": "text/html",
+   "title": "Appeals from SAT Decisions",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/A/appoint_a_guardian_or_administrator.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/A/appoint_a_guardian_or_administrator.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/A/appoint_a_guardian_or_administrator.aspx",
+   "type": "text/html",
+   "title": "Appoint a guardian or administrator",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/D/directions_hearings.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/D/directions_hearings.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/D/directions_hearings.aspx",
+   "type": "text/html",
+   "title": "Directions Hearings",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/E/enforcing_a_sat_order.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/E/enforcing_a_sat_order.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/E/enforcing_a_sat_order.aspx",
+   "type": "text/html",
+   "title": "Enforcing a SAT Order",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/E/equal_opportunity.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/E/equal_opportunity.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/E/equal_opportunity.aspx",
+   "type": "text/html",
+   "title": "Equal Opportunity",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/F/forms.aspx?uid=7511-00-640-6135": {
+   "url": "https://www.sat.justice.wa.gov.au/F/forms.aspx?uid=7511-00-640-6135",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/F/forms.aspx?uid=7511-00-640-6135",
+   "type": "text/html",
+   "title": "Forms",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/H/hearings.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/H/hearings.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/H/hearings.aspx",
+   "type": "text/html",
+   "title": "Hearings",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/H/how_sat_handles_review_applications_of_planning_decisions.aspx?uid=576-1490-46-5217": {
+   "url": "https://www.sat.justice.wa.gov.au/H/how_sat_handles_review_applications_of_planning_decisions.aspx?uid=576-1490-46-5217",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/H/how_sat_handles_review_applications_of_planning_decisions.aspx?uid=576-1490-46-5217",
+   "type": "text/html",
+   "title": "How SAT handles review applications of planning decisions",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/R/residential_parks_caravan_parks_and_camping_grounds.aspx": {
+   "url": "https://www.sat.justice.wa.gov.au/R/residential_parks_caravan_parks_and_camping_grounds.aspx",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/R/residential_parks_caravan_parks_and_camping_grounds.aspx",
+   "type": "text/html",
+   "title": "Residential Parks, Caravan Parks and Camping Grounds",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/_files/Info_Sheet_1.pdf": {
+   "url": "https://www.sat.justice.wa.gov.au/_files/Info_Sheet_1.pdf",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/_files/Info_Sheet_1.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sat.justice.wa.gov.au/_files/Info_Sheet_7.pdf": {
+   "url": "https://www.sat.justice.wa.gov.au/_files/Info_Sheet_7.pdf",
+   "code": 200,
+   "final": "https://www.sat.justice.wa.gov.au/_files/Info_Sheet_7.pdf",
+   "type": "application/pdf",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.scamwatch.gov.au/report-a-scam": {
+   "url": "https://www.scamwatch.gov.au/report-a-scam",
+   "code": 403,
+   "final": "https://www.scamwatch.gov.au/report-a-scam",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.scamwatch.gov.au/stop-check-protect": {
+   "url": "https://www.scamwatch.gov.au/stop-check-protect",
+   "code": 403,
+   "final": "https://www.scamwatch.gov.au/stop-check-protect",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.sciencedirect.com/science/article/abs/pii/0364021388900237": {
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/0364021388900237",
+   "state": "unread",
+   "why": "robots.txt asks automated tools not to read it",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.servicesaustralia.gov.au/how-you-can-protect-your-personal-information-after-data-breach": {
+   "url": "https://www.servicesaustralia.gov.au/how-you-can-protect-your-personal-information-after-data-breach",
+   "code": 403,
+   "final": "https://www.servicesaustralia.gov.au/how-you-can-protect-your-personal-information-after-data-breach",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.ssllabs.com/ssltest/analyze.html?d=lightkey.org": {
+   "url": "https://www.ssllabs.com/ssltest/analyze.html?d=lightkey.org",
+   "state": "unread",
+   "why": "robots.txt asks automated tools not to read it",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.talefin.com/consumer-portal/consumer-support": {
+   "url": "https://www.talefin.com/consumer-portal/consumer-support",
+   "code": 200,
+   "final": "https://www.talefin.com/consumer-portal/consumer-support",
+   "type": "text/html",
+   "title": "Access your credit file and fix errors | TaleFin",
+   "state": "ok",
+   "pages": [
+    "pathways/after-a-data-breach/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/": {
+   "url": "https://www.tascat.tas.gov.au/",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/administrative-stream": {
+   "url": "https://www.tascat.tas.gov.au/administrative-stream",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/administrative-stream",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/anti-discrimination": {
+   "url": "https://www.tascat.tas.gov.au/anti-discrimination",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/anti-discrimination",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/civil-consumer/contact-us": {
+   "url": "https://www.tascat.tas.gov.au/civil-consumer/contact-us",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/civil-consumer/contact-us",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/civil-consumer/making-an-application/types-of-applications": {
+   "url": "https://www.tascat.tas.gov.au/civil-consumer/making-an-application/types-of-applications",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/civil-consumer/making-an-application/types-of-applications",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/civil-consumer/what-happens-after-the-hearing": {
+   "url": "https://www.tascat.tas.gov.au/civil-consumer/what-happens-after-the-hearing",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/civil-consumer/what-happens-after-the-hearing",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/contact": {
+   "url": "https://www.tascat.tas.gov.au/contact",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/contact",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/guardianship/new_fee_structure": {
+   "url": "https://www.tascat.tas.gov.au/guardianship/new_fee_structure",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/guardianship/new_fee_structure",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/guardianship/process": {
+   "url": "https://www.tascat.tas.gov.au/guardianship/process",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/guardianship/process",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/health-practitioners/contact": {
+   "url": "https://www.tascat.tas.gov.au/health-practitioners/contact",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/health-practitioners/contact",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.tascat.tas.gov.au/resource-and-planning/fees": {
+   "url": "https://www.tascat.tas.gov.au/resource-and-planning/fees",
+   "code": 403,
+   "final": "https://www.tascat.tas.gov.au/resource-and-planning/fees",
+   "state": "unread",
+   "why": "the site answered 403",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/": {
+   "url": "https://www.vcat.vic.gov.au/",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/case-types": {
+   "url": "https://www.vcat.vic.gov.au/case-types",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/case-types",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/health-records-complaints": {
+   "url": "https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/health-records-complaints",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/health-records-complaints",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/information-privacy-complaints": {
+   "url": "https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/information-privacy-complaints",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/case-types/privacy-and-health-records/information-privacy-complaints",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/case-types/review-and-regulation/application-for-review-of-a-decision": {
+   "url": "https://www.vcat.vic.gov.au/case-types/review-and-regulation/application-for-review-of-a-decision",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/case-types/review-and-regulation/application-for-review-of-a-decision",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/contact-us": {
+   "url": "https://www.vcat.vic.gov.au/contact-us",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/contact-us",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/fees/concessions-fee-relief": {
+   "url": "https://www.vcat.vic.gov.au/fees/concessions-fee-relief",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/fees/concessions-fee-relief",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/help-and-support/applications-progress": {
+   "url": "https://www.vcat.vic.gov.au/help-and-support/applications-progress",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/help-and-support/applications-progress",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/help-and-support/help-legal-advice": {
+   "url": "https://www.vcat.vic.gov.au/help-and-support/help-legal-advice",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/help-and-support/help-legal-advice",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/help-and-support/join-phone-or-videoconference": {
+   "url": "https://www.vcat.vic.gov.au/help-and-support/join-phone-or-videoconference",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/help-and-support/join-phone-or-videoconference",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/media/111/download": {
+   "url": "https://www.vcat.vic.gov.au/media/111/download",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/media/111/download",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/media/381/download": {
+   "url": "https://www.vcat.vic.gov.au/media/381/download",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/media/381/download",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/other-languages": {
+   "url": "https://www.vcat.vic.gov.au/other-languages",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/other-languages",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/steps-to-resolve-your-case/determining-a-case-on-the-papers": {
+   "url": "https://www.vcat.vic.gov.au/steps-to-resolve-your-case/determining-a-case-on-the-papers",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/steps-to-resolve-your-case/determining-a-case-on-the-papers",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/decisions/appeal-a-decision": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/appeal-a-decision",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/appeal-a-decision",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/decisions/decisions-and-orders": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/decisions-and-orders",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/decisions-and-orders",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/decisions/enforce-a-vcat-order": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/enforce-a-vcat-order",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/enforce-a-vcat-order",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/decisions/reviews-and-rehearings": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/reviews-and-rehearings",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/decisions/reviews-and-rehearings",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/mediations-and-compulsory-conferences/compulsory-conferences": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/mediations-and-compulsory-conferences/compulsory-conferences",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/mediations-and-compulsory-conferences/compulsory-conferences",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/on-hearing-day": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/on-hearing-day",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/on-hearing-day",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/the-vcat-process/types-of-hearings/directions-hearings": {
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/types-of-hearings/directions-hearings",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/the-vcat-process/types-of-hearings/directions-hearings",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/visit": {
+   "url": "https://www.vcat.vic.gov.au/visit",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/visit",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/what-vcat-does": {
+   "url": "https://www.vcat.vic.gov.au/what-vcat-does",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/what-vcat-does",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.vcat.vic.gov.au/what-vcat-does/legal-and-professional-representation": {
+   "url": "https://www.vcat.vic.gov.au/what-vcat-does/legal-and-professional-representation",
+   "code": 404,
+   "final": "https://www.vcat.vic.gov.au/what-vcat-does/legal-and-professional-representation",
+   "state": "broken",
+   "why": "the site answered 404 (page not found)",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.w3.org/TR/WCAG22/": {
+   "url": "https://www.w3.org/TR/WCAG22/",
+   "state": "unread",
+   "why": "robots.txt asks automated tools not to read it",
+   "pages": [
+    "legal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.w3.org/WAI/standards-guidelines/wcag/": {
+   "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+   "code": 200,
+   "final": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+   "type": "text/html",
+   "title": "WCAG 2 Overview | Web Accessibility Initiative (WAI) | W3C",
+   "state": "ok",
+   "pages": [
+    "position/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.wa.gov.au/government/privacy-and-responsible-information-sharing": {
+   "url": "https://www.wa.gov.au/government/privacy-and-responsible-information-sharing",
+   "code": 200,
+   "final": "https://www.wa.gov.au/government/privacy-and-responsible-information-sharing",
+   "type": "text/html",
+   "title": "Privacy and Responsible Information Sharing",
+   "state": "ok",
+   "pages": [
+    "pathways/after-a-data-breach/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.wa.gov.au/organisation/law-almanac/state-tribunals-boards-and-trusts": {
+   "url": "https://www.wa.gov.au/organisation/law-almanac/state-tribunals-boards-and-trusts",
+   "code": 200,
+   "final": "https://www.wa.gov.au/organisation/law-almanac/state-tribunals-boards-and-trusts",
+   "type": "text/html",
+   "title": "State Tribunals, Boards and Trusts",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/apply-oic-wa-foi-external-review": {
+   "url": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/apply-oic-wa-foi-external-review",
+   "code": 200,
+   "final": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/apply-oic-wa-foi-external-review",
+   "type": "text/html",
+   "title": "Apply to OIC WA for an FOI external review",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-timeframes-and-cost-office-of-the-information-commissioner": {
+   "url": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-timeframes-and-cost-office-of-the-information-commissioner",
+   "code": 200,
+   "final": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-timeframes-and-cost-office-of-the-information-commissioner",
+   "type": "text/html",
+   "title": "FOI Timeframes and Cost: Office of the Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint": {
+   "url": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint",
+   "code": 200,
+   "final": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/how-make-privacy-complaint",
+   "type": "text/html",
+   "title": "How to make a privacy complaint",
+   "state": "ok",
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/making-a-privacy-complaint/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/review-of-agency-decisions-office-of-the-information-commissioner": {
+   "url": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/review-of-agency-decisions-office-of-the-information-commissioner",
+   "code": 200,
+   "final": "https://www.wa.gov.au/organisation/office-of-the-information-commissioner/review-of-agency-decisions-office-of-the-information-commissioner",
+   "type": "text/html",
+   "title": "Review of Agency Decisions: Office of the Information Commissioner",
+   "state": "ok",
+   "pages": [
+    "pathways/challenging-an-foi-decision/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://zenodo.org/records/24967371": {
+   "url": "https://zenodo.org/records/24967371",
+   "code": 200,
+   "final": "https://zenodo.org/records/24967371",
+   "type": "text/html",
+   "title": "Challenging an FOI Decision: A LightKey Legal Pathway | Zenodo",
+   "state": "ok",
+   "pages": [
+    "corrections/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  },
+  "https://zenodo.org/records/24967440": {
+   "url": "https://zenodo.org/records/24967440",
+   "code": 200,
+   "final": "https://zenodo.org/records/24967440",
+   "type": "text/html",
+   "title": "Making an FOI Request: A LightKey Legal Pathway | Zenodo",
+   "state": "ok",
+   "pages": [
+    "corrections/index.html"
+   ],
+   "since": "2026-12-21",
+   "read": "2026-12-21"
+  }
+ }
+}
