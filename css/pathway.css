@@ -112,6 +112,10 @@
 :is(.rv-step__note, .trb-step__note) { margin: 6px 0 0; font-size: 14.5px; line-height: 1.55; color: var(--text-soft); }
 :is(.rv-step__state, .trb-step__state) { margin-top: 12px; padding: 10px 12px; background: var(--strand-bg); font-size: 15px; line-height: 1.55; color: var(--text); }
 :is(.rv-step__state, .trb-step__state) b { font-family: var(--display); font-weight: 600; color: var(--strand); }
+/* Two items in one box each get their own line, with a little air between them on screen.
+   Paper keeps them tight: the printed guides are set to fit two pages (scripts/check-spacing.js). */
+.lk-line { display: block; }
+@media screen { .lk-line + .lk-line { margin-top: 8px; } }
 :is(.rv-fee, .trb-fee) { display: inline-block; margin-top: 6px; }
 :is(.rv-conf, .trb-conf) { font-weight: 600; }
 :is(.rv-after, .trb-after) { list-style: none; margin: 4px 0 0; padding: 0; }

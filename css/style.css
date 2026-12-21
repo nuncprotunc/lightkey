@@ -1227,6 +1227,8 @@ body.reading-relaxed :is(.jx-s, .trb-s) > p + :is(.jx-src, .trb-src) { margin-to
 
 /* The search sits in the page head, under the lede. The box comes last, so it lines up
    with the foot of the title; the count shares the label's row. */
+/* The paragraph after the licence table sits clear of the table's last rule */
+.lic-list + p { margin-top: 20px; }
 .gloss-tools { margin-top: 30px; display: flex; flex-direction: column; gap: 8px; }
 .gloss-tools__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; }
 .gloss-tools__label { margin: 0; font-size: 15px; font-weight: 700; }
