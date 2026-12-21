@@ -3,9 +3,9 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' 'sha256-uU2v7fAl0R1y/erYFO0r+2UQj02iqsvPx+yANQCg5YY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-BN32Ya4ZN2rTEatM+NS6Oaz2rLDBPv3Lwr8EqhhuCio=' 'sha256-uU2v7fAl0R1y/erYFO0r+2UQj02iqsvPx+yANQCg5YY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('lightkey-theme')==='dark')d.setAttribute('data-theme','dark');if(localStorage.getItem('lightkey-reading')==='relaxed')d.setAttribute('data-reading','relaxed')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>When the Pathway Is the Barrier: Position Paper | LightKey</title>
 <meta name="description" content="A position paper arguing that legal rights are not enough if people can't see the pathway to use them, and proposing pathway legibility as infrastructure.">
@@ -151,7 +151,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261221-space">
+<link rel="stylesheet" href="/css/style.css?v=20261221-arrow">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <style>
   /* Position paper custom styles using LightKey design tokens */
@@ -373,16 +373,19 @@
     justify-content: center;
     border-radius: 6px; 
     font-family: 'Lexend Deca', sans-serif;
-    font-size: 0.68rem; 
+    font-size: 14px;  /* was 0.68rem (about 10px): too small to read */
     font-weight: 600; 
     text-align: center;
     padding: 0.35rem 0.2rem; 
     line-height: 1.25; 
     border: 2px solid;
   }
+  /* Each step's kind in words under its name, so colour is never the only sign (WCAG 1.4.1) */
+  .pw-step { flex-direction: column; gap: 3px; height: auto; min-height: 72px; }
+  .pw-type { font-weight: 500; font-size: 13.5px; color: var(--text); }
   .pw-keystone { 
     flex: 1.2; 
-    height: 76px; 
+    min-height: 76px; 
     position: relative; 
   }
   .pw-arrow { 
@@ -425,7 +428,7 @@
     border: 1px solid var(--strand-keystone);
   }
   .pw-label { 
-    font-size: 0.62rem; 
+    font-size: 14px; 
     line-height: 1.2; 
   }
   
@@ -753,8 +756,6 @@
     .spread h1 { font-size: 1.8rem; }
     .spread h2 { font-size: 1.3rem; }
     .comparison, .cta-grid { grid-template-columns: 1fr; }
-    .pw-step { font-size: 0.52rem; height: 62px; }
-    .pw-keystone { height: 66px; }
     .pw-arrow { flex: 0 0 14px; font-size: 0.7rem; }
     .pw-tag { font-size: 0.48rem; bottom: -16px; }
     .strand-teal, .strand-copper, .strand-stone, .strand-keystone { padding-left: 1rem; padding-right: 1rem; }
@@ -881,7 +882,7 @@
   :root .timeline-track, :root .scattered-chip, :root .pw-step, :root .eco-icon, :root .pw-tag { border-radius: 2px; }
   :root .timeline-segment, :root .timeline-labels { font-size: 0.8rem; }
   /* Narrow screens: the pathway runs down the page, so every step has room for its words */
-  @media (max-width: 560px) {
+  @media (max-width: 640px) {
     :root .pathway-row { flex-direction: column; align-items: stretch; max-width: 420px; }
     :root .pw-step, :root .pw-keystone { flex: none; height: auto; min-height: 52px; padding: 10px 14px; }
     :root .pw-keystone { flex-direction: column; gap: 6px; }
@@ -1077,23 +1078,28 @@
     <div class="pathway-row" style="margin-bottom:calc(3rem - 22px);" tabindex="0" role="region" aria-label="The pathway, step by step">
       <div class="pw-step pw-teal">
         <span class="pw-label">Identify <br>your right</span>
+        <span class="pw-type">Right</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-stone">
         <span class="pw-label">Prepare <br>request</span>
+        <span class="pw-type">Decision</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-key pw-keystone">
         <span class="pw-label">Lodge with <br>agency</span>
+        <span class="pw-type">Keystone</span>
         <span class="pw-tag">⬥ 30 days</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-copper">
         <span class="pw-label">Agency <br>decision</span>
+        <span class="pw-type">Timeline</span>
       </div>
       <div class="pw-arrow">→</div>
       <div class="pw-step pw-stone">
         <span class="pw-label">Review <br>options</span>
+        <span class="pw-type">Decision</span>
       </div>
     </div>
     <p style="font-size:0.88rem;color:var(--text-soft);margin-bottom:2rem;">
@@ -1199,7 +1205,7 @@ function toggleEvidence(btn){
 </script>
 
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261221-confirmed"></script>
+<script src="/js/components.js?v=20261221-read"></script>
 
 </body>
 </html>

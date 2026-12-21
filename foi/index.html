@@ -3,9 +3,9 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-BN32Ya4ZN2rTEatM+NS6Oaz2rLDBPv3Lwr8EqhhuCio=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('lightkey-theme')==='dark')d.setAttribute('data-theme','dark');if(localStorage.getItem('lightkey-reading')==='relaxed')d.setAttribute('data-reading','relaxed')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Freedom of information (FOI) in Australia: where to start | LightKey</title>
 <meta name="description" content="Want government documents, been refused, or waiting too long? Find the FOI step you are at in Australia and open the step-by-step pathway for it.">
@@ -89,7 +89,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261221-space">
+<link rel="stylesheet" href="/css/style.css?v=20261221-arrow">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 </head>
 <body>
@@ -129,6 +129,7 @@
             </span>
       </div>
       <h3 class="step__title">You haven&rsquo;t asked yet</h3>
+      <p class="step__type">Right</p>
       <p class="step__sentence">You want documents from a government agency or a minister.</p>
       <p class="step__detail">Plan your request, write it and send it to the right place.</p>
       <p class="foi-journey__path">Pathway: <b>Making an FOI Request</b></p>
@@ -150,6 +151,7 @@
             </span>
       </div>
       <h3 class="step__title">You were refused, or you&rsquo;re still waiting</h3>
+      <p class="step__type">Decision</p>
       <p class="step__sentence">The agency said no, gave you only some documents, or did not decide in time.</p>
       <p class="step__detail">Find out who can look at the decision again, which options you have and how long you have to act.</p>
       <p class="foi-journey__path">Pathway: <b>Challenging an FOI Decision</b></p>
@@ -190,7 +192,7 @@
 <div id="lk-footer"></div>
 
 <script src="/js/main.js?v=20261130"></script>
-<script src="/js/components.js?v=20261221-confirmed"></script>
+<script src="/js/components.js?v=20261221-read"></script>
 
 </body>
 </html>

@@ -1,10 +1,21 @@
 {
- "about": "The pages that show the law-watch light, and what scripts/law-watch.py needs beyond each page's own Sources. A page's checked date is the 'Checked' date beside its DOI. 'laws_from': 'sources' takes the laws from the legislation links in the page's Sources section, state by state. 'laws' adds laws by state ('all' for every state). 'issues' makes a page red: add one only after a reading finds the page wrong, with what is wrong in a few words, and remove it when the fix is live. 'reviews' records a newer version of a law that has been read and needs no change to the page: {\"page\", \"law\" (its key in law-status.json), \"since\" (that version's day there), \"on\" (the day it was read), \"note\"}. The page then shows green with 'The law has changed since, with no effect on this page'.",
+ "about": "The pages that show the law-watch light, and what scripts/law-watch.py needs beyond each page's own Sources. A page's checked date is the 'Checked' date beside its DOI. 'laws_from': 'sources' takes the laws from the legislation links in the page's Sources section, state by state. 'laws' adds laws by state ('all' for every state). 'issues' makes a page red: add one only after a reading finds the page wrong, with what is wrong in a few words, and remove it when the fix is live. 'reviews' records a newer version of a law that has been read and needs no change to the page: {\"page\", \"law\" (its key in law-status.json), \"since\" (that version's day there), \"on\" (the day it was read), \"note\"}. The page then shows green with 'The law has changed since, with no effect on this page'. 'aliases' maps a second address for a law (a PDF of it) to the key of the law already watched, so it counts once. 'baselines' records the day a version started, for registers that show only a label: {\"label\", \"since\", \"note\"}. Without one, a page checked before the watch first read that law says 'since' the first reading. 'set_each_year' on a page: amounts that are set again on the same day each year ({\"on\": \"MM-DD\", \"places\", \"says\"}); from that day, the light for those places is amber until the page is checked again.",
  "explain": "/legal/#law-watch",
  "reread_after_days": 183,
  "pages": {
   "pathways/making-an-foi-request/index.html": {
-   "laws_from": "sources"
+   "laws_from": "sources",
+   "set_each_year": {
+    "on": "07-01",
+    "places": [
+     "vic",
+     "qld",
+     "sa",
+     "tas"
+    ],
+    "says": "The fee changes each 1 July. We are checking the new amount",
+    "why": "Vic fee units, Qld and Tas indexed fees and the SA fees notice are all set again each 1 July without any change to the Act."
+   }
   },
   "pathways/challenging-an-foi-decision/index.html": {
    "laws_from": "sources"
@@ -26,6 +37,22 @@
    "laws_from": "sources"
   }
  },
- "issues": [],
- "reviews": []
+ "aliases": {
+  "nt:pdf:12040": "nt:NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014",
+  "sa:pdf:south-australian-civil-and-administrative-tribunal-act-2013": "sa:c/a/south australian civil and administrative tribunal act 2013"
+ },
+ "baselines": {
+  "nt:NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014": {
+   "label": "Reprint REPN043",
+   "since": "2025-08-01",
+   "note": "rules.json, read 20 December 2026: as in force at 1 August 2025 (reprint REPN043)"
+  },
+  "nt:INFORMATION-ACT-2002": {
+   "label": "Reprint REPI013",
+   "since": "2026-06-01",
+   "note": "rules.json, read 20 December 2026: as in force at 1 June 2026. The watch first read reprint REPI013 the next day."
+  }
+ },
+ "reviews": [],
+ "issues": []
 }

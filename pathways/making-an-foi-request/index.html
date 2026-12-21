@@ -3,9 +3,9 @@
 <head>
 <script src="/js/consent-gate.js?v=20261207a" defer></script>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zIUw0gOFz7XhKxuto+ov+6AggM6j7A+hB1rIREHj5+I=' 'sha256-k3Q5fv4i+IdoE/w375L+KRQlwlE9/KtC84YaCJNKUnQ=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-BN32Ya4ZN2rTEatM+NS6Oaz2rLDBPv3Lwr8EqhhuCio=' 'sha256-k3Q5fv4i+IdoE/w375L+KRQlwlE9/KtC84YaCJNKUnQ=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>try{if(localStorage.getItem('lightkey-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var d=document.documentElement;if(localStorage.getItem('lightkey-theme')==='dark')d.setAttribute('data-theme','dark');if(localStorage.getItem('lightkey-reading')==='relaxed')d.setAttribute('data-reading','relaxed')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>How to make an FOI request in Australia | LightKey</title>
 <meta name="description" content="Request government documents under Australian FOI, GIPA or RTI laws. Check the application fee, decision time and contact for your government.">
@@ -99,7 +99,7 @@
 <link rel="preload" href="/fonts/lexend-deca-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261130b">
-<link rel="stylesheet" href="/css/style.css?v=20261221-space">
+<link rel="stylesheet" href="/css/style.css?v=20261221-arrow">
 <link rel="stylesheet" href="/css/new-tab.css?v=3" media="screen">
 <link rel="stylesheet" href="/css/jurisdictions.css?v=20261221-space">
 <link rel="stylesheet" href="/css/pathway-print.css?v=20261221-ends" media="print">
@@ -585,7 +585,6 @@
   }
 
   /* Trailing spacer before the shared footer */
-  .foi-section:last-of-type { padding-bottom: 64px; }
 
   /* ── Responsive ── */
   @media (max-width: 1024px) {
@@ -696,7 +695,7 @@
     .jx-glance__map .jx-map { max-width: 150px; }
   }
 </style>
-<link rel="stylesheet" href="/css/pathway.css?v=20261221-version" media="screen">
+<link rel="stylesheet" href="/css/pathway.css?v=20261221-key" media="screen">
 </head>
 <body>
 
@@ -726,7 +725,7 @@
     <p class="foi-lead">Step by step, from your concern to the records and what to do next.</p>
     <div class="foi-doi">
       <a class="doi-badge" href="https://doi.org/10.5281/zenodo.20302674" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab."><span class="doi-badge__k">DOI</span><span class="doi-badge__v">10.5281/zenodo.20302674</span></a>
-        <p class="lk-checked"><span class="lk-checked__date">Checked 8&nbsp;December 2026</span> <!--law--><span class="law-watch" data-law-read="2026-12-21"><a class="law-watch__s law-watch--ok" data-s="cth" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a><a class="law-watch__s law-watch--ok" data-s="vic" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a><a class="law-watch__s law-watch--ok" data-s="qld" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a><a class="law-watch__s law-watch--ok" data-s="wa" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a><a class="law-watch__s law-watch--ok" data-s="sa" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a><a class="law-watch__s law-watch--ok" data-s="tas" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a><a class="law-watch__s law-watch--ok" data-s="nt" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the law since</a></span><!--/law--></p>
+        <p class="lk-checked"><span class="lk-checked__date">Checked 8&nbsp;December 2026</span> <!--law--><span class="law-watch"><a class="law-watch__s law-watch--ok" data-s="cth" data-laws="cth:C2004A02562" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on</a><a class="law-watch__s law-watch--ok" data-s="vic" data-laws="vic:freedom-information-act-1982" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on</a><a class="law-watch__s law-watch--ok" data-s="qld" data-laws="qld:act-2009-013" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on</a><a class="law-watch__s law-watch--ok" data-s="wa" data-laws="wa:a290" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on</a><a class="law-watch__s law-watch--from" data-s="sa" data-laws="sa:c/a/freedom of information act 1991 sa:pdf:freedom-of-information-fees-and-charges-regulations-2018" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on since 21 December</a><a class="law-watch__s law-watch--ok" data-s="tas" data-laws="tas:act-2009-070 tas:sr-2021-036" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on</a><a class="law-watch__s law-watch--ok" data-s="nt" data-laws="nt:INFORMATION-ACT-2002" href="/legal/#law-watch"><span class="law-watch__dot" aria-hidden="true"></span>No change to the legislation it relies on</a></span><!--/law--></p>
     </div>
   </section>
 
@@ -1467,7 +1466,7 @@
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/pathway-print.js?v=20261220a" defer></script>
 <script src="/js/pathway-views.js?v=20261221a" defer></script>
-<script src="/js/components.js?v=20261221-confirmed"></script>
+<script src="/js/components.js?v=20261221-read"></script>
 
 </body>
 </html>
