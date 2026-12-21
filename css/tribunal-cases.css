@@ -39,6 +39,14 @@
 .trb-route__list li p + p { margin-top: 6px; }
 /* Which cases the steps below cover: the last thing read before them */
 .trb-route p.trb-route__steps { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--rule); font-weight: 600; }
+/* On a wide screen the box spans the row, like the tiles above it. Its parts sit side by side,
+   so no line runs past a comfortable reading width. Print keeps its own layout. */
+@media screen and (min-width: 900px) {
+  .trb-route { max-width: none; }
+  .trb-route > p:not(.trb-route__steps) { max-width: 72ch; }
+  .trb-route__list { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 28px; margin-top: 12px; padding-top: 2px; border-top: 1px solid var(--rule); }
+  .trb-route__list li + li { margin-top: 0; padding-left: 28px; border-top: 0; border-left: 1px solid var(--rule); }
+}
 
 /* The line that says which steps have notes */
 .trb-case-sum p { margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: var(--text-soft); }
