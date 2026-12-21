@@ -260,4 +260,5 @@ by = collections.Counter(r[1] for r in rows)
 print(f'Vocabulary check passed: {len(data["pages"])} pages, {len(use)} different words, {len(caps)} abbreviations in capitals, {len(entries)} glossary entries. '
       f'Every unusual word and abbreviation is in the glossary ({by["B"]}), explained where it is used ({by["A"]}), pinned to one meaning ({by["D"]}) or recorded as ordinary with a reason ({by["E"]}). '
       'Every glossary entry can be reached by search and by letter, and every glossary link lands on an entry. '
-      'This shows a meaning can be found. It does not show the meaning is easy to understand: a person judges that.')
+      + (f'Words were checked on {len(SCOPE)} page{"s" if len(SCOPE) != 1 else ""} only ({", ".join(SCOPE)}), as vocabulary.json sets out; abbreviations on every page. ' if SCOPE is not None else '')
+      + 'This shows a meaning can be found. It does not show the meaning is easy to understand: a person judges that.')
