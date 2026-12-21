@@ -44,10 +44,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = (ROOT / "CNAME").read_text().strip() if (ROOT / "CNAME").exists() else "lightkey.org"
 FAMILY = {"jayspudvilas.com", "glasscase.org", "lightkey.org"}
-UA = f"Mozilla/5.0 (compatible; LinkWatch/1.0; +https://{SITE}/legal/#link-check)"
+LEGAL = "/legal.html" if (ROOT / "legal.html").exists() else "/legal/"
+UA = f"Mozilla/5.0 (compatible; LinkWatch/1.0; +https://{SITE}{LEGAL}#link-check)"
 STATUS = ROOT / "link-status.json"
 SOURCES = ROOT / "sources.json"
-SKIP_DIRS = {".git", "node_modules", "_layouts", "print", "new-logos", "badges", "fonts"}
+# Folders that are not pages people read on the site (sources, templates, print copies, assets).
+SKIP_DIRS = {".git", "node_modules", "print", "new-logos", "badges", "fonts", "templates", "vendor", "src", "email"}
 # Titles that mean the page has gone. Kept narrow: "not found" alone appears in real FOI titles
 # ("Documents that cannot be found"), and "404" in section numbers.
 NOT_FOUND = re.compile(r"\b(?:page not found|file not found|content not found|404 not found|error 404|404 error|"
@@ -60,6 +62,9 @@ BY_HAND = {
     "www.legislation.act.gov.au": "the ACT register turns away automated readers: checked by hand",
     "legislation.act.gov.au": "the ACT register turns away automated readers: checked by hand",
     "parlinfo.aph.gov.au": "ParlInfo turns away automated readers: checked by hand",
+    "linkedin.com": "LinkedIn turns away automated readers: checked by hand",
+    "www.linkedin.com": "LinkedIn turns away automated readers: checked by hand",
+    "jade.io": "Jade needs a sign-in: checked by hand",
 }
 PAUSE = 1.5      # seconds between two requests to the same site
 TIMEOUT = 25
@@ -83,7 +88,7 @@ class Links(HTMLParser):
 def pages():
     for path in sorted(ROOT.rglob("*.html")):
         rel = path.relative_to(ROOT)
-        if not SKIP_DIRS & set(rel.parts):
+        if not SKIP_DIRS & set(rel.parts) and not any(part.startswith("_") for part in rel.parts):
             yield rel
 
 
