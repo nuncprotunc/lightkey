@@ -1,0 +1,11 @@
+{
+  "not_in_sitemap": {
+    "position/LightKey_Position_Paper_Dark.pdf": "the same paper as the light edition; its header names the light edition as the one to index"
+  },
+  "not_linked": {
+    "404.html": "the page-not-found page",
+    "print/": "print sources",
+    "templates/": "templates for new pages",
+    "_layouts/": "page layouts"
+  }
+}
