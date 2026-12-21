@@ -24,7 +24,8 @@
   letter-spacing: -0.04em;
   color: var(--text);
 }
-:is(.rv-lead, .trb-lead, .foi-lead) { max-width: 52ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); text-wrap: balance; }
+/* Wide enough for a line of up to about 80 characters, so a short opening line is not split in two */
+:is(.rv-lead, .trb-lead, .foi-lead) { max-width: 68ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); text-wrap: balance; }
 :is(.rv-scope, .trb-scope) { margin: 24px 0 0; }
 :is(.rv-scope, .trb-scope, .foi-scope-inner) { padding: 12px 16px; border-left: 4px solid var(--copper); background: var(--surface); font-size: 15px; line-height: 1.6; color: var(--text-soft); }
 :is(.rv-scope, .trb-scope) b, .foi-scope-inner strong { font-weight: 600; color: var(--text); }
