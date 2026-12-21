@@ -3,9 +3,9 @@
 <head>
 <script src="/js/consent-gate.js?v=20261221-notfound" defer></script>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-BN32Ya4ZN2rTEatM+NS6Oaz2rLDBPv3Lwr8EqhhuCio=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-L1NiAXRq4rjxw7QkfwfOjg7uZxooXj4WbxuAjC1ukDg=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>try{var d=document.documentElement;if(localStorage.getItem('lightkey-theme')==='dark')d.setAttribute('data-theme','dark');if(localStorage.getItem('lightkey-reading')==='relaxed')d.setAttribute('data-reading','relaxed')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}},t=g('lightkey-theme');if(t==='dark'||(t!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-theme','dark');if(g('lightkey-reading')==='relaxed')d.setAttribute('data-reading','relaxed')})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy, cookies and terms of use | LightKey</title>
 <meta name="description" content="How LightKey handles analytics consent, browser settings and email, how its legal guides can be reused, and where to report an error or privacy concern.">
@@ -627,7 +627,7 @@
         <li>We explain unfamiliar abbreviations, legal terms and technical words in the <a href="/glossary/">Glossary</a> or where they are used. If you find a word we have missed, please tell us.</li>
         <li>We write for readers at a lower-secondary school level. Where a section needs more advanced language, we provide a simpler explanation or summary alongside it.</li>
         <li>Relaxed reading gives larger text with more space between lines, words, letters and paragraphs, and keeps lines of text under 80 characters.</li>
-        <li>The light and dark themes change the text and background colours, and the site also works with colours you choose in your browser or device, such as Contrast Themes on Windows. What you have chosen, like a state or a view, stays marked in your colours.</li>
+        <li>Each page follows your device&rsquo;s light or dark setting until you pick a theme with the switch at the top. Your pick is saved in this browser. The light and dark themes change the text and background colours, and the site also works with colours you choose in your browser or device, such as Contrast Themes on Windows. What you have chosen, like a state or a view, stays marked in your colours.</li>
         <li>The glossary search has help text above the box.</li>
         <li>There is no audio, video, time limit or flashing content, and nothing moves on its own.</li>
       </ul>
@@ -733,7 +733,7 @@
 
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/folds.js?v=20261207-flow" defer></script>
-    <script src="/js/components.js?v=20261221-read"></script>
+    <script src="/js/components.js?v=20261221-device"></script>
 
 </body>
 </html>

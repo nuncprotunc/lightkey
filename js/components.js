@@ -273,7 +273,12 @@ function lkInitThemeToggle() {
     if (meta) meta.setAttribute('content', dark ? '#1C1611' : light);
   }
 
-  apply(root.getAttribute('data-theme') === 'dark' || lkStore('lightkey-theme') === 'dark');
+  // Until someone picks a theme, the page follows the device's light or dark setting (the
+  // <head> applies it before the first paint) and keeps following it if the setting changes.
+  const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  const saved = lkStore('lightkey-theme');
+  apply(saved ? saved === 'dark' : (root.getAttribute('data-theme') === 'dark' || !!(mq && mq.matches)));
+  if (mq && mq.addEventListener) mq.addEventListener('change', function(e) { if (!lkStore('lightkey-theme')) apply(e.matches); });
   btn.addEventListener('click', function() {
     const dark = root.getAttribute('data-theme') !== 'dark';
     apply(dark);
