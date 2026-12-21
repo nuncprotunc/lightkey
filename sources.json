@@ -6108,13 +6108,11 @@
     {
      "url": "https://www.tascat.tas.gov.au/health-practitioners/contact",
      "from": "2026-12-21",
-     "until": null,
+     "until": "2026-12-22",
      "reason": "first recorded"
     }
    ],
-   "pages": [
-    "pathways/going-to-a-tribunal/index.html"
-   ],
+   "pages": [],
    "rules": [],
    "role": "contact",
    "risk": "medium",
@@ -6129,7 +6127,11 @@
     "method": null,
     "note": "Behind a staff sign-in since at least 22 December 2026. TASCAT folded the Health Practitioners Stream into the Occupational and Disciplinary Stream on 1 July 2025. Removed from Going to a Tribunal in pull request 171; the contact details are on the public contact page (TASCAT /contact). Mark retired once 171 is merged."
    },
-   "published": null
+   "published": null,
+   "retired": {
+    "on": "2026-12-22",
+    "reason": "Behind a staff sign-in; removed from Going to a Tribunal (pull request 171). TASCAT's public contact page (already cited) carries the details LightKey gives."
+   }
   },
   "lk-0185": {
    "title": "Fees: Resource and Planning Stream",
