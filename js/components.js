@@ -84,7 +84,7 @@ const LK = {
         <button type="button" class="toggle menu-button" id="lkMenuButton" aria-expanded="false" aria-controls="siteNav">Menu</button>
         <nav class="site-nav" id="siteNav" aria-label="Primary">
           <a href="/foi/" data-nav="foi">Freedom of Information</a>
-          <a href="/privacy/" data-nav="privacy">Privacy</a>
+          <a href="/privacy/" data-nav="privacy">Privacy Rights</a>
           <a href="/pathways/" data-nav="pathways">Pathways</a>
           <a href="/position/" data-nav="position">Position Paper</a>
           <span class="site-nav__rule" aria-hidden="true"></span>
@@ -123,7 +123,7 @@ const LK = {
               <h2>Site</h2>
               <a href="/">Home</a>
               <a href="/foi/">Freedom of Information</a>
-              <a href="/privacy/">Privacy</a>
+              <a href="/privacy/">Privacy Rights</a>
               <a href="/pathways/">Pathways</a>
               <a href="/position/">Position Paper</a>
             </div>
