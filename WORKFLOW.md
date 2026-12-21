@@ -146,7 +146,7 @@ Do these in order, for every release (a corrections release such as Alpha 0.1.1 
 
 ## Folding secondary material
 
-Most readers skip references, source lists, citation lists, methodology detail and the detail of version changes. Keep them, but fold them so they don't push the main content down: use `details.src-more` (with `src-more__show` / `src-more__hide` spans in the summary). Keep in view what a reader needs to trust the page: the current version and its caveats ("Not yet a 1.0"), when the information was last checked, and any limitation that changes how to use the tool. A fold's summary says what is inside and how many ("Show the 9 sources"). Where a section prints, its folds print open: the print styles hide the summary and show the contents.
+Most readers skip references, source lists, citation lists, methodology detail and the detail of version changes. Keep them, but fold them so they don't push the main content down: use `details.src-more` (with `src-more__show` / `src-more__hide` spans in the summary). Keep in view what a reader needs to trust the page: the current version and its caveats (the "An early version" status line and its limits), when the information was last checked, and any limitation that changes how to use the tool. A fold's summary says what is inside and how many ("Show the 9 sources"). Where a section prints, its folds print open: the print styles hide the summary and show the contents.
 
 ## Tables, lists and grids
 
@@ -309,3 +309,5 @@ Both read the pages through `scripts/page-text.js` (Playwright), so they see fol
 - A notice that stops being true on a set day (a service's holiday closure, say) goes between `<!--until YYYY-MM-DD-->` and `<!--/until-->`, with `data-until="YYYY-MM-DD"` on its element. The date is the first day it no longer applies.
 - `js/components.js` hides it from that day, Melbourne time. The daily Law watch job runs `python3 scripts/expire-notices.py --write`, which takes it out of the page and moves the page's dates, so the source never keeps an ended notice. The plain command fails if one is left.
 - Every notice names its source, linked.
+
+- Status wording: never "Not yet a 1.0". A tool or guide that is not final says "An early version" in its Status row, then its limits in plain words.
