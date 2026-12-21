@@ -97,7 +97,30 @@ def run(apply):
             p.write_text(new, encoding="utf-8")
     notes = [f"sources.json: {sid} ({reg['sources'][sid]['url']}) is cited by no page. Mark it retired, with the "
              f"date and reason, rather than deleting it" for sid in sorted(set(reg["sources"]) - cited)
-             if not reg["sources"][sid].get("retired")]
+             if not reg["sources"][sid].get("retired") and not reg["sources"][sid].get("evidence_only")]
+    # Kept as evidence (for a source conflict, say) but not cited: the reason must name a conflict that exists
+    for sid, e in sorted(reg["sources"].items()):
+        ev = e.get("evidence_only")
+        if ev and not any(ev.startswith(cid + ":") for cid in reg.get("conflicts", {})):
+            problems.append(f"sources.json: {sid} is kept as evidence, but its reason does not start with a "
+                            f"conflict ID from 'conflicts'")
+        if ev and sid in cited:
+            problems.append(f"sources.json: {sid} is marked evidence_only but a page cites it")
+    # Source conflicts: two working official sources, one proposition, different answers
+    STATUSES = {"open", "explained", "resolved"}
+    for cid, c in sorted(reg.get("conflicts", {}).items()):
+        for sid in c.get("sources", {}):
+            if sid not in reg["sources"]:
+                problems.append(f"sources.json: conflict {cid} names {sid}, which is not a source")
+        if len(c.get("sources", {})) < 2:
+            problems.append(f"sources.json: conflict {cid} needs at least two sources")
+        if c.get("status") not in STATUSES:
+            problems.append(f"sources.json: conflict {cid} status must be one of {sorted(STATUSES)}")
+        if not c.get("lightkey_follows"):
+            problems.append(f"sources.json: conflict {cid} must say what LightKey follows meanwhile")
+    open_c = sorted(cid for cid, c in reg.get("conflicts", {}).items() if c.get("status") == "open")
+    if open_c:
+        print(f"Source conflicts open: {len(open_c)} ({', '.join(open_c)}). See 'conflicts' in sources.json.")
     for n in notes:
         print("note:", n)
     return problems, shown, pending
