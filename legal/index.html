@@ -421,7 +421,7 @@
         <li><strong>Amber: We could not confirm the law this week.</strong> A register has not been read for a week, or the daily watch has not run for a week. The page works this out for itself, so a watch that has stopped never shows green.</li>
         <li><strong>Red: Out of date in part.</strong> We have read a change and found that part of the pathway is wrong. The light says which part until the fix is live.</li>
       </ul>
-      <p><strong>How it works.</strong> Each pathway lists the laws it relies on in its Sources section, state by state. Once a day, an automated job reads the official legislation register for each of those laws. It records the version in force and the day that version started or was published. If that day is later than the pathway&rsquo;s checked date, the light turns amber. The job runs on GitHub, names itself to each register and reads only public pages. Beside the light, the page says when the law was last watched.</p>
+      <p><strong>How it works.</strong> Each pathway lists the laws it relies on in its Sources section, state by state. Once a day, an automated job reads the official legislation register for each of those laws. It records the version in force and the day that version started or was published. If that day is later than the pathway&rsquo;s checked date, the light turns amber. The job runs on GitHub, names itself to each register and reads only public pages. The light also says when that was last confirmed, for example &ldquo;No change to the law since. Confirmed today&rdquo;.</p>
       <p><strong>When the light turns amber.</strong> An AI tool reads what changed in the law against what the pathway says. It prepares either a correction or a note that the change does not affect the pathway. We approve it before the light changes.</p>
       <p><strong>What the light does not tell you.</strong> Green does not mean a pathway is accurate, complete or right for your situation. It means only that no law the pathway relies on has a newer version. The light does not watch the web pages of regulators, tribunals and agencies, or fees, forms and contact details, because these have no version numbers. The checked date covers them. It does not watch court decisions. It cannot tell whether a change affects a pathway: that takes reading the change.</p>
       <p><strong>Where there is no light.</strong> The New South Wales and ACT registers do not allow automated reading, and we do not try to get around that. For those places, and for rules that are not on a legislation register, the pathway shows its checked date without a light.</p>
@@ -715,7 +715,7 @@
 
 <script src="/js/main.js?v=20261130"></script>
 <script src="/js/folds.js?v=20261207-flow" defer></script>
-    <script src="/js/components.js?v=20261221-law"></script>
+    <script src="/js/components.js?v=20261221-confirmed"></script>
 
 </body>
 </html>
