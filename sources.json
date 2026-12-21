@@ -418,9 +418,9 @@
     "pathways/making-a-privacy-complaint/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -484,9 +484,9 @@
     "pathways/making-a-privacy-complaint/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -517,9 +517,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -583,9 +583,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -672,7 +672,7 @@
    "published": null
   },
   "lk-0021": {
-   "title": null,
+   "title": "NCAT Fact Sheet: Tenancy and social housing (PDF)",
    "publisher": "NCAT",
    "jurisdiction": "nsw",
    "authority": "tribunal or court guidance",
@@ -694,8 +694,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -705,7 +705,7 @@
    "published": null
   },
   "lk-0022": {
-   "title": null,
+   "title": "NCAT Fact Sheet: Attending hearings by telephone or video (PDF)",
    "publisher": "NCAT",
    "jurisdiction": "nsw",
    "authority": "tribunal or court guidance",
@@ -727,8 +727,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -738,7 +738,7 @@
    "published": null
   },
   "lk-0023": {
-   "title": null,
+   "title": "NCAT Fact Sheet: Federal jurisdiction (PDF)",
    "publisher": "NCAT",
    "jurisdiction": "nsw",
    "authority": "tribunal or court guidance",
@@ -755,13 +755,13 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -771,7 +771,7 @@
    "published": null
   },
   "lk-0024": {
-   "title": null,
+   "title": "NCAT Guideline 1: Internal Appeals (PDF)",
    "publisher": "NCAT",
    "jurisdiction": "nsw",
    "authority": "tribunal or court guidance",
@@ -793,8 +793,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -821,9 +821,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -854,9 +854,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -993,9 +993,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -1059,9 +1059,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -1092,9 +1092,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -1207,7 +1207,7 @@
    "published": null
   },
   "lk-0037": {
-   "title": null,
+   "title": "Information Sheet: Default Decisions (PDF)",
    "publisher": "NTCAT",
    "jurisdiction": "nt",
    "authority": "tribunal or court guidance",
@@ -1229,8 +1229,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -1257,9 +1257,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -1357,9 +1357,9 @@
     "pathways/making-an-foi-request/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -1854,9 +1854,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2019,9 +2019,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2052,9 +2052,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2151,9 +2151,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2349,9 +2349,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2464,7 +2464,7 @@
    "published": null
   },
   "lk-0075": {
-   "title": null,
+   "title": "Your Right to Know (PDF)",
    "publisher": "State Records SA",
    "jurisdiction": "sa",
    "authority": "regulator guidance",
@@ -2486,8 +2486,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -2497,17 +2497,24 @@
    "published": null
   },
   "lk-0076": {
-   "title": null,
+   "title": "Information privacy: information for the public",
    "publisher": "State Records SA",
    "jurisdiction": "sa",
    "authority": "regulator guidance",
-   "url": "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy",
+   "url": "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/information-for-the-public",
    "urls": [
     {
      "url": "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/privacy-and-information-privacy",
      "from": "2026-12-21",
+     "until": "2026-12-22",
+     "reason": "the old page now asks for a sign-in (403); replacement suggested by GPT's review",
+     "replacement_supports_same": "per GPT's automated read; not yet confirmed by a person"
+    },
+    {
+     "url": "https://www.archives.sa.gov.au/managing-information/privacy-in-south-australia/information-for-the-public",
+     "from": "2026-12-22",
      "until": null,
-     "reason": "first recorded"
+     "reason": "replacement"
     }
    ],
    "pages": [
@@ -2519,18 +2526,18 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
-    "status": "unverified",
+    "status": "review",
     "last_verified": null,
     "method": null,
-    "note": null
+    "note": "Replacement page proposed by GPT, which says it covers state agencies and the distinction for councils and universities. A person should confirm it supports what Making a Privacy Complaint says before this is marked verified."
    },
    "published": null
   },
   "lk-0077": {
-   "title": null,
+   "title": "Other decisions",
    "publisher": "Administrative Review Tribunal",
    "jurisdiction": "cth",
    "authority": "tribunal or court guidance",
@@ -2552,15 +2559,22 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT, from a search engine's copy of the official page (the site refused a direct fetch)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Direct 403. Official indexed HTML confirms title, general review and fee wording only. Cite legislation for specific rights and extensions."
+    }
+   ]
   },
   "lk-0078": {
    "title": "Help during a cybercrime",
@@ -2580,9 +2594,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "contact",
+   "risk": "medium",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2818,9 +2832,9 @@
     "pathways/making-a-privacy-complaint/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -2884,9 +2898,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "contact",
+   "risk": "medium",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -3222,9 +3236,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -3321,9 +3335,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -3337,7 +3351,7 @@
    "published": null
   },
   "lk-0101": {
-   "title": null,
+   "title": "Right to Information Regulations 2021",
    "publisher": "Tasmanian Legislation",
    "jurisdiction": "tas",
    "authority": "legislation",
@@ -3354,13 +3368,13 @@
     "pathways/making-an-foi-request/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -3387,9 +3401,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -3420,9 +3434,9 @@
     "pathways/making-a-privacy-complaint/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -3436,7 +3450,7 @@
    "published": null
   },
   "lk-0104": {
-   "title": null,
+   "title": "Federal jurisdiction",
    "publisher": "Magistrates' Court of Victoria",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -3453,13 +3467,13 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -3816,9 +3830,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -4318,9 +4332,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -4796,9 +4810,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -4944,7 +4958,7 @@
    "published": null
   },
   "lk-0149": {
-   "title": null,
+   "title": "Preparing for proceedings",
    "publisher": "QCAT",
    "jurisdiction": "qld",
    "authority": "tribunal or court guidance",
@@ -4953,28 +4967,31 @@
     {
      "url": "https://www.qcat.qld.gov.au/case-types/right-to-information/preparing-for-proceedings",
      "from": "2026-12-21",
-     "until": null,
+     "until": "2026-12-22",
      "reason": "first recorded"
     }
    ],
-   "pages": [
-    "pathways/going-to-a-tribunal/index.html"
-   ],
+   "pages": [],
    "rules": [],
    "role": "apply",
    "risk": "high",
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "review",
     "last_verified": null,
     "method": null,
     "note": "Redirects to QCAT's civil 'Preparing for proceedings' page. QCAT's right to information page describes the link that way, so the redirect looks deliberate. Confirm the destination still supports what LightKey cites it for."
    },
-   "published": null
+   "published": null,
+   "retired": {
+    "on": "2026-12-22",
+    "reason": "Redirects (302) to QCAT's 'Preparing for proceedings', which lk-0148 already cites; GPT found the two responses identical. Taken out of the Queensland list as a duplicate.",
+    "superseded_by": "lk-0148"
+   }
   },
   "lk-0150": {
    "title": "Right to information and privacy complaints",
@@ -5060,9 +5077,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -5274,7 +5291,7 @@
    "published": null
   },
   "lk-0159": {
-   "title": null,
+   "title": "Freedom of Information: Applying for review of a Freedom of Information determination (PDF)",
    "publisher": "SACAT",
    "jurisdiction": "sa",
    "authority": "tribunal or court guidance",
@@ -5296,8 +5313,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -5621,9 +5638,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -5687,9 +5704,9 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -5736,7 +5753,7 @@
    "published": null
   },
   "lk-0173": {
-   "title": null,
+   "title": "Info Sheet 1: Introduction to the State Administrative Tribunal (PDF)",
    "publisher": "State Administrative Tribunal WA",
    "jurisdiction": "wa",
    "authority": "tribunal or court guidance",
@@ -5758,8 +5775,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -5769,7 +5786,7 @@
    "published": null
   },
   "lk-0174": {
-   "title": null,
+   "title": "Info Sheet 7: Invitation for an original decision-maker to reconsider a decision (PDF)",
    "publisher": "State Administrative Tribunal WA",
    "jurisdiction": "wa",
    "authority": "tribunal or court guidance",
@@ -5786,13 +5803,13 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -5802,7 +5819,7 @@
    "published": null
   },
   "lk-0175": {
-   "title": null,
+   "title": "Report a scam",
    "publisher": "Scamwatch",
    "jurisdiction": "cth",
    "authority": "government guidance",
@@ -5819,13 +5836,13 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -5835,7 +5852,7 @@
    "published": null
   },
   "lk-0176": {
-   "title": null,
+   "title": "Stop. Check. Protect.",
    "publisher": "Scamwatch",
    "jurisdiction": "cth",
    "authority": "government guidance",
@@ -5857,8 +5874,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -5918,9 +5935,9 @@
     "pathways/after-a-data-breach/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
    "title_read": "2026-12-22",
@@ -6167,7 +6184,7 @@
    "published": null
   },
   "lk-0186": {
-   "title": null,
+   "title": "Case types",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6189,8 +6206,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6200,7 +6217,7 @@
    "published": null
   },
   "lk-0187": {
-   "title": null,
+   "title": "Health records complaints",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6222,8 +6239,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6233,7 +6250,7 @@
    "published": null
   },
   "lk-0188": {
-   "title": null,
+   "title": "Information privacy complaints",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6255,18 +6272,25 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Spot check supports 60-day referral request after receiving OVIC notice."
+    }
+   ]
   },
   "lk-0189": {
-   "title": null,
+   "title": "Application for review of a decision",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6288,8 +6312,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6299,17 +6323,24 @@
    "published": null
   },
   "lk-0190": {
-   "title": null,
+   "title": "Contact us",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
-   "url": "https://www.vcat.vic.gov.au/contact-us",
+   "url": "https://www.vcat.vic.gov.au/contact",
    "urls": [
     {
      "url": "https://www.vcat.vic.gov.au/contact-us",
      "from": "2026-12-21",
+     "until": "2026-12-22",
+     "reason": "moved permanently (301), found by GPT's review",
+     "replacement_supports_same": true
+    },
+    {
+     "url": "https://www.vcat.vic.gov.au/contact",
+     "from": "2026-12-22",
      "until": null,
-     "reason": "first recorded"
+     "reason": "replacement"
     }
    ],
    "pages": [
@@ -6321,8 +6352,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6332,7 +6363,7 @@
    "published": null
   },
   "lk-0191": {
-   "title": null,
+   "title": "Concessions and fee relief",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6354,8 +6385,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6365,7 +6396,7 @@
    "published": null
   },
   "lk-0192": {
-   "title": null,
+   "title": "Applications in progress",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6387,8 +6418,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6398,7 +6429,7 @@
    "published": null
   },
   "lk-0193": {
-   "title": null,
+   "title": "Help with legal advice",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6420,8 +6451,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6431,7 +6462,7 @@
    "published": null
   },
   "lk-0194": {
-   "title": null,
+   "title": "How to join a phone or video conference",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6448,13 +6479,13 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6464,7 +6495,7 @@
    "published": null
   },
   "lk-0195": {
-   "title": null,
+   "title": "Practice Note PNVCAT1: Common Procedures (PDF)",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6481,23 +6512,30 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Effective 27 June 2026. All divisions. PDF p 1."
+    }
+   ]
   },
   "lk-0196": {
-   "title": null,
+   "title": "Practice Note PNG1: Supported Decision-Making Practice Area: General Procedures (PDF)",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6514,23 +6552,30 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Effective 1 February 2026. Specific practice area only. Do not generalise."
+    }
+   ]
   },
   "lk-0197": {
-   "title": null,
+   "title": "Other languages",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6552,8 +6597,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6563,40 +6608,54 @@
    "published": null
   },
   "lk-0198": {
-   "title": null,
+   "title": "Hearings ‘on the papers’",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
-   "url": "https://www.vcat.vic.gov.au/steps-to-resolve-your-case/determining-a-case-on-the-papers",
+   "url": "https://www.vcat.vic.gov.au/the-vcat-process/when-vcat-starts-a-case/hearings-on-the-papers",
    "urls": [
     {
      "url": "https://www.vcat.vic.gov.au/steps-to-resolve-your-case/determining-a-case-on-the-papers",
      "from": "2026-12-21",
+     "until": "2026-12-22",
+     "reason": "moved permanently (301), found by GPT's review",
+     "replacement_supports_same": true
+    },
+    {
+     "url": "https://www.vcat.vic.gov.au/the-vcat-process/when-vcat-starts-a-case/hearings-on-the-papers",
+     "from": "2026-12-22",
      "until": null,
-     "reason": "first recorded"
+     "reason": "replacement"
     }
    ],
    "pages": [
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "301 confirmed. Objection test applies when VCAT has said the case will be decided on the papers."
+    }
+   ]
   },
   "lk-0199": {
-   "title": null,
+   "title": "Appeal a VCAT decision",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6618,8 +6677,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6629,7 +6688,7 @@
    "published": null
   },
   "lk-0200": {
-   "title": null,
+   "title": "Decisions and orders",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6651,8 +6710,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6662,7 +6721,7 @@
    "published": null
   },
   "lk-0201": {
-   "title": null,
+   "title": "Enforce a VCAT order",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6684,8 +6743,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6695,7 +6754,7 @@
    "published": null
   },
   "lk-0202": {
-   "title": null,
+   "title": "Reviews and rehearings",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6717,8 +6776,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6728,7 +6787,7 @@
    "published": null
   },
   "lk-0203": {
-   "title": null,
+   "title": "Compulsory conferences",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6745,23 +6804,30 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Spot check supports half-day or full-day duration. Check notice."
+    }
+   ]
   },
   "lk-0204": {
-   "title": null,
+   "title": "On hearing day",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6783,18 +6849,25 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Spot check supports 30 min in person and 10 min remote."
+    }
+   ]
   },
   "lk-0205": {
-   "title": null,
+   "title": "Directions hearings",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6811,23 +6884,30 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
     "method": null,
     "note": null
    },
-   "published": null
+   "published": null,
+   "review_notes": [
+    {
+     "on": "2026-12-22",
+     "by": "GPT review (automated)",
+     "note": "Spot check supports usual duration of no more than 30 min."
+    }
+   ]
   },
   "lk-0206": {
-   "title": null,
+   "title": "Visit us",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6849,8 +6929,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6860,7 +6940,7 @@
    "published": null
   },
   "lk-0207": {
-   "title": null,
+   "title": "What VCAT does",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6882,8 +6962,8 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
@@ -6893,7 +6973,7 @@
    "published": null
   },
   "lk-0208": {
-   "title": null,
+   "title": "Legal and professional representation",
    "publisher": "VCAT",
    "jurisdiction": "vic",
    "authority": "tribunal or court guidance",
@@ -6910,13 +6990,13 @@
     "pathways/going-to-a-tribunal/index.html"
    ],
    "rules": [],
-   "role": "explain",
-   "risk": "low",
-   "role_set_by": "keywords",
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "keywords, raised by GPT's provisional triage (21 December 2026); not yet confirmed by a person",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-22",
+   "title_read_by": "GPT automated fetch (passed on by Jay)",
    "substantive": {
     "status": "unverified",
     "last_verified": null,
