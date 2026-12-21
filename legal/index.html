@@ -114,7 +114,7 @@
     margin-top: 16px;
     border-top: 3px solid var(--line);
     display: grid;
-    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-columns: minmax(0, 1fr) fit-content(12rem);
     column-gap: 36px;
   }
   .legal-glance li {
@@ -127,9 +127,8 @@
   }
   .legal-glance li:first-child { border-top: 0; }
   .legal-glance li p { font-size: 17px; line-height: 1.6; text-wrap: pretty; }
-  .legal-glance li a { justify-self: start; padding: 6px 0; font-size: 15px; font-weight: 500; white-space: nowrap; }
-  /* a long link name wraps on the narrowest phones rather than widening the page */
-  @media (max-width: 420px) { .legal-glance li a { white-space: normal; } }
+  .legal-glance li a { justify-self: start; padding: 6px 0; font-size: 15px; font-weight: 500; text-wrap: balance; }
+
   .legal-toc__list { margin-top: 16px; border-top: 3px solid var(--line); display: grid; column-gap: 32px; }
   .legal-toc a {
     display: flex;
