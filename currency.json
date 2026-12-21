@@ -50,7 +50,12 @@
   "nt:INFORMATION-ACT-2002": {
    "label": "Reprint REPI013",
    "since": "2026-06-01",
-   "note": "rules.json, read 20 December 2026: as in force at 1 June 2026. The watch first read reprint REPI013 the next day."
+   "note": "rules.json, read 20 December 2026: as in force at 1 June 2026. Confirmed in the register's Act History on 21 December 2026: the previous version ran 10 February 2026 to 1 June 2026, so reprint REPI013 has been in force since 1 June 2026."
+  },
+  "sa:pdf:freedom-of-information-fees-and-charges-regulations-2018": {
+    "label": "File 92039a4108f7",
+    "since": "2020-07-01",
+    "note": "Read on the SA legislation register on 21 December 2026: the last historical version ran 1 July 2019 to 30 June 2020, so the current version (the file the watch reads, 92039a4108f7) has been in force since 1 July 2020. Fee amounts change by notice each 1 July, which the yearly fee rule covers."
   }
  },
  "reviews": [],
