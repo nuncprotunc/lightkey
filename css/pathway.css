@@ -294,3 +294,13 @@
 @media screen {
   :is(.trb-tips li, .trb-attend__card p, .rv-split p, .rv-contact__item p, .trb-contact__item p) { text-wrap: balance; }
 }
+
+/* Every pathway shows its checked date beside the DOI, and ends with the same version history. */
+.foi-doi { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+.lk-checked { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
+.lk-version .lk-changes { margin: 0; }
+.lk-changes__v { margin: 18px 0 6px; font-family: var(--body); font-size: 16px; font-weight: 700; line-height: 1.5; color: var(--text); }
+.lk-changes ul { margin: 0; padding-left: 22px; }
+.lk-changes li + li { margin-top: 8px; }
+.lk-changes__more { margin: 12px 0 0; }
+.lk-version .lk-end { margin: 40px 0 72px; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
