@@ -303,3 +303,9 @@ Both read the pages through `scripts/page-text.js` (Playwright), so they see fol
 - **The page-not-found page never loads analytics and does not pass its address on.** Its `<html>` carries the site's `data-…-no-analytics` mark, and its referrer policy is `no-referrer`. The privacy notice says so; keep the two in step.
 - **The legal page shows its latest real change above the folded history.** The line marked `data-latest-change` is a copy of the newest "do changed" entry. After adding a history entry, run `python3 scripts/check-latest-change.py --write`; the plain command fails when the two differ.
 - **Search titles say what the page covers.** The `<title>` is written for someone who has never heard of the site. The heading on the page keeps its formal name, edition and version.
+
+## Temporary notices (21 December 2026)
+
+- A notice that stops being true on a set day (a service's holiday closure, say) goes between `<!--until YYYY-MM-DD-->` and `<!--/until-->`, with `data-until="YYYY-MM-DD"` on its element. The date is the first day it no longer applies.
+- `js/components.js` hides it from that day, Melbourne time. The daily Law watch job runs `python3 scripts/expire-notices.py --write`, which takes it out of the page and moves the page's dates, so the source never keeps an ended notice. The plain command fails if one is left.
+- Every notice names its source, linked.

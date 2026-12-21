@@ -375,3 +375,17 @@ else document.addEventListener('DOMContentLoaded', lkInjectComponents);
     });
   }, { threshold: 0.6 }).observe(key);
 })();
+
+/* Temporary notices (scripts/expire-notices.py): hidden from the day in data-until, Melbourne time.
+   The daily Law watch job also takes them out of the page itself. */
+(function () {
+  'use strict';
+  var els = document.querySelectorAll('[data-until]');
+  if (!els.length) return;
+  var today;
+  try { today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Melbourne', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
+  catch (e) { today = new Date().toISOString().slice(0, 10); }
+  for (var i = 0; i < els.length; i++) {
+    if (today >= els[i].getAttribute('data-until')) els[i].parentNode.removeChild(els[i]);
+  }
+})();
