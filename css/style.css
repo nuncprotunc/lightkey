@@ -579,7 +579,9 @@ a:hover { text-decoration-color: var(--copper); }
   align-items: end;
   gap: 24px 64px;
 }
+/* The heading starts at the top of the row. If the text beside it is taller, the space falls under the heading, not above it. */
 .page-head h1 {
+  align-self: start;
   font-family: var(--display);
   font-weight: 600;
   font-size: clamp(48px, 8vw, 116px);
