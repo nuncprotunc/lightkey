@@ -6,7 +6,8 @@
 /* Above the picker: the question and what to choose. Where a page has "is this the right pathway?"
    notes, they sit beside the question on a wide screen, set apart by a rule, and under it on a phone.
    The question is the one thing to act on, so it is the largest; the notes are quieter. */
-.jx-intro { max-width: var(--max); margin: 36px auto 0; padding: 0 var(--gutter) 6px; }
+/* The picker is its own group: at least 24px clear of the text or notes above it (scripts/check-spacing.js) */
+.jx-intro { max-width: var(--max); margin: 36px auto 0; padding: 0 var(--gutter) 18px; }
 .jx-intro--notes { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: 14px 56px; align-items: start; }
 .jx-notes { display: grid; gap: 12px; margin: 4px 0 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--rule); }
 .jx-note { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--text-soft); text-wrap: balance; }
