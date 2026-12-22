@@ -142,6 +142,12 @@
   font-size: calc(7.5 * var(--pt)); line-height: 1.4; color: #2A2118;
 }
 
+:root .rv-urgent {
+  margin: calc(2.2 * var(--mm)) 0 0; padding: calc(1.4 * var(--mm)) calc(2.4 * var(--mm));
+  border-left: calc(1.5 * var(--pt)) solid #8A2F26; background: #F3ECE2;
+  font-size: calc(9 * var(--pt)); line-height: 1.35; color: #2A2118;
+}
+
 /* The chosen tribunal or reviewer, with the map of Australia showing which state */
 :root :is(.trb-id, .rv-id) {
   display: grid; grid-template-columns: calc(24 * var(--mm)) minmax(0, 1fr); column-gap: calc(3.4 * var(--mm)); align-items: start;
@@ -617,7 +623,7 @@
 :root:has(main.pc):has(#jx-nt:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-nt:checked) body { page: lk-pc-nt; }
 @page lk-pc-nt { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.bd) { --lk-k-wide: 1.227; --lk-k-narrow: 1.211; } /* four sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.bd) { --lk-k-wide: 1.279; --lk-k-narrow: 1.211; } /* four sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.bd) body { page: lk-bd-all; }
 @page lk-bd-all { size: portrait; @top-left { content: "LightKey · After a Data Breach · Independent, not for profit"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 /* print-scale:end */
