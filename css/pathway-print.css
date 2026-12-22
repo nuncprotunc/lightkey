@@ -617,7 +617,7 @@
 :root:has(main.pc):has(#jx-nt:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.459; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-nt:checked) body { page: lk-pc-nt; }
 @page lk-pc-nt { size: portrait; @top-left { content: "LightKey · Making a Privacy Complaint · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.bd) { --lk-k-wide: 1.335; --lk-k-narrow: 1.231; } /* four sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.bd) { --lk-k-wide: 1.227; --lk-k-narrow: 1.211; } /* four sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.bd) body { page: lk-bd-all; }
 @page lk-bd-all { size: portrait; @top-left { content: "LightKey · After a Data Breach · Independent, not for profit"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 /* print-scale:end */
