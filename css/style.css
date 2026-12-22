@@ -846,8 +846,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .pathway__cta p { margin: 20px 0 0; }
 
 /* Site links for readers without scripts. components.js replaces #lk-nav with the full header. */
-.lk-nav-fallback { max-width: 1232px; margin: 0 auto; padding: 16px 24px; line-height: 2; }
-.lk-nav-fallback a { display: inline-block; margin-right: 6px; }
+.lk-nav-fallback { max-width: var(--max); margin-inline: auto; padding: 14px var(--gutter); line-height: 2; }
+.lk-nav-fallback a { display: inline-block; }
 
 @media (max-width: 960px) {
   .steps { grid-template-columns: minmax(0, 1fr); }
