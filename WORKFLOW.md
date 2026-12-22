@@ -40,6 +40,17 @@ Every new page or element reuses what the site already has, so the sites look an
 - On the tribunal pathway, the kind-of-case notes live in the page: a `.trb-route` callout before the steps (where a case starts, when that is not always the tribunal), `.trb-case-note` notes inside the steps and a `.trb-case-sum` line naming those steps, each wrapped in `data-s` (state) and `data-c` (topic). CSS shows them, so they work without JavaScript. The topic is never saved or put in the address. Every callout ends with a `.trb-route__steps` line saying which cases the steps cover. Where no route reaches the tribunal (Tasmanian renting; South Australian, Tasmanian and ACT privacy complaints), a rule in `css/tribunal-cases.css` hides the tribunal's own sections. Other pathways open a topic with `?case=<topic>` (the FOI hub and review pathway use `government`, the privacy pages use `privacy`); the script tidies it out of the address. After changing them, run `node scripts/check-tribunal-cases.js`, then `node scripts/build-print.js` (see Printing a pathway).
 
 
+## A check must never pass by hiding its failure (22 December 2026)
+
+**Standing rule (Jay, 22 December 2026).** From 10 to 22 December 2026 the job that sends the sitemap to Google showed a green tick 45 times on three sites. Google had refused every one. The job had been told to treat the refusal as a warning, and nobody went back to it.
+
+- **A refusal is a failure.** A job goes red when the thing it exists to do did not happen. Never turn an error into a warning to clear a red tick: fix the cause, or leave it red.
+- **Prove the result, not the setup.** Where the other side keeps a record, read it back: `scripts/submit-sitemap.py` submits, then reads Google's own record and fails if this submission is not in it. A file that exists, or a job that ran, is not proof.
+- **An early finish needs its reason.** `scripts/check-jobs.py` fails on `exit 0`, `|| true`, `continue-on-error`, `set +e` and `::warning` in a workflow unless the line above says `# may pass:` and why. It runs on every pull request.
+- **Test the refusals.** `scripts/test-submit-sitemap.py` tries every kind of answer Google can give. A new job that talks to an outside service gets the same.
+- **Say what is known.** "Submitted", "crawled" and "indexed" are three different things. Report the one that was checked.
+- **A step only a person can do is not done until it is done.** Say so plainly at the time, and keep it on the open list.
+
 ## Every content change is a design change
 
 **Standing rule (Jay, 21 December 2026):** Every content change is potentially a design change. Whenever text is added, removed or materially altered, inspect the complete affected section in its rendered context at desktop and mobile widths. Reconsider its composition, hierarchy, spacing and relationship to neighbouring elements before accepting the change.

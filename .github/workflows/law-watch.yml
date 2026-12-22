@@ -32,13 +32,17 @@ jobs:
       - name: Take out notices that have ended
         run: |
           python3 scripts/expire-notices.py --write
-          python3 scripts/check-dates.py --fix || true
+          python3 scripts/check-dates.py --fix
       - name: Save what changed
         run: |
           git config user.name 'Law watch'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           pages=$(python3 -c "import json; print(' '.join(json.load(open('currency.json'))['pages']))")
           git add law-status.json sitemap.xml $pages
+          # may pass: the registers were read and nothing had changed
           if git diff --cached --quiet; then echo 'Nothing changed.'; exit 0; fi
           git commit -q -m "Law watch: $(TZ=Australia/Melbourne date +%F)"
           git push
+      - name: Fail if a register has not been read for a week
+        if: always()
+        run: python3 scripts/law-watch.py --stale
