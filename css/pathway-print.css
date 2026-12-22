@@ -542,7 +542,7 @@
 :root:has(main.jx:not(.rv)):has(#jx-vic:checked) { --lk-k-wide: 1.415; --lk-k-narrow: 1.479; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-vic:checked) body { page: lk-foi-vic; }
 @page lk-foi-vic { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-nsw:checked) { --lk-k-wide: 1.415; --lk-k-narrow: 1.479; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-nsw:checked) { --lk-k-wide: 1.415; --lk-k-narrow: 1.431; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-nsw:checked) body { page: lk-foi-nsw; }
 @page lk-foi-nsw { size: portrait; @top-left { content: "LightKey · Making an FOI Request · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.jx:not(.rv)):has(#jx-qld:checked) { --lk-k-wide: 1.415; --lk-k-narrow: 1.479; } /* two sheets landscape, two sheets portrait, prints portrait */
@@ -569,7 +569,7 @@
 :root:has(main.rv.jx:not(.pc)):has(#jx-vic:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.455; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc)):has(#jx-vic:checked) body { page: lk-rv-vic; }
 @page lk-rv-vic { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-nsw:checked) { --lk-k-wide: 1.383; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc)):has(#jx-nsw:checked) { --lk-k-wide: 1.375; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc)):has(#jx-nsw:checked) body { page: lk-rv-nsw; }
 @page lk-rv-nsw { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.rv.jx:not(.pc)):has(#jx-qld:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
