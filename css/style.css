@@ -1517,7 +1517,7 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 etter places: avoids a lone word or a split phrase on the last line */
 p, li, dd, dt { text-wrap: pretty; }
 /* Short display copy wraps into even lines, so no heading or card line strands a single word */
-h1, h2, h3, h4, summary { text-wrap: balance; }
+h1, h2, h3, h4, summary, .page-head__lede { text-wrap: balance; }
 /* A phone number is one thing: it never splits across two lines. Nor does a short dated phrase marked .lk-nb. */
 a[href^="tel:"], .lk-nb { white-space: nowrap; }
 
