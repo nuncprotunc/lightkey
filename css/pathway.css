@@ -182,6 +182,9 @@
 :is(.rv-split, .trb-split) > div { padding: 16px; border-top: 3px solid var(--line); background: var(--surface-raised); }
 :is(.rv-split, .trb-split) h3 { margin: 0 0 6px; font-family: var(--display); font-size: 18px; font-weight: 600; }
 :is(.rv-split, .trb-split) p { margin: 0; font-size: 15px; line-height: 1.55; }
+/* "No decision yet?" comes before the steps, because someone still waiting starts there */
+.rv-wait + .rv-layout { margin-top: 56px; }
+@media (max-width: 760px) { .rv-wait + .rv-layout { margin-top: 40px; } }
 :is(.rv-wait, .trb-wait) .jx-s p { margin: 0; padding: 14px 16px; border-left: 4px solid var(--strand-timeline); background: var(--strand-timeline-bg); font-size: 16px; line-height: 1.6; }
 @media (max-width: 640px) { :is(.rv-split, .trb-split) { grid-template-columns: minmax(0, 1fr); } }
 .lk-crumbs { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }

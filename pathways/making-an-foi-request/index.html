@@ -443,27 +443,6 @@
   }
   .foi-notes-card li strong { color: var(--text); font-weight: 600; }
 
-  /* How-to-use card */
-  .foi-how-card {
-    background: rgba(139,115,85,0.07);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--stone);
-    border-radius: 12px;
-    padding: 20px 26px;
-    margin-top: 16px;
-  }
-  .foi-how-card ul {
-    margin: 0 0 0 1.1rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-  }
-  .foi-how-card li {
-    font-size: 15px;
-    color: var(--text-soft);
-    line-height: 1.65;
-  }
-
   /* Feedback panel */
   .foi-feedback {
     background: var(--teal-light);
@@ -602,7 +581,6 @@
     .foi-trio { grid-template-columns: 1fr; }
     .foi-keystone-card,
     .foi-notes-card,
-    .foi-how-card,
     .foi-feedback { padding: 18px 18px; }
   }
 
@@ -663,7 +641,7 @@
     .foi-mail-btn { display: inline-flex; align-items: center; }
     /* Tiles and steps: square panels; the strand colour stays on the left edge */
     .foi-formula, .foi-step-option, .foi-keystone-card, .foi-mini-card,
-    .foi-notes-card, .foi-how-card, .foi-feedback, .foi-rationale, .foi-doc-chip, .foi-ph { border-radius: 0; }
+    .foi-notes-card, .foi-feedback, .foi-rationale, .foi-doc-chip, .foi-ph { border-radius: 0; }
     .foi-mc-label, .foi-rationale-label, .foi-version-grid dt {
       font-size: 13.5px;
       font-weight: 500;
@@ -695,7 +673,7 @@
     .jx-glance__map .jx-map { max-width: 150px; }
   }
 </style>
-<link rel="stylesheet" href="/css/pathway.css?v=20261222-fullwidth" media="screen">
+<link rel="stylesheet" href="/css/pathway.css?v=20261222-order" media="screen">
 </head>
 <body>
 
@@ -870,6 +848,7 @@
   <section class="foi-section" aria-labelledby="flow-title">
     <div class="foi-pathway" data-pv-root>
       <h2 class="rv-h2 foi-print-hide" id="flow-title">The pathway</h2>
+      <p class="rv-sub foi-print-hide">Follow the 8 tiles first. Choose step-by-step for the detail beside each one.</p>
       <div class="rv-legend" aria-label="What the colours mean">
         <span><i style="background:var(--strand-right)"></i>Right</span>
         <span><i style="background:var(--strand-decision)"></i>Decision</span>
@@ -1176,6 +1155,22 @@
     </div>
   </section>
 
+  <!-- ─── Accuracy notes ─── -->
+  <section class="foi-section">
+    <p class="foi-section-label">Before you start</p>
+    <h2>Things that are easy to get wrong</h2>
+    <div class="foi-notes-card">
+      <ul>
+        <li><strong>FOI is for documents.</strong> Not for asking questions, making complaints or appealing decisions. Use a different pathway for those.</li>
+        <li><strong>Ask the agency first if you can.</strong> Many documents &mdash; policies, guidelines, published reports &mdash; are available without an FOI request. Check the agency&rsquo;s disclosure log or publication scheme. FOI is the tool when those don&rsquo;t get you the documents.</li>
+        <li class="jx-note" data-s="cth"><strong>Federal FOI usually starts with a 30-day decision period.</strong> Consultation, complex requests or your agreement can extend it.</li><li class="jx-note" data-s="vic"><strong>Victorian FOI usually starts with a 30-day decision period.</strong> Consultation can add 15 days, and you can agree to up to 30 more.</li><li class="jx-note" data-s="nsw"><strong>NSW applications are usually decided within 20 working days.</strong> Required consultation and archived records can add up to 15 working days between them. You can agree to more. The Christmas closedown does not count.</li><li class="jx-note" data-s="qld"><strong>Queensland applications are usually decided within 25 business days.</strong> Consulting a third party can add time.</li><li class="jx-note" data-s="wa"><strong>WA applications are usually decided within 45 days.</strong></li><li class="jx-note" data-s="sa"><strong>SA applications must be dealt with within 30 days.</strong></li><li class="jx-note" data-s="tas"><strong>Tasmanian applications are usually decided within 20 working days of being accepted.</strong></li><li class="jx-note" data-s="act"><strong>ACT applications are usually decided within 30 working days.</strong> The Act can add time.</li><li class="jx-note" data-s="nt"><strong>NT applications are usually decided within 30 days.</strong></li>
+        <li><strong>Clarify, narrow, consult or respond to charges.</strong> These are normal mid-process steps. They are not refusals, but they may pause or extend the clock.</li>
+        <li><strong>Use the schedule, if there is one.</strong> It shows which documents the agency found and what it released or withheld. Read the reasons and review rights too.</li>
+        <li><strong>Wrong record? Different pathway.</strong> If a record has wrong, incomplete or out-of-date information about you, ask the agency to correct it or add a note. Each law sets out when it must. A disagreement with an official&rsquo;s opinion is not always enough. Don&rsquo;t lodge a fresh FOI request to fix it.</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- ─── Keystone supporting card ─── -->
   <section class="foi-section">
     <p class="foi-section-label">Step 04 · Detail</p>
@@ -1297,39 +1292,6 @@
     </div>
   </section>
 
-  <!-- ─── Accuracy notes ─── -->
-  <section class="foi-section">
-    <p class="foi-section-label">Accuracy notes</p>
-    <h2>Things that are easy to get wrong</h2>
-    <div class="foi-notes-card">
-      <ul>
-        <li><strong>FOI is for documents.</strong> Not for asking questions, making complaints or appealing decisions. Use a different pathway for those.</li>
-        <li><strong>Ask the agency first if you can.</strong> Many documents &mdash; policies, guidelines, published reports &mdash; are available without an FOI request. Check the agency&rsquo;s disclosure log or publication scheme. FOI is the tool when those don&rsquo;t get you the documents.</li>
-        <li class="jx-note" data-s="cth"><strong>Federal FOI usually starts with a 30-day decision period.</strong> Consultation, complex requests or your agreement can extend it.</li><li class="jx-note" data-s="vic"><strong>Victorian FOI usually starts with a 30-day decision period.</strong> Consultation can add 15 days, and you can agree to up to 30 more.</li><li class="jx-note" data-s="nsw"><strong>NSW applications are usually decided within 20 working days.</strong> Required consultation and archived records can add up to 15 working days between them. You can agree to more. The Christmas closedown does not count.</li><li class="jx-note" data-s="qld"><strong>Queensland applications are usually decided within 25 business days.</strong> Consulting a third party can add time.</li><li class="jx-note" data-s="wa"><strong>WA applications are usually decided within 45 days.</strong></li><li class="jx-note" data-s="sa"><strong>SA applications must be dealt with within 30 days.</strong></li><li class="jx-note" data-s="tas"><strong>Tasmanian applications are usually decided within 20 working days of being accepted.</strong></li><li class="jx-note" data-s="act"><strong>ACT applications are usually decided within 30 working days.</strong> The Act can add time.</li><li class="jx-note" data-s="nt"><strong>NT applications are usually decided within 30 days.</strong></li>
-        <li><strong>Clarify, narrow, consult or respond to charges.</strong> These are normal mid-process steps. They are not refusals, but they may pause or extend the clock.</li>
-        <li><strong>Use the schedule, if there is one.</strong> It shows which documents the agency found and what it released or withheld. Read the reasons and review rights too.</li>
-        <li><strong>Wrong record? Different pathway.</strong> If a record has wrong, incomplete or out-of-date information about you, ask the agency to correct it or add a note. Each law sets out when it must. A disagreement with an official&rsquo;s opinion is not always enough. Don&rsquo;t lodge a fresh FOI request to fix it.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ─── How to use this page ─── -->
-  <section class="foi-section foi-print-hide">
-    <p class="foi-section-label">Navigate at your own pace</p>
-    <h2>Choose how to use this page</h2>
-    <div class="foi-how-card">
-      <ul>
-        <li>Choose the government that holds the documents.</li>
-        <li>Follow the 8 tiles first.</li>
-        <li>Switch to step-by-step view if you want the detail beside each step.</li>
-        <li>Read the detail cards if you need more.</li>
-        <li>Print the page for offline reference.</li>
-        <li>Use Relaxed reading for larger text and spacing. The Aa button is at the top of every page.</li>
-        <li>Send feedback if a step feels unclear.</li>
-      </ul>
-    </div>
-  </section>
-
   <!-- ─── Alpha feedback ─── -->
   <section class="foi-section foi-print-hide">
     <p class="foi-section-label">Help shape this pathway</p>
@@ -1381,7 +1343,7 @@
           <h3>Engagement</h3>
           <ul>
             <li>Stable layout, relaxed reading mode and calm colours reduce cognitive load.</li>
-            <li>The &ldquo;Choose how to use this page&rdquo; panel supports self-directed navigation.</li>
+            <li>Two views, tiles and step-by-step, let each reader choose how much detail to see.</li>
             <li>The Alpha label invites collaborative feedback rather than performance.</li>
           </ul>
         </div>
