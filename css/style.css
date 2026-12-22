@@ -279,7 +279,6 @@ a:hover { text-decoration-color: var(--copper); }
 }
 .section-lead {
   margin-top: 18px;
-  max-width: 62ch;
   font-size: 18px;
   color: var(--text-soft);
   text-wrap: pretty;
@@ -618,7 +617,7 @@ a:hover { text-decoration-color: var(--copper); }
   letter-spacing: 0;
   word-spacing: normal;
 }
-.index__main p { margin-top: 8px; max-width: 64ch; color: var(--text-soft); }
+.index__main p { margin-top: 8px; color: var(--text-soft); }
 .index__go {
   display: inline-block;
   margin-top: 10px;
@@ -1518,7 +1517,7 @@ main .gloss-section:has(~ .gloss-section:not([hidden])) .gloss > div:not([hidden
 etter places: avoids a lone word or a split phrase on the last line */
 p, li, dd, dt { text-wrap: pretty; }
 /* Short display copy wraps into even lines, so no heading or card line strands a single word */
-h1, h2, h3, h4, summary, figcaption, .page-head__lede, .section-lead, .index__main p { text-wrap: balance; }
+h1, h2, h3, h4, summary { text-wrap: balance; }
 /* A phone number is one thing: it never splits across two lines. Nor does a short dated phrase marked .lk-nb. */
 a[href^="tel:"], .lk-nb { white-space: nowrap; }
 
@@ -1549,3 +1548,6 @@ a[href^="tel:"], .lk-nb { white-space: nowrap; }
   .lw-key--play :is(.law-watch--changed, .law-watch--yearly, .law-watch--unconfirmed, .law-watch--due) .law-watch__dot { animation: lw-pulse 1.2s ease-out 2; --lw: var(--lw-amber); }
   .lw-key--play .law-watch--red .law-watch__dot { animation: lw-pulse 1.2s ease-out 2; --lw: var(--lw-red); }
 }
+
+/* Paper is white in the dark theme too: Chrome colours the page margins from the colour scheme */
+@media print { html:root { color-scheme: light; } html, body { background: #fff !important; } }

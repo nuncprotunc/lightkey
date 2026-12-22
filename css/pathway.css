@@ -25,7 +25,7 @@
   color: var(--text);
 }
 /* Wide enough for a line of up to about 80 characters, so a short opening line is not split in two */
-:is(.rv-lead, .trb-lead, .foi-lead) { max-width: 68ch; margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); text-wrap: balance; }
+:is(.rv-lead, .trb-lead, .foi-lead) { margin: 18px 0 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.5; color: var(--text); }
 :is(.rv-scope, .trb-scope) { margin: 24px 0 0; }
 :is(.rv-scope, .trb-scope, .foi-scope-inner) { padding: 12px 16px; border-left: 4px solid var(--copper); background: var(--surface); font-size: 15px; line-height: 1.6; color: var(--text-soft); }
 :is(.rv-scope, .trb-scope) b, .foi-scope-inner strong { font-weight: 600; color: var(--text); }
@@ -290,11 +290,6 @@
 @media screen and (max-width: 720px) { :is(.rv-everyone, .trb-everyone) { grid-template-columns: minmax(0, 1fr); } }
 /* After a Data Breach: on a phone the help card follows the steps (the steps are the task; "Who can help" repeats the number) */
 @media (max-width: 960px) { .bd :is(.rv-aside, .trb-aside) { order: 0; margin-top: 4px; } }
-/* Short card text wraps into even lines */
-@media screen {
-  :is(.trb-tips li, .trb-attend__card p, .rv-split p, .rv-contact__item p, .trb-contact__item p) { text-wrap: balance; }
-}
-
 /* Every pathway shows its checked date beside the DOI, and ends with the same version history. */
 .foi-doi { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
 .lk-checked { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
