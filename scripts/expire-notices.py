@@ -27,7 +27,7 @@ BLOCK = re.compile(r'[ \t]*<!--until (\d{4}-\d{2}-\d{2})-->.*?<!--/until-->\n?',
 
 def main():
     write = '--write' in sys.argv
-    pages = subprocess.run(['git', 'ls-files', '*.html'], cwd=ROOT, capture_output=True, text=True).stdout.split()
+    pages = subprocess.run(['git', 'ls-files', '*.html'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
     ended, running = [], []
     for rel in pages:
         if rel.startswith('print/'):
