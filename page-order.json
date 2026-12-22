@@ -1,0 +1,70 @@
+{
+ "about": "What each page is for, and how far down a phone screen that part may start. Read by scripts/check-depth.js. See WORKFLOW.md, \"The main part comes first\". 'main' finds the part, 'what' names it in plain words. A page over the limit has its own 'max' and a 'why'.",
+ "limit": 1.5,
+ "pages": {
+  "/": {
+   "main": "h2:has-text(\"Find your pathway\")",
+   "what": "the pathways"
+  },
+  "/pathways/": {
+   "main": "main h3",
+   "what": "the first pathway"
+  },
+  "/foi/": {
+   "main": "main h3",
+   "what": "the first choice"
+  },
+  "/privacy/": {
+   "main": "main h3",
+   "what": "the first choice"
+  },
+  "/pathways/making-an-foi-request/": {
+   "main": ".pv-tiles > *, .pv-tile, ol[data-pv] > li, .foi-tile",
+   "what": "step 1",
+   "max": 2.15,
+   "why": "The steps change with the government chosen, so the choice has to come first, with the warning about time limits. The fee and the time limit are also needed before step 1."
+  },
+  "/pathways/challenging-an-foi-decision/": {
+   "main": ".pv-tiles > *, .pv-tile, ol[data-pv] > li, .foi-tile",
+   "what": "step 1",
+   "max": 2.15,
+   "why": "The steps change with the government chosen, so the choice has to come first, with the warning about time limits. People with no decision yet start above the steps."
+  },
+  "/pathways/going-to-a-tribunal/": {
+   "main": ".pv-tiles > *, .pv-tile, ol[data-pv] > li, .foi-tile",
+   "what": "step 1",
+   "max": 1.8,
+   "why": "The steps change with the government chosen, so the choice has to come first, with the warning about time limits. So does the kind of case."
+  },
+  "/pathways/after-a-data-breach/": {
+   "main": ".pv-tiles > *, .pv-tile, ol[data-pv] > li, .foi-tile",
+   "what": "step 1"
+  },
+  "/pathways/making-a-privacy-complaint/": {
+   "main": ".pv-tiles > *, .pv-tile, ol[data-pv] > li, .foi-tile",
+   "what": "step 1",
+   "max": 2,
+   "why": "The steps change with the government chosen, so the choice has to come first, with the warning about time limits."
+  },
+  "/position/": {
+   "main": "main h2",
+   "what": "the argument"
+  },
+  "/corrections/": {
+   "main": "#c2",
+   "what": "the corrections"
+  },
+  "/glossary/": {
+   "main": "main input",
+   "what": "the search box"
+  },
+  "/legal/": {
+   "main": "h2:has-text(\"At a glance\")",
+   "what": "the summary"
+  },
+  "/404.html": {
+   "main": "main a",
+   "what": "a way back"
+  }
+ }
+}

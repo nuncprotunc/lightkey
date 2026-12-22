@@ -51,7 +51,7 @@
 /* Layout: tribunal card beside the pathway */
 :is(.rv-layout, .trb-layout) { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; margin-top: 32px; }
 :is(.rv-aside, .trb-aside) { position: sticky; top: 112px; }
-@media (max-width: 960px) { :is(.rv-layout, .trb-layout) { grid-template-columns: minmax(0, 1fr); } :is(.rv-aside, .trb-aside) { position: static; order: -1; } }
+@media (max-width: 960px) { :is(.rv-layout, .trb-layout) { grid-template-columns: minmax(0, 1fr); } :is(.rv-aside, .trb-aside) { position: static; margin-top: 4px; } }  /* one column: the steps are the task, so the contact card follows them, on screen as in the page order (keyboard and screen reader users meet both in the same sequence) */
 /* On a wide screen the side card sits beside the steps themselves, its top edge level with step 1
    (or the first row of tiles). The heading, the intro, the controls and the legend run the full
    width above both. Subgrid lines the two up without moving anything in the HTML. */
@@ -86,7 +86,6 @@
 :is(.rv-legend, .trb-legend) { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 22px; padding: 14px 0 0; border-top: 3px solid var(--line); font-size: 15px; font-weight: 600; color: var(--text); }
 :is(.rv-legend, .trb-legend) span { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 :is(.rv-legend, .trb-legend) i { flex: none; width: 13px; height: 13px; display: inline-block; }
-@media (max-width: 480px) { :is(.rv-legend, .trb-legend) { display: grid; grid-template-columns: repeat(2, max-content); gap: 8px 32px; } }
 
 /* The flowchart */
 :is(.rv-flow, .trb-flow) { list-style: none; margin: 0; padding: 0; position: relative; }
@@ -182,6 +181,9 @@
 :is(.rv-split, .trb-split) > div { padding: 16px; border-top: 3px solid var(--line); background: var(--surface-raised); }
 :is(.rv-split, .trb-split) h3 { margin: 0 0 6px; font-family: var(--display); font-size: 18px; font-weight: 600; }
 :is(.rv-split, .trb-split) p { margin: 0; font-size: 15px; line-height: 1.55; }
+/* "No decision yet?" comes before the steps, because someone still waiting starts there */
+.rv-wait + .rv-layout { margin-top: 56px; }
+@media (max-width: 760px) { .rv-wait + .rv-layout { margin-top: 40px; } }
 :is(.rv-wait, .trb-wait) .jx-s p { margin: 0; padding: 14px 16px; border-left: 4px solid var(--strand-timeline); background: var(--strand-timeline-bg); font-size: 16px; line-height: 1.6; }
 @media (max-width: 640px) { :is(.rv-split, .trb-split) { grid-template-columns: minmax(0, 1fr); } }
 .lk-crumbs { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
@@ -238,6 +240,15 @@
 .pv-switch input:checked + label { background: var(--copper-fill); color: var(--on-fill); }
 .pv-switch input:focus-visible + label { outline: 3px solid var(--teal); outline-offset: 2px; }
 .pv-switch-wrap :is(.lk-print-btn, .foi-print-btn) { min-height: 48px; }
+/* On a phone the controls and the colour key take one line each, so the first step comes up sooner.
+   The hidden words are still read out by a screen reader. */
+@media screen and (max-width: 480px) {
+  :is(.pv-switch-label, .pv-more) { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .pv-switch-wrap { gap: 10px; margin-bottom: 16px; }
+  :is(.rv-legend, .trb-legend) { gap: 6px 14px; margin-bottom: 16px; font-size: 14px; }
+  :is(.rv-legend, .trb-legend) span { gap: 6px; }
+  :is(.rv-legend, .trb-legend) i { width: 11px; height: 11px; }
+}
 @media print { .pv-switch-wrap, .pv-tiles { display: none !important; } [data-pv-view] ol[data-pv] { display: block !important; } }
 
 /* ── Tiles: the steps at a glance ─────────────────────────────────────────────────────────────── */
@@ -288,8 +299,6 @@
   :is(.rv-ev, .trb-ev) b { display: block; margin-bottom: 2px; color: var(--text); }
 }
 @media screen and (max-width: 720px) { :is(.rv-everyone, .trb-everyone) { grid-template-columns: minmax(0, 1fr); } }
-/* After a Data Breach: on a phone the help card follows the steps (the steps are the task; "Who can help" repeats the number) */
-@media (max-width: 960px) { .bd :is(.rv-aside, .trb-aside) { order: 0; margin-top: 4px; } }
 /* Every pathway shows its checked date beside the DOI, and ends with the same version history. */
 .foi-doi { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
 .lk-checked { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
