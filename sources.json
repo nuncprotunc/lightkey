@@ -335,17 +335,24 @@
    "published": null
   },
   "lk-0011": {
-   "title": null,
+   "title": "Applying for an information access review",
    "publisher": "IPC NSW",
    "jurisdiction": "nsw",
    "authority": "regulator guidance",
-   "url": "https://ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner",
+   "url": "https://www.ipc.nsw.gov.au/information-access/citizens/lodge-review",
    "urls": [
     {
      "url": "https://ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner",
      "from": "2026-12-21",
+     "until": "2026-12-24",
+     "reason": "permanent redirect (seen in a browser)",
+     "replacement_supports_same": true
+    },
+    {
+     "url": "https://www.ipc.nsw.gov.au/information-access/citizens/lodge-review",
+     "from": "2026-12-24",
      "until": null,
-     "reason": "first recorded"
+     "reason": "replacement"
     }
    ],
    "pages": [
@@ -357,13 +364,13 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-24",
+   "title_read_by": "browser",
    "substantive": {
-    "status": "unverified",
-    "last_verified": null,
-    "method": null,
-    "note": null
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "read in a browser (Claude in Chrome)",
+    "note": "Gives the three reviews: internal review 20 working days, Information Commissioner 40 working days, NCAT 20 working days after the Commissioner or 40 after the agency."
    },
    "published": null
   },
@@ -514,7 +521,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -752,7 +760,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -884,7 +893,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -1089,7 +1099,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -2148,7 +2159,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -3480,7 +3492,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -6762,7 +6775,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -7014,7 +7028,8 @@
     }
    ],
    "pages": [
-    "pathways/going-to-a-tribunal/index.html"
+    "pathways/going-to-a-tribunal/index.html",
+    "pathways/someone-owes-you-money/index.html"
    ],
    "rules": [],
    "role": "rule",
@@ -8133,6 +8148,3841 @@
      "note": "One agency's form. The Information Act 2002 (NT) allows access otherwise than under it where proper (s 10(2), read the same day). The page names this one form only. 'Outside of the Information Act' is the form's own description, which the page does not repeat: the request is outside the application process in Part 3, but the Act's Information Privacy Principle 6.1 (Schedule 2) says an organisation must give a person access to their personal information on request, with exceptions, within a reasonable time (6.7)."
     }
    ],
+   "published": null
+  },
+  "lk-0233": {
+   "title": "Who to go to for help",
+   "publisher": "Consumer Affairs Victoria",
+   "jurisdiction": "vic",
+   "authority": "regulator guidance",
+   "url": "https://www.consumer.vic.gov.au/contact-us/who-to-go-to-for-help",
+   "urls": [
+    {
+     "url": "https://www.consumer.vic.gov.au/contact-us/who-to-go-to-for-help",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0234": {
+   "title": "What VCAT can’t do",
+   "publisher": "VCAT",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.vcat.vic.gov.au/what-vcat-does/what-vcat-cannot-do",
+   "urls": [
+    {
+     "url": "https://www.vcat.vic.gov.au/what-vcat-does/what-vcat-cannot-do",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0235": {
+   "title": "Goods and services - application checklist",
+   "publisher": "VCAT",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.vcat.vic.gov.au/case-types/goods-and-services/apply-goods-and-services/application-checklist",
+   "urls": [
+    {
+     "url": "https://www.vcat.vic.gov.au/case-types/goods-and-services/apply-goods-and-services/application-checklist",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0236": {
+   "title": "Before you apply - Goods and services disputes",
+   "publisher": "VCAT",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.vcat.vic.gov.au/case-types/goods-and-services/apply-goods-and-services",
+   "urls": [
+    {
+     "url": "https://www.vcat.vic.gov.au/case-types/goods-and-services/apply-goods-and-services",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0237": {
+   "title": "Resolve your problem",
+   "publisher": "Consumer Affairs Victoria",
+   "jurisdiction": "vic",
+   "authority": "regulator guidance",
+   "url": "https://www.consumer.vic.gov.au/contact-us/resolve-your-problem",
+   "urls": [
+    {
+     "url": "https://www.consumer.vic.gov.au/contact-us/resolve-your-problem",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0238": {
+   "title": "Starting a civil matter",
+   "publisher": "Magistrates’ Court of Victoria",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.mcv.vic.gov.au/civil-matters/starting-civil-matter",
+   "urls": [
+    {
+     "url": "https://www.mcv.vic.gov.au/civil-matters/starting-civil-matter",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0239": {
+   "title": "Fees at VCAT",
+   "publisher": "VCAT",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.vcat.vic.gov.au/fees",
+   "urls": [
+    {
+     "url": "https://www.vcat.vic.gov.au/fees",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0240": {
+   "title": "Defending a civil matter",
+   "publisher": "Magistrates’ Court of Victoria",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.mcv.vic.gov.au/civil-matters/defending-civil-matter",
+   "urls": [
+    {
+     "url": "https://www.mcv.vic.gov.au/civil-matters/defending-civil-matter",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0241": {
+   "title": "Enforcement of civil debt",
+   "publisher": "Magistrates’ Court of Victoria",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.mcv.vic.gov.au/civil-matters/enforcement-civil-debt",
+   "urls": [
+    {
+     "url": "https://www.mcv.vic.gov.au/civil-matters/enforcement-civil-debt",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0242": {
+   "title": "Who is eligible for help",
+   "publisher": "Victoria Legal Aid",
+   "jurisdiction": "vic",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.vic.gov.au/who-eligible-help",
+   "urls": [
+    {
+     "url": "https://www.legalaid.vic.gov.au/who-eligible-help",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0243": {
+   "title": "Dispute Settlement Centre of Victoria",
+   "publisher": "Victorian Government",
+   "jurisdiction": "vic",
+   "authority": "government guidance",
+   "url": "https://www.vic.gov.au/dispute-settlement-centre-victoria",
+   "urls": [
+    {
+     "url": "https://www.vic.gov.au/dispute-settlement-centre-victoria",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0244": {
+   "title": "Civil matters",
+   "publisher": "Magistrates’ Court of Victoria",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.mcv.vic.gov.au/civil-matters",
+   "urls": [
+    {
+     "url": "https://www.mcv.vic.gov.au/civil-matters",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0245": {
+   "title": "Recording of VCAT monetary order",
+   "publisher": "Magistrates’ Court of Victoria",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.mcv.vic.gov.au/civil-matters/enforcement-civil-debt/recording-vcat-monetary-order",
+   "urls": [
+    {
+     "url": "https://www.mcv.vic.gov.au/civil-matters/enforcement-civil-debt/recording-vcat-monetary-order",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0246": {
+   "title": "Buying from a private seller online",
+   "publisher": "Consumer Affairs Victoria",
+   "jurisdiction": "vic",
+   "authority": "regulator guidance",
+   "url": "https://www.consumer.vic.gov.au/consumers-and-businesses/products-and-services/online-shopping/buying-from-a-private-seller-online",
+   "urls": [
+    {
+     "url": "https://www.consumer.vic.gov.au/consumers-and-businesses/products-and-services/online-shopping/buying-from-a-private-seller-online",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0247": {
+   "title": "Reasons you might not have to pay your debt",
+   "publisher": "Victoria Legal Aid",
+   "jurisdiction": "vic",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.vic.gov.au/reasons-you-might-not-have-pay",
+   "urls": [
+    {
+     "url": "https://www.legalaid.vic.gov.au/reasons-you-might-not-have-pay",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0248": {
+   "title": "How and when we can help",
+   "publisher": "Dispute Settlement Centre of Victoria",
+   "jurisdiction": "vic",
+   "authority": "government guidance",
+   "url": "https://www.vic.gov.au/how-and-when-we-can-help",
+   "urls": [
+    {
+     "url": "https://www.vic.gov.au/how-and-when-we-can-help",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0249": {
+   "title": "Home building",
+   "publisher": "NCAT",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://ncat.nsw.gov.au/case-types/housing-and-property/home-building.html",
+   "urls": [
+    {
+     "url": "https://ncat.nsw.gov.au/case-types/housing-and-property/home-building.html",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0250": {
+   "title": "Consumer claims",
+   "publisher": "NCAT",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://ncat.nsw.gov.au/case-types/consumers-and-businesses/consumer-claims.html",
+   "urls": [
+    {
+     "url": "https://ncat.nsw.gov.au/case-types/consumers-and-businesses/consumer-claims.html",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0251": {
+   "title": "Making a claim for a unpaid debt",
+   "publisher": "Legal Aid NSW",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim",
+   "urls": [
+    {
+     "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0252": {
+   "title": "Letter of demand for a debt",
+   "publisher": "Legal Aid NSW",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim/letter-of-demand",
+   "urls": [
+    {
+     "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim/letter-of-demand",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0253": {
+   "title": "How NSW Fair Trading handles general complaints",
+   "publisher": "NSW Fair Trading",
+   "jurisdiction": "nsw",
+   "authority": "regulator guidance",
+   "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/complaints-and-enquiries/how-nsw-fair-trading-handles-general-complaints",
+   "urls": [
+    {
+     "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/complaints-and-enquiries/how-nsw-fair-trading-handles-general-complaints",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0254": {
+   "title": "Starting or responding to a civil claim",
+   "publisher": "NSW Courts and Tribunals",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://courts.nsw.gov.au/resources/starting-or-responding-to-a-civil-claim.html",
+   "urls": [
+    {
+     "url": "https://courts.nsw.gov.au/resources/starting-or-responding-to-a-civil-claim.html",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0255": {
+   "title": "Enforcement",
+   "publisher": "Legal Aid NSW",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim/after-court/enforcement",
+   "urls": [
+    {
+     "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim/after-court/enforcement",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0256": {
+   "title": "How can LawAccess NSW help me?",
+   "publisher": "Legal Aid NSW",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.nsw.gov.au/getting-a-lawyer/how-can-lawaccess-nsw-help-me",
+   "urls": [
+    {
+     "url": "https://www.legalaid.nsw.gov.au/getting-a-lawyer/how-can-lawaccess-nsw-help-me",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0257": {
+   "title": "Civil Jurisdiction",
+   "publisher": "Local Court of NSW",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://localcourt.nsw.gov.au/about-us/jurisdictions0/civil-jurisdiction.html",
+   "urls": [
+    {
+     "url": "https://localcourt.nsw.gov.au/about-us/jurisdictions0/civil-jurisdiction.html",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0258": {
+   "title": "Fees",
+   "publisher": "Local Court of NSW",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://localcourt.nsw.gov.au/locations--lists-and-forms/forms-and-fees/fees.html",
+   "urls": [
+    {
+     "url": "https://localcourt.nsw.gov.au/locations--lists-and-forms/forms-and-fees/fees.html",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0259": {
+   "title": "Step by step guide: Enforcing NCAT orders",
+   "publisher": "Legal Aid NSW",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim/after-court/step-by-step-guide-enforcing-ncat-orders",
+   "urls": [
+    {
+     "url": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-money/making-a-claim/after-court/step-by-step-guide-enforcing-ncat-orders",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0260": {
+   "title": "Domestic and commercial building disputes",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/case-types/building-and-construction/domestic-and-commercial-dispute-process/domestic-and-commercial-building-disputes",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/case-types/building-and-construction/domestic-and-commercial-dispute-process/domestic-and-commercial-building-disputes",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0261": {
+   "title": "Minor debt disputes",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/case-types/debt-disputes/debt-dispute-process",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/case-types/debt-disputes/debt-dispute-process",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0262": {
+   "title": "Debt collection",
+   "publisher": "Business Queensland",
+   "jurisdiction": "qld",
+   "authority": "regulator guidance",
+   "url": "https://business.qld.gov.au/running-business/finances-cash-flow/managing-money/managing-debtors/debt-collection",
+   "urls": [
+    {
+     "url": "https://business.qld.gov.au/running-business/finances-cash-flow/managing-money/managing-debtors/debt-collection",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0263": {
+   "title": "How we help consumers in disputes with businesses",
+   "publisher": "Office of Fair Trading",
+   "jurisdiction": "qld",
+   "authority": "regulator guidance",
+   "url": "https://www.qld.gov.au/community/fair-trading/consumer-rights-complaints-and-scams/make-a-consumer-complaint/how-we-can-help",
+   "urls": [
+    {
+     "url": "https://www.qld.gov.au/community/fair-trading/consumer-rights-complaints-and-scams/make-a-consumer-complaint/how-we-can-help",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0264": {
+   "title": "Consumer and trader disputes",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/case-types/consumers-traders-and-businesses/consumer-and-trader-dispute-process/consumer-and-trader-disputes",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/case-types/consumers-traders-and-businesses/consumer-and-trader-dispute-process/consumer-and-trader-disputes",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0265": {
+   "title": "Enforcing a QCAT decision",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/qcat-decisions/enforcing-a-qcat-decision",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/qcat-decisions/enforcing-a-qcat-decision",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0266": {
+   "title": "Enforcement warrants",
+   "publisher": "Queensland Courts",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.qld.gov.au/types-of-cases/money-disputes/if-the-debtor-does-not-pay/enforcement-warrants",
+   "urls": [
+    {
+     "url": "https://www.courts.qld.gov.au/types-of-cases/money-disputes/if-the-debtor-does-not-pay/enforcement-warrants",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0267": {
+   "title": "Help over the phone",
+   "publisher": "Legal Aid Queensland",
+   "jurisdiction": "qld",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.qld.gov.au/Get-legal-help/Help-over-the-phone",
+   "urls": [
+    {
+     "url": "https://www.legalaid.qld.gov.au/Get-legal-help/Help-over-the-phone",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0268": {
+   "title": "Mediation services",
+   "publisher": "Queensland Government",
+   "jurisdiction": "qld",
+   "authority": "government guidance",
+   "url": "https://www.qld.gov.au/law/legal-mediation-and-justice-of-the-peace/settling-disputes-out-of-court/mediation-services",
+   "urls": [
+    {
+     "url": "https://www.qld.gov.au/law/legal-mediation-and-justice-of-the-peace/settling-disputes-out-of-court/mediation-services",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0269": {
+   "title": "Fees and allowances",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/resources/fees-and-allowances",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/resources/fees-and-allowances",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0270": {
+   "title": "Timeframes",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/applications/timeframes",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/applications/timeframes",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0271": {
+   "title": "Serving applications and documents",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.qcat.qld.gov.au/applications/serving-applications-documents",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/applications/serving-applications-documents",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0272": {
+   "title": "Enforcement hearings",
+   "publisher": "Queensland Courts",
+   "jurisdiction": "qld",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.qld.gov.au/types-of-cases/money-disputes/if-the-debtor-does-not-pay/enforcement-hearings",
+   "urls": [
+    {
+     "url": "https://www.courts.qld.gov.au/types-of-cases/money-disputes/if-the-debtor-does-not-pay/enforcement-hearings",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0273": {
+   "title": "Someone owes me money",
+   "publisher": "Legal Aid Queensland",
+   "jurisdiction": "qld",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.qld.gov.au/Find-legal-information/Work-and-money/Money-and-debt/Someone-owes-me-money",
+   "urls": [
+    {
+     "url": "https://www.legalaid.qld.gov.au/Find-legal-information/Work-and-money/Money-and-debt/Someone-owes-me-money",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0274": {
+   "title": "Going to court about rental property issues",
+   "publisher": "Consumer Protection WA",
+   "jurisdiction": "wa",
+   "authority": "regulator guidance",
+   "url": "https://www.consumerprotection.wa.gov.au/going-court-about-rental-property-issues",
+   "urls": [
+    {
+     "url": "https://www.consumerprotection.wa.gov.au/going-court-about-rental-property-issues",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0275": {
+   "title": "Online Forms",
+   "publisher": "Magistrates Court of Western Australia",
+   "jurisdiction": "wa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.wa.gov.au/O/online_forms.aspx",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.wa.gov.au/O/online_forms.aspx",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0276": {
+   "title": "Collecting a debt",
+   "publisher": "Legal Aid WA",
+   "jurisdiction": "wa",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.wa.gov.au/find-legal-answers/money/debt-and-debt-collectors/collecting-debt",
+   "urls": [
+    {
+     "url": "https://www.legalaid.wa.gov.au/find-legal-answers/money/debt-and-debt-collectors/collecting-debt",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0277": {
+   "title": "What happens when you complain",
+   "publisher": "Consumer Protection WA",
+   "jurisdiction": "wa",
+   "authority": "regulator guidance",
+   "url": "https://www.consumerprotection.wa.gov.au/consumer-protection/what-happens-when-you-complain",
+   "urls": [
+    {
+     "url": "https://www.consumerprotection.wa.gov.au/consumer-protection/what-happens-when-you-complain",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0278": {
+   "title": "Monetary claim for debt or damages",
+   "publisher": "Magistrates Court of Western Australia",
+   "jurisdiction": "wa",
+   "authority": "tribunal or court guidance",
+   "url": "https://magistratescourt.wa.gov.au/M/monetary_claim_for_debt_or_damages.aspx",
+   "urls": [
+    {
+     "url": "https://magistratescourt.wa.gov.au/M/monetary_claim_for_debt_or_damages.aspx",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0279": {
+   "title": "Fact Sheet 3: How to commence a Minor Case Claim (PDF)",
+   "publisher": "Magistrates Court of Western Australia",
+   "jurisdiction": "wa",
+   "authority": "tribunal or court guidance",
+   "url": "https://magistratescourt.wa.gov.au/_files/Civil_factsheet_3.pdf",
+   "urls": [
+    {
+     "url": "https://magistratescourt.wa.gov.au/_files/Civil_factsheet_3.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0280": {
+   "title": "Get help over the phone",
+   "publisher": "Legal Aid WA",
+   "jurisdiction": "wa",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.wa.gov.au/get-legal-help/get-legal-help/get-help-over-phone",
+   "urls": [
+    {
+     "url": "https://www.legalaid.wa.gov.au/get-legal-help/get-legal-help/get-help-over-phone",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0281": {
+   "title": "Civil Matters",
+   "publisher": "Magistrates Court of Western Australia",
+   "jurisdiction": "wa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.wa.gov.au/c/civil_matters.aspx",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.wa.gov.au/c/civil_matters.aspx",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0282": {
+   "title": "Writing a letter of demand",
+   "publisher": "Small Business Development Corporation",
+   "jurisdiction": "wa",
+   "authority": "regulator guidance",
+   "url": "https://www.smallbusiness.wa.gov.au/dispute-resolution/writing-letter-demand",
+   "urls": [
+    {
+     "url": "https://www.smallbusiness.wa.gov.au/dispute-resolution/writing-letter-demand",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0283": {
+   "title": "Going to the Magistrates Court",
+   "publisher": "Consumer Protection WA",
+   "jurisdiction": "wa",
+   "authority": "regulator guidance",
+   "url": "https://www.consumerprotection.wa.gov.au/publications/going-magistrates-court",
+   "urls": [
+    {
+     "url": "https://www.consumerprotection.wa.gov.au/publications/going-magistrates-court",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0284": {
+   "title": "Disputes with a builder or tradesperson",
+   "publisher": "SA Government",
+   "jurisdiction": "sa",
+   "authority": "government guidance",
+   "url": "https://www.sa.gov.au/topics/rights-and-law/consumer-rights/disputes/disputes-with-a-builder-or-tradesperson",
+   "urls": [
+    {
+     "url": "https://www.sa.gov.au/topics/rights-and-law/consumer-rights/disputes/disputes-with-a-builder-or-tradesperson",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0285": {
+   "title": "Before making a claim",
+   "publisher": "Courts Administration Authority of SA",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/civil-cases/before-making-a-claim/",
+   "urls": [
+    {
+     "url": "https://www.courts.sa.gov.au/civil-cases/before-making-a-claim/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0286": {
+   "title": "Giving notice of intention to sue",
+   "publisher": "Law Handbook (Legal Services Commission of SA)",
+   "jurisdiction": "sa",
+   "authority": "non-government service",
+   "url": "https://lawhandbook.sa.gov.au/ch14s02s04.php",
+   "urls": [
+    {
+     "url": "https://lawhandbook.sa.gov.au/ch14s02s04.php",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0287": {
+   "title": "Conciliation services and support",
+   "publisher": "Consumer and Business Services",
+   "jurisdiction": "sa",
+   "authority": "regulator guidance",
+   "url": "https://cbs.sa.gov.au/sections/CBAdvice/conciliation-services-and-support",
+   "urls": [
+    {
+     "url": "https://cbs.sa.gov.au/sections/CBAdvice/conciliation-services-and-support",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0288": {
+   "title": "Starting a civil case",
+   "publisher": "Courts Administration Authority of SA",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/?p=9209",
+   "urls": [
+    {
+     "url": "https://www.courts.sa.gov.au/?p=9209",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0289": {
+   "title": "Magistrates Court civil fees",
+   "publisher": "Courts Administration Authority of SA",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/rules-forms-fees/fees/magcourt-civil-genminor-fees/",
+   "urls": [
+    {
+     "url": "https://www.courts.sa.gov.au/rules-forms-fees/fees/magcourt-civil-genminor-fees/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0290": {
+   "title": "Possible responses from the respondent",
+   "publisher": "Law Handbook (Legal Services Commission of SA)",
+   "jurisdiction": "sa",
+   "authority": "non-government service",
+   "url": "https://lawhandbook.sa.gov.au/ch14s02s08.php",
+   "urls": [
+    {
+     "url": "https://lawhandbook.sa.gov.au/ch14s02s08.php",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0291": {
+   "title": "Enforcement of a civil debt",
+   "publisher": "Courts Administration Authority of SA",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/civil-cases/enforcements/",
+   "urls": [
+    {
+     "url": "https://www.courts.sa.gov.au/civil-cases/enforcements/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0292": {
+   "title": "Free Legal Advice",
+   "publisher": "Legal Services Commission of SA",
+   "jurisdiction": "sa",
+   "authority": "government guidance",
+   "url": "https://lsc.sa.gov.au/cb_pages/legal_advice.php",
+   "urls": [
+    {
+     "url": "https://lsc.sa.gov.au/cb_pages/legal_advice.php",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0293": {
+   "title": "Debt recovery dispute",
+   "publisher": "Courts Administration Authority of SA",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/courtsa-help-centre/starting-a-case/debt-recovery-dispute/",
+   "urls": [
+    {
+     "url": "https://www.courts.sa.gov.au/courtsa-help-centre/starting-a-case/debt-recovery-dispute/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0294": {
+   "title": "Minor Civil Actions",
+   "publisher": "Law Handbook (Legal Services Commission of SA)",
+   "jurisdiction": "sa",
+   "authority": "non-government service",
+   "url": "https://lawhandbook.sa.gov.au/print/ch14s02.php",
+   "urls": [
+    {
+     "url": "https://lawhandbook.sa.gov.au/print/ch14s02.php",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0295": {
+   "title": "Disputing a rental bond claim",
+   "publisher": "Consumer Affairs Tasmania",
+   "jurisdiction": "tas",
+   "authority": "regulator guidance",
+   "url": "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/disputing-a-bond-claim",
+   "urls": [
+    {
+     "url": "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/disputing-a-bond-claim",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0296": {
+   "title": "Who we are and what we do",
+   "publisher": "Consumer Affairs Tasmania",
+   "jurisdiction": "tas",
+   "authority": "regulator guidance",
+   "url": "https://consumeraffairs.tas.gov.au/who-we-are-and-what-we-do",
+   "urls": [
+    {
+     "url": "https://consumeraffairs.tas.gov.au/who-we-are-and-what-we-do",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0297": {
+   "title": "Civil disputes",
+   "publisher": "Magistrates Court of Tasmania",
+   "jurisdiction": "tas",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.tas.gov.au/going_to_court/civil_disputes",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.tas.gov.au/going_to_court/civil_disputes",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0298": {
+   "title": "Forms",
+   "publisher": "Magistrates Court of Tasmania",
+   "jurisdiction": "tas",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.tas.gov.au/forms",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.tas.gov.au/forms",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0299": {
+   "title": "What will a conference cost me?",
+   "publisher": "Magistrates Court of Tasmania",
+   "jurisdiction": "tas",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.tas.gov.au/about_us/civil/mediation_And_conciliation_conferences/what_will_a_conference_cost_me",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.tas.gov.au/about_us/civil/mediation_And_conciliation_conferences/what_will_a_conference_cost_me",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0300": {
+   "title": "Oral Examination",
+   "publisher": "Magistrates Court of Tasmania",
+   "jurisdiction": "tas",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.tas.gov.au/about_us/civil/oral_examination",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.tas.gov.au/about_us/civil/oral_examination",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0301": {
+   "title": "Phone a lawyer",
+   "publisher": "Tasmania Legal Aid",
+   "jurisdiction": "tas",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.tas.gov.au/?p=25099",
+   "urls": [
+    {
+     "url": "https://www.legalaid.tas.gov.au/?p=25099",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0302": {
+   "title": "Fees",
+   "publisher": "Magistrates Court of Tasmania",
+   "jurisdiction": "tas",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.magistratescourt.tas.gov.au/fees",
+   "urls": [
+    {
+     "url": "https://www.magistratescourt.tas.gov.au/fees",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0303": {
+   "title": "Make a Tasmanian consumer law complaint",
+   "publisher": "Service Tasmania",
+   "jurisdiction": "tas",
+   "authority": "government guidance",
+   "url": "https://www.service.tas.gov.au/services/justice-crime-and-the-law/disputes/make-a-tasmanian-consumer-law-complaint/",
+   "urls": [
+    {
+     "url": "https://www.service.tas.gov.au/services/justice-crime-and-the-law/disputes/make-a-tasmanian-consumer-law-complaint/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0304": {
+   "title": "Disputes and complaints",
+   "publisher": "ACT Government",
+   "jurisdiction": "act",
+   "authority": "government guidance",
+   "url": "https://www.planning.act.gov.au/contact/disputes-and-complaints",
+   "urls": [
+    {
+     "url": "https://www.planning.act.gov.au/contact/disputes-and-complaints",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0305": {
+   "title": "Get help with a consumer issue",
+   "publisher": "Access Canberra",
+   "jurisdiction": "act",
+   "authority": "government guidance",
+   "url": "https://www.accesscanberra.act.gov.au/consumer-rights/get-help-with-a-consumer-issue",
+   "urls": [
+    {
+     "url": "https://www.accesscanberra.act.gov.au/consumer-rights/get-help-with-a-consumer-issue",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0306": {
+   "title": "Resolving your case outside ACAT",
+   "publisher": "ACAT",
+   "jurisdiction": "act",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.acat.act.gov.au/what-to-expect/resolving-your-case-outside-acat",
+   "urls": [
+    {
+     "url": "https://www.acat.act.gov.au/what-to-expect/resolving-your-case-outside-acat",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0307": {
+   "title": "Guide to enforcement of judgments",
+   "publisher": "ACT Magistrates Court",
+   "jurisdiction": "act",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.act.gov.au/magistrates/law-and-practice/guide-to-enforcement-of-judgments",
+   "urls": [
+    {
+     "url": "https://www.courts.act.gov.au/magistrates/law-and-practice/guide-to-enforcement-of-judgments",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0308": {
+   "title": "Get legal help over the phone",
+   "publisher": "Legal Aid ACT",
+   "jurisdiction": "act",
+   "authority": "government guidance",
+   "url": "https://www.legalaidact.org.au/what-we-do/legal-aid-helpline",
+   "urls": [
+    {
+     "url": "https://www.legalaidact.org.au/what-we-do/legal-aid-helpline",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0309": {
+   "title": "Summary of ACAT fees 2026 - 2027 (PDF)",
+   "publisher": "ACAT",
+   "jurisdiction": "act",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.acat.act.gov.au/__data/assets/file/0006/3092298/ACAT-fees-2026-27.pdf",
+   "urls": [
+    {
+     "url": "https://www.acat.act.gov.au/__data/assets/file/0006/3092298/ACAT-fees-2026-27.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0310": {
+   "title": "Lodge or serve documents",
+   "publisher": "ACAT",
+   "jurisdiction": "act",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.acat.act.gov.au/what-to-expect/lodge-or-serve-documents",
+   "urls": [
+    {
+     "url": "https://www.acat.act.gov.au/what-to-expect/lodge-or-serve-documents",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0311": {
+   "title": "What can I do if somebody owes me money?",
+   "publisher": "ACT Law Society",
+   "jurisdiction": "act",
+   "authority": "non-government service",
+   "url": "https://actlawsociety.asn.au/for-the-public/fact-sheets/somebody-owes-me-money",
+   "urls": [
+    {
+     "url": "https://actlawsociety.asn.au/for-the-public/fact-sheets/somebody-owes-me-money",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0312": {
+   "title": "Residential building disputes",
+   "publisher": "NT Consumer Affairs",
+   "jurisdiction": "nt",
+   "authority": "regulator guidance",
+   "url": "https://consumeraffairs.nt.gov.au/for-consumers/residential-building-disputes",
+   "urls": [
+    {
+     "url": "https://consumeraffairs.nt.gov.au/for-consumers/residential-building-disputes",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0313": {
+   "title": "How to make a small claim",
+   "publisher": "NT Government",
+   "jurisdiction": "nt",
+   "authority": "government guidance",
+   "url": "https://nt.gov.au/law/courts-and-tribunals/small-claims/how-to-make-a-small-claim",
+   "urls": [
+    {
+     "url": "https://nt.gov.au/law/courts-and-tribunals/small-claims/how-to-make-a-small-claim",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0314": {
+   "title": "Mediation with the Community Justice Centre",
+   "publisher": "NT Government",
+   "jurisdiction": "nt",
+   "authority": "government guidance",
+   "url": "https://nt.gov.au/law/processes/mediation/mediation-with-the-community-justice-centre",
+   "urls": [
+    {
+     "url": "https://nt.gov.au/law/processes/mediation/mediation-with-the-community-justice-centre",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0315": {
+   "title": "Consumer conciliation request",
+   "publisher": "NT Consumer Affairs",
+   "jurisdiction": "nt",
+   "authority": "regulator guidance",
+   "url": "https://consumeraffairs.nt.gov.au/for-consumers/consumer-conciliation-request",
+   "urls": [
+    {
+     "url": "https://consumeraffairs.nt.gov.au/for-consumers/consumer-conciliation-request",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0316": {
+   "title": "Responding to an Initiating Application",
+   "publisher": "NTCAT",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://ntcat.nt.gov.au/getting-started/responding-initiating-application",
+   "urls": [
+    {
+     "url": "https://ntcat.nt.gov.au/getting-started/responding-initiating-application",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0317": {
+   "title": "Helpline",
+   "publisher": "Legal Aid NT",
+   "jurisdiction": "nt",
+   "authority": "government guidance",
+   "url": "https://www.legalaid.nt.gov.au/need-help/helpline/",
+   "urls": [
+    {
+     "url": "https://www.legalaid.nt.gov.au/need-help/helpline/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0318": {
+   "title": "Who can make a small claim",
+   "publisher": "NT Government",
+   "jurisdiction": "nt",
+   "authority": "government guidance",
+   "url": "https://nt.gov.au/law/courts-and-tribunals/small-claims/who-can-make-a-small-claim",
+   "urls": [
+    {
+     "url": "https://nt.gov.au/law/courts-and-tribunals/small-claims/who-can-make-a-small-claim",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0319": {
+   "title": "NTCAT Fees as at 1 July 2026",
+   "publisher": "NTCAT",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://ntcat.nt.gov.au/sites/default/files/ntcat_fees_1_july_2026.pdf",
+   "urls": [
+    {
+     "url": "https://ntcat.nt.gov.au/sites/default/files/ntcat_fees_1_july_2026.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0320": {
+   "title": "Information Sheet: Compulsory Conferences",
+   "publisher": "NTCAT",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://ntcat.nt.gov.au/sites/default/files/information_sheet_-_compulsory_conferences.pdf",
+   "urls": [
+    {
+     "url": "https://ntcat.nt.gov.au/sites/default/files/information_sheet_-_compulsory_conferences.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0321": {
+   "title": "Consumer rights and guarantees",
+   "publisher": "ACCC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees",
+   "urls": [
+    {
+     "url": "https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0322": {
+   "title": "An employee’s guide to fixing workplace problems (PDF)",
+   "publisher": "Fair Work Ombudsman",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.fairwork.gov.au/sites/default/files/2025-04/fg-an-employees-guide-to-fixing-workplace-problems.pdf",
+   "urls": [
+    {
+     "url": "https://www.fairwork.gov.au/sites/default/files/2025-04/fg-an-employees-guide-to-fixing-workplace-problems.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0323": {
+   "title": "Make a complaint",
+   "publisher": "AFCA",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.afca.org.au/make-a-complaint",
+   "urls": [
+    {
+     "url": "https://www.afca.org.au/make-a-complaint",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0324": {
+   "title": "Free and Fair Help for Phone and Internet Complaints",
+   "publisher": "Telecommunications Industry Ombudsman",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.tio.com.au/about-us/our-purpose",
+   "urls": [
+    {
+     "url": "https://www.tio.com.au/about-us/our-purpose",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0325": {
+   "title": "Useful contacts",
+   "publisher": "Energy Made Easy (Australian Energy Regulator)",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.energymadeeasy.gov.au/article/useful-contacts",
+   "urls": [
+    {
+     "url": "https://www.energymadeeasy.gov.au/article/useful-contacts",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0326": {
+   "title": "Check another business is trustworthy",
+   "publisher": "ASIC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.asic.gov.au/for-business-and-companies/business-basics/check-another-business-is-trustworthy",
+   "urls": [
+    {
+     "url": "https://www.asic.gov.au/for-business-and-companies/business-basics/check-another-business-is-trustworthy",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0327": {
+   "title": "What are my rights as a creditor in a bankruptcy?",
+   "publisher": "AFSA",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.afsa.gov.au/owed-money/what-are-my-rights-creditor-bankruptcy",
+   "urls": [
+    {
+     "url": "https://www.afsa.gov.au/owed-money/what-are-my-rights-creditor-bankruptcy",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0328": {
+   "title": "Write a letter of demand",
+   "publisher": "business.gov.au",
+   "jurisdiction": "cth",
+   "authority": "government guidance",
+   "url": "https://business.gov.au/people/disputes/write-a-letter-of-demand",
+   "urls": [
+    {
+     "url": "https://business.gov.au/people/disputes/write-a-letter-of-demand",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0329": {
+   "title": "Debt collection rules",
+   "publisher": "ACCC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.accc.gov.au/business/debt/debt-collection-rules",
+   "urls": [
+    {
+     "url": "https://www.accc.gov.au/business/debt/debt-collection-rules",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0330": {
+   "title": "Contact us",
+   "publisher": "National Debt Helpline",
+   "jurisdiction": "cth",
+   "authority": "non-government service",
+   "url": "https://ndh.org.au/about-national-debt-helpline/contact-us/",
+   "urls": [
+    {
+     "url": "https://ndh.org.au/about-national-debt-helpline/contact-us/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "contact",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0331": {
+   "title": "Debt collection guideline: for collectors and creditors (PDF)",
+   "publisher": "ACCC and ASIC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://download.asic.gov.au/media/hw4nf11g/rg96-published-13-april-2021.pdf",
+   "urls": [
+    {
+     "url": "https://download.asic.gov.au/media/hw4nf11g/rg96-published-13-april-2021.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0332": {
+   "title": "NCAT Fees and Charges Schedule as at 1 July 2026 (PDF)",
+   "publisher": "NCAT",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://ncat.nsw.gov.au/content/dam/dcj/ctsd/ncat/documents/fees/ncat-fees-and-charges-schedule-as-at-1-july-2026.pdf",
+   "urls": [
+    {
+     "url": "https://ncat.nsw.gov.au/content/dam/dcj/ctsd/ncat/documents/fees/ncat-fees-and-charges-schedule-as-at-1-july-2026.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0333": {
+   "title": "Representation in the Consumer and Commercial Division (guideline, August 2019, PDF)",
+   "publisher": "NCAT",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://ncat.nsw.gov.au/documents/guidelines/ccd_guideline_representation.pdf",
+   "urls": [
+    {
+     "url": "https://ncat.nsw.gov.au/documents/guidelines/ccd_guideline_representation.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0334": {
+   "title": "Costs (guideline, August 2017, PDF)",
+   "publisher": "NCAT",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://ncat.nsw.gov.au/documents/guidelines/ccd_guideline_costs.pdf",
+   "urls": [
+    {
+     "url": "https://ncat.nsw.gov.au/documents/guidelines/ccd_guideline_costs.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0337": {
+   "title": "Information on the state and national industrial relations systems (31 October 2024)",
+   "publisher": "WA Government (Private Sector Labour Relations, LGIRS)",
+   "jurisdiction": "wa",
+   "authority": "government guidance",
+   "url": "https://www.wa.gov.au/government/multi-step-guides/reporting-wage-theft-western-australia/information-the-state-and-national-industrial-relations-systems",
+   "urls": [
+    {
+     "url": "https://www.wa.gov.au/government/multi-step-guides/reporting-wage-theft-western-australia/information-the-state-and-national-industrial-relations-systems",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0338": {
+   "title": "SA Government Gazette No. 27, 14 May 2026 (fee notices)",
+   "publisher": "Government of South Australia",
+   "jurisdiction": "sa",
+   "authority": "government guidance",
+   "url": "https://www.governmentgazette.sa.gov.au/2026/May/2026_027.pdf",
+   "urls": [
+    {
+     "url": "https://www.governmentgazette.sa.gov.au/2026/May/2026_027.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0340": {
+   "title": "Money claims / monetary claims",
+   "publisher": "South Australian Employment Tribunal",
+   "jurisdiction": "sa",
+   "authority": "government guidance",
+   "url": "https://www.saet.sa.gov.au/industrial-and-employment/money-claims-monetary-claims/",
+   "urls": [
+    {
+     "url": "https://www.saet.sa.gov.au/industrial-and-employment/money-claims-monetary-claims/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0341": {
+   "title": "Magistrates Court (Civil Division) (Fees) Regulations 2018 (in force)",
+   "publisher": "Tasmanian Legislation",
+   "jurisdiction": "tas",
+   "authority": "government guidance",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-013",
+   "urls": [
+    {
+     "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-013",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0342": {
+   "title": "Residential Building Work Contracts and Dispute Resolution Act 2016 (in force)",
+   "publisher": "Tasmanian Legislation",
+   "jurisdiction": "tas",
+   "authority": "government guidance",
+   "url": "https://legislation.tas.gov.au/view/whole/html/inforce/current/act-2016-032",
+   "urls": [
+    {
+     "url": "https://legislation.tas.gov.au/view/whole/html/inforce/current/act-2016-032",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0343": {
+   "title": "Court Procedures Rules 2006 (R73)",
+   "publisher": "ACT Legislation Register",
+   "jurisdiction": "act",
+   "authority": "government guidance",
+   "url": "https://www.legislation.act.gov.au/sl/2006-29/current/pdf/2006-29.pdf",
+   "urls": [
+    {
+     "url": "https://www.legislation.act.gov.au/sl/2006-29/current/pdf/2006-29.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0344": {
+   "title": "Fair Trading (Australian Consumer Law) Act 1992 (R43)",
+   "publisher": "ACT Legislation Register",
+   "jurisdiction": "act",
+   "authority": "government guidance",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/1992-72/current/PDF/1992-72.PDF",
+   "urls": [
+    {
+     "url": "https://www.legislation.act.gov.au/DownloadFile/a/1992-72/current/PDF/1992-72.PDF",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0345": {
+   "title": "Forms",
+   "publisher": "NTCAT",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://ntcat.nt.gov.au/getting-started/forms",
+   "urls": [
+    {
+     "url": "https://ntcat.nt.gov.au/getting-started/forms",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0346": {
+   "title": "Jurisdiction",
+   "publisher": "Local Court of the NT",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://localcourt.nt.gov.au/about-us/jurisdiction",
+   "urls": [
+    {
+     "url": "https://localcourt.nt.gov.au/about-us/jurisdiction",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0347": {
+   "title": "Fact sheet: Consumer complaints and disputes (20 May 2026, Version 4)",
+   "publisher": "NT Consumer Affairs",
+   "jurisdiction": "nt",
+   "authority": "regulator guidance",
+   "url": "https://consumeraffairs.nt.gov.au/_resources/documents/for-consumers/complaints-and-disputes/consumer-complaints-and-disputes.pdf",
+   "urls": [
+    {
+     "url": "https://consumeraffairs.nt.gov.au/_resources/documents/for-consumers/complaints-and-disputes/consumer-complaints-and-disputes.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0348": {
+   "title": "Contractor entitlements and support",
+   "publisher": "Fair Work Ombudsman",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.fairwork.gov.au/find-help-for/independent-contractors/contractor-entitlements-and-support",
+   "urls": [
+    {
+     "url": "https://www.fairwork.gov.au/find-help-for/independent-contractors/contractor-entitlements-and-support",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "medium",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0349": {
+   "title": "Fair Trading Regulation 2019",
+   "publisher": "NSW legislation",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2019-0441",
+   "urls": [
+    {
+     "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2019-0441",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0350": {
+   "title": "Service and Execution of Process Act 1992, Compilation No. 19",
+   "publisher": "Federal Register of Legislation",
+   "jurisdiction": "wa",
+   "authority": "government guidance",
+   "url": "https://www.legislation.gov.au/C2004A04463/2018-05-11/2018-05-11/text/original/pdf",
+   "urls": [
+    {
+     "url": "https://www.legislation.gov.au/C2004A04463/2018-05-11/2018-05-11/text/original/pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0351": {
+   "title": "Uniform Civil Rules 2020, current to 15 September 2026 (PDF)",
+   "publisher": "Courts Administration Authority of SA",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/wp-content/uploads/wp-download-manager-files/court-rules/08-uniform-civil-rules/Uniform%20Civil%20Rules%202020.pdf",
+   "urls": [
+    {
+     "url": "https://governmentgazette.sa.gov.au/2024/September/2024_065.pdf",
+     "from": "2026-12-24",
+     "until": "2026-12-24",
+     "reason": "the court publishes the current consolidated rules",
+     "replacement_supports_same": true
+    },
+    {
+     "url": "https://www.courts.sa.gov.au/wp-content/uploads/wp-download-manager-files/court-rules/08-uniform-civil-rules/Uniform%20Civil%20Rules%202020.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "replacement"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "browser",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "read in a browser (Claude in Chrome)",
+    "note": "Rules 332.2(1) to (4), 332.3 and 334.1(1) read in the consolidation current to 15 September 2026. They match the page."
+   },
    "published": null
   }
  },

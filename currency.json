@@ -35,6 +35,44 @@
   },
   "pathways/making-a-privacy-complaint/index.html": {
    "laws_from": "sources"
+  },
+  "pathways/someone-owes-you-money/index.html": {
+   "laws_from": "sources",
+   "laws": {
+    "vic": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "qld": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "wa": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "sa": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "tas": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "nt": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ]
+   },
+   "laws_why": "The Australian Consumer Law applies everywhere, but it is left out for NSW and the ACT. Their own registers cannot be read by the watch, and a green light resting on the federal Act alone would say more than was checked.",
+   "set_each_year": {
+    "on": "07-01",
+    "places": [
+     "nsw",
+     "qld",
+     "wa",
+     "sa",
+     "tas",
+     "act",
+     "nt"
+    ],
+    "says": "The fees change each 1 July. We are checking the new amounts",
+    "why": "The page gives a filing fee for NSW, Queensland, WA, SA, Tasmania, the ACT and the NT. Each is set again on 1 July by a fees regulation, notice or determination, without any change to the Acts the watch reads. Victoria's fees also change on 1 July, but the page links to them and prints no amount."
+   }
   }
  },
  "aliases": {
@@ -53,9 +91,14 @@
    "note": "rules.json, read 20 December 2026: as in force at 1 June 2026. Confirmed in the register's Act History on 21 December 2026: the previous version ran 10 February 2026 to 1 June 2026, so reprint REPI013 has been in force since 1 June 2026."
   },
   "sa:pdf:freedom-of-information-fees-and-charges-regulations-2018": {
-    "label": "File 92039a4108f7",
-    "since": "2020-07-01",
-    "note": "Read on the SA legislation register on 21 December 2026: the last historical version ran 1 July 2019 to 30 June 2020, so the current version (the file the watch reads, 92039a4108f7) has been in force since 1 July 2020. Fee amounts change by notice each 1 July, which the yearly fee rule covers."
+   "label": "File 92039a4108f7",
+   "since": "2020-07-01",
+   "note": "Read on the SA legislation register on 21 December 2026: the last historical version ran 1 July 2019 to 30 June 2020, so the current version (the file the watch reads, 92039a4108f7) has been in force since 1 July 2020. Fee amounts change by notice each 1 July, which the yearly fee rule covers."
+  },
+  "nt:INTERPRETATION-ACT-1978": {
+   "label": "Reprint REPI005",
+   "since": "2023-04-21",
+   "note": "Read on the NT legislation register on 24 December 2026: reprint REPI005 is the Act as in force at 21 April 2023. Section 17 says a court of competent jurisdiction means a court or tribunal, which is why the page's 3 years covers NTCAT too."
   }
  },
  "reviews": [

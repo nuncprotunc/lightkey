@@ -133,6 +133,7 @@ const LK = {
               <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>
               <a href="/pathways/after-a-data-breach/">After a Data Breach</a>
               <a href="/pathways/making-a-privacy-complaint/">Making a Privacy Complaint</a>
+              <a href="/pathways/someone-owes-you-money/">Someone Owes You Money or Broke an Agreement</a>
               <a href="/pathways/going-to-a-tribunal/">Going to a Tribunal</a>
             </div>
             <div class="site-footer__col">

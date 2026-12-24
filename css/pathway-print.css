@@ -264,14 +264,15 @@
 :root #regulator-contact > :not(.rv-everyone) { display: none !important; }
 /* After a Data Breach has no state to choose: its aside is a plain card (no
    map), and a step can carry several notes, so they stack under the step's
-   words instead of sitting beside them. */
+   words instead of sitting beside them. Someone Owes You Money has the same
+   lists inside its steps and the same help cards, so it prints the same way. */
 :root .rv-id--plain { display: block; }
-:root main.bd :is(.rv-step__card) { display: block; }
-:root main.bd .rv-step__card > .rv-step__state { margin: calc(1.2 * var(--mm)) 0 0; }
-:root main.bd .rv-step__list { display: block; columns: 2; column-gap: calc(4 * var(--mm)); margin: calc(1.2 * var(--mm)) 0 0; padding: 0; }
-:root main.bd .rv-step__list > li { break-inside: avoid; page-break-inside: avoid; margin: 0 0 calc(1 * var(--mm)); padding: 0; border: 0; font-size: calc(7.5 * var(--pt)); line-height: 1.34; }
-:root main.bd .rv-section :is(.rv-cards, ul, ol) > li { break-inside: avoid; page-break-inside: avoid; }
-:root main.bd .rv-section { break-inside: avoid; page-break-inside: avoid; }
+:root main:is(.bd, .mo) :is(.rv-step__card) { display: block; }
+:root main:is(.bd, .mo) .rv-step__card > .rv-step__state { margin: calc(1.2 * var(--mm)) 0 0; }
+:root main:is(.bd, .mo) .rv-step__list { display: block; columns: 2; column-gap: calc(4 * var(--mm)); margin: calc(1.2 * var(--mm)) 0 0; padding: 0; }
+:root main:is(.bd, .mo) .rv-step__list > li { break-inside: avoid; page-break-inside: avoid; margin: 0 0 calc(1 * var(--mm)); padding: 0; border: 0; font-size: calc(7.5 * var(--pt)); line-height: 1.34; }
+:root main:is(.bd, .mo) .rv-section :is(.rv-cards, ul, ol) > li { break-inside: avoid; page-break-inside: avoid; }
+:root main:is(.bd, .mo) .rv-section { break-inside: avoid; page-break-inside: avoid; }
 
 /* ==========================================================================
    Making an FOI Request: the same page, built from tiles
@@ -569,32 +570,32 @@
 :root:has(main.jx:not(.rv)):has(#jx-nt:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-nt:checked) body { page: lk-foi-nt; }
 @page lk-foi-nt { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-cth:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-cth:checked) body { page: lk-rv-cth; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-cth:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-cth:checked) body { page: lk-rv-cth; }
 @page lk-rv-cth { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Federal government"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-vic:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.455; } /* two sheets landscape, two sheets portrait, prints portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-vic:checked) body { page: lk-rv-vic; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.455; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) body { page: lk-rv-vic; }
 @page lk-rv-vic { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-nsw:checked) { --lk-k-wide: 1.375; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-nsw:checked) body { page: lk-rv-nsw; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nsw:checked) { --lk-k-wide: 1.375; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nsw:checked) body { page: lk-rv-nsw; }
 @page lk-rv-nsw { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-qld:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-qld:checked) body { page: lk-rv-qld; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-qld:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-qld:checked) body { page: lk-rv-qld; }
 @page lk-rv-qld { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Queensland"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-wa:checked) { --lk-k-wide: 1.495; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-wa:checked) body { page: lk-rv-wa; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-wa:checked) { --lk-k-wide: 1.495; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-wa:checked) body { page: lk-rv-wa; }
 @page lk-rv-wa { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-sa:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-sa:checked) body { page: lk-rv-sa; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-sa:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-sa:checked) body { page: lk-rv-sa; }
 @page lk-rv-sa { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · South Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-tas:checked) { --lk-k-wide: 1.431; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-tas:checked) body { page: lk-rv-tas; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-tas:checked) { --lk-k-wide: 1.431; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-tas:checked) body { page: lk-rv-tas; }
 @page lk-rv-tas { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-act:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-act:checked) body { page: lk-rv-act; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-act:checked) { --lk-k-wide: 1.479; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-act:checked) body { page: lk-rv-act; }
 @page lk-rv-act { size: landscape; @top-left { content: "LightKey · Challenging an FOI Decision · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) { --lk-k-wide: 1.387; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
-:root:has(main.rv.jx:not(.pc)):has(#jx-nt:checked) body { page: lk-rv-nt; }
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nt:checked) { --lk-k-wide: 1.387; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nt:checked) body { page: lk-rv-nt; }
 @page lk-rv-nt { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.pc):has(#jx-cth:checked) { --lk-k-wide: 1.259; --lk-k-narrow: 1.447; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.pc):has(#jx-cth:checked) body { page: lk-pc-cth; }
@@ -626,6 +627,30 @@
 :root:has(main.bd) { --lk-k-wide: 1.279; --lk-k-narrow: 1.211; } /* four sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.bd) body { page: lk-bd-all; }
 @page lk-bd-all { size: portrait; @top-left { content: "LightKey · After a Data Breach · Independent, not for profit"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-vic:checked) { --lk-k-wide: 1.082; --lk-k-narrow: 1.231; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-vic:checked) body { page: lk-mo-vic; }
+@page lk-mo-vic { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-nsw:checked) { --lk-k-wide: 1.07; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-nsw:checked) body { page: lk-mo-nsw; }
+@page lk-mo-nsw { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-qld:checked) { --lk-k-wide: 1.086; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-qld:checked) body { page: lk-mo-qld; }
+@page lk-mo-qld { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Queensland"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-wa:checked) { --lk-k-wide: 1.134; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-wa:checked) body { page: lk-mo-wa; }
+@page lk-mo-wa { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-sa:checked) { --lk-k-wide: 1.134; --lk-k-narrow: 1.227; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-sa:checked) body { page: lk-mo-sa; }
+@page lk-mo-sa { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · South Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-tas:checked) { --lk-k-wide: 1.207; --lk-k-narrow: 1.287; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-tas:checked) body { page: lk-mo-tas; }
+@page lk-mo-tas { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-act:checked) { --lk-k-wide: 1.114; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-act:checked) body { page: lk-mo-act; }
+@page lk-mo-act { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
+:root:has(main.mo):has(#jx-nt:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-nt:checked) body { page: lk-mo-nt; }
+@page lk-mo-nt { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 /* print-scale:end */
 /* Where to go next is the point of these lines, so on paper they carry the address */
 :root .trb .trb-route a[href]::after { content: " (" attr(href) ")"; display: inline; font: inherit; font-weight: 400; overflow-wrap: anywhere; }

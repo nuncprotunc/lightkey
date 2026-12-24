@@ -2,6 +2,16 @@
  "about": "Written by scripts/law-watch.py --read. What each register showed. Do not edit by hand.",
  "read_at": "2026-12-24",
  "laws": {
+  "act:a/1930-21": {
+   "register": "act",
+   "url": "https://www.legislation.act.gov.au/a/1930-21/",
+   "by_hand": true
+  },
+  "act:a/1985-66": {
+   "register": "act",
+   "url": "https://www.legislation.act.gov.au/a/1985-66/",
+   "by_hand": true
+  },
   "act:a/2008-35": {
    "register": "act",
    "url": "https://www.legislation.act.gov.au/a/2008-35/",
@@ -17,6 +27,18 @@
    "url": "https://www.legislation.act.gov.au/a/2016-55/",
    "by_hand": true
   },
+  "act:sl/2006-29": {
+   "register": "act",
+   "url": "https://www.legislation.act.gov.au/sl/2006-29/current/pdf/2006-29.pdf",
+   "by_hand": true
+  },
+  "cth:C2004A00109": {
+   "register": "cth",
+   "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+   "label": "Compilation 168",
+   "last_read": "2026-12-24",
+   "since": "2026-11-09"
+  },
   "cth:C2004A02562": {
    "register": "cth",
    "url": "https://www.legislation.gov.au/C2004A02562/latest/text",
@@ -31,12 +53,29 @@
    "last_read": "2026-12-24",
    "since": "2026-12-17"
   },
+  "cth:C2004A04463": {
+   "register": "cth",
+   "url": "https://www.legislation.gov.au/C2004A04463/2018-05-11/2018-05-11/text/original/pdf",
+   "label": "Compilation 19",
+   "last_read": "2026-12-24",
+   "since": "2018-05-22"
+  },
   "cth:F2025L00385": {
    "register": "cth",
    "url": "https://www.legislation.gov.au/F2025L00385",
    "label": "Compilation 0",
    "last_read": "2026-12-24",
    "since": "2025-03-25"
+  },
+  "nsw:act-1969-031": {
+   "register": "nsw",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1969-031",
+   "by_hand": true
+  },
+  "nsw:act-1987-068": {
+   "register": "nsw",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1987-068",
+   "by_hand": true
   },
   "nsw:act-1997-076": {
    "register": "nsw",
@@ -46,6 +85,11 @@
   "nsw:act-1998-133": {
    "register": "nsw",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133",
+   "by_hand": true
+  },
+  "nsw:act-2007-093": {
+   "register": "nsw",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2007-093",
    "by_hand": true
   },
   "nsw:act-2009-052": {
@@ -63,6 +107,11 @@
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026",
    "by_hand": true
   },
+  "nsw:sl-2019-0441": {
+   "register": "nsw",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2019-0441",
+   "by_hand": true
+  },
   "nt:INFORMATION-ACT-2002": {
    "register": "nt",
    "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
@@ -70,12 +119,49 @@
    "last_read": "2026-12-24",
    "since": "2026-06-01"
   },
+  "nt:INTERPRETATION-ACT-1978": {
+   "register": "nt",
+   "url": "https://legislation.nt.gov.au/en/Legislation/INTERPRETATION-ACT-1978",
+   "label": "Reprint REPI005",
+   "last_read": "2026-12-24",
+   "since": "2023-04-21"
+  },
   "nt:NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014": {
    "register": "nt",
    "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-ACT-2014",
    "label": "Reprint REPN043",
    "last_read": "2026-12-24",
    "since": "2025-08-01"
+  },
+  "nt:pdf:11897": {
+   "register": "nt",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11897",
+   "label": "File e235dbe524a8",
+   "last_read": "2026-12-24",
+   "since": null,
+   "watched_from": "2026-12-24"
+  },
+  "nt:pdf:11951": {
+   "register": "nt",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11951",
+   "label": "File 861ec6dc68fd",
+   "last_read": "2026-12-24",
+   "since": null,
+   "watched_from": "2026-12-24"
+  },
+  "qld:act-1921-022": {
+   "register": "qld",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1921-022",
+   "label": "Version from 2026-10-29",
+   "last_read": "2026-12-24",
+   "since": "2026-10-29"
+  },
+  "qld:act-1974-075": {
+   "register": "qld",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1974-075",
+   "label": "Version from 2026-04-28",
+   "last_read": "2026-12-24",
+   "since": "2026-04-28"
   },
   "qld:act-2009-013": {
    "register": "qld",
@@ -98,12 +184,33 @@
    "last_read": "2026-12-24",
    "since": "2026-10-22"
   },
+  "sa:c/a/enforcement of judgments act 1991": {
+   "register": "sa",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fenforcement+of+judgments+act+1991",
+   "label": "Current from 2026-08-01",
+   "last_read": "2026-12-24",
+   "since": "2026-08-01"
+  },
   "sa:c/a/freedom of information act 1991": {
    "register": "sa",
    "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Ffreedom+of+information+act+1991",
    "label": "Current from 2021-10-21",
    "last_read": "2026-12-24",
    "since": "2021-10-21"
+  },
+  "sa:c/a/limitation of actions act 1936": {
+   "register": "sa",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Flimitation+of+actions+act+1936",
+   "label": "Current from 2021-07-01",
+   "last_read": "2026-12-24",
+   "since": "2021-07-01"
+  },
+  "sa:c/a/magistrates court act 1991": {
+   "register": "sa",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fmagistrates+court+act+1991",
+   "label": "Current from 2026-01-15",
+   "last_read": "2026-12-24",
+   "since": "2026-01-15"
   },
   "sa:c/a/south australian civil and administrative tribunal act 2013": {
    "register": "sa",
@@ -118,6 +225,20 @@
    "label": "File 92039a4108f7",
    "last_read": "2026-12-24",
    "since": "2020-07-01"
+  },
+  "tas:act-1974-098": {
+   "register": "tas",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1974-098",
+   "label": "Version from 2020-05-13",
+   "last_read": "2026-12-24",
+   "since": "2020-05-13"
+  },
+  "tas:act-1992-027": {
+   "register": "tas",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1992-027",
+   "label": "Version from 2023-12-06",
+   "last_read": "2026-12-24",
+   "since": "2023-12-06"
   },
   "tas:act-2004-046": {
    "register": "tas",
@@ -140,6 +261,14 @@
    "last_read": "2026-12-24",
    "since": "2026-11-26"
   },
+  "tas:sr-2018-013": {
+   "register": "tas",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-013",
+   "label": "As made, still in force",
+   "last_read": "2026-12-24",
+   "since": null,
+   "watched_from": "2026-12-24"
+  },
   "tas:sr-2021-036": {
    "register": "tas",
    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-036",
@@ -147,12 +276,33 @@
    "last_read": "2026-12-24",
    "since": "2026-10-19"
   },
+  "vic:australian-consumer-law-and-fair-trading-act-2012": {
+   "register": "vic",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/australian-consumer-law-and-fair-trading-act-2012",
+   "label": "Version 039",
+   "last_read": "2026-12-24",
+   "since": "2026-09-09"
+  },
   "vic:freedom-information-act-1982": {
    "register": "vic",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/freedom-information-act-1982",
    "label": "Version 115",
    "last_read": "2026-12-24",
    "since": "2026-09-01"
+  },
+  "vic:limitation-actions-act-1958": {
+   "register": "vic",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/limitation-actions-act-1958",
+   "label": "Version 113",
+   "last_read": "2026-12-24",
+   "since": "2026-10-02"
+  },
+  "vic:magistrates-court-act-1989": {
+   "register": "vic",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/magistrates-court-act-1989",
+   "label": "Version 240",
+   "last_read": "2026-12-24",
+   "since": "2026-09-30"
   },
   "vic:privacy-and-data-protection-act-2014": {
    "register": "vic",
@@ -182,12 +332,33 @@
    "last_read": "2026-12-24",
    "since": "2026-07-01"
   },
+  "wa:a9237": {
+   "register": "wa",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9237.html",
+   "label": "Version 02-i0-00",
+   "last_read": "2026-12-24",
+   "since": "2022-07-01"
+  },
+  "wa:a9258": {
+   "register": "wa",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9258.html",
+   "label": "Version 01-k0-01",
+   "last_read": "2026-12-24",
+   "since": "2025-09-25"
+  },
   "wa:a9268": {
    "register": "wa",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9268.html",
    "label": "Version 04-o0-01",
    "last_read": "2026-12-24",
    "since": "2026-03-06"
+  },
+  "wa:a9389": {
+   "register": "wa",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9389.html",
+   "label": "Version 00-g0-00",
+   "last_read": "2026-12-24",
+   "since": "2024-12-01"
   },
   "wa:s34305": {
    "register": "wa",

@@ -46,6 +46,12 @@
    "max": 2,
    "why": "The steps change with the government chosen, so the choice has to come first, with the warning about time limits."
   },
+  "/pathways/someone-owes-you-money/": {
+   "main": ".pv-tiles > *, .pv-tile, ol[data-pv] > li, .foi-tile",
+   "what": "step 1",
+   "max": 2,
+   "why": "The steps change with the place chosen, so the choice has to come first, with the warning about time limits."
+  },
   "/position/": {
    "main": "main h2",
    "what": "the argument"

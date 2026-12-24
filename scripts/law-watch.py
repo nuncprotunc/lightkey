@@ -202,6 +202,9 @@ def read_one(key, reg, url):
         if not ds:
             ds = [x for x in re.findall(r'inforce/(\d{4}-\d{2}-\d{2})/' + re.escape(lid), b.decode('utf-8', 'replace'))
                   if day(x) < TODAY]
+        if not ds and f'inforce/{TODAY.isoformat()}/{lid}'.encode() in b:
+            # In force and never amended: the register shows one version and names no start day for it
+            return 'As made, still in force', None
         d = max(day(x) for x in ds)
         return f'Version from {d.isoformat()}', d
     if reg == 'wa':

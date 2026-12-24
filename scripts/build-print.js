@@ -67,11 +67,14 @@ const PAGES = [
     choices: STATES.flatMap(s => TOPICS.map(c => ({ file: `${s}-${c}`, pick: [`#st-${s}`, `#c-${c}`], css: `:has(#st-${s}:checked):has(#c-${c}:checked)` }))) },
   { path: 'making-an-foi-request', short: 'foi', scope: 'main.jx:not(.rv)',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
-  // Making a Privacy Complaint shares the review pathway's layout (main.rv.jx), so each scope names its own page
-  { path: 'challenging-an-foi-decision', short: 'rv', scope: 'main.rv.jx:not(.pc)',
+  // Making a Privacy Complaint and Someone Owes You Money share the review pathway's layout (main.rv.jx), so each scope names its own page
+  { path: 'challenging-an-foi-decision', short: 'rv', scope: 'main.rv.jx:not(.pc):not(.mo)',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
   { path: 'making-a-privacy-complaint', short: 'pc', scope: 'main.pc',
     choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
+  // Someone Owes You Money has the eight states and territories and no federal choice
+  { path: 'someone-owes-you-money', short: 'mo', scope: 'main.mo',
+    choices: STATES.map(s => ({ file: s, pick: [`#jx-${s}`], css: `:has(#jx-${s}:checked)` })) },
   // After a Data Breach has no state to choose, so it has one PDF: all.pdf
   { path: 'after-a-data-breach', short: 'bd', scope: 'main.bd',
     choices: [{ file: 'all', pick: [], css: '' }] },
