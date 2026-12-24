@@ -639,13 +639,13 @@
 :root:has(main.mo):has(#jx-wa:checked) { --lk-k-wide: 1.162; --lk-k-narrow: 1.275; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-wa:checked) body { page: lk-mo-wa; }
 @page lk-mo-wa { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-sa:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.275; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-sa:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-sa:checked) body { page: lk-mo-sa; }
 @page lk-mo-sa { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · South Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.mo):has(#jx-tas:checked) { --lk-k-wide: 1.219; --lk-k-narrow: 1.303; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-tas:checked) body { page: lk-mo-tas; }
 @page lk-mo-tas { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-act:checked) { --lk-k-wide: 1.162; --lk-k-narrow: 1.275; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-act:checked) { --lk-k-wide: 1.138; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-act:checked) body { page: lk-mo-act; }
 @page lk-mo-act { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.mo):has(#jx-nt:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.207; } /* three sheets landscape, three sheets portrait, prints portrait */

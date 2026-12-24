@@ -11871,6 +11871,105 @@
     "note": null
    },
    "published": null
+  },
+  "lk-0349": {
+   "title": "Fair Trading Regulation 2019",
+   "publisher": "NSW legislation",
+   "jurisdiction": "nsw",
+   "authority": "government guidance",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2019-0441",
+   "urls": [
+    {
+     "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2019-0441",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0350": {
+   "title": "Service and Execution of Process Act 1992, Compilation No. 19",
+   "publisher": "Federal Register of Legislation",
+   "jurisdiction": "wa",
+   "authority": "government guidance",
+   "url": "https://www.legislation.gov.au/C2004A04463/2018-05-11/2018-05-11/text/original/pdf",
+   "urls": [
+    {
+     "url": "https://www.legislation.gov.au/C2004A04463/2018-05-11/2018-05-11/text/original/pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0351": {
+   "title": "South Australian Government Gazette No 65, 20 September 2024: Uniform Civil Rules 2020 as remade (PDF)",
+   "publisher": "Government of South Australia",
+   "jurisdiction": "sa",
+   "authority": "government guidance",
+   "url": "https://governmentgazette.sa.gov.au/2024/September/2024_065.pdf",
+   "urls": [
+    {
+     "url": "https://governmentgazette.sa.gov.au/2024/September/2024_065.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/someone-owes-you-money/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "automated fetch",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
   }
  },
  "conflicts": {
