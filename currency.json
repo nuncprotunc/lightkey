@@ -35,6 +35,28 @@
   },
   "pathways/making-a-privacy-complaint/index.html": {
    "laws_from": "sources"
+  },
+  "pathways/someone-owes-you-money/index.html": {
+   "laws_from": "sources",
+   "laws": {
+    "all": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ]
+   },
+   "set_each_year": {
+    "on": "07-01",
+    "places": [
+     "nsw",
+     "qld",
+     "wa",
+     "sa",
+     "tas",
+     "act",
+     "nt"
+    ],
+    "says": "The fees change each 1 July. We are checking the new amounts",
+    "why": "The page gives a filing fee for NSW, Queensland, WA, SA, Tasmania, the ACT and the NT. Each is set again on 1 July by a fees regulation, notice or determination, without any change to the Acts the watch reads. Victoria's fees also change on 1 July, but the page links to them and prints no amount."
+   }
   }
  },
  "aliases": {

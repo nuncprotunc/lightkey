@@ -360,6 +360,22 @@
   "policymaking": {
    "class": "E",
    "why": "part of a book title in a source note"
+  },
+  "checklist": {
+   "class": "E",
+   "why": "everyday word: a list of things to check"
+  },
+  "harass": {
+   "class": "E",
+   "why": "everyday word; the sentence pairs it with threaten"
+  },
+  "redirect": {
+   "class": "E",
+   "why": "everyday word: to send somewhere else"
+  },
+  "garnishee": {
+   "class": "B",
+   "entry": "g-garnishee-order"
   }
  },
  "names": [
@@ -369,7 +385,8 @@
   "Locke",
   "myGov",
   "myVCAT",
-  "Westpoint"
+  "Westpoint",
+  "LawAccess"
  ],
  "phrases": {
   "local storage": {
