@@ -7189,9 +7189,7 @@
    "pages": [
     "pathways/making-an-foi-request/index.html"
    ],
-   "rules": [
-    "wa-ask-not-application-45"
-   ],
+   "rules": [],
    "role": "apply",
    "risk": "high",
    "role_set_by": "keywords",
@@ -7205,18 +7203,7 @@
     "method": null,
     "note": null
    },
-   "published": null,
-   "supports": [
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "wa",
-     "claim": "Asking doesn't start the 45 days. Only an application does.",
-     "quote": "45 days after the access application is received",
-     "read": "2026-12-24",
-     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
-     "note": "Page last updated 3 July 2026. It also says: 'An agency is required to deal with a valid access application within the timeframes outlined in the FOI Act.' The Act (ss 3(3), 12, 13) was read in the official version the same day."
-    }
-   ]
+   "published": null
   },
   "lk-0214": {
    "title": "How to make a privacy complaint",
@@ -7731,7 +7718,7 @@
      "quote": "To access your file, contact your school's principal.",
      "read": "2026-12-24",
      "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
-     "note": "For a current school employee's personnel file. Former employees contact the last school's principal, or the Department's People and Workplace Relations (Schools) team if the school has closed or they left before 1993. Not a statement of law: it is how the Department gives access. It covers school employees only: the page's wider words 'staff records' were not checked for other Victorian agencies."
+     "note": "For a current school employee's personnel file. Former employees contact the last school's principal, or the Department's People and Workplace Relations (Schools) team if the school has closed or they left before 1993. Not a statement of law: it is how the Department gives access. It is about government school staff: the page's wider words 'staff records' were not checked for other Victorian agencies."
     }
    ],
    "published": null
@@ -7775,7 +7762,7 @@
      "quote": "If the school is open: contact the school directly.",
      "read": "2026-12-24",
      "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
-     "note": "Student records: the student, or a person the student authorises. The page also says: 'If the record contains information about another person, you may be asked to apply for access through a Freedom of Information request.' Not a statement of law."
+     "note": "From the part on student records: the student, or a person the student authorises, can ask. The page also covers school staff employment records, teacher discipline records and schools' administrative records. It says: 'If the record contains information about another person, you may be asked to apply for access through a Freedom of Information request.' Not a statement of law."
     }
    ],
    "published": null
@@ -8142,7 +8129,7 @@
      "quote": "Use this form to informally apply for basic personal information held by the NT Police, Fire and Emergency Services and is an informal administrative process outside of the Information Act (NT).",
      "read": "2026-12-24",
      "read_by": "PDF fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
-     "note": "One agency's form. The Information Act 2002 (NT) allows access otherwise than under it where proper (s 10(2), read the same day). The page's 'some agencies' was not checked beyond this one."
+     "note": "One agency's form. The Information Act 2002 (NT) allows access otherwise than under it where proper (s 10(2), read the same day). The page's 'some agencies' was not checked beyond this one. 'Outside of the Information Act' is the form's own description: the request is outside the application process in Part 3, but the Act's Information Privacy Principle 6.1 (Schedule 2) says an organisation must give a person access to their personal information on request, with exceptions, within a reasonable time (6.7)."
     }
    ],
    "published": null
