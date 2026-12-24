@@ -7616,7 +7616,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "cth",
-     "claim": "The agency must keep working on your request until you confirm you withdraw it.",
+     "claim": "If the agency offers documents another way, it must keep working on your request until you confirm you withdraw it.",
      "quote": "the agency's obligations under the FOI Act continue unless and until the individual confirms their withdrawal",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
@@ -7624,7 +7624,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "all",
-     "claim": "Withdrawing ends any review.",
+     "claim": "You may also lose the chance to have a decision reviewed.",
      "quote": "There is no right to merit review of a decision to refuse access to information or documents",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
@@ -7714,11 +7714,11 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "vic",
-     "claim": "Some records, such as staff records, can be asked for directly first.",
+     "claim": "Some records, such as a government school's student and staff records, can be asked for directly first.",
      "quote": "To access your file, contact your school's principal.",
      "read": "2026-12-24",
      "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
-     "note": "For a current school employee's personnel file. Former employees contact the last school's principal, or the Department's People and Workplace Relations (Schools) team if the school has closed or they left before 1993. Not a statement of law: it is how the Department gives access. It is about government school staff: the page's wider words 'staff records' were not checked for other Victorian agencies."
+     "note": "For a current school employee's personnel file. Former employees contact the last school's principal, or the Department's People and Workplace Relations (Schools) team if the school has closed or they left before 1993. Not a statement of law: it is how the Department gives access. It is about government school staff, which is as far as the page's sentence now goes."
     }
    ],
    "published": null
@@ -7758,7 +7758,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "vic",
-     "claim": "Some records, such as school records, can be asked for directly first.",
+     "claim": "Some records, such as a government school's student and staff records, can be asked for directly first.",
      "quote": "If the school is open: contact the school directly.",
      "read": "2026-12-24",
      "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
@@ -7812,7 +7812,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "nsw",
-     "claim": "It has no time limit.",
+     "claim": "It has no set time limit.",
      "quote": "The GIPA Act does not provide a time frame for dealing with informal requests for information.",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
@@ -7820,7 +7820,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "nsw",
-     "claim": "It can't be reviewed.",
+     "claim": "It has no formal review.",
      "quote": "The right to a formal review does not exist in relation to informal release.",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
@@ -7972,11 +7972,11 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "qld",
-     "claim": "Many agencies give you your own information without an application.",
+     "claim": "Without an application, you can still ask for your own information.",
      "quote": "Administrative access schemes are often designed to give individuals access to their own personal information",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
-     "note": "Also: 'Administrative access refers to the release of information by means other than a formal access application'. Agency practice, not a right: the release is at the agency's discretion."
+     "note": "Also: 'Administrative access refers to the release of information by means other than a formal access application'. This page describes agency practice. The duty to give access on request is in Queensland Privacy Principle 12.1 (see the rule qld-own-information-ask)."
     }
    ],
    "published": null
@@ -8045,7 +8045,8 @@
    ],
    "rules": [
     "tas-own-information-request",
-    "tas-own-information-no-fee"
+    "tas-own-information-no-fee",
+    "tas-own-information-20-working-days"
    ],
    "role": "rule",
    "risk": "high",
@@ -8064,7 +8065,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "tas",
-     "claim": "For your own information you can apply under the Personal Information Protection Act.",
+     "claim": "For your own information you can ask in writing under the Personal Information Protection Act.",
      "quote": "You can also request access to your personal information under the Personal Information Protection Act 2004",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
@@ -8072,7 +8073,7 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "tas",
-     "claim": "There's no fee.",
+     "claim": "That Act sets no fee.",
      "quote": "(unless you are claiming a waiver or are requesting personal information)",
      "read": "2026-12-24",
      "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
@@ -8125,11 +8126,11 @@
     {
      "page": "pathways/making-an-foi-request/index.html",
      "place": "nt",
-     "claim": "Some agencies, such as NT Police, have a simple form for basic personal information outside the Information Act.",
+     "claim": "NT Police has a simple form for asking for basic personal information without a formal application.",
      "quote": "Use this form to informally apply for basic personal information held by the NT Police, Fire and Emergency Services and is an informal administrative process outside of the Information Act (NT).",
      "read": "2026-12-24",
      "read_by": "PDF fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
-     "note": "One agency's form. The Information Act 2002 (NT) allows access otherwise than under it where proper (s 10(2), read the same day). The page's 'some agencies' was not checked beyond this one. 'Outside of the Information Act' is the form's own description: the request is outside the application process in Part 3, but the Act's Information Privacy Principle 6.1 (Schedule 2) says an organisation must give a person access to their personal information on request, with exceptions, within a reasonable time (6.7)."
+     "note": "One agency's form. The Information Act 2002 (NT) allows access otherwise than under it where proper (s 10(2), read the same day). The page names this one form only. 'Outside of the Information Act' is the form's own description, which the page does not repeat: the request is outside the application process in Part 3, but the Act's Information Privacy Principle 6.1 (Schedule 2) says an organisation must give a person access to their personal information on request, with exceptions, within a reasonable time (6.7)."
     }
    ],
    "published": null
