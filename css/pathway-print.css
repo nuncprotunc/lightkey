@@ -542,31 +542,31 @@
 :root:has(main.trb):has(#st-nt:checked):has(#c-privacy:checked) { --lk-k-wide: 1.411; --lk-k-narrow: 1.211; --lk-k-rows: 1.375; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-nt:checked):has(#c-privacy:checked) body { page: lk-trb-nt-privacy; }
 @page lk-trb-nt-privacy { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Northern Territory, with notes for a privacy complaint"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-cth:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-cth:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-cth:checked) body { page: lk-foi-cth; }
 @page lk-foi-cth { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Federal government"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-vic:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-vic:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-vic:checked) body { page: lk-foi-vic; }
 @page lk-foi-vic { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.jx:not(.rv)):has(#jx-nsw:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-nsw:checked) body { page: lk-foi-nsw; }
 @page lk-foi-nsw { size: portrait; @top-left { content: "LightKey · Making an FOI Request · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-qld:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-qld:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-qld:checked) body { page: lk-foi-qld; }
 @page lk-foi-qld { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Queensland"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-wa:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-wa:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-wa:checked) body { page: lk-foi-wa; }
 @page lk-foi-wa { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-sa:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-sa:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-sa:checked) body { page: lk-foi-sa; }
 @page lk-foi-sa { size: portrait; @top-left { content: "LightKey · Making an FOI Request · South Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-tas:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-tas:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-tas:checked) body { page: lk-foi-tas; }
 @page lk-foi-tas { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-act:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-act:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-act:checked) body { page: lk-foi-act; }
 @page lk-foi-act { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.jx:not(.rv)):has(#jx-nt:checked) { --lk-k-wide: 1.343; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.jx:not(.rv)):has(#jx-nt:checked) { --lk-k-wide: 1.335; --lk-k-narrow: 1.399; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.jx:not(.rv)):has(#jx-nt:checked) body { page: lk-foi-nt; }
 @page lk-foi-nt { size: portrait; @top-left { content: "LightKey · Making an FOI Request · Northern Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.rv.jx:not(.pc)):has(#jx-cth:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.467; } /* two sheets landscape, two sheets portrait, prints portrait */
