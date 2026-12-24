@@ -35,8 +35,8 @@
    "title": "Privacy Act 1988 (Cth)",
    "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
    "version_read": "Compilation of 10 December 2026 (C2026C00555)",
-   "read_on": "2026-12-20",
-   "how": "Sections 6D, 20K, 36, 40(1A), 41, 52, 55A, 62 and 96 and Schedule 2 clauses 7 and 14 read on the Federal Register of Legislation.",
+   "read_on": "2026-12-24",
+   "how": "Sections 6D, 20K, 36, 40(1A), 41, 52, 55A, 62 and 96 and Schedule 2 clauses 7 and 14 read on the Federal Register of Legislation. On 24 December 2026, sections 6C, 6D, 7B, 13, 36, 40 and 41 and Schedule 1 clause 12 (Australian Privacy Principle 12) read in the authorised PDF of the same compilation (C2026C00555, registered 17 December 2026).",
    "kind": "Act"
   },
   "vic-pdp-2014": {
@@ -44,7 +44,7 @@
    "url": "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014",
    "version_read": "Version 034, authorised, effective 30 September 2026",
    "read_on": "2026-12-20",
-   "how": "Sections 62 to 66, 71 and 77 read page by page in the authorised PDF on the official site, in a browser.",
+   "how": "Sections 62 to 66, 71 and 77 read page by page in the authorised PDF on the official site, in a browser. Schedule 1 (Information Privacy Principle 6) was not read on 24 December 2026. The rule that names it rests on OVIC's guidance.",
    "kind": "Act"
   },
   "nsw-ppip-1998": {
@@ -52,7 +52,7 @@
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133",
    "version_read": "Current version for 30 September 2026 to date",
    "read_on": "2026-12-20",
-   "how": "Sections 53, 54 and 55 read in the whole-Act view on the official site, in a browser.",
+   "how": "Sections 53, 54 and 55 read in the whole-Act view on the official site, in a browser. Section 14 (access to your own information) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet.",
    "kind": "Act"
   },
   "nsw-ncat-rules-2014": {
@@ -91,8 +91,8 @@
    "title": "Personal Information Protection Act 2004 (Tas)",
    "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2004-046",
    "version_read": "Version current from 30 August 2024 to date",
-   "read_on": "2026-12-20",
-   "how": "Sections 17A to 22 read in the whole-Act view on the official site. Section 18 read again in a browser.",
+   "read_on": "2026-12-24",
+   "how": "Sections 17A to 22 read in the whole-Act view on the official site. Section 18 read again in a browser. On 24 December 2026, Schedule 1 clause 6 read in the whole-Act view, and the whole Act searched for a fee provision (it has none). The register showed the authorised version dated 5 September 2024.",
    "kind": "Act"
   },
   "act-ip-2014": {
@@ -107,8 +107,8 @@
    "title": "Information Act 2002 (NT)",
    "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
    "version_read": "As in force at 1 June 2026",
-   "read_on": "2026-12-20",
-   "how": "Sections 104 to 115, 129 and 154 read in the official PDF.",
+   "read_on": "2026-12-24",
+   "how": "Sections 104 to 115, 129 and 154 read in the official PDF. On 24 December 2026, sections 10, 15, 16, 17(1), 18 and 19 read in the official PDF (as in force at 1 June 2026).",
    "kind": "Act"
   },
   "wa-sat-rules-2004": {
@@ -196,7 +196,39 @@
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-052",
    "version_read": "Current version for 28 October 2026 to date",
    "read_on": "2026-12-21",
-   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself.",
+   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself. Section 8 (informal release) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet.",
+   "kind": "Act"
+  },
+  "cth-foi-1982": {
+   "title": "Freedom of Information Act 1982 (Cth)",
+   "url": "https://www.legislation.gov.au/C2004A02562/latest/text",
+   "version_read": "Compilation No. 122, compilation date 29 September 2026 (C2026C00433), registered 2 October 2026",
+   "read_on": "2026-12-24",
+   "how": "Sections 3A, 6C, 15, 15AA, 15AB, 15AC, 15A, 24AA, 24AB, 29 and 93A and the meaning of 'prescribed authority' in s 4(1) read in the authorised PDF, downloaded from the Federal Register of Legislation's own document service on 24 December 2026. The whole text was searched for 'withdraw': a request is withdrawn, or taken to be withdrawn, only in ss 24AB and 29 (s 54R is about review applications).",
+   "kind": "Act"
+  },
+  "wa-foi-1992": {
+   "title": "Freedom of Information Act 1992 (WA)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html",
+   "version_read": "Official Version as at 1 July 2026 (PCO 07-r0-00)",
+   "read_on": "2026-12-24",
+   "how": "Sections 3, 4, 10 to 13, 19, 39, 40, 65 and 66 read in the official PDF from the WA legislation website.",
+   "kind": "Act"
+  },
+  "qld-rti-2009": {
+   "title": "Right to Information Act 2009 (Qld)",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-013",
+   "version_read": "Version in force from 29 October 2026 (from the address of the whole-Act view)",
+   "read_on": "2026-12-24",
+   "how": "The preamble and sections 3, 4, 5, 18, 19, 23, 24, 36, 42 and 78C read in the whole-Act view on the official site. The Information Privacy Act 2009 (Qld) was looked at the same way: its chapter 3 now covers codes, not access applications, and Queensland Privacy Principle 12 (schedule 3) was read.",
+   "kind": "Act"
+  },
+  "tas-rti-2009": {
+   "title": "Right to Information Act 2009 (Tas)",
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2009-070",
+   "version_read": "The authorised version dated 12 October 2026, as the register showed it",
+   "read_on": "2026-12-24",
+   "how": "Sections 5, 9, 12, 13, 14, 15 and 16 read in the whole-Act view on the official site. The Right to Information Regulations 2021 (version dated 19 October 2026) were read the same way for any fee rule about personal information: they have none.",
    "kind": "Act"
   }
  },
@@ -1324,10 +1356,18 @@
      "says": [
       "yearly turnover over $3 million"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "card": [
+      "yearly turnover over $3 million"
+     ]
     }
    ],
    "note": "Annual turnover for the previous financial year of $3,000,000 or less makes a small business (s 6D(1)); a new business is tested on the current year (s 6D(2)). Exceptions in s 6D(4) include health service providers and businesses that trade in personal information.",
-   "checked": "2026-12-20"
+   "checked": "2026-12-24"
   },
   "cth-credit-ban-21-days": {
    "place": "cth",
@@ -1955,6 +1995,508 @@
     }
    ],
    "note": "QCAT's 'Attending by telephone' page says at least three days. That conflict is recorded as sc-0001 in sources.json. LightKey gives the longer period, which satisfies both, and says whose instruction it is. Minor civil disputes apply in QCase instead."
+  },
+  "cth-own-information-ask": {
+   "place": "cth",
+   "kind": "no step",
+   "what": "Asking a federal agency for your own information",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "cth-privacy-1988",
+   "section": "Schedule 1, Australian Privacy Principle 12.1, 12.2",
+   "basis": "regulator",
+   "field_basis": {
+    "section": "act"
+   },
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "For your own information you can just ask, even by phone"
+     ]
+    }
+   ],
+   "note": "Read in the Act: an agency that holds personal information about a person must give access on request (12.1), unless the FOI Act or another federal access law requires or authorises a refusal (12.2). The principle sets no form for the request. The words 'even by phone' rest on the regulator's reading, not on words in the Act, which is why this rule is recorded as resting on guidance: OAIC, APP Guidelines chapter 12 (Version 1.1, 22 July 2019) [12.18], 'APP 12 does not stipulate formal requirements for making a request, or require that a request be made in writing'. The right covers personal information only ([12.11]): for how a decision was made, the page points to FOI.",
+   "checked": "2026-12-24"
+  },
+  "cth-own-information-30-days": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "A federal agency's time to answer a request for your own information",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 days",
+   "starts": "After the request is made (Australian Privacy Principle 12.4(a)(i)).",
+   "moves": "Silent: Australian Privacy Principle 12.4 sets the 30 days and gives no way to extend them.",
+   "other_law": {
+    "moves": "Whether any other provision lets an agency take longer. Not looked for beyond Australian Privacy Principle 12 and chapter 12 of the OAIC's guidelines."
+   },
+   "if_late": "Not answering in time breaches the principle, which is an interference with privacy (s 13(1)). The person can complain to the OAIC (s 36(1)). The OAIC must not investigate unless the person complained to the agency first, though it may decide to if it considers that was not appropriate (s 40(1A)).",
+   "review": "No review under the FOI Act: a refusal is a decision under the Privacy Act, so there is no internal review or Information Commissioner review under the FOI Act (APP Guidelines [12.30]). The route is a complaint to the OAIC (s 36).",
+   "field_basis": {
+    "review": "regulator"
+   },
+   "law": "cth-privacy-1988",
+   "section": "Schedule 1, Australian Privacy Principle 12.4(a)(i)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "The agency must answer within 30 days, free"
+     ]
+    }
+   ],
+   "note": "The principle says 'respond' and does not define it. If the agency refuses access because of 12.2, or refuses to give it in the way asked for, it must give a written notice with the reasons (except to the extent that giving them would be unreasonable), how to complain, and anything the regulations prescribe (12.9). The OAIC counts 30 calendar days, starting the day after the agency receives the request (APP Guidelines [12.66]). An organisation has a reasonable period instead (12.4(a)(ii)).",
+   "checked": "2026-12-24"
+  },
+  "cth-own-information-free": {
+   "place": "cth",
+   "kind": "money limit",
+   "what": "What a federal agency can charge for your own information",
+   "who": "the agency",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "cth-privacy-1988",
+   "section": "Schedule 1, Australian Privacy Principle 12.7",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "The agency must answer within 30 days, free"
+     ]
+    }
+   ],
+   "note": "An agency must not charge for the making of the request or for giving access (12.7; APP Guidelines [12.76]). An organisation may charge for giving access, but not excessively and not for the request itself (12.8).",
+   "checked": "2026-12-24"
+  },
+  "cth-own-information-refused": {
+   "place": "cth",
+   "kind": "gate",
+   "what": "What you can do if a federal agency refuses or does not answer",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "No review under the FOI Act (APP Guidelines [12.30]). A complaint to the OAIC (s 36(1)). The OAIC must not investigate unless the person complained to the agency first, though it may decide to investigate if it considers that was not appropriate (s 40(1A)).",
+   "field_basis": {
+    "review": "regulator"
+   },
+   "law": "cth-privacy-1988",
+   "section": "36(1), 40(1A), 41(1)(f); Schedule 1, Australian Privacy Principle 12.9",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "If it refuses or doesn’t answer, see Making a Privacy Complaint"
+     ]
+    }
+   ],
+   "note": "The page sends the reader to Making a Privacy Complaint, which holds the complaint steps and their time limits (cth-oaic-wait, cth-oaic-12-months). APP Guidelines [12.64] names s 36 and s 40(1A) for a failure to comply with Australian Privacy Principle 12. A complaint is not the only course: the person can make an FOI request for the same information, and the OAIC may decide not to investigate where another law provides a more appropriate remedy (s 41(1)(f)). The page gives the complaint only. Raised with Jay on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "cth-personnel-records-first": {
+   "place": "cth",
+   "kind": "gate",
+   "what": "Current and former staff asking for their personnel records",
+   "who": "you (a current or former employee of the agency)",
+   "force": "must",
+   "period": "30 days",
+   "starts": "After the request under the agency's own procedures was made (s 15A(2)(d)(ii)).",
+   "moves": "Silent: s 15A(2)(d)(ii) sets the 30 days and gives no way to change them.",
+   "other_law": {
+    "moves": "Whether an agency's own procedures, or another law, can change the 30 days. Not looked for beyond s 15A."
+   },
+   "if_late": "If the person has not been notified of the outcome within the 30 days, they may then apply under s 15 (s 15A(2)(d)(ii)).",
+   "review": "n/a",
+   "law": "cth-foi-1982",
+   "section": "15A(1), (2)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "use the agency’s own process first, if it has one",
+      "after 30 days with no answer"
+     ]
+    }
+   ],
+   "note": "Applies only where the agency has established procedures, apart from the FOI Act, for an employee to ask for their personnel records (s 15A(2)(a)), and only to personnel records: documents with personal information about the person that the agency keeps or kept for personnel management (s 15A(1)). The person 'must not apply under section 15' unless they have used those procedures and are not satisfied with the outcome, or have 'not been notified of the outcome within 30 days after the request was made'. The page says 'with no answer' for 'not notified of the outcome', which is a little narrower: a person who has had a reply but no outcome can also apply after 30 days. Raised with Jay on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "cth-informal-ask-no-clock": {
+   "place": "cth",
+   "kind": "gate",
+   "what": "Asking informally does not start the FOI time limit",
+   "who": "you",
+   "force": "must",
+   "period": "none",
+   "starts": "The 30 days to decide runs from the day after the agency or Minister receives the request (s 15(5)(b)). A request must be in writing, state that it is an application for the purposes of the Act, give the information reasonably necessary to identify the document, give details of how notices can be sent (s 15(2)) and be sent to the agency or Minister (s 15(2A)).",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "cth-foi-1982",
+   "section": "15(2), (2A), (5)(b); 24AA(1)(b)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "card": [
+      "Your FOI time limit starts only when the agency gets a valid application"
+     ]
+    }
+   ],
+   "note": "A request that does not identify the documents well enough is not outside the Act for that reason: it is a practical refusal reason (s 24AA(1)(b)), dealt with by the request consultation process (s 24AB), and the agency must help a person make a request that complies (s 15(3)). The tip is shown for every government. It is recorded here for the Acts read on 24 December 2026: this one, Western Australia (wa-ask-not-application-45), Tasmania (tas-informal-ask-no-clock) and the Northern Territory (nt-informal-ask-no-clock). Queensland's Act uses the same idea in its own words: the processing period is 25 business days 'from the valid application day' (Right to Information Act 2009 (Qld) s 18(1), (4)). The other places join when this page's time limits are entered (it is still under not_yet). The tip says 'FOI time limit' because a different clock can start on an informal request: a federal agency's 30 days to answer a request for a person's own information (cth-own-information-30-days). The 30 days can be extended (ss 15(6), (8), 15AA, 15AB), and no decision in time counts as a refusal (s 15AC(3)).",
+   "checked": "2026-12-24"
+  },
+  "cth-withdraw-request-continues": {
+   "place": "cth",
+   "kind": "no step",
+   "what": "An FOI request the agency offers to answer another way",
+   "who": "the agency",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "A withdrawn request leaves no FOI decision to review. The OAIC's resource says there is no right to merits review of a refusal of administrative access.",
+   "law": "cth-foi-1982",
+   "section": "15(5)(b), (5A); 24AB(6), (7); 29(1)(f), (g), (2); 93A(2)",
+   "basis": "regulator",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "card": [
+      "The agency must keep working on your request until you confirm you withdraw it"
+     ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "card": [
+      "Withdrawing ends your time limit and any review"
+     ]
+    }
+   ],
+   "note": "The page's sentence is the regulator's, about a request the agency offers to answer another way. OAIC, Administrative access (agency resource): 'the agency's obligations under the FOI Act continue unless and until the individual confirms their withdrawal'. OAIC, FOI Guidelines Part 3 (Version 1.10, February 2026) [3.9]: agencies 'must comply with obligations arising from the formal FOI process', and are expected to seek the applicant's consent and the withdrawal of the request before releasing documents another way. Footnote 8 cites 'AOY' and Services Australia (Freedom of information) [2024] AICmr 229 [18]; the decision itself was not read. The duty behind the guidance is the duty to decide a request within 30 days (s 15(5)(b)); regard must be had to the Guidelines (ss 15(5A), 93A(2)). EXCEPTION THE PAGE DOES NOT STATE: the Act treats a request as withdrawn without the person confirming it in two cases. One: after a notice that the agency intends to refuse for a practical refusal reason, the person does not consult the contact person, or does not withdraw, revise or decline to revise the request in writing, within the 14-day consultation period (s 24AB(6), (7)). Two: after a charges notice, the person does not reply in writing within 30 days or any further time the agency allows (s 29(1)(f), (g), (2)). The card beside this one tells the reader to reply to a charges or consultation notice by the due date. Whether to add a sentence to the federal line was raised with Jay on 24 December 2026; nothing was added without his say. The second phrase is shown for every government as general information: with no request on foot there is no decision period and no access decision to review. It was checked against the federal guidance only. Other Acts read the same day also treat silence as ending a request: Queensland (Right to Information Act 2009 ss 36(3), (5), 42(4), taken to have withdrawn), Western Australia (Freedom of Information Act 1992 s 19(1)(b), (2)(b), regarded as having withdrawn) and the Northern Territory (Information Act 2002 s 19(7), taken to have refused access).",
+   "checked": "2026-12-24"
+  },
+  "cth-business-must-answer": {
+   "place": "cth",
+   "kind": "no step",
+   "what": "Asking a business for your own information",
+   "who": "the business (an organisation the Privacy Act covers)",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "cth-privacy-1988",
+   "section": "6C(1), 6D, 7B(3), (4); Schedule 1, Australian Privacy Principle 12.1, 12.3, 12.4(a)(ii)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "card": [
+      "must answer under the Privacy Act"
+     ]
+    }
+   ],
+   "note": "An organisation must give access on request (12.1) and respond within a reasonable period (12.4(a)(ii)); the OAIC's guide is no more than 30 calendar days (APP Guidelines [12.67]). It can refuse on the grounds in 12.3. Why the page says 'most': a small business operator is not an organisation (s 6C(1)). A business is small if its annual turnover for the previous financial year was $3,000,000 or less (s 6D(1)). Some small businesses are covered all the same, such as one that provides a health service and holds health information (s 6D(4)). And some acts of a covered business are exempt: an employer's acts directly related to an employee record and a current or former employment relationship (s 7B(3)), and a media organisation's acts in the course of journalism (s 7B(4)). The turnover test is in cth-coverage-3-million. The tip's first sentence says FOI does not cover 'most' businesses, not all: NBN Co is a prescribed authority (FOI Act 1982 (Cth) s 4(1)); an agency must get a contractor's documents about its contract when a request is made for them (s 6C); and state laws read the same day reach some government-owned businesses (Right to Information Act 2009 (Tas) s 5). 'Most' was added to Jay's wording on 24 December 2026 and reported to him.",
+   "checked": "2026-12-24"
+  },
+  "vic-own-information-foi": {
+   "place": "vic",
+   "kind": "gate",
+   "what": "Which law your own information is accessed under",
+   "who": "no one",
+   "force": "n/a",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-pdp-2014",
+   "section": "Not read in either Act. As OVIC cites it: Freedom of Information Act 1982 (Vic) s 13; Privacy and Data Protection Act 2014 (Vic) s 14 and Schedule 1, Information Privacy Principle 6",
+   "basis": "regulator",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "Your own information held by a department or council is accessed through FOI"
+     ]
+    }
+   ],
+   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence ('Some records, such as school and staff records, can be asked for directly first') is practice, not law: it rests on two Department of Education pages, which cover student records and school employees' records only (sources lk-0224 and lk-0225).",
+   "checked": "2026-12-24"
+  },
+  "nsw-informal-release": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Informal release of government information",
+   "who": "the agency",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a: no period",
+   "moves": "n/a: no period",
+   "if_late": "n/a: no period",
+   "review": "No: there is no right to a formal review of informal release (IPC fact sheet).",
+   "law": "nsw-gipa-2009",
+   "section": "8 (not read in the Act on 24 December 2026)",
+   "basis": "regulator",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "Informal release is the agency’s choice. It has no time limit and can’t be reviewed"
+     ]
+    }
+   ],
+   "note": "IPC, Fact sheet: Informal release of information (updated September 2020): 'The GIPA Act does not provide a time frame for dealing with informal requests for information.' 'The right to a formal review does not exist in relation to informal release.' 'Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.' Section 8 was not read in the Act: the NSW register turns away automated readers and no browser was available on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "nsw-own-information-privacy-act": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Asking for your own information under the Privacy and Personal Information Protection Act",
+   "who": "the agency",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a: no number of days is set",
+   "moves": "n/a: no number of days is set",
+   "if_late": "You can ask the agency for an internal review of its conduct, then go to NCAT (IPC fact sheet; see nsw-review-6-months and nsw-ncat-28-days).",
+   "review": "Yes: internal review by the agency, then NCAT (IPC fact sheet).",
+   "law": "nsw-ppip-1998",
+   "section": "14 (not read in the Act on 24 December 2026)",
+   "basis": "regulator",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "For your own information you can also ask under the privacy Act. It’s free, and the agency must act without excessive delay"
+     ]
+    }
+   ],
+   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section itself was not read: the NSW register turns away automated readers and no browser was available on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "qld-single-right-of-access": {
+   "place": "qld",
+   "kind": "gate",
+   "what": "Which Act an access application is made under",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-rti-2009",
+   "section": "23, 24",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "Every application, including for your own information, is now under the Right to Information Act"
+     ]
+    }
+   ],
+   "note": "The right of access is in s 23. A person 'may apply' under s 24(1); an application for a document with the applicant's personal information needs evidence of identity (s 24(2)(d)) and has no application fee if the only document applied for contains that information (s 24(5)). The Information Privacy Act 2009 (Qld) no longer has an access chapter: its chapter 3 was replaced by 2023 No. 32 s 33. OIC, Which Act and IPOLA changes (10 September 2024): 'all access applications received on or after 1 July 2025 will be RTI Act applications'. Access outside the Act is allowed (ss 4, 19), and the preamble calls an application under the Act a last resort. NOT ON THE PAGE: Queensland Privacy Principle 12.1 (Information Privacy Act 2009 (Qld) schedule 3) says an agency that holds personal information about a person 'must, on request by the individual, give the individual access to the information', unless it is required or authorised to refuse under the Right to Information Act or another access law (12.2). It sets no time limit and no procedure. The page's second Queensland sentence ('Many agencies give you your own information without one') describes practice and rests on the OIC's administrative access page; this principle is a stronger basis than the page gives. Raised with Jay on 24 December 2026. Silence can end an application: a person who does not confirm, narrow or withdraw within 20 business days of a charges estimate notice (s 36(3), (5)), or does not consult within 10 business days of a notice of intended refusal (s 42(4), (6)), is taken to have withdrawn it.",
+   "checked": "2026-12-24"
+  },
+  "wa-ask-not-application-45": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "When the 45 days starts",
+   "who": "the agency",
+   "force": "must",
+   "period": "45 days",
+   "starts": "After the access application is received (s 13(3)). An access application has to be in writing, give enough information to identify the documents, give an address in Australia, give anything else the regulations require, and be lodged at an office of the agency with any application fee (s 12(1)).",
+   "moves": "Yes. Another period can be agreed between the agency and the applicant (s 13(3)). The Information Commissioner can shorten it on the applicant's application (s 13(4)) or extend it on the agency's (s 13(5)), and can extend it after a deemed refusal (s 13(7)). The time from a notice about charges or a deposit until the applicant answers or pays is not counted (s 19(1)(a), (2)(a)).",
+   "if_late": "If the applicant gets no notice of a decision within the permitted period, the agency is taken to have refused access, and the applicant is taken to have received written notice of that refusal on the day the period ended (s 13(2)).",
+   "review": "Internal review by the agency, applied for within 30 days after written notice of the decision (ss 39(1), 40(2)). Then a complaint to the Information Commissioner within 60 days (ss 65(1), 66(2)), normally only after internal review has been applied for and completed (s 66(5), (6)).",
+   "law": "wa-foi-1992",
+   "section": "3(3), 12(1), 13(1) to (7), 19",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "Asking doesn’t start the 45 days. Only an application does"
+     ]
+    }
+   ],
+   "note": "The Act does not prevent or discourage giving access to documents otherwise than under it, if that can properly be done (s 3(3)). The 45 days is tied to an access application: a request that meets s 12(1) is one, whatever it is called, and a request that does not is not, so the permitted period does not run. An applicant who does not answer a charges notice, or pay a deposit, within 30 days (or longer if the agency allows) is regarded as having withdrawn the application (s 19(1)(b), (2)(b)). Whether an internal review can be asked for after a deemed refusal was not checked beyond the words of ss 13(2) and 39; Challenging an FOI Decision states the review steps for Western Australia.",
+   "checked": "2026-12-24"
+  },
+  "sa-own-information-foi": {
+   "place": "sa",
+   "kind": "gate",
+   "what": "Which law your own information is accessed under",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "sa-ipps",
+   "section": "n/a: an administrative scheme with no Act (Premier and Cabinet Circular PC012)",
+   "basis": "regulator",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "Your own information is also accessed through the FOI Act"
+     ]
+    }
+   ],
+   "note": "State Records SA, Information Privacy Principles Instruction (page last updated 14 June 2024): 'The IPPI includes a right for an individual to access and amend their own personal information via the Freedom of Information Act 1991.' The Instruction itself and the Freedom of Information Act 1991 (SA) were not read on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "tas-own-information-request": {
+   "place": "tas",
+   "kind": "gate",
+   "what": "Asking for your own information under the Personal Information Protection Act",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": null,
+   "open": {
+    "review": "Whether a second request, dealt with as if it were an application for assessed disclosure, carries the review rights of the Right to Information Act 2009. Part 4 of that Act was not read against this on 24 December 2026."
+   },
+   "law": "tas-pip-2004",
+   "section": "Schedule 1, clause 6(1)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "For your own information you can apply under the Personal Information Protection Act"
+     ]
+    }
+   ],
+   "note": "The request must be in writing. On a first request the custodian 'may' give access: it is not bound to (cl 6(1)(a)). If it refuses, or does not respond within 20 working days, then on a further written request it 'must provide the individual with access' as if that request were an application for assessed disclosure under s 13 of the Right to Information Act 2009 (cl 6(1)(b)). The page does not say the request must be in writing, or give the 20 working days. Raised with Jay on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "tas-own-information-no-fee": {
+   "place": "tas",
+   "kind": "money limit",
+   "what": "The fee for asking for your own information",
+   "who": "the agency",
+   "force": "n/a",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-pip-2004",
+   "section": "Silent: the Personal Information Protection Act 2004 sets no fee for a request under Schedule 1, clause 6 (the whole Act was searched on 24 December 2026).",
+   "other_law": {
+    "section": "Whether the application fee in s 16(1) of the Right to Information Act 2009 (25 fee units, for 'all applications for assessed disclosure') applies to a second request that clause 6(1)(b) says is dealt with as if it were such an application. The waiver grounds in s 16(2) do not include personal information, and the Right to Information Regulations 2021 (version of 19 October 2026) give no exemption. The Department of Premier and Cabinet's page says the fee is not needed when requesting personal information. Not settled by the words read."
+   },
+   "basis": "secondary",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 3,
+     "says": [
+      "There’s no fee"
+     ]
+    }
+   ],
+   "note": "For a first request under the Personal Information Protection Act there is no fee: that Act has none. The page's plain 'There's no fee' rests, for a second request, on one department's page and not on the regulator or the Act. Department of Premier and Cabinet, Making a right to information request (modified 21 December 2026): the $49.00 application fee 'must be paid before your application can be accepted (unless you are claiming a waiver or are requesting personal information)'. Raised with Jay on 24 December 2026.",
+   "checked": "2026-12-24"
+  },
+  "tas-informal-ask-no-clock": {
+   "place": "tas",
+   "kind": "gate",
+   "what": "Asking informally does not start the FOI time limit",
+   "who": "you",
+   "force": "must",
+   "period": "none",
+   "starts": "The 20 working days runs from when a written application for assessed disclosure is accepted: the day it is received, or, if the authority negotiates to refine it, the end of the time for that (no more than 10 working days after the application is received), and not before the application fee is paid or waived (ss 13(2), 15(1), (2), (3), 16(3)).",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-rti-2009",
+   "section": "13(2), 15(1), (2), (3), 16(3)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "card": [
+      "Your FOI time limit starts only when the agency gets a valid application"
+     ]
+    }
+   ],
+   "note": "The Act does not prevent information being given apart from it (s 12(1)), and assessed disclosure is the method of last resort (s 12(3)).",
+   "checked": "2026-12-24"
+  },
+  "nt-informal-ask-no-clock": {
+   "place": "nt",
+   "kind": "gate",
+   "what": "Asking informally does not start the FOI time limit",
+   "who": "you",
+   "force": "must",
+   "period": "none",
+   "starts": "The 30 days runs from when the organisation receives an application that is in writing, names the applicant, identifies the information and gives an address, with the application fee (ss 18(2), (2A), 19(1)). Before accepting an application the organisation must satisfy itself of the applicant's identity (s 18(3)).",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nt-info-2002",
+   "section": "10(2), 18, 19(1)",
+   "basis": "act",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "card": [
+      "Your FOI time limit starts only when the agency gets a valid application"
+     ]
+    }
+   ],
+   "note": "The Act does not prevent or discourage a public sector organisation from giving access to government information otherwise than under it, if it is proper to do so (s 10(2)). NT Police's informal request form describes itself as 'an informal administrative process outside of the Information Act (NT)'; the only section it cites is s 18(3), for proof of identity (see the source's record in sources.json). An applicant who does not give extra details within 30 days of being asked is taken to have been refused access (s 19(7)).",
+   "checked": "2026-12-24"
   }
  }
 }
