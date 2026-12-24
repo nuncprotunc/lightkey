@@ -1,7 +1,6 @@
 {
   "not_in_sitemap": {
-    "position/LightKey_Position_Paper_Dark.pdf": "the same paper as the light edition; its header names the light edition as the one to index",
-    "pathways/someone-owes-you-money/index.html": "a draft, marked noindex until it is published. Remove this line when the page joins the sitemap"
+    "position/LightKey_Position_Paper_Dark.pdf": "the same paper as the light edition; its header names the light edition as the one to index"
   },
   "not_linked": {
     "404.html": "the page-not-found page",

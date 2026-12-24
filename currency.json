@@ -39,10 +39,26 @@
   "pathways/someone-owes-you-money/index.html": {
    "laws_from": "sources",
    "laws": {
-    "all": [
+    "vic": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "qld": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "wa": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "sa": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "tas": [
+     "https://www.legislation.gov.au/C2004A00109/latest/text"
+    ],
+    "nt": [
      "https://www.legislation.gov.au/C2004A00109/latest/text"
     ]
    },
+   "laws_why": "The Australian Consumer Law applies everywhere, but it is left out for NSW and the ACT. Their own registers cannot be read by the watch, and a green light resting on the federal Act alone would say more than was checked.",
    "set_each_year": {
     "on": "07-01",
     "places": [

@@ -335,17 +335,24 @@
    "published": null
   },
   "lk-0011": {
-   "title": null,
+   "title": "Applying for an information access review",
    "publisher": "IPC NSW",
    "jurisdiction": "nsw",
    "authority": "regulator guidance",
-   "url": "https://ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner",
+   "url": "https://www.ipc.nsw.gov.au/information-access/citizens/lodge-review",
    "urls": [
     {
      "url": "https://ipc.nsw.gov.au/information-access/information-access-resources-citizens/reviews-information-commissioner",
      "from": "2026-12-21",
+     "until": "2026-12-24",
+     "reason": "permanent redirect (seen in a browser)",
+     "replacement_supports_same": true
+    },
+    {
+     "url": "https://www.ipc.nsw.gov.au/information-access/citizens/lodge-review",
+     "from": "2026-12-24",
      "until": null,
-     "reason": "first recorded"
+     "reason": "replacement"
     }
    ],
    "pages": [
@@ -357,13 +364,13 @@
    "role_set_by": "keywords",
    "cohort": "baseline-2026-12",
    "first_observed": "2026-12-21",
-   "title_read": null,
-   "title_read_by": null,
+   "title_read": "2026-12-24",
+   "title_read_by": "browser",
    "substantive": {
-    "status": "unverified",
-    "last_verified": null,
-    "method": null,
-    "note": null
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "read in a browser (Claude in Chrome)",
+    "note": "Gives the three reviews: internal review 20 working days, Information Commissioner 40 working days, NCAT 20 working days after the Commissioner or 40 after the agency."
    },
    "published": null
   },
@@ -11939,17 +11946,24 @@
    "published": null
   },
   "lk-0351": {
-   "title": "South Australian Government Gazette No 65, 20 September 2024: Uniform Civil Rules 2020 as remade (PDF)",
-   "publisher": "Government of South Australia",
+   "title": "Uniform Civil Rules 2020, current to 15 September 2026 (PDF)",
+   "publisher": "Courts Administration Authority of SA",
    "jurisdiction": "sa",
-   "authority": "government guidance",
-   "url": "https://governmentgazette.sa.gov.au/2024/September/2024_065.pdf",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.courts.sa.gov.au/wp-content/uploads/wp-download-manager-files/court-rules/08-uniform-civil-rules/Uniform%20Civil%20Rules%202020.pdf",
    "urls": [
     {
      "url": "https://governmentgazette.sa.gov.au/2024/September/2024_065.pdf",
      "from": "2026-12-24",
+     "until": "2026-12-24",
+     "reason": "the court publishes the current consolidated rules",
+     "replacement_supports_same": true
+    },
+    {
+     "url": "https://www.courts.sa.gov.au/wp-content/uploads/wp-download-manager-files/court-rules/08-uniform-civil-rules/Uniform%20Civil%20Rules%202020.pdf",
+     "from": "2026-12-24",
      "until": null,
-     "reason": "first recorded"
+     "reason": "replacement"
     }
    ],
    "pages": [
@@ -11962,12 +11976,12 @@
    "cohort": "2026-12-24",
    "first_observed": "2026-12-24",
    "title_read": "2026-12-24",
-   "title_read_by": "automated fetch",
+   "title_read_by": "browser",
    "substantive": {
-    "status": "unverified",
-    "last_verified": null,
-    "method": null,
-    "note": null
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "read in a browser (Claude in Chrome)",
+    "note": "Rules 332.2(1) to (4), 332.3 and 334.1(1) read in the consolidation current to 15 September 2026. They match the page."
    },
    "published": null
   }
