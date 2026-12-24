@@ -58,6 +58,14 @@
     "note": "Read on the SA legislation register on 21 December 2026: the last historical version ran 1 July 2019 to 30 June 2020, so the current version (the file the watch reads, 92039a4108f7) has been in force since 1 July 2020. Fee amounts change by notice each 1 July, which the yearly fee rule covers."
   }
  },
- "reviews": [],
+ "reviews": [
+  {
+   "page": "pathways/making-an-foi-request/index.html",
+   "law": "cth:C2004A03712",
+   "since": "2026-12-17",
+   "on": "2026-12-24",
+   "note": "The Privacy Act 1988 (Cth) joined this page's Sources on 24 December 2026, for Alpha 0.2.3 (asking a federal agency for your own information). Its current compilation (No. 105, C2026C00555, compilation date 10 December 2026, registered 17 December 2026) is later than the page's checked date of 8 December 2026. Schedule 1 clause 12 and sections 6C, 6D, 7B, 13, 36, 40 and 41 were read in that compilation on 24 December 2026 and the page agrees with them. The compilation adds the changes made by Schedule 1 items 87 and 88 of Act No. 128, 2024. They are not to the access principle: the compilation's own amendment history (endnote 4) shows clause 12 of Schedule 1 last amended by Act No. 154, 2020."
+  }
+ ],
  "issues": []
 }

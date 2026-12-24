@@ -7436,6 +7436,703 @@
    },
    "published": null,
    "evidence_only": "sc-0001: the current practice direction on remote attendance. No period for applying was found in it."
+  },
+  "lk-0220": {
+   "title": "Chapter 12: Australian Privacy Principle 12: Access to personal information",
+   "publisher": "OAIC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-12-app-12-access-to-personal-information",
+   "urls": [
+    {
+     "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-12-app-12-access-to-personal-information",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "cth-own-information-ask",
+    "cth-own-information-30-days",
+    "cth-own-information-free",
+    "cth-own-information-refused",
+    "cth-business-must-answer"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "Version 1.1, published 22 July 2019. Read in a copy the reader retrieved on 23 December 2026. The OAIC site answers automated readers with a challenge page, so the link watch cannot read it. The Act itself (Schedule 1 clause 12) was read in the authorised PDF the same day. The web page's own title shortens the principle to 'APP 12'. The title recorded here spells it out, as the OAIC's PDF of the same chapter does, because LightKey's pages do not use that abbreviation."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "You can ask for your own information without a form, and not only in writing.",
+     "quote": "APP 12 does not stipulate formal requirements for making a request, or require that a request be made in writing",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [12.18]."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "The agency must answer within 30 days.",
+     "quote": "APP 12.4(a)(i) provides that an agency must 'respond' to a request for access within 30 calendar days.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [12.66], which adds that the period starts the day after the agency receives the request."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "It is free.",
+     "quote": "An agency cannot impose upon an individual any charge for providing access to personal information",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [12.76]."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "A refusal is not reviewed under the FOI Act; the route is a privacy complaint.",
+     "quote": "the individual will not have a right to seek internal review or Information Commissioner review under the FOI Act",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [12.30]. Paragraph [12.64] names s 36 and s 40(1A) for the complaint."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "This route gets your details, not the documents about how a decision was made.",
+     "quote": "It does not provide a right of access to other kinds of information.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [12.11]."
+    }
+   ],
+   "published": null
+  },
+  "lk-0221": {
+   "title": "Part 3: Processing and deciding FOI requests",
+   "publisher": "OAIC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-3-processing-and-deciding-on-requests-foi-access",
+   "urls": [
+    {
+     "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/foi-guidelines/part-3-processing-and-deciding-on-requests-foi-access",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "cth-withdraw-request-continues",
+    "cth-personnel-records-first"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "FOI Guidelines Part 3, Version 1.10, February 2026 (page updated 27 February 2026). Read in a copy the reader retrieved on 23 December 2026. Paragraphs [3.5] to [3.12] sit under 'Access to government information: administrative release'. The browser tab title is 'Part 3: Processing and deciding on requests foi access'; the heading on the page is the title recorded here."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "An agency that wants to release documents another way is expected to get your agreement and your withdrawal first, and its FOI duties go on meanwhile.",
+     "quote": "it is expected that the agency will seek the FOI applicant’s consent, and withdrawal of the FOI request",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [3.9], which also says 'Agencies must comply with obligations arising from the formal FOI process'. Footnote 8: 'See 'AOY' and Services Australia (Freedom of information) [2024] AICmr 229 [18]' (the decision was not read)."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "Staff use the agency's own process for personnel records first.",
+     "quote": "the employee cannot make a request under s 15 of the FOI Act unless",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Paragraph [3.11]. Section 15A itself was read in the authorised compilation."
+    }
+   ],
+   "published": null
+  },
+  "lk-0222": {
+   "title": "Administrative access",
+   "publisher": "OAIC",
+   "jurisdiction": "cth",
+   "authority": "regulator guidance",
+   "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-agency-resources/administrative-access",
+   "urls": [
+    {
+     "url": "https://www.oaic.gov.au/freedom-of-information/freedom-of-information-guidance-for-government-agencies/freedom-of-information-agency-resources/administrative-access",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "cth-withdraw-request-continues"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "An OAIC resource for agencies. Read in a copy the reader retrieved on 24 October 2026; the page's own data gives 31 March 2025 as its last change. Open it in a browser at the next hand check."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "cth",
+     "claim": "The agency must keep working on your request until you confirm you withdraw it.",
+     "quote": "the agency's obligations under the FOI Act continue unless and until the individual confirms their withdrawal",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "claim": "Withdrawing ends any review.",
+     "quote": "There is no right to merit review of a decision to refuse access to information or documents",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "From the page's table comparing administrative access with an FOI request. The sentence is about a refusal of administrative access: what an agency gives or refuses outside the Act has no merits review. It supports the page only this far: once a request is withdrawn there is no FOI decision left to review, and the other way of getting the documents carries no review of its own. Federal guidance, used on the page as general information for every government."
+    }
+   ],
+   "published": null
+  },
+  "lk-0223": {
+   "title": "IPP 6: Access and Correction",
+   "publisher": "OVIC",
+   "jurisdiction": "vic",
+   "authority": "regulator guidance",
+   "url": "https://ovic.vic.gov.au/book/ipp-6-access-and-correction/",
+   "urls": [
+    {
+     "url": "https://ovic.vic.gov.au/book/ipp-6-access-and-correction/",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "vic-own-information-foi"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "link watch",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+    "note": "Document version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026. Paragraphs [6.3] and [6.4] read in full."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "vic",
+     "claim": "Your own information held by a department or council is accessed through FOI.",
+     "quote": "The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.",
+     "read": "2026-12-24",
+     "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+     "note": "Paragraph [6.3]. The table at [6.4] lists departments and councils under the FOI Act."
+    }
+   ],
+   "published": null
+  },
+  "lk-0224": {
+   "title": "Employment records for current and former school employees",
+   "publisher": "Victorian Government",
+   "jurisdiction": "vic",
+   "authority": "government guidance",
+   "url": "https://www.vic.gov.au/employment-records-current-former-teachers",
+   "urls": [
+    {
+     "url": "https://www.vic.gov.au/employment-records-current-former-teachers",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "link watch",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+    "note": "The Department of Education's page on vic.gov.au. Updated 7 May 2026."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "vic",
+     "claim": "Some records, such as staff records, can be asked for directly first.",
+     "quote": "To access your file, contact your school's principal.",
+     "read": "2026-12-24",
+     "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+     "note": "For a current school employee's personnel file. Former employees contact the last school's principal, or the Department's People and Workplace Relations (Schools) team if the school has closed or they left before 1993. Not a statement of law: it is how the Department gives access. It is about government school staff: the page's wider words 'staff records' were not checked for other Victorian agencies."
+    }
+   ],
+   "published": null
+  },
+  "lk-0225": {
+   "title": "Get school records",
+   "publisher": "Victorian Government",
+   "jurisdiction": "vic",
+   "authority": "government guidance",
+   "url": "https://www.vic.gov.au/get-school-records",
+   "urls": [
+    {
+     "url": "https://www.vic.gov.au/get-school-records",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "link watch",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+    "note": "The Department of Education's page on vic.gov.au. Updated 16 November 2026. Added on 24 December 2026 for the words 'school records': the employment records page covers staff only."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "vic",
+     "claim": "Some records, such as school records, can be asked for directly first.",
+     "quote": "If the school is open: contact the school directly.",
+     "read": "2026-12-24",
+     "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+     "note": "From the part on student records: the student, or a person the student authorises, can ask. The page also covers school staff employment records, teacher discipline records and schools' administrative records. It says: 'If the record contains information about another person, you may be asked to apply for access through a Freedom of Information request.' Not a statement of law."
+    }
+   ],
+   "published": null
+  },
+  "lk-0226": {
+   "title": "Fact sheet: Informal release of information",
+   "publisher": "IPC NSW",
+   "jurisdiction": "nsw",
+   "authority": "regulator guidance",
+   "url": "https://www.ipc.nsw.gov.au/fact-sheet-informal-release-information",
+   "urls": [
+    {
+     "url": "https://www.ipc.nsw.gov.au/fact-sheet-informal-release-information",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "nsw-informal-release"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "Updated September 2020. The reader gave no date for its copy. The IPC site refused or timed out for the link watch from a cloud machine on 24 December 2026."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nsw",
+     "claim": "Informal release is the agency's choice.",
+     "quote": "Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nsw",
+     "claim": "It has no time limit.",
+     "quote": "The GIPA Act does not provide a time frame for dealing with informal requests for information.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nsw",
+     "claim": "It can't be reviewed.",
+     "quote": "The right to a formal review does not exist in relation to informal release.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
+    }
+   ],
+   "published": null
+  },
+  "lk-0227": {
+   "title": "Fact sheet: How to access your personal information from government agencies",
+   "publisher": "IPC NSW",
+   "jurisdiction": "nsw",
+   "authority": "regulator guidance",
+   "url": "https://www.ipc.nsw.gov.au/fact-sheet-how-access-your-personal-information-government-agencies",
+   "urls": [
+    {
+     "url": "https://www.ipc.nsw.gov.au/fact-sheet-how-access-your-personal-information-government-agencies",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "nsw-own-information-privacy-act"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "Dated February 2019. The reader gave no date for its copy, and opened the address without 'www', which sends readers on to this one."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nsw",
+     "claim": "For your own information you can also ask under the privacy Act.",
+     "quote": "The PPIP Act provides that you have a right to access personal information held by an agency about you.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "The fact sheet's footnote cites s 14."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nsw",
+     "claim": "It's free.",
+     "quote": "If you apply for your personal information under the PPIP Act, it is free of charge.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nsw",
+     "claim": "The agency must act without excessive delay.",
+     "quote": "The government agency must provide access to your personal information without excessive delay.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "The fact sheet adds: 'However, specific processing times are not set by the PPIP Act.'"
+    }
+   ],
+   "published": null
+  },
+  "lk-0228": {
+   "title": "Which Act and IPOLA changes",
+   "publisher": "OIC Queensland",
+   "jurisdiction": "qld",
+   "authority": "regulator guidance",
+   "url": "https://www.oic.qld.gov.au/about/news/which-act-and-ipola-changes",
+   "urls": [
+    {
+     "url": "https://www.oic.qld.gov.au/about/news/which-act-and-ipola-changes",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "qld-single-right-of-access"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "A news item dated 10 September 2024, written before the change began. The reader gave no date for its copy. The page's present-tense statement rests on the Acts as now in force, read on 24 December 2026."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "qld",
+     "claim": "Every application, including for your own information, is now under the Right to Information Act.",
+     "quote": "all access applications received on or after 1 July 2025 will be RTI Act applications",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Also: 'IPOLA will create a single right of access to Queensland government documents'."
+    }
+   ],
+   "published": null
+  },
+  "lk-0229": {
+   "title": "Administrative access, publication schemes and disclosure logs",
+   "publisher": "OIC Queensland",
+   "jurisdiction": "qld",
+   "authority": "regulator guidance",
+   "url": "https://www.oic.qld.gov.au/government/right-to-information/admin-access-publication-schemes-disclosure-logs",
+   "urls": [
+    {
+     "url": "https://www.oic.qld.gov.au/government/right-to-information/admin-access-publication-schemes-disclosure-logs",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [],
+   "role": "explain",
+   "risk": "low",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "In effect from 1 July 2025; modified 1 July 2026. The reader gave no date for its copy."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "qld",
+     "claim": "Many agencies give you your own information without an application.",
+     "quote": "Administrative access schemes are often designed to give individuals access to their own personal information",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Also: 'Administrative access refers to the release of information by means other than a formal access application'. Agency practice, not a right: the release is at the agency's discretion."
+    }
+   ],
+   "published": null
+  },
+  "lk-0230": {
+   "title": "Information Privacy Principles Instruction",
+   "publisher": "State Records SA",
+   "jurisdiction": "sa",
+   "authority": "regulator guidance",
+   "url": "https://archives.sa.gov.au/managing-information/privacy-in-south-australia/information-privacy-principles-instruction",
+   "urls": [
+    {
+     "url": "https://archives.sa.gov.au/managing-information/privacy-in-south-australia/information-privacy-principles-instruction",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "sa-own-information-foi"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "link watch",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+    "note": "Page last updated 14 June 2024. It describes the Instruction (Premier and Cabinet Circular PC012); the Instruction itself was not read."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "sa",
+     "claim": "Your own information is also accessed through the FOI Act.",
+     "quote": "The IPPI includes a right for an individual to access and amend their own personal information via the Freedom of Information Act 1991.",
+     "read": "2026-12-24",
+     "read_by": "fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)"
+    }
+   ],
+   "published": null
+  },
+  "lk-0231": {
+   "title": "Making a right to information request",
+   "publisher": "Tasmanian Department of Premier and Cabinet",
+   "jurisdiction": "tas",
+   "authority": "government guidance",
+   "url": "https://www.dpac.tas.gov.au/government-information/rti/making-a-rti-request",
+   "urls": [
+    {
+     "url": "https://www.dpac.tas.gov.au/government-information/rti/making-a-rti-request",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [
+    "tas-own-information-request",
+    "tas-own-information-no-fee"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "page reader",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+    "note": "Published 16 April 2026, modified 21 December 2026. It has a section headed 'Your right to information'. The reader gave no date for its copy. The Department's site answers automated readers with a challenge page. It is one department's page: the Act was read for the rule."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "tas",
+     "claim": "For your own information you can apply under the Personal Information Protection Act.",
+     "quote": "You can also request access to your personal information under the Personal Information Protection Act 2004",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full"
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "tas",
+     "claim": "There's no fee.",
+     "quote": "(unless you are claiming a waiver or are requesting personal information)",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "From the sentence on the $49.00 application fee, which 'must be paid before your application can be accepted'. The Personal Information Protection Act 2004 sets no fee of its own. The Right to Information Act 2009 s 16(1) puts a fee on 'all applications for assessed disclosure', and neither it nor its regulations exempt personal information, so for a second request this page is the only support (see the rule tas-own-information-no-fee)."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "tas",
+     "claim": "A formal application is the last resort.",
+     "quote": "Assessed disclosure is the method of last resort.",
+     "read": "2026-12-24",
+     "read_by": "page reader (an automated fetch, quoted by a model): exact short quotes returned for each point; not opened in a browser or read in full",
+     "note": "Already on the page before this version. Matches s 12(3) of the Right to Information Act 2009."
+    }
+   ],
+   "published": null
+  },
+  "lk-0232": {
+   "title": "Informal Request for Information Application Form (Outside of Information Act) (PDF)",
+   "publisher": "NT Police, Fire and Emergency Services",
+   "jurisdiction": "nt",
+   "authority": "government guidance",
+   "url": "https://pfes.nt.gov.au/sites/default/files/uploads/files/2023/Informal%20Request%20for%20Information%20Application%20Form.pdf",
+   "urls": [
+    {
+     "url": "https://pfes.nt.gov.au/sites/default/files/uploads/files/2023/Informal%20Request%20for%20Information%20Application%20Form.pdf",
+     "from": "2026-12-24",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/making-an-foi-request/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
+   "cohort": "2026-12-24",
+   "first_observed": "2026-12-24",
+   "title_read": "2026-12-24",
+   "title_read_by": "link watch",
+   "substantive": {
+    "status": "verified",
+    "last_verified": "2026-12-24",
+    "method": "PDF fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+    "note": "A two-page form, made 2 March 2023, with no version filled in. The agency's download link (pfes.nt.gov.au/file/download/17277) leads to this file, and its Access to Information page (pfes.nt.gov.au/corporate/access-information) describes the same informal process."
+   },
+   "supports": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "nt",
+     "claim": "Some agencies, such as NT Police, have a simple form for basic personal information outside the Information Act.",
+     "quote": "Use this form to informally apply for basic personal information held by the NT Police, Fire and Emergency Services and is an informal administrative process outside of the Information Act (NT).",
+     "read": "2026-12-24",
+     "read_by": "PDF fetched with the link watch's own user agent and read in full as text (Claude, cloud session, no browser)",
+     "note": "One agency's form. The Information Act 2002 (NT) allows access otherwise than under it where proper (s 10(2), read the same day). The page's 'some agencies' was not checked beyond this one. 'Outside of the Information Act' is the form's own description: the request is outside the application process in Part 3, but the Act's Information Privacy Principle 6.1 (Schedule 2) says an organisation must give a person access to their personal information on request, with exceptions, within a reasonable time (6.7)."
+    }
+   ],
+   "published": null
   }
  },
  "conflicts": {
