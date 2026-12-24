@@ -257,7 +257,10 @@
   "tas:sr-2018-013": {
    "register": "tas",
    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-013",
-   "error": "ValueError: max() iterable argument is empty"
+   "label": "As made, still in force",
+   "last_read": "2026-12-24",
+   "since": null,
+   "watched_from": "2026-12-24"
   },
   "tas:sr-2021-036": {
    "register": "tas",
