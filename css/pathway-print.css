@@ -627,25 +627,25 @@
 :root:has(main.bd) { --lk-k-wide: 1.279; --lk-k-narrow: 1.211; } /* four sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.bd) body { page: lk-bd-all; }
 @page lk-bd-all { size: portrait; @top-left { content: "LightKey · After a Data Breach · Independent, not for profit"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-vic:checked) { --lk-k-wide: 1.082; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-vic:checked) { --lk-k-wide: 1.082; --lk-k-narrow: 1.231; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-vic:checked) body { page: lk-mo-vic; }
 @page lk-mo-vic { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-nsw:checked) { --lk-k-wide: 1.082; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-nsw:checked) { --lk-k-wide: 1.07; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-nsw:checked) body { page: lk-mo-nsw; }
 @page lk-mo-nsw { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.mo):has(#jx-qld:checked) { --lk-k-wide: 1.086; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-qld:checked) body { page: lk-mo-qld; }
 @page lk-mo-qld { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Queensland"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-wa:checked) { --lk-k-wide: 1.162; --lk-k-narrow: 1.275; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-wa:checked) { --lk-k-wide: 1.134; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-wa:checked) body { page: lk-mo-wa; }
 @page lk-mo-wa { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-sa:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-sa:checked) { --lk-k-wide: 1.134; --lk-k-narrow: 1.227; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-sa:checked) body { page: lk-mo-sa; }
 @page lk-mo-sa { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · South Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-tas:checked) { --lk-k-wide: 1.219; --lk-k-narrow: 1.303; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-tas:checked) { --lk-k-wide: 1.207; --lk-k-narrow: 1.287; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-tas:checked) body { page: lk-mo-tas; }
 @page lk-mo-tas { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.mo):has(#jx-act:checked) { --lk-k-wide: 1.138; --lk-k-narrow: 1.259; } /* three sheets landscape, three sheets portrait, prints portrait */
+:root:has(main.mo):has(#jx-act:checked) { --lk-k-wide: 1.114; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
 :root:has(main.mo):has(#jx-act:checked) body { page: lk-mo-act; }
 @page lk-mo-act { size: portrait; @top-left { content: "LightKey · Someone Owes You Money or Broke an Agreement · Australian Capital Territory"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.mo):has(#jx-nt:checked) { --lk-k-wide: 1.15; --lk-k-narrow: 1.251; } /* three sheets landscape, three sheets portrait, prints portrait */
