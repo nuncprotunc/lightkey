@@ -8,7 +8,7 @@ LightKey breaks legal processes into colour-coded steps you can follow. Built fo
 
 - `/pathways/` — Legal pathway pages:
   - Making an FOI Request, Alpha 0.2.4
-  - Challenging an FOI Decision, Alpha 0.1.2
+  - Challenging an FOI Decision, Alpha 0.1.3
   - After a Data Breach, Alpha 0.1
   - Making a Privacy Complaint, Alpha 0.1
   - Someone Owes You Money or Broke an Agreement, Alpha 0.1.1
@@ -51,7 +51,7 @@ Code: MIT (see [LICENSE](LICENSE)). Content: CC BY 4.0 (see [LICENSE-CONTENT.md]
 
 Spudvilas-Powell, J. (2026). *Making an FOI request: A LightKey legal pathway* (Alpha 0.2.4). Zenodo. https://doi.org/10.5281/zenodo.20302674
 
-Spudvilas-Powell, J. (2026). *Challenging an FOI decision: A LightKey legal pathway* (Alpha 0.1.2). Zenodo. https://doi.org/10.5281/zenodo.24931008
+Spudvilas-Powell, J. (2026). *Challenging an FOI decision: A LightKey legal pathway* (Alpha 0.1.3). Zenodo. https://doi.org/10.5281/zenodo.24931008
 
 Spudvilas-Powell, J. (2026). *After a data breach: A LightKey legal pathway* (Alpha 0.1). Zenodo. https://doi.org/10.5281/zenodo.25470805
 

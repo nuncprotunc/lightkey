@@ -83,6 +83,10 @@ TESTS=[
  ("A Silent value with no question about other laws", drop_other_law('act-court-6-months','moves'), "Silent with nothing in 'other_law'"),
  ("A question about other laws left on a field that is not Silent", other_law_on('wa-sat-review','moves'), "is not a Silent value"),
  ("A field basis that is not allowed", setf('vic-vcat-cap','field_basis',{'review':'hearsay'}), "field_basis"),
+ ("A fee changed in the register only ($64 to $94)", setf('nsw-money-fees','period','$94 or $179'), "$94"),
+ ("A kind that is not allowed", setf('nsw-money-fees','kind','price'), "kind"),
+ ("A money guide limit with no rule behind it", drop_rule('nsw-money-fees'), "no rule holds this limit"),
+ ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
 ]
 
 # Mistakes the check is known NOT to catch. These fields are prose the check cannot read against the page.

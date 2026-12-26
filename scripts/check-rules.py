@@ -39,7 +39,7 @@ def status(r, f):
     if str(v).startswith('n/a'): return 'not_applicable'
     if str(v).startswith('Silent:'): return 'provision_silent'
     return 'verified' if (r.get('field_basis') or {}).get(f, r.get('basis')) == 'act' else 'guidance_only'
-KINDS = {'time limit','money limit','gate','no step'}
+KINDS = {'time limit','money limit','fee','gate','no step'}
 FORCES = {'must','should','can','n/a'}
 BASES = {'act','regulator','secondary'}
 

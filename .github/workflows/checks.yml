@@ -44,6 +44,10 @@ jobs:
         run: python3 scripts/test-submit-sitemap.py
       - name: Every case citation matches the register
         run: python3 scripts/check-citations.py
+      - name: Every time limit, money limit and fee on the covered guides matches the register of rules
+        run: python3 scripts/check-rules.py
+      - name: The rules check fails on every kind of mistake
+        run: python3 scripts/test-check-rules.py
       - name: Source lists match the sources register
         run: python3 scripts/sources.py
       - name: The link watch classifies every kind of result correctly

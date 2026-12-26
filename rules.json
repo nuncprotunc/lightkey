@@ -2,7 +2,7 @@
  "about": "The one list of legal rules behind the LightKey pathways. One entry per rule, per place. The pages hold the wording; this file holds the facts the wording rests on and where each was checked. python3 scripts/check-rules.py fails if a page stops saying what a rule records, and lists every blank. A blank (null) means not checked yet, never 'no'. 'n/a' means the field does not apply. A value starting 'Silent:' means the Act was read and says nothing. A discretion is written out in words. To change a rule: read the section in the Act, change the entry and its 'checked' date, change the pages, then run the check.",
  "fields": {
   "place": "cth, vic, nsw, qld, wa, sa, tas, act or nt",
-  "kind": "time limit, money limit, gate (something that must happen first) or no step",
+  "kind": "time limit, money limit, fee (an amount someone pays; one that is set again each year has a changes_on date), gate (something that must happen first) or no step",
   "who": "Who acts, or who holds the power",
   "force": "must, should or can",
   "period": "How long, or none",
@@ -18,18 +18,20 @@
   "blank values": "null: not checked yet, with its question in 'open'. n/a: does not apply (on a time limit, 'n/a: why'). Silent: the provision read gives no answer. That is not a finding that no law gives one: see other_law.",
   "other_law": "Required beside every Silent value. Field -> the question about other laws that is still open, or 'n/a: why no other law could matter'. A provision's silence is something read. Whether another enactment supplies the power is a separate conclusion.",
   "field_basis": "Optional. Field -> act, regulator or secondary, where one field rests on a weaker source than the rule's own basis.",
-  "status": "Worked out by check-rules.py for starts, moves, if_late, review and section: verified, provision_silent, guidance_only, unresolved or not_applicable."
+  "status": "Worked out by check-rules.py for starts, moves, if_late, review and section: verified, provision_silent, guidance_only, unresolved or not_applicable.",
+  "exceptions": "Optional. What the rule does not reach, in full: one line each, with the section and where it was read.",
+  "grounds": "Optional. Every ground in the section, in full, when a page gives only some of them. The note says which are on the page."
  },
  "reread_after_days": 183,
  "covers": [
   "pathways/making-a-privacy-complaint/index.html",
-  "pathways/after-a-data-breach/index.html"
+  "pathways/after-a-data-breach/index.html",
+  "pathways/someone-owes-you-money/index.html",
+  "pathways/challenging-an-foi-decision/index.html"
  ],
  "not_yet": [
   "pathways/going-to-a-tribunal/index.html",
-  "pathways/making-an-foi-request/index.html",
-  "pathways/challenging-an-foi-decision/index.html",
-  "pathways/someone-owes-you-money/index.html"
+  "pathways/making-an-foi-request/index.html"
  ],
  "laws": {
   "cth-privacy-1988": {
@@ -108,8 +110,8 @@
    "title": "Information Act 2002 (NT)",
    "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
    "version_read": "As in force at 1 June 2026",
-   "read_on": "2026-12-24",
-   "how": "Sections 104 to 115, 129 and 154 read in the official PDF. On 24 December 2026, sections 10, 14 to 16, 17(1), 18, 19, 65 to 67 and 70 and Information Privacy Principle 6 in Schedule 2 read in the official PDF (as in force at 1 June 2026).",
+   "read_on": "2026-12-26",
+   "how": "Sections 104 to 115, 129 and 154 read in the official PDF. On 24 December 2026, sections 10, 14 to 16, 17(1), 18, 19, 65 to 67 and 70 and Information Privacy Principle 6 in Schedule 2 read in the official PDF (as in force at 1 June 2026). On 26 December 2026, sections 38 to 41, 103 and 106 read through the page reader in the official PDF. That copy did not show its date.",
    "kind": "Act"
   },
   "wa-sat-rules-2004": {
@@ -204,32 +206,328 @@
    "title": "Freedom of Information Act 1982 (Cth)",
    "url": "https://www.legislation.gov.au/C2004A02562/latest/text",
    "version_read": "Compilation No. 122, compilation date 29 September 2026 (C2026C00433), registered 2 October 2026",
-   "read_on": "2026-12-24",
-   "how": "Sections 3A, 6C, 15, 15AA, 15AB, 15AC, 15A, 24AA, 24AB, 29 and 93A and the meaning of 'prescribed authority' in s 4(1) read in the authorised PDF, downloaded from the Federal Register of Legislation's own document service on 24 December 2026. The whole text was searched for 'withdraw': a request is withdrawn, or taken to be withdrawn, only in ss 24AB and 29 (s 54R is about review applications).",
+   "read_on": "2026-12-26",
+   "how": "Sections 3A, 6C, 15, 15AA, 15AB, 15AC, 15A, 24AA, 24AB, 29 and 93A and the meaning of 'prescribed authority' in s 4(1) read in the authorised PDF, downloaded from the Federal Register of Legislation's own document service on 24 December 2026. The whole text was searched for 'withdraw': a request is withdrawn, or taken to be withdrawn, only in ss 24AB and 29 (s 54R is about review applications). On 26 December 2026, sections 54B, 54C, 54D, 54S, 54T and 57A read in the same authorised PDF.",
    "kind": "Act"
   },
   "wa-foi-1992": {
    "title": "Freedom of Information Act 1992 (WA)",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html",
    "version_read": "Official Version as at 1 July 2026 (PCO 07-r0-00)",
-   "read_on": "2026-12-24",
-   "how": "Sections 3, 4, 10 to 13, 19, 39, 40, 65, 66 and 98A and the compilation table read in the official PDF from the WA legislation website.",
+   "read_on": "2026-12-26",
+   "how": "Sections 3, 4, 10 to 13, 19, 39, 40, 65, 66 and 98A and the compilation table read in the official PDF from the WA legislation website. On 26 December 2026, sections 40, 43 and 66 read through the page reader in the same official PDF.",
    "kind": "Act"
   },
   "qld-rti-2009": {
    "title": "Right to Information Act 2009 (Qld)",
    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-013",
    "version_read": "Version in force from 29 October 2026 (from the address of the whole-Act view)",
-   "read_on": "2026-12-24",
-   "how": "The preamble and sections 3, 4, 5, 18, 19, 23, 24, 36, 42 and 78C read in the whole-Act view on the official site. The Information Privacy Act 2009 (Qld) was looked at the same way: its chapter 3 now covers codes, not access applications, and Queensland Privacy Principle 12 (schedule 3) was read.",
+   "read_on": "2026-12-26",
+   "how": "The preamble and sections 3, 4, 5, 18, 19, 23, 24, 36, 42 and 78C read in the whole-Act view on the official site. The Information Privacy Act 2009 (Qld) was looked at the same way: its chapter 3 now covers codes, not access applications, and Queensland Privacy Principle 12 (schedule 3) was read. On 26 December 2026, sections 80, 82, 82A, 83, 85, 87, 88 and 119 read through the page reader in the whole-Act view of the version in force from 29 October 2026.",
    "kind": "Act"
   },
   "tas-rti-2009": {
    "title": "Right to Information Act 2009 (Tas)",
    "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2009-070",
    "version_read": "The authorised version dated 12 October 2026, as the register showed it",
+   "read_on": "2026-12-26",
+   "how": "Sections 5, 9, 12, 13, 14, 15 and 16 read in the whole-Act view on the official site. The Right to Information Regulations 2021 (version dated 19 October 2026) were read the same way for any fee rule about personal information: they have none. On 26 December 2026, sections 43 to 47 read through the page reader in the whole-Act view (authorised version dated 12 October 2026).",
+   "kind": "Act"
+  },
+  "vic-limitation-1958": {
+   "title": "Limitation of Actions Act 1958 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/limitation-actions-act-1958",
+   "version_read": "Version 113, effective 2 October 2026",
    "read_on": "2026-12-24",
-   "how": "Sections 5, 9, 12, 13, 14, 15 and 16 read in the whole-Act view on the official site. The Right to Information Regulations 2021 (version dated 19 October 2026) were read the same way for any fee rule about personal information: they have none.",
+   "how": "Sections 3(1), 5(1)(a), 24(3) and 25(1) read on 24 December 2026 for the money guide's 13 legal questions. 'Action' includes a proceeding in a court of law or in VCAT (s 3(1), as amended by No 26 of 2023 s 73). The register blocks automated reading.",
+   "kind": "Act"
+  },
+  "vic-aclfta-2012": {
+   "title": "Australian Consumer Law and Fair Trading Act 2012 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/australian-consumer-law-and-fair-trading-act-2012",
+   "version_read": "Version 039, effective 9 September 2026",
+   "read_on": "2026-12-24",
+   "how": "Sections 182 to 184 read on 24 December 2026.",
+   "kind": "Act"
+  },
+  "vic-magistrates-1989": {
+   "title": "Magistrates' Court Act 1989 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/magistrates-court-act-1989",
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Sections 100(1)(a) and 102(1) read on AustLII, an unofficial consolidation. The $100,000 was read on the court's own page, not in the Act.",
+   "kind": "Act"
+  },
+  "nsw-limitation-1969": {
+   "title": "Limitation Act 1969 (NSW)",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1969-031",
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Sections 14(1)(a), 17 and 54 read in the current view on the official site. That copy showed no currency date. Sections 14 and 54 read again on 26 December 2026 in the version of 16 June 2022 kept in the Open Australian Legal Corpus: the same.",
+   "kind": "Act"
+  },
+  "nsw-fair-trading-1987": {
+   "title": "Fair Trading Act 1987 (NSW)",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1987-068",
+   "version_read": "As at 29 June 2026",
+   "read_on": "2026-12-24",
+   "how": "Sections 79D, 79E, 79L and 79S read in Jade's dated copy. The Fair Trading Regulation 2019 cl 13A (as at 26 June 2026) read the same way: it prescribes $100,000 for s 79S.",
+   "kind": "Act"
+  },
+  "nsw-local-court-2007": {
+   "title": "Local Court Act 2007 (NSW)",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2007-093",
+   "version_read": "As at 30 September 2026",
+   "read_on": "2026-12-24",
+   "how": "Section 29(1) read on 24 December 2026.",
+   "kind": "Act"
+  },
+  "qld-limitation-1974": {
+   "title": "Limitation of Actions Act 1974 (Qld)",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1974-075",
+   "version_read": "Version from 28 April 2026",
+   "read_on": "2026-12-24",
+   "how": "Sections 10(1)(a), 10(4), 35(3) and 36(1) read twice on the official site. Sections 10 and 36 read again on 26 December 2026 in the 20 September 2023 version: the same.",
+   "kind": "Act"
+  },
+  "qld-magistrates-courts-1921": {
+   "title": "Magistrates Courts Act 1921 (Qld)",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1921-022",
+   "version_read": "Version from 29 October 2026, as the register showed it",
+   "read_on": "2026-12-24",
+   "how": "Sections 2 and 4 read on the official site.",
+   "kind": "Act"
+  },
+  "qld-qcat-rules-2009": {
+   "title": "Queensland Civil and Administrative Tribunal Rules 2009 (Qld)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Rules 19(2)(a) and 45(2)(a)(i) read on the official site. The version was not recorded.",
+   "kind": "rules"
+  },
+  "qld-ucpr-1999": {
+   "title": "Uniform Civil Procedure Rules 1999 (Qld)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Rule 799 read on the official site. The version was not recorded.",
+   "kind": "rules"
+  },
+  "wa-limitation-2005": {
+   "title": "Limitation Act 2005 (WA)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9389.html",
+   "version_read": "Official version as at 1 December 2024",
+   "read_on": "2026-12-24",
+   "how": "Sections 13(1), 46 to 48 and 59 read, section 13 twice.",
+   "kind": "Act"
+  },
+  "wa-mccpa-2004": {
+   "title": "Magistrates Court (Civil Proceedings) Act 2004 (WA)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9258.html",
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Sections 3(1), 4, 6, 7, 10(2), 26 and 30 read on the official site. The version was not recorded.",
+   "kind": "Act"
+  },
+  "wa-mc-rules-2005": {
+   "title": "Magistrates Court (Civil Proceedings) Rules 2005 (WA)",
+   "url": null,
+   "version_read": "As at 3 December 2026",
+   "read_on": "2026-12-24",
+   "how": "Rules 9(1) and 21(1) read on the official site.",
+   "kind": "rules"
+  },
+  "wa-cjea-2004": {
+   "title": "Civil Judgments Enforcement Act 2004 (WA)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9237.html",
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Sections 9(1), 12, 13(1)(a) and 21(1) read on the official site. The version was not recorded.",
+   "kind": "Act"
+  },
+  "sa-limitation-1936": {
+   "title": "Limitation of Actions Act 1936 (SA)",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Flimitation+of+actions+act+1936",
+   "version_read": "Version of 1 July 2021, the current version",
+   "read_on": "2026-12-26",
+   "how": "Sections 34, 35(a) and 48 read in the official text of the version of 1 July 2021, kept in the Open Australian Legal Corpus. The law watch showed that version still current on 26 December 2026.",
+   "kind": "Act"
+  },
+  "sa-magistrates-1991": {
+   "title": "Magistrates Court Act 1991 (SA)",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fmagistrates+court+act+1991",
+   "version_read": "Version of 15 January 2026",
+   "read_on": "2026-12-24",
+   "how": "Sections 3, 7, 8(1)(a) and 38 read on the official site, sections 3 and 8 twice.",
+   "kind": "Act"
+  },
+  "sa-ucr-2020": {
+   "title": "Uniform Civil Rules 2020 (SA)",
+   "url": "https://www.courts.sa.gov.au/wp-content/uploads/wp-download-manager-files/court-rules/08-uniform-civil-rules/Uniform%20Civil%20Rules%202020.pdf",
+   "version_read": "Consolidated to 15 September 2026",
+   "read_on": "2026-12-24",
+   "how": "Rules 332.2, 332.3 and 334.1 read in the 2024 remake (SA Government Gazette No 65 of 20 September 2024) and in the court's current consolidation.",
+   "kind": "rules"
+  },
+  "tas-limitation-1974": {
+   "title": "Limitation Act 1974 (Tas)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1974-098",
+   "version_read": "Version of 13 May 2020, as the register showed it",
+   "read_on": "2026-12-24",
+   "how": "Sections 4(1)(a), 4(4), 29(4) and 30(1) read on the official site. Section 4 read again on 26 December 2026 in the version of 1 May 2020: the same.",
+   "kind": "Act"
+  },
+  "tas-mccda-1992": {
+   "title": "Magistrates Court (Civil Division) Act 1992 (Tas)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1992-027",
+   "version_read": "In-force view, read on 24 December 2026",
+   "read_on": "2026-12-24",
+   "how": "Sections 3, 7(1), 11(1), 26, 31AD and 31AF read on the official site.",
+   "kind": "Act"
+  },
+  "tas-minor-claims-regs-2023": {
+   "title": "Magistrates Court (Civil Division) (Minor Civil Claims) Regulations 2023 (Tas)",
+   "url": null,
+   "version_read": "In-force view, point in time 19 December 2026",
+   "read_on": "2026-12-24",
+   "how": "Regulation 3(1) read on the official site.",
+   "kind": "regulations"
+  },
+  "tas-mc-rules-1998": {
+   "title": "Magistrates Court (Civil Division) Rules 1998 (Tas)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Rules 40(1), 48(1)(a), 116(1) and 121 read on the official site. The version was not recorded.",
+   "kind": "rules"
+  },
+  "act-limitation-1985": {
+   "title": "Limitation Act 1985 (ACT)",
+   "url": "https://www.legislation.act.gov.au/a/1985-66/",
+   "version_read": "R28",
+   "read_on": "2026-12-24",
+   "how": "Sections 11(1), 14 and 32(1) read.",
+   "kind": "Act"
+  },
+  "act-acat-2008": {
+   "title": "ACT Civil and Administrative Tribunal Act 2008 (ACT)",
+   "url": "https://www.legislation.act.gov.au/a/2008-35/",
+   "version_read": "R42",
+   "read_on": "2026-12-24",
+   "how": "Sections 15, 16, 18 to 22, 47A(2), 48, 69A and 71 read.",
+   "kind": "Act"
+  },
+  "act-magistrates-1930": {
+   "title": "Magistrates Court Act 1930 (ACT)",
+   "url": "https://www.legislation.act.gov.au/a/1930-21/",
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Section 257 read. The version was not recorded.",
+   "kind": "Act"
+  },
+  "act-cpr-2006": {
+   "title": "Court Procedures Rules 2006 (ACT)",
+   "url": "https://www.legislation.act.gov.au/sl/2006-29/current/pdf/2006-29.pdf",
+   "version_read": "R73",
+   "read_on": "2026-12-24",
+   "how": "Rules 2012(1)(a) and 2015 read.",
+   "kind": "rules"
+  },
+  "act-acat-rules-2024": {
+   "title": "ACT Civil and Administrative Tribunal Procedures Rules 2024 (ACT)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Rules 100(4) and 107(1) read. The rules began on 1 October 2024. The version was not recorded.",
+   "kind": "rules"
+  },
+  "act-acl-1992": {
+   "title": "Fair Trading (Australian Consumer Law) Act 1992 (ACT)",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/1992-72/current/PDF/1992-72.PDF",
+   "version_read": "R43",
+   "read_on": "2026-12-24",
+   "how": "Section 34A read.",
+   "kind": "Act"
+  },
+  "nt-limitation-1981": {
+   "title": "Limitation Act 1981 (NT)",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11897",
+   "version_read": "As in force at 11 August 2025",
+   "read_on": "2026-12-24",
+   "how": "Sections 4(1), 12(1)(a), 15(1), 41 and 44 read, section 12 twice. 'Court' includes a tribunal (Interpretation Act 1978 (NT) s 17, reprint REPI005).",
+   "kind": "Act"
+  },
+  "nt-small-claims-2016": {
+   "title": "Small Claims Act 2016 (NT)",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11951",
+   "version_read": "As in force at 1 May 2016",
+   "read_on": "2026-12-24",
+   "how": "Sections 5, 6 and 7 read twice.",
+   "kind": "Act"
+  },
+  "nt-local-court-2015": {
+   "title": "Local Court Act 2015 (NT)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-24",
+   "how": "Section 12 read. The version was not recorded.",
+   "kind": "Act"
+  },
+  "cth-sepa-1992": {
+   "title": "Service and Execution of Process Act 1992 (Cth)",
+   "url": "https://www.legislation.gov.au/C2004A04463/2018-05-11/2018-05-11/text/original/pdf",
+   "version_read": "Compilation No. 19, 11 May 2018",
+   "read_on": "2026-12-24",
+   "how": "Sections 16, 17(1) and 105 read in the official PDF.",
+   "kind": "Act"
+  },
+  "wa-home-building-1991": {
+   "title": "Home Building Contracts Act 1991 (WA)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-26",
+   "how": "Not read. The range was read on 26 December 2026 on several WA Government pages, including Building dispute resolution (Building and Energy).",
+   "kind": "Act"
+  },
+  "tas-rbwcdr-2016": {
+   "title": "Residential Building Work Contracts and Dispute Resolution Act 2016 (Tas)",
+   "url": "https://legislation.tas.gov.au/view/whole/html/inforce/current/act-2016-032",
+   "version_read": "Authorised version dated 23 December 2026",
+   "read_on": "2026-12-26",
+   "how": "Sections 9(a), 46(1), 48 and 59(2) read on the official site.",
+   "kind": "Act"
+  },
+  "vic-foi-1982": {
+   "title": "Freedom of Information Act 1982 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/freedom-information-act-1982",
+   "version_read": null,
+   "read_on": "2026-12-26",
+   "how": "Not read in the authorised version (Version 115, effective 1 September 2026): the register blocks automated reading. The words of sections 49B, 50 and 52 were read as OVIC's FOI Guidelines quote them.",
+   "kind": "Act"
+  },
+  "sa-foi-1991": {
+   "title": "Freedom of Information Act 1991 (SA)",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Ffreedom+of+information+act+1991",
+   "version_read": "Version of 21 October 2021, the current version",
+   "read_on": "2026-12-26",
+   "how": "Sections 29, 39 and 40 read in the official text of the version of 21 October 2021, kept in the Open Australian Legal Corpus. The law watch showed that version still current on 26 December 2026.",
+   "kind": "Act"
+  },
+  "act-foi-2016": {
+   "title": "Freedom of Information Act 2016 (ACT)",
+   "url": "https://www.legislation.act.gov.au/a/2016-55/",
+   "version_read": "R16, effective 16 December 2025",
+   "read_on": "2026-12-26",
+   "how": "Sections 73, 74, 78, 81, 82 and 84 read through the page reader in the official PDF of the current republication.",
+   "kind": "Act"
+  },
+  "nt-caft-1990": {
+   "title": "Consumer Affairs and Fair Trading Act 1990 (NT)",
+   "url": null,
+   "version_read": null,
+   "read_on": "2026-12-26",
+   "how": "Not read. Named because NT Consumer Affairs works under it. The $75 was read on its conciliation request page, not in the Act.",
    "kind": "Act"
   }
  },
@@ -443,6 +741,13 @@
       "OVIC cannot extend the 60 days"
      ],
      "topic": "privacy"
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 7,
+     "says": [
+      "OVIC on the 60 days"
+     ]
     }
    ],
    "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page.",
@@ -1293,6 +1598,20 @@
       "28 days from that notice"
      ],
      "topic": "privacy"
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "28 days to ask for NTCAT"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "all",
+     "says": [
+      "the 28 days to ask for referral to NTCAT start when you have both the Commissioner's notice and the mediator's certificate"
+     ]
     }
    ],
    "open": {
@@ -1878,6 +2197,20 @@
      "says": [
       "Internal review within 20 working days"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Internal review: 20 working days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask within 20 working days"
+     ]
     }
    ],
    "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85)."
@@ -1910,8 +2243,17 @@
     },
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
      "says": [
-      "Information Commissioner (IPC) within 40 working days"
+      "IPC or NCAT: 40 working days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "Information Commissioner (IPC) within 40 working days",
+      "Or go straight to NCAT within 40 working days"
      ]
     }
    ],
@@ -2680,6 +3022,2661 @@
    ],
    "note": "12.7: 'The public sector agency must not charge the individual for the making of the request or for giving access'. The ACT principle has no 12.8. Read the same way as act-own-information-30-days.",
    "checked": "2026-12-24"
+  },
+  "vic-debt-limitation": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action accrued. A loan with no date to pay it back: usually the day it was lent (Haller v Ayre [2005] QCA 224, applied to the Victorian Act in Truong v Mai [2026] VCAT 669 [12]).",
+   "moves": "For a small claim at VCAT, no: see vic-vcat-small-claim-time. For other claims VCAT's general power (Victorian Civil and Administrative Tribunal Act 1998 s 126(1)) reaches limits set by the Act a claim is made under, and the 6 years is in a different Act.",
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "vic-limitation-1958",
+   "section": "3(1), 5(1)(a), 24(3), 25(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement, at VCAT or in court",
+      "pays part of it, the time can start again"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim, at VCAT or in court"
+     ]
+    }
+   ],
+   "note": "An admission has to be written and signed; a part payment also restarts the time for a debt (ss 24(3), 25(1)). Neither has to come before the 6 years end."
+  },
+  "vic-vcat-small-claim-time": {
+   "place": "vic",
+   "kind": "money limit",
+   "what": "A small claim at VCAT: no extra time, and lawyers only in limited cases",
+   "who": "VCAT",
+   "force": "can",
+   "period": "$15,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-aclfta-2012",
+   "section": "183(a); Victorian Civil and Administrative Tribunal Act 1998 sch 1 cll 4C, 4D, 4F",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "If your claim is $15,000 or less and is about goods or services, VCAT cannot give you more time to start it"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "For a claim of $15,000 or less, a lawyer can speak for you only in limited cases"
+     ]
+    }
+   ],
+   "note": "A small claim is one not exceeding $15,000, so $15,000 exactly is inside. It is not a ceiling on what VCAT can hear."
+  },
+  "vic-magistrates-cap": {
+   "place": "vic",
+   "kind": "money limit",
+   "what": "The most the Magistrates' Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-magistrates-1989",
+   "section": "100(1)(a)",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "The Magistrates' Court can hear debt claims up to $100,000"
+     ]
+    }
+   ],
+   "note": "The figure was read on the court's page, not in the Act."
+  },
+  "vic-vcat-private-loan": {
+   "place": "vic",
+   "kind": "gate",
+   "what": "Whether VCAT can hear a private loan",
+   "who": "VCAT",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-aclfta-2012",
+   "section": "182 to 184",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "VCAT has heard claims for private loans too",
+      "In August 2026 it ordered a man to repay $50,000 to a friend",
+      "Not every VCAT decision agrees that it can hear them"
+     ]
+    }
+   ],
+   "note": "For: Truong v Mai [2026] VCAT 669; Vida v Sideris [2019] VCAT 490. Against: Jani v Joshi [2018] VCAT 1706. Left open: Myers v Kew Hebrew Congregation Inc [2023] VSC 684. The $50,000 is the amount in Truong v Mai, not a limit."
+  },
+  "vic-vcat-wait": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "How long VCAT says to expect",
+   "who": "VCAT",
+   "force": "n/a",
+   "period": "about 52 weeks",
+   "starts": "n/a: an estimate or a suggestion, not a time limit on you",
+   "moves": "n/a: an estimate or a suggestion, not a time limit on you",
+   "if_late": "n/a: an estimate or a suggestion, not a time limit on you",
+   "review": "n/a: an estimate or a suggestion, not a time limit on you",
+   "law": "vic-vcat-act-1998",
+   "section": "n/a: VCAT's own estimate, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "Expect about 52 weeks to a mediation or hearing"
+     ]
+    }
+   ]
+  },
+  "vic-magistrates-defence": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Answering a claim in the Magistrates' Court",
+   "who": "the other side",
+   "force": "must",
+   "period": "21 days",
+   "starts": "From when the claim is served.",
+   "moves": null,
+   "if_late": "You can apply for an order against them.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "vic-magistrates-1989",
+   "section": "Magistrates' Court General Civil Procedure Rules r 5.02(1), as Form 5A states it",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "The other side has 21 days to give notice of a defence"
+     ]
+    }
+   ],
+   "note": "Read on the prescribed form, not in the rules.",
+   "open": {
+    "moves": "Whether the court can allow a late notice of defence: the rule was not read."
+   }
+  },
+  "vic-vcat-order-email": {
+   "place": "vic",
+   "kind": "money limit",
+   "what": "Sending a VCAT order to the Magistrates' Court",
+   "who": "you",
+   "force": "can",
+   "period": "$100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-vcat-act-1998",
+   "section": "n/a: VCAT's published process",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "For an order of $100,000 or less, you email VCAT and it sends the order to the Magistrates' Court"
+     ]
+    }
+   ]
+  },
+  "nsw-debt-limitation": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action first accrues (s 14(1)).",
+   "moves": null,
+   "if_late": "The action is 'not maintainable' (s 14(1)).",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "nsw-limitation-1969",
+   "section": "14(1)(a), 54",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement",
+      "pays part of it, the time can start again",
+      "if that happens before the 6 years end"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim"
+     ]
+    }
+   ],
+   "note": "A written admission or a part payment counts only if it comes before the period ends (s 54(1)).",
+   "open": {
+    "moves": "Whether a court or tribunal can extend this: not read."
+   }
+  },
+  "nsw-ncat-consumer-time": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Lodging a consumer claim with NCAT",
+   "who": "you",
+   "force": "must",
+   "period": "3 years, and 10 years from supply",
+   "starts": "3 years from when the cause of action first accrued. 10 years from when the goods or services were supplied.",
+   "moves": "Silent: s 79L gives no power to extend.",
+   "if_late": "NCAT has no jurisdiction. The 6 years for a court claim is separate and still runs (s 79L(2)).",
+   "review": "n/a: a limit on what NCAT can hear, not a decision",
+   "law": "nsw-fair-trading-1987",
+   "section": "79L(1), (2)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "It cannot hear a consumer claim lodged more than 3 years after the claim arose, or more than 10 years after the goods or services were supplied"
+     ],
+     "card": [
+      "3 years for an NCAT consumer claim"
+     ]
+    }
+   ],
+   "other_law": {
+    "moves": "Whether NCAT’s general power to extend time (Civil and Administrative Tribunal Act 2013 s 41) reaches a limit on its jurisdiction: not settled by what was read."
+   }
+  },
+  "nsw-ncat-consumer-cap": {
+   "place": "nsw",
+   "kind": "money limit",
+   "what": "The most NCAT can order on a consumer claim",
+   "who": "NCAT",
+   "force": "can",
+   "period": "$100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-fair-trading-1987",
+   "section": "79S; Fair Trading Regulation 2019 cl 13A",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "NCAT hears consumer claims up to $100,000",
+      "It must be against a business, not a private person"
+     ]
+    }
+   ],
+   "note": "The Act says $40,000 or another prescribed amount. The regulation prescribes $100,000, so it can change without an Act."
+  },
+  "nsw-local-court-caps": {
+   "place": "nsw",
+   "kind": "money limit",
+   "what": "The most the Local Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$20,000 or $100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-local-court-2007",
+   "section": "29(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "Its Small Claims Division hears claims up to $20,000",
+      "Its General Division hears claims up to $100,000"
+     ]
+    }
+   ]
+  },
+  "nsw-money-fees": {
+   "place": "nsw",
+   "kind": "fee",
+   "what": "Filing fees at NCAT and the Local Court",
+   "who": "you",
+   "force": "must",
+   "period": "$64 or $179",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-cat-act-2013",
+   "section": "Civil and Administrative Tribunal Regulation 2022 sch 2 and Civil Procedure Regulation 2017 sch 1, as the fee schedules from 1 July 2026 state them",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "The standard fee starts at $64",
+      "The fee in the Small Claims Division is $179 for a person"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01"
+  },
+  "nsw-local-court-response": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Answering a claim in the Local Court",
+   "who": "the other side",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From when the claim is served.",
+   "moves": null,
+   "if_late": "You can apply for a default judgment.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "nsw-local-court-2007",
+   "section": "n/a: read on the NSW Courts page; the rule was not read",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "The other side has 28 days to respond after they get the claim"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether the court can allow a late defence: the rule was not read."
+   }
+  },
+  "nsw-ncat-30000": {
+   "place": "nsw",
+   "kind": "money limit",
+   "what": "When the usual rules on lawyers and costs at NCAT can change",
+   "who": "NCAT",
+   "force": "can",
+   "period": "$30,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-ncat-rules-2014",
+   "section": "n/a: read in NCAT's guidelines on representation (August 2019) and costs (August 2017), not in the Rules",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "Both rules can change for a claim over $30,000"
+     ]
+    }
+   ]
+  },
+  "nsw-ncat-order-register": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Registering an NCAT order with the Local Court",
+   "who": "you",
+   "force": "should",
+   "period": "6 years",
+   "starts": "From the order, as Legal Aid NSW puts it.",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: a step in a case, not a decision",
+   "law": "nsw-cat-act-2013",
+   "section": "78",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "Legal Aid NSW says you have 6 years to register it"
+     ]
+    }
+   ],
+   "note": "Section 78 was read and sets no time. The 6 years is Legal Aid NSW’s statement and the page says so. The Limitation Act 1969 s 17(1) gives 12 years for an action on a judgment.",
+   "open": {
+    "moves": "Where the 6 years comes from, and whether it can be extended: not found.",
+    "if_late": "What happens after 6 years: not found."
+   }
+  },
+  "qld-debt-limitation": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action arose (s 10(1)). A loan with no date to pay it back: usually the day it was lent (Haller v Ayre [2005] QCA 224 [2], [20]).",
+   "moves": null,
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "qld-limitation-1974",
+   "section": "10(1)(a), 35(3), 36(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement",
+      "pays part of it, the time can start again"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether a court or tribunal can extend this: not read."
+   }
+  },
+  "qld-qcat-minor-civil-cap": {
+   "place": "qld",
+   "kind": "money limit",
+   "what": "The most QCAT can hear as a minor civil dispute",
+   "who": "QCAT",
+   "force": "can",
+   "period": "$25,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-qcat-act-2009",
+   "section": "sch 3 (minor civil dispute, prescribed amount); 12(4), 13(5)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "A set amount of $25,000 or less? QCAT hears it as a minor debt, whoever the two sides are",
+      "QCAT hears disputes of $25,000 or less between a consumer and a trader, or between two traders"
+     ]
+    }
+   ],
+   "note": "Interest is not counted (s 13(5))."
+  },
+  "qld-magistrates-cap": {
+   "place": "qld",
+   "kind": "money limit",
+   "what": "The most the Magistrates Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$150,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-magistrates-courts-1921",
+   "section": "2, 4",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "It goes to the Magistrates Court, which hears claims up to $150,000"
+     ]
+    }
+   ]
+  },
+  "qld-money-fees": {
+   "place": "qld",
+   "kind": "fee",
+   "what": "The lowest QCAT fee for a minor debt",
+   "who": "you",
+   "force": "must",
+   "period": "$96.30",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-qcat-act-2009",
+   "section": "Queensland Civil and Administrative Tribunal Regulation 2019 s 7",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "Fees start at $96.30"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01",
+   "note": "For a claim of not more than $1,000, from 1 July 2026."
+  },
+  "qld-qcat-serve-90": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Giving the other side a minor debt claim",
+   "who": "you",
+   "force": "must",
+   "period": "90 days",
+   "starts": "From when the application is filed.",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: a step in a case, not a decision",
+   "law": "qld-qcat-rules-2009",
+   "section": "19(2)(a)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "you give the claim to the other side within 90 days"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether QCAT can extend the 90 days: not read.",
+    "if_late": "What happens if the claim is not served in time: not read."
+   }
+  },
+  "qld-qcat-response-28": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Answering a minor debt claim at QCAT",
+   "who": "the other side",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From when they are given the claim.",
+   "moves": null,
+   "if_late": "QCAT can decide by default (Queensland Civil and Administrative Tribunal Act 2009 s 50).",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "qld-qcat-rules-2009",
+   "section": "45(2)(a)(i)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "They have 28 days to respond"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether QCAT can allow a late response: not read."
+   }
+  },
+  "qld-qcat-mediation-1500": {
+   "place": "qld",
+   "kind": "money limit",
+   "what": "Mediation before a minor debt hearing",
+   "who": "QCAT",
+   "force": "n/a",
+   "period": "$1,500",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-qcat-act-2009",
+   "section": "n/a: QCAT's own practice, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "Claims over $1,500 usually go to mediation first"
+     ]
+    }
+   ]
+  },
+  "qld-enforce-leave": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Enforcing a money order without permission",
+   "who": "you",
+   "force": "can",
+   "period": "6 years",
+   "starts": "From the money order.",
+   "moves": "Yes: with the court's leave.",
+   "if_late": "You need the court's leave to start enforcement.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "qld-ucpr-1999",
+   "section": "799",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "After 6 years you need the court's permission"
+     ]
+    }
+   ]
+  },
+  "wa-home-building-range": {
+   "place": "wa",
+   "kind": "money limit",
+   "what": "Which home building contracts go to Building and Energy",
+   "who": "you",
+   "force": "can",
+   "period": "$7,500 to $500,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "wa-home-building-1991",
+   "section": "n/a: read on Building and Energy's pages, not in the Act",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 2,
+     "says": [
+      "Disputes about home building contracts of $7,500 to $500,000 go to Building and Energy"
+     ]
+    }
+   ],
+   "note": "Read on several WA Government pages on 26 December 2026, including Building dispute resolution and the guide to the Act. They describe fixed-price contracts."
+  },
+  "wa-debt-limitation": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action accrued. A loan with no date to pay it back: when a demand is not met (s 59).",
+   "moves": null,
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "wa-limitation-2005",
+   "section": "13(1), 46 to 48, 59",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement",
+      "pays part of it, the time can start again",
+      "if that happens before the 6 years end"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether a court or tribunal can extend this: not read."
+   }
+  },
+  "wa-demand-14": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "How long a letter of demand gives",
+   "who": "the other side",
+   "force": "n/a",
+   "period": "14 days",
+   "starts": "n/a: an estimate or a suggestion, not a time limit on you",
+   "moves": "n/a: an estimate or a suggestion, not a time limit on you",
+   "if_late": "n/a: an estimate or a suggestion, not a time limit on you",
+   "review": "n/a: an estimate or a suggestion, not a time limit on you",
+   "law": "wa-mccpa-2004",
+   "section": "n/a: the court's example, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 6,
+     "says": [
+      "It gives 14 days as an example of the time to answer"
+     ]
+    }
+   ],
+   "note": "The court's Online Forms page, last updated 28 April 2025."
+  },
+  "wa-magistrates-caps": {
+   "place": "wa",
+   "kind": "money limit",
+   "what": "The minor case line and the most the Magistrates Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$10,000 or $75,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "wa-mccpa-2004",
+   "section": "3(1), 4, 26",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "For $10,000 or less you can choose the minor case procedure",
+      "The court hears claims up to $75,000"
+     ]
+    }
+   ],
+   "note": "Interest is disregarded (s 10(2))."
+  },
+  "wa-money-fees": {
+   "place": "wa",
+   "kind": "fee",
+   "what": "Lodging a claim of $10,000 or less",
+   "who": "you",
+   "force": "must",
+   "period": "$196.50, or $59.00",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "wa-mccpa-2004",
+   "section": "Magistrates Court (Fees) Regulations 2005 sch 1 div 2 item 1",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "A claim of $10,000 or less costs an individual $196.50 to lodge, or $59.00 if you qualify for the lower fee"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01",
+   "note": "As replaced by SL 2026/114, from 1 July 2026."
+  },
+  "wa-response-14-21": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Answering a claim in the Magistrates Court",
+   "who": "the other side",
+   "force": "must",
+   "period": "14 days, or 21 days if served in another state",
+   "starts": "From when the claim is served.",
+   "moves": null,
+   "if_late": "The court can give judgment for a set amount without a hearing.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "wa-mc-rules-2005",
+   "section": "9(1), 21(1); Service and Execution of Process Act 1992 (Cth) s 17(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "The other side has 14 days to respond, or 21 days if they are served in another state"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether the court can allow a late response: not read."
+   }
+  },
+  "wa-enforce-12-6": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Enforcing a judgment",
+   "who": "you",
+   "force": "must",
+   "period": "12 years, with permission after 6 years",
+   "starts": "From the judgment.",
+   "moves": "After 6 years, only with the court's leave (s 13(1)(a)). Nothing read extends the 12 years.",
+   "if_late": "The judgment can no longer be enforced under the Act (s 12).",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "wa-cjea-2004",
+   "section": "12, 13(1)(a)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "You have 12 years to enforce a judgment",
+      "After 6 years you need the court's permission"
+     ]
+    }
+   ]
+  },
+  "sa-debt-limitation": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action accrued (s 35).",
+   "moves": "Rarely. A court can extend it only for facts found out late or a delay the other side caused, and only if that is just (s 48(3)).",
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "sa-limitation-1936",
+   "section": "35(a), 48",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim"
+     ]
+    }
+   ],
+   "note": "The page does not say that a part payment restarts the time here: no source read says it does."
+  },
+  "sa-notice-21": {
+   "place": "sa",
+   "kind": "gate",
+   "what": "Written notice before a minor civil action",
+   "who": "you",
+   "force": "must",
+   "period": "21 days before filing, for a claim of $12,000 or less",
+   "starts": "From when the notice is given.",
+   "moves": "n/a: a minimum wait, not a deadline",
+   "if_late": "Filing without notice may affect your costs, including the filing fee (r 332.2(4)).",
+   "review": "n/a",
+   "law": "sa-ucr-2020",
+   "section": "332.2(1), (2), (3), (4); 332.3",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 6,
+     "says": [
+      "Before a claim of $12,000 or less, you must give the other side written notice at least 21 days before you file",
+      "There are exceptions"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "Give notice at least 21 days before a claim of $12,000 or less"
+     ]
+    }
+   ],
+   "note": "A Final Notice is the alternative, except for personal injury (r 332.2(2))."
+  },
+  "sa-magistrates-caps": {
+   "place": "sa",
+   "kind": "money limit",
+   "what": "The minor civil line and the most the Magistrates Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$12,000 or $100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "sa-magistrates-1991",
+   "section": "3(1), (2), 8(1)(a)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "A claim of $12,000 or less is a minor civil action",
+      "The court hears claims up to $100,000"
+     ]
+    }
+   ]
+  },
+  "sa-money-fees": {
+   "place": "sa",
+   "kind": "fee",
+   "what": "Court fees for a minor civil action",
+   "who": "you",
+   "force": "must",
+   "period": "$186.00 to file, then $260.00 or $783.00 for a trial, with the line at $4,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "sa-magistrates-1991",
+   "section": "Magistrates Court (Fees) Notice 2026 (SA Government Gazette No 27, 14 May 2026)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "A minor civil action costs $186.00 to file",
+      "$260.00 for a claim of $4,000 or less, or $783.00 above that"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01"
+  },
+  "sa-final-notice-fee": {
+   "place": "sa",
+   "kind": "fee",
+   "what": "The court's Final Notice form",
+   "who": "you",
+   "force": "can",
+   "period": "$27.75",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "sa-ucr-2020",
+   "section": "332.2(2); Magistrates Court (Fees) Notice 2026",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 6,
+     "says": [
+      "It costs $27.75 online, and you can claim that fee back if you win"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01"
+  },
+  "sa-defence-28": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Filing a defence in the Magistrates Court",
+   "who": "the other side",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From when the claim is served.",
+   "moves": null,
+   "if_late": "You can apply for a default judgment.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "sa-ucr-2020",
+   "section": "334.1(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "The other side has 28 days to file a defence"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether the court can allow a late defence: not read."
+   }
+  },
+  "tas-building-20000": {
+   "place": "tas",
+   "kind": "money limit",
+   "what": "Which home building contracts can use the building regulator's mediation",
+   "who": "you",
+   "force": "can",
+   "period": "$20,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-rbwcdr-2016",
+   "section": "9(a), 46(1), 59(2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 2,
+     "says": [
+      "Building work on a home under a contract of $20,000 or more has its own mediation through the building regulator, then TASCAT",
+      "The law does not make you use it before you claim"
+     ]
+    }
+   ],
+   "note": "Read on 26 December 2026 in the in-force view (authorised version dated 23 December 2026). TASCAT can decide only after a notice of dispute has been lodged and dealt with (s 59(2)); a court claim does not need one (s 46(1))."
+  },
+  "tas-debt-limitation": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action accrued (s 4(1)).",
+   "moves": null,
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "tas-limitation-1974",
+   "section": "4(1)(a), 29(4), 30(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement",
+      "pays part of it, the time can start again"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether a court or tribunal can extend this: not read."
+   }
+  },
+  "tas-magistrates-caps": {
+   "place": "tas",
+   "kind": "money limit",
+   "what": "The minor civil line and the most the Magistrates Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$15,000 or $50,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-mccda-1992",
+   "section": "3, 7(1); Minor Civil Claims Regulations 2023 reg 3(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "A claim of $15,000 or less is a minor civil claim",
+      "The court hears claims up to $50,000"
+     ]
+    }
+   ],
+   "note": "More than $50,000 needs every party's written consent (s 11(1))."
+  },
+  "tas-money-fees": {
+   "place": "tas",
+   "kind": "fee",
+   "what": "Filing a claim in the Magistrates Court",
+   "who": "you",
+   "force": "must",
+   "period": "$147.00 for $5,000 or less, $284.20 above",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-mccda-1992",
+   "section": "Magistrates Court (Civil Division) (Fees) Regulations 2018 sch 1",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "The fee is $147.00 for a claim of $5,000 or less, and $284.20 above that"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01"
+  },
+  "tas-defence-21": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Filing a defence in the Magistrates Court",
+   "who": "the other side",
+   "force": "must",
+   "period": "21 days",
+   "starts": "From when the claim is served. The court says 23 December to 7 January do not count.",
+   "moves": null,
+   "if_late": "You can ask for judgment without a hearing (r 116(1)).",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "tas-mc-rules-1998",
+   "section": "48(1)(a), 116(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "The other side has 21 days to file a defence"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether the court can allow a late defence: not read."
+   }
+  },
+  "tas-enforce-leave": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Enforcing a judgment without permission",
+   "who": "you",
+   "force": "can",
+   "period": "6 years",
+   "starts": "From the judgment.",
+   "moves": "Yes: with the court's leave.",
+   "if_late": "You need the court's leave to enforce it.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "tas-mc-rules-1998",
+   "section": "121",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "After 6 years you need the court's permission"
+     ]
+    }
+   ]
+  },
+  "act-debt-limitation": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "6 years",
+   "starts": "When the cause of action first accrues (s 11(1)).",
+   "moves": null,
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "act-limitation-1985",
+   "section": "11(1), 32(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "6 years to start a claim about a debt or an agreement, at ACAT or in court",
+      "pays part of it, the time can start again",
+      "if that happens before the 6 years end"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "6 years to start a claim, at ACAT or in court"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "place": "all",
+     "says": [
+      "only restarts the time if it happens before the 6 years end"
+     ]
+    }
+   ],
+   "note": "It covers ACAT: ACT Civil and Administrative Tribunal Act 2008 s 22(1); Lion Finance Pty Ltd v Su (Appeal) [2018] ACAT 1 [12] to [14], [64] to [68].",
+   "open": {
+    "moves": "Whether a court or tribunal can extend this: not read."
+   }
+  },
+  "act-conciliation-5000": {
+   "place": "act",
+   "kind": "money limit",
+   "what": "Complaints the Commissioner for Fair Trading can conciliate",
+   "who": "the Commissioner",
+   "force": "can",
+   "period": "$5,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "act-acl-1992",
+   "section": "34A",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 6,
+     "says": [
+      "The Fair Trading Commissioner may choose to conciliate a complaint of $5,000 or less"
+     ]
+    }
+   ]
+  },
+  "act-civil-caps": {
+   "place": "act",
+   "kind": "money limit",
+   "what": "The most ACAT and the Magistrates Court can hear",
+   "who": "ACAT and the court",
+   "force": "can",
+   "period": "$25,000 or $250,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "act-acat-2008",
+   "section": "18 to 21; Magistrates Court Act 1930 s 257",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "ACAT hears claims of $25,000 or less",
+      "Larger claims go to the Magistrates Court, up to $250,000"
+     ]
+    }
+   ],
+   "note": "Interest is not counted. A person owed more can give up the excess (s 20), or the parties can agree to more (s 21)."
+  },
+  "act-money-fees": {
+   "place": "act",
+   "kind": "fee",
+   "what": "The lowest ACAT fee for a civil dispute",
+   "who": "you",
+   "force": "must",
+   "period": "$93",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "act-acat-2008",
+   "section": "Court Procedures (Fees) Determination 2026 (DI2026-112) item 1000",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "ACAT's fees start at $93"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01",
+   "note": "A claim of $3,000 or less, for a person, from 1 July 2026."
+  },
+  "act-acat-response-21": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Answering a civil dispute at ACAT",
+   "who": "the other side",
+   "force": "must",
+   "period": "21 days",
+   "starts": "From when the application is served.",
+   "moves": null,
+   "if_late": "ACAT can decide the application without them (ACT Civil and Administrative Tribunal Act 2008 s 47A(2)).",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "act-acat-rules-2024",
+   "section": "107(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 8,
+     "says": [
+      "The other side must respond by the date in ACAT's letter, usually 21 days"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether ACAT can allow a late response: not read."
+   }
+  },
+  "act-enforce-7": {
+   "place": "act",
+   "kind": "gate",
+   "what": "Waiting before you enforce an ACAT order",
+   "who": "you",
+   "force": "must",
+   "period": "7 days",
+   "starts": "From when the order and the notice are served.",
+   "moves": "n/a: a minimum wait, not a deadline",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "act-cpr-2006",
+   "section": "2015; ACT Civil and Administrative Tribunal Act 2008 ss 69A, 71",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "You then serve the order and a set notice on the other side, and wait 7 days"
+     ]
+    }
+   ]
+  },
+  "act-enforce-leave": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Enforcing an order without permission",
+   "who": "you",
+   "force": "can",
+   "period": "6 years",
+   "starts": "From the order.",
+   "moves": "Yes: with the court's leave.",
+   "if_late": "You need the court's leave to start enforcement.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "act-cpr-2006",
+   "section": "2012(1)(a)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 9,
+     "says": [
+      "After 6 years you need the court's permission"
+     ]
+    }
+   ]
+  },
+  "nt-debt-limitation": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "Starting a claim about a debt or an agreement",
+   "who": "you",
+   "force": "must",
+   "period": "3 years",
+   "starts": "When the cause of action first accrues (s 12(1)).",
+   "moves": "On limited grounds, by 'a court' (s 44(1)). Not to be relied on.",
+   "if_late": "The Act says the action cannot be brought once the period has ended.",
+   "review": "n/a: a limitation period, not a decision",
+   "law": "nt-limitation-1981",
+   "section": "4(1), 12(1)(a), 41, 44; Interpretation Act 1978 s 17",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 4,
+     "says": [
+      "3 years, not 6, to start a claim about a debt or an agreement, at NTCAT or in court",
+      "pays part of it, the time can start again",
+      "if that happens before the 3 years end"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "says": [
+      "3 years to start a claim, at NTCAT or in court"
+     ]
+    }
+   ],
+   "note": "'Court' includes a tribunal (Interpretation Act 1978 s 17). No NTCAT decision applying the 3 years was found."
+  },
+  "nt-demand-28-14": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "How long the NT Government suggests giving",
+   "who": "the other side",
+   "force": "n/a",
+   "period": "28 days, or 14 days for faulty goods or services",
+   "starts": "n/a: an estimate or a suggestion, not a time limit on you",
+   "moves": "n/a: an estimate or a suggestion, not a time limit on you",
+   "if_late": "n/a: an estimate or a suggestion, not a time limit on you",
+   "review": "n/a: an estimate or a suggestion, not a time limit on you",
+   "law": "nt-small-claims-2016",
+   "section": "n/a: NT Government guidance, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 6,
+     "says": [
+      "It calls 28 days a reasonable time to pay a debt, and suggests 14 days for faulty goods or services"
+     ]
+    }
+   ],
+   "note": "The page was last modified in 2017 and still describes the old Local Court process."
+  },
+  "nt-conciliation-75": {
+   "place": "nt",
+   "kind": "money limit",
+   "what": "Free conciliation by NT Consumer Affairs",
+   "who": "you",
+   "force": "can",
+   "period": "$75",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nt-caft-1990",
+   "section": "n/a: NT Consumer Affairs' request page, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 6,
+     "says": [
+      "NT Consumer Affairs offers free conciliation for goods or services worth more than $75"
+     ]
+    }
+   ]
+  },
+  "nt-civil-caps": {
+   "place": "nt",
+   "kind": "money limit",
+   "what": "The most NTCAT and the Local Court can hear",
+   "who": "NTCAT and the court",
+   "force": "can",
+   "period": "$25,000 or $250,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nt-small-claims-2016",
+   "section": "5, 6; Local Court Act 2015 s 12",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "NTCAT hears small claims of $25,000 or less",
+      "Larger claims go to the Local Court, up to $250,000"
+     ]
+    }
+   ],
+   "note": "Costs and interest are not counted (s 5(2))."
+  },
+  "nt-money-fees": {
+   "place": "nt",
+   "kind": "fee",
+   "what": "The lowest NTCAT fee for a small claim",
+   "who": "you",
+   "force": "must",
+   "period": "$129",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nt-ntcat-act-2014",
+   "section": "Northern Territory Civil and Administrative Tribunal Regulations 2014",
+   "basis": "regulator",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "step": 7,
+     "says": [
+      "NTCAT's fees start at $129"
+     ]
+    }
+   ],
+   "changes_on": "2027-07-01",
+   "note": "NTCAT's fee sheet from 1 July 2026: a claim under $2,000, for a person."
+  },
+  "cth-foi-internal-30": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "Asking the agency for an internal review",
+   "who": "you",
+   "force": "must",
+   "period": "30 days",
+   "starts": "The day after the decision is notified to you (s 54B(1)(a)).",
+   "moves": "Yes: the agency can allow longer, even after the time has ended (s 54B(1), (2)).",
+   "if_late": "Out of time unless the agency allows longer.",
+   "review": "n/a: this is a review step",
+   "law": "cth-foi-1982",
+   "section": "54B(1), (2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Internal review: 30 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask the agency within 30 days"
+     ]
+    }
+   ],
+   "note": "A different end date can apply where access was given late or in the wrong form (s 54B(1)(b))."
+  },
+  "cth-foi-internal-decide-30": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "How long the agency has to decide an internal review",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 days",
+   "starts": "The day after the agency receives the application (s 54C(3)).",
+   "moves": "Yes: the Information Commissioner can allow the agency longer (s 54D(3), (4)).",
+   "if_late": "The agency is taken to have confirmed its first decision (s 54D(2)).",
+   "review": "Yes: Information Commissioner review.",
+   "law": "cth-foi-1982",
+   "section": "54C(3), 54D",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "It must decide within 30 days"
+     ]
+    }
+   ]
+  },
+  "cth-foi-ic-60": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "Applying for Information Commissioner review",
+   "who": "you",
+   "force": "must",
+   "period": "60 days",
+   "starts": "The day after notice of the decision is given (s 54S(1)).",
+   "moves": "Yes: the Information Commissioner can extend it if that is reasonable in all the circumstances, even after it has ended (s 54T).",
+   "if_late": "Ask for an extension under s 54T.",
+   "review": "n/a: this is a review step",
+   "law": "cth-foi-1982",
+   "section": "54S(1), 54T",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "OAIC review: 60 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "within 60 days of the decision"
+     ]
+    }
+   ]
+  },
+  "cth-foi-ic-third-party-30": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "A third party objecting to release, at the Information Commissioner",
+   "who": "a third party",
+   "force": "must",
+   "period": "30 days",
+   "starts": "The day after notice is given to the third party (s 54S(2)).",
+   "moves": "Yes: as for other applications (s 54T).",
+   "if_late": "Ask for an extension under s 54T.",
+   "review": "n/a: this is a review step",
+   "law": "cth-foi-1982",
+   "section": "54S(2), 54T",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "30 days if you are a third party objecting to release"
+     ]
+    }
+   ]
+  },
+  "cth-foi-ic-average": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "How long an Information Commissioner review took on average",
+   "who": "the Information Commissioner",
+   "force": "n/a",
+   "period": "7 months",
+   "starts": "n/a: an estimate or a suggestion, not a time limit on you",
+   "moves": "n/a: an estimate or a suggestion, not a time limit on you",
+   "if_late": "n/a: an estimate or a suggestion, not a time limit on you",
+   "review": "n/a: an estimate or a suggestion, not a time limit on you",
+   "law": "cth-foi-1982",
+   "section": "n/a: an average the OAIC published, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 5,
+     "says": [
+      "IC reviews took 7 months on average in 2025–26"
+     ]
+    }
+   ],
+   "note": "OAIC media release of 22 October 2026: 13.5 months in 2024-25, 7 months in 2025-26. It will be out of date each October."
+  },
+  "cth-foi-art-28": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "Applying to the Administrative Review Tribunal after an Information Commissioner review",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From being given written notice of the decision, or the statement of reasons if there is one (Rules s 5(3), (4), read 20 December 2026).",
+   "moves": "Yes: the ART can extend it if that is reasonable in all the circumstances, even after it has ended (ART Act s 19).",
+   "if_late": "Apply to the ART for an extension.",
+   "review": "n/a: this is a review step",
+   "law": "cth-foi-1982",
+   "section": "57A; Administrative Review Tribunal Act 2024 ss 18, 19; Administrative Review Tribunal Rules 2024 s 5",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "Administrative Review Tribunal (ART) within 28 days of the OAIC's decision"
+     ]
+    }
+   ],
+   "note": "A different start applies if the Commissioner declines to review because the ART is the better place (ss 54W(b), 57A(2))."
+  },
+  "vic-foi-ovic-28": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Applying to OVIC for a review",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "The day after written notice of the decision is given (s 49B(1)).",
+   "moves": "Only if the delay came from something the agency or Minister did or did not do (s 49B(3)).",
+   "if_late": "Out of time unless OVIC accepts it. VCAT cannot review that choice (OVIC guideline 1.4).",
+   "review": "n/a: this is a review step",
+   "law": "vic-foi-1982",
+   "section": "49B(1), (3)",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "OVIC review: 28 days from receiving the decision"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "Apply to OVIC in writing within 28 days of receiving the decision"
+     ]
+    }
+   ],
+   "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115). 70 days for some health information (s 49B(2))."
+  },
+  "vic-foi-ovic-decide-30": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "How long OVIC has to finish a review",
+   "who": "OVIC",
+   "force": "must",
+   "period": "30 days",
+   "starts": "From when OVIC gets the application.",
+   "moves": "Yes, if you agree. OVIC asks every applicant to agree to 120 days.",
+   "if_late": "You can apply to VCAT. If you do not, OVIC keeps working on it.",
+   "review": "Yes: VCAT.",
+   "law": "vic-foi-1982",
+   "section": "49J",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 5,
+     "says": [
+      "OVIC has 30 days, but usually asks you to agree to 120",
+      "If it runs out of time, you can go to VCAT"
+     ]
+    }
+   ],
+   "note": "Read on OVIC's page about FOI reviews. The section was not read."
+  },
+  "vic-foi-vcat-60": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Applying to VCAT after OVIC's review",
+   "who": "you",
+   "force": "must",
+   "period": "60 days",
+   "starts": "From the day written notice of OVIC's decision is given (s 52(5)).",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: this is a review step",
+   "law": "vic-foi-1982",
+   "section": "52(1), (5)",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "VCAT within 60 days of OVIC's decision"
+     ]
+    }
+   ],
+   "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115).",
+   "open": {
+    "moves": "Whether VCAT can extend the 60 days (VCAT Act 1998 s 126): not read for this.",
+    "if_late": "What happens to a late application: not read."
+   }
+  },
+  "vic-foi-vcat-override": {
+   "place": "vic",
+   "kind": "gate",
+   "what": "VCAT's power to release an exempt document",
+   "who": "VCAT",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-foi-1982",
+   "section": "50(4)",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "VCAT can also release a document that is exempt, if it decides the public interest requires it",
+      "That is a high bar",
+      "This power does not cover some documents, including Cabinet documents and other people’s personal information"
+     ]
+    }
+   ],
+   "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115). GPT reported reading the same words in the authorised Version 115 on 26 December 2026. Not yet read there directly, because the site refuses automated reading: read it before the next Zenodo deposit. The public interest must require release. It is not enough that release would be in the public interest (guideline 1.69). In Osland v Secretary to the Department of Justice [2010] HCA 24 [14], French CJ, Gummow and Bell JJ said 'requires' points to a high-threshold public interest and that the power is not limited to exceptional circumstances. VCAT dealt with s 50(4) in Kirkham v Office of the Victorian Information Commissioner [2025] VCAT 1031 and Marke v Victoria Police [2025] VCAT 742 (seen in case notes, not read in full).",
+   "evidence": {
+    "section": "OVIC's FOI Guidelines on section 50 (lk-0046), which quote s 50(4), read 26 December 2026. High Court judgment read the same day."
+   },
+   "exceptions": [
+    "In s 50(4) itself: a document referred to in s 28 (Cabinet documents)",
+    "In s 50(4) itself: a document referred to in s 29A (documents affecting national security, defence or international relations)",
+    "In s 50(4) itself: a document referred to in s 31(3) (documents created by the Bureau of Criminal Intelligence or Victoria Police's Intelligence and Covert Support Command)",
+    "In s 50(4) itself: a document referred to in s 31A (documents relating to IBAC)",
+    "In s 50(4) itself: a document referred to in s 33 (documents affecting personal privacy)",
+    "OVIC guideline 1.60: a decision under s 25A(1), refusing a request because the work would divert too much of the agency's resources",
+    "OVIC guideline 1.61: a decision under s 25A(5), refusing a request because every document asked for would be exempt"
+   ]
+  },
+  "vic-foi-vcat-deemed": {
+   "place": "vic",
+   "kind": "no step",
+   "what": "No time limit while there is still no decision",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-foi-1982",
+   "section": "52, 53",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [
+      "You can apply straight to VCAT, with no time limit until a decision arrives"
+     ]
+    }
+   ],
+   "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115)."
+  },
+  "nsw-gipa-internal-review-fee": {
+   "place": "nsw",
+   "kind": "fee",
+   "what": "The fee for an internal review",
+   "who": "you",
+   "force": "must",
+   "period": "$40",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-gipa-2009",
+   "section": "85(1), (2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "$40 fee, but none for a deemed refusal"
+     ]
+    }
+   ],
+   "note": "Set in the Act, not each year. The agency can waive or reduce it (s 127, as the note to s 85 says). Read on 21 December 2026 and again on 26 December 2026 in the version of 28 November 2023: the same."
+  },
+  "qld-rti-internal-20": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Asking the agency for an internal review",
+   "who": "you",
+   "force": "must",
+   "period": "20 business days",
+   "starts": "The date of the written notice of the decision, not the day you got it.",
+   "moves": "Yes: the agency or Minister can allow longer, before or after the time ends.",
+   "if_late": "Out of time unless the agency allows longer.",
+   "review": "n/a: this is a review step",
+   "law": "qld-rti-2009",
+   "section": "82",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "20 business days from the date on the decision, not the day you got it"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask within 20 business days"
+     ]
+    }
+   ]
+  },
+  "qld-rti-internal-decide-20": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "How long the agency has to decide an internal review",
+   "who": "the agency",
+   "force": "must",
+   "period": "20 business days",
+   "starts": "The day the application meets s 82.",
+   "moves": "Yes: 5 more business days if the only address given is postal, 10 more to consult someone else, and longer if the agency asks before the time ends.",
+   "if_late": "The agency is taken to have confirmed the first decision.",
+   "review": "Yes: OIC external review.",
+   "law": "qld-rti-2009",
+   "section": "82A, 83(2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "The agency has 20 business days to decide"
+     ]
+    }
+   ],
+   "note": "'If an internal review is not decided in time, the original decision stands and you can go to the OIC' rests on s 83(2)."
+  },
+  "qld-rti-external-20": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Applying to the OIC for external review",
+   "who": "you",
+   "force": "must",
+   "period": "20 business days",
+   "starts": "The date of the written notice of the decision.",
+   "moves": "Yes: the Information Commissioner can allow longer.",
+   "if_late": "Out of time unless the Commissioner allows longer.",
+   "review": "n/a: this is a review step",
+   "law": "qld-rti-2009",
+   "section": "88",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "OIC external review within 20 business days"
+     ]
+    }
+   ]
+  },
+  "qld-rti-qcat-20": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Appealing to QCAT on a question of law",
+   "who": "you",
+   "force": "must",
+   "period": "20 business days",
+   "starts": "The day after the date of the decision.",
+   "moves": "Yes: the appeal tribunal can order otherwise.",
+   "if_late": "Out of time unless the appeal tribunal orders otherwise.",
+   "review": "n/a: this is a review step",
+   "law": "qld-rti-2009",
+   "section": "119",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "QCAT appeal, on a question of law only, within 20 business days"
+     ]
+    }
+   ]
+  },
+  "wa-foi-internal-30": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Asking the agency for an internal review",
+   "who": "you",
+   "force": "must",
+   "period": "30 days",
+   "starts": "From being given written notice of the decision.",
+   "moves": "Yes: the principal officer can allow a late application from the person who asked for the documents (s 40(3)).",
+   "if_late": "Out of time unless the agency allows it.",
+   "review": "n/a: this is a review step",
+   "law": "wa-foi-1992",
+   "section": "40(2), (3)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Internal review: 30 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask within 30 days"
+     ]
+    }
+   ]
+  },
+  "wa-foi-internal-decide-15": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "How long the agency has to decide an internal review",
+   "who": "the agency",
+   "force": "must",
+   "period": "15 days",
+   "starts": "From when the application is lodged.",
+   "moves": "Yes: a longer time agreed with the person who asked for the documents.",
+   "if_late": "The agency is taken to have confirmed its first decision.",
+   "review": "Yes: a complaint to the Information Commissioner.",
+   "law": "wa-foi-1992",
+   "section": "43(2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "The agency must decide within 15 days"
+     ]
+    }
+   ]
+  },
+  "wa-foi-commissioner-60-30": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Complaining to the Information Commissioner",
+   "who": "you",
+   "force": "must",
+   "period": "60 days, or 30 days for a third party",
+   "starts": "From being given written notice of the decision.",
+   "moves": "Yes: the Commissioner can allow a late complaint (s 66(4)).",
+   "if_late": "Out of time unless the Commissioner allows it.",
+   "review": "Yes: the Supreme Court, on a question of law only.",
+   "law": "wa-foi-1992",
+   "section": "66(2) to (6)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Then the Information Commissioner: 60 days, or 30 days if you are objecting to the release of your information"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "Information Commissioner within 60 days of the internal review decision, or 30 days if you are objecting to the release of your information"
+     ]
+    }
+   ],
+   "note": "Internal review normally comes first (s 66(5), (6))."
+  },
+  "sa-foi-deemed-30": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "No decision on the first application",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 days",
+   "starts": "From when the agency receives the application.",
+   "moves": "The principal officer can extend it in some cases (s 14A).",
+   "if_late": "The agency is taken to have refused.",
+   "review": "Yes: internal review.",
+   "law": "sa-foi-1991",
+   "section": "19(2)(b)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [
+      "No decision within 30 days counts as a refusal"
+     ]
+    }
+   ]
+  },
+  "sa-foi-internal-30": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Asking the agency for an internal review",
+   "who": "you",
+   "force": "must",
+   "period": "30 days",
+   "starts": "The day after notice of the decision is given.",
+   "moves": "Yes: the principal officer can allow longer.",
+   "if_late": "Out of time unless the agency allows longer.",
+   "review": "n/a: this is a review step",
+   "law": "sa-foi-1991",
+   "section": "29(2)(e)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Internal review: 30 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask within 30 days"
+     ]
+    }
+   ]
+  },
+  "sa-foi-internal-decide-14": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "How long the agency has to decide an internal review",
+   "who": "the agency",
+   "force": "must",
+   "period": "14 days",
+   "starts": "From when the agency receives the application.",
+   "moves": "Silent: s 29 gives no power to extend.",
+   "if_late": "The agency is taken to have confirmed its first decision.",
+   "review": "Yes: Ombudsman SA or SACAT.",
+   "law": "sa-foi-1991",
+   "section": "29(5)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "The agency decides within 14 days"
+     ]
+    }
+   ],
+   "other_law": {
+    "moves": "n/a: s 29(5) itself says what happens when the 14 days end."
+   }
+  },
+  "sa-foi-external-30": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Applying to Ombudsman SA or SACAT",
+   "who": "you",
+   "force": "must",
+   "period": "30 days",
+   "starts": "From notice of the internal review decision, or of the Ombudsman’s decision for SACAT. Where there was no internal review, 30 days after the date of the decision for the Ombudsman (s 39(3)(b)).",
+   "moves": "The Ombudsman can extend it (s 39(4)). Section 40 gives SACAT no power to extend, and the SACAT Act was not read for this.",
+   "if_late": "Ask the Ombudsman for more time.",
+   "review": "n/a: this is a review step",
+   "law": "sa-foi-1991",
+   "section": "39(3), (4); 40(3), (4)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Then Ombudsman SA or SACAT: 30 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 2,
+     "says": [
+      "Missed the 30 days? Contact Ombudsman SA straight away"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "Ombudsman SA within 30 days",
+      "Or go straight to SACAT within 30 days",
+      "If you choose SACAT, you cannot go to Ombudsman SA afterwards"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "SACAT, within 30 days of Ombudsman SA's decision"
+     ]
+    }
+   ],
+   "note": "Starting at SACAT bars a later application to the Ombudsman (s 40(4))."
+  },
+  "sa-foi-ombudsman-aim": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "How long Ombudsman SA aims to take",
+   "who": "Ombudsman SA",
+   "force": "n/a",
+   "period": "4 months",
+   "starts": "n/a: an estimate or a suggestion, not a time limit on you",
+   "moves": "n/a: an estimate or a suggestion, not a time limit on you",
+   "if_late": "n/a: an estimate or a suggestion, not a time limit on you",
+   "review": "n/a: an estimate or a suggestion, not a time limit on you",
+   "law": "sa-foi-1991",
+   "section": "n/a: the Ombudsman's own aim, not a section",
+   "basis": "regulator",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 5,
+     "says": [
+      "Ombudsman SA aims to decide within 4 months"
+     ]
+    }
+   ]
+  },
+  "tas-rti-internal-20": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Asking the authority for an internal review",
+   "who": "you",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "The day after notice of the decision is given.",
+   "moves": "Silent: s 43 gives no power to accept a late application.",
+   "if_late": "Silent: s 43 does not say what happens to a late application.",
+   "review": "n/a: this is a review step",
+   "law": "tas-rti-2009",
+   "section": "43(1)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Internal review: 20 working days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask within 20 working days"
+     ]
+    }
+   ],
+   "note": "10 working days for someone objecting to the release of information about them (s 43).",
+   "other_law": {
+    "moves": "Whether another provision or the Ombudsman’s guidelines allow a late application: not read.",
+    "if_late": "The same question."
+   }
+  },
+  "tas-rti-internal-not-available": {
+   "place": "tas",
+   "kind": "gate",
+   "what": "Decisions that cannot be internally reviewed",
+   "who": "you",
+   "force": "n/a",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-rti-2009",
+   "section": "43(1), 45(1)(a), (ab)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Not available if you applied to a minister, or if the agency head decided",
+      "Then go straight to the Ombudsman"
+     ]
+    }
+   ],
+   "note": "Internal review is only for a decision made by a delegated officer (s 43(1)). A decision by a Minister or principal officer, or on an application made to a Minister, goes straight to the Ombudsman (s 45(1)(a), (ab)). Until Alpha 0.1.3 the guide did not say so."
+  },
+  "tas-rti-direct-routes": {
+   "place": "tas",
+   "kind": "gate",
+   "what": "Going to the Ombudsman without an internal review",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-rti-2009",
+   "section": "45(1)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "You can skip internal review if you are told the information does not exist or is not held",
+      "You can also skip it if you have good reason to think the search missed something"
+     ],
+     "card": [
+      "Time run out with no decision? Ask the Ombudsman for external review"
+     ]
+    }
+   ],
+   "note": "Each paragraph of s 45(1) is a separate ground, joined by or. (a) and (ab) are in step 3 (tas-rti-internal-not-available). (b), (d) and (e) are in step 4. (f) is on the card for no decision. (c) is recorded here only: it is not on the page. Where notice of a decision was given, the time limit is 20 working days from receiving it (s 45(3)).",
+   "grounds": [
+    "(a) a Minister or principal officer decided, so internal review is not available",
+    "(ab) the application was made to a Minister, and notice of the decision had to be given under s 22",
+    "(b) the decision was that the information did not exist on the day the application was made",
+    "(c) access was given in a form other than the one asked for, unless that form would breach copyright",
+    "(d) the decision was that the Minister or public authority does not have the information",
+    "(e) the applicant believes, on reasonable grounds, that the search was not sufficient",
+    "(f) no notice of a decision was received and the time in s 15 has passed"
+   ]
+  },
+  "tas-rti-internal-asap": {
+   "place": "tas",
+   "kind": "no step",
+   "what": "The authority must decide an internal review as soon as practicable, with no fixed number of days",
+   "who": "the authority",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-rti-2009",
+   "section": "43(4)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "all",
+     "says": [
+      "an internal review must be decided within 20 working days",
+      "the Act sets no number of days"
+     ]
+    }
+   ],
+   "note": "Two official sources differ. The Act gives no number of days. The Ombudsman's questions page (updated 8 October 2026) says a decision must be made within 20 working days. The guide gives neither, only what both agree on (tas-rti-no-answer-15). See the source conflict sc-0002."
+  },
+  "tas-rti-no-answer-15": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Going to the Ombudsman when there is no internal review decision",
+   "who": "you",
+   "force": "can",
+   "period": "15 working days",
+   "starts": "From when you applied for the internal review.",
+   "moves": "n/a: this is when you may go to the Ombudsman, not a deadline",
+   "if_late": "The 20 working days to apply to the Ombudsman run from then (s 44(2)). See tas-rti-ombudsman-20.",
+   "review": "n/a: this is a review step",
+   "law": "tas-rti-2009",
+   "section": "44(1)(b)(ii)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "No decision after 15 working days? Go to step 4"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "No internal review decision after 15 working days? You can go to the Ombudsman"
+     ]
+    }
+   ],
+   "note": "The Ombudsman's questions page gives the same 15 working days."
+  },
+  "tas-rti-ombudsman-20": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Applying to the Ombudsman",
+   "who": "you",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "From being told the internal review result, or from when 15 working days pass without one (s 44(1)(b), (2)). Where internal review is not available, from getting notice of the decision (s 45(3)).",
+   "moves": "Silent: ss 44 and 45 give no power to accept a late application.",
+   "if_late": "Silent: ss 44 and 45 do not say what happens to a late application.",
+   "review": "No tribunal step after the Ombudsman.",
+   "law": "tas-rti-2009",
+   "section": "44(1)(b), (2); 45(3)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Then the Ombudsman: 20 working days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "Ombudsman within 20 working days of getting the decision",
+      "you have 20 working days from then"
+     ]
+    }
+   ],
+   "note": "In Tasmania a missed internal review does not count as a decision, so nothing arrives to tell you the 20 working days have started. Everywhere else in this guide with internal review, a missed one counts as a decision: FOI Act 1982 (Cth) s 54D(2), GIPA Act 2009 (NSW) s 86(5), RTI Act 2009 (Qld) s 83(2), FOI Act 1992 (WA) s 43(2), FOI Act 1991 (SA) s 29(5), Information Act 2002 (NT) s 40(2). Section 44(2) says 'an event', so a late decision may start a new 20 working days. The guide does not rely on that.",
+   "other_law": {
+    "moves": "Whether the Ombudsman Act 1978 (Tas) allows a late application: not read.",
+    "if_late": "The same question."
+   }
+  },
+  "act-foi-ombudsman-20": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Applying for Ombudsman review",
+   "who": "you",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "For most decisions, the day after the decision is published in the disclosure log. For your own personal information, the day after you are given the decision. For a deemed refusal, the day after it is taken to have been made.",
+   "moves": "Yes: the Ombudsman can allow longer, even after the time has ended (s 74(1)(b); Legislation Act s 151C).",
+   "if_late": "Ask the Ombudsman to allow longer.",
+   "review": "n/a: this is a review step",
+   "law": "act-foi-2016",
+   "section": "74(1)(a), (b)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Ombudsman review: 20 working days",
+      "For most decisions, count from the day the decision is published in the agency's disclosure log",
+      "For your own personal information, count from the day you get the decision"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 2,
+     "says": [
+      "The Ombudsman can allow more time, even after the 20 working days have passed"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "ACT Ombudsman within 20 working days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "all",
+     "says": [
+      "the time to apply to the Ombudsman now says 20 working days"
+     ]
+    }
+   ]
+  },
+  "act-foi-ombudsman-decide-30": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "How long the Ombudsman has to decide",
+   "who": "the Ombudsman",
+   "force": "must",
+   "period": "30 working days",
+   "starts": "The day the application is made, or later after a pause (ss 80A, 81) or a date in a s 79 notice.",
+   "moves": "A pause for mediation can add up to 30 working days (s 81(2)(c)).",
+   "if_late": null,
+   "review": "Yes: ACAT (s 84).",
+   "law": "act-foi-2016",
+   "section": "82(3)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 5,
+     "says": [
+      "The Act gives the Ombudsman 30 working days",
+      "The clock starts when you apply, or later if the review is paused to try to settle it or the Ombudsman sets a later date in writing"
+     ]
+    }
+   ],
+   "open": {
+    "if_late": "What happens if the Ombudsman does not decide in time: section 82 as read does not say."
+   }
+  },
+  "act-foi-acat-20": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Applying to ACAT after the Ombudsman",
+   "who": "you",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "The day after the Ombudsman's decision is published.",
+   "moves": "Yes: ACAT can allow longer, even after the time has ended (s 84(2)(b)).",
+   "if_late": "Ask ACAT to allow longer.",
+   "review": "n/a: this is a review step",
+   "law": "act-foi-2016",
+   "section": "84(2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "ACAT within 20 working days after the Ombudsman's decision is published"
+     ]
+    }
+   ]
+  },
+  "nt-foi-internal-30": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "Asking the organisation for an internal review",
+   "who": "you",
+   "force": "should",
+   "period": "30 days",
+   "starts": "From being told of the decision.",
+   "moves": "In effect: the organisation may refuse a late application, but does not have to (s 39(2)).",
+   "if_late": "If it refuses, the first decision is taken to be confirmed (s 39(2)).",
+   "review": "Yes: a complaint to the Information Commissioner.",
+   "law": "nt-info-2002",
+   "section": "38, 39(2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Internal review: 30 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "Ask within 30 days"
+     ]
+    }
+   ]
+  },
+  "nt-foi-internal-decide-30": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "How long the organisation has to decide an internal review",
+   "who": "the organisation",
+   "force": "must",
+   "period": "30 days",
+   "starts": "From when it receives the application.",
+   "moves": "Silent: ss 39 and 40 give no power to extend. It can send the application to the Commissioner instead (s 39A).",
+   "if_late": "It is taken to have confirmed the first decision (s 40(2)).",
+   "review": "Yes: a complaint to the Information Commissioner.",
+   "law": "nt-info-2002",
+   "section": "39(1), 40(2)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 3,
+     "says": [
+      "The organisation has 30 days to decide"
+     ]
+    }
+   ],
+   "other_law": {
+    "moves": "n/a: s 40(2) itself says what happens when the 30 days end."
+   }
+  },
+  "nt-foi-complaint-90": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "Complaining to the Information Commissioner after an internal review",
+   "who": "you",
+   "force": "should",
+   "period": "90 days",
+   "starts": "From being told of the internal review decision.",
+   "moves": "In effect: the Commissioner may reject a late complaint, but does not have to (s 106(3)(a)).",
+   "if_late": "The Commissioner may reject it.",
+   "review": "If mediation does not settle it: NTCAT (nt-ntcat-referral).",
+   "law": "nt-info-2002",
+   "section": "41, 103, 106(3)(a)",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 1,
+     "says": [
+      "Then a complaint to the Information Commissioner: 90 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "Complain to the Information Commissioner within 90 days of the internal review decision"
+     ]
+    }
+   ]
+  },
+  "nt-foi-supreme-60": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "Appealing to the Supreme Court on a question of law",
+   "who": "you",
+   "force": "must",
+   "period": "60 days",
+   "starts": "From the decision.",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: this is the appeal",
+   "law": "nt-info-2002",
+   "section": "129",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "you can appeal to the Supreme Court only on a question of law, within 60 days"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether the Supreme Court can extend the 60 days: not recorded when s 129 was read.",
+    "if_late": "What happens to a late appeal: not recorded when s 129 was read."
+   }
   }
  }
 }

@@ -1533,7 +1533,9 @@
    "pages": [
     "pathways/challenging-an-foi-decision/index.html"
    ],
-   "rules": [],
+   "rules": [
+    "vic-foi-vcat-override"
+   ],
    "role": "apply",
    "risk": "high",
    "role_set_by": "keywords",
@@ -1542,12 +1544,23 @@
    "title_read": "2026-12-22",
    "title_read_by": "browser",
    "substantive": {
-    "status": "unverified",
-    "last_verified": null,
-    "method": null,
-    "note": null
+    "status": "verified",
+    "last_verified": "2026-12-26",
+    "method": "read through the page reader",
+    "note": "Quotes s 50(4) and explains it at paragraphs 1.60 to 1.75. The page shows no date. The Act itself (authorised Version 115) has not been read directly, because its site refuses automated reading."
    },
-   "published": null
+   "published": null,
+   "supports": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "vic",
+     "claim": "VCAT can release a document that is exempt, if it decides the public interest requires it. The complete exceptions are: documents referred to in s 28 (Cabinet documents), s 29A (national security, defence or international relations), s 31(3) (documents created by the Bureau of Criminal Intelligence or Victoria Police's Intelligence and Covert Support Command), s 31A (documents relating to IBAC) and s 33 (personal privacy), all named in s 50(4) itself; and decisions under s 25A(1) and s 25A(5), which the guideline adds.",
+     "quote": "the public interest requires that access to the document should be granted",
+     "read": "2026-12-26",
+     "read_by": "page reader",
+     "note": "The guide names two of the exceptions, Cabinet documents and other people's personal information, and says there are others. It links to this page for the rest. The full list is also in rules.json under vic-foi-vcat-override. What s 31(3) covers was read on OVIC's section 31 page the same day."
+    }
+   ]
   },
   "lk-0047": {
    "title": "FOI Guidelines: Section 52",
@@ -12009,6 +12022,21 @@
     "reply": null,
     "record": "Google Drive, 0710 GlassCase-Private: '2026-12-22 QCAT enquiry - phone attendance timeframes (LightKey)', with screenshots of the form and the confirmation"
    }
+  },
+  "sc-0002": {
+   "proposition": "How long a Tasmanian public authority has to decide an internal review of a right to information decision",
+   "sources": {
+    "lk-0099": "the principal officer must decide as soon as practicable, with no number of days (s 43(4)). You can apply to the Ombudsman once 15 working days have passed (s 44(1)(b)(ii)). Authorised version dated 12 October 2026",
+    "lk-0143": "must be made within 20 working days of the request; you can seek external review if there is no decision after 15 working days (page last updated 8 October 2026)"
+   },
+   "found": "2026-12-26",
+   "found_by": "reading every limit in the guide against its Act for rules.json",
+   "status": "open",
+   "lightkey_follows": "Neither figure. The guide gives only what both sources say: after 15 working days with no decision, you can go to the Ombudsman. It adds what s 44(2) says about when the 20 working days to apply start.",
+   "law": "Right to Information Act 2009 (Tas) ss 43(4), 43(5), 44(1)(b)(ii), 44(2).",
+   "likely_explanation": "Not established. Section 43(5) says a review decision is given in the same manner as the original decision, and section 15(1) gives 20 working days for an original decision. The Ombudsman's page may read the two together.",
+   "contacted": false,
+   "note": "Until Alpha 0.1.3 the guide gave the Ombudsman's 20 working days as a rule, with no source named. Both pages read through the page reader on 26 December 2026."
   }
  }
 }
