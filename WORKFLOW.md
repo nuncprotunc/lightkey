@@ -342,6 +342,8 @@ The accessibility statement on the legal page is a claim about the site as teste
 - A use can name the `step` its words are in. Words on the regulator card go in `card`. `evidence` records the source field by field when one rule rests on more than one instrument (an Act for the right, tribunal rules for the time).
 - `laws` records what kind of instrument each source is. A regulator's practice (a usual 30 days) is not a section of an Act: leave the pinpoint to what the Act says and say so in the note.
 - To change a rule: read the section in the Act, change the entry and its `checked` date, change every page in `used`, then run the check.
+- GitHub runs both scripts on every pull request and every push to `main` (`.github/workflows/checks.yml`), so a figure changed by accident stops the merge. Added 26 December 2026. Until then they ran only when someone remembered to.
+- `kind` is one of `time limit`, `money limit`, `fee`, `gate` or `no step`. A money limit is the most (or least) a claim can be. A fee is an amount someone pays. A fee that is set again each year carries `changes_on`, the date it is due to change, so the check asks for it to be reread 30 days before.
 - `covers` lists the pages whose time and money limits are all in the register. `not_yet` lists the pages still to do.
 - Readers never see this file. It changes no page and no PDF.
 
