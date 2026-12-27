@@ -11997,6 +11997,42 @@
     "note": "Rules 332.2(1) to (4), 332.3 and 334.1(1) read in the consolidation current to 15 September 2026. They match the page."
    },
    "published": null
+  },
+  "lk-0352": {
+   "title": "Guardianship decisions",
+   "publisher": "SACAT",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/types-of-sacat-decisions-that-can-be-reviewed/guardianship-decisions",
+   "urls": [
+    {
+     "url": "https://sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/types-of-sacat-decisions-that-can-be-reviewed/guardianship-decisions",
+     "from": "2026-12-27",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "sa-sacat-review-1-month",
+    "sa-sacat-termination-2"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 27 December 2026",
+   "cohort": null,
+   "first_observed": "2026-12-27",
+   "title_read": "2026-12-27",
+   "title_read_by": "search result",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
   }
  },
  "conflicts": {

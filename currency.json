@@ -21,7 +21,13 @@
    "laws_from": "sources"
   },
   "pathways/going-to-a-tribunal/index.html": {
-   "laws_from": "sources"
+   "laws_from": "sources",
+   "laws": {
+    "wa": [
+     "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html"
+    ]
+   },
+   "laws_why": "The 7 days to appeal a WA rental bond decision come from this Act, not from the State Administrative Tribunal Act 2004 in the page’s Sources."
   },
   "pathways/after-a-data-breach/index.html": {
    "laws_from": "sources",
