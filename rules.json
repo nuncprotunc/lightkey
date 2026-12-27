@@ -20,19 +20,19 @@
   "field_basis": "Optional. Field -> act, regulator or secondary, where one field rests on a weaker source than the rule's own basis.",
   "status": "Worked out by check-rules.py for starts, moves, if_late, review and section: verified, provision_silent, guidance_only, unresolved or not_applicable.",
   "exceptions": "Optional. What the rule does not reach, in full: one line each, with the section and where it was read.",
-  "grounds": "Optional. Every ground in the section, in full, when a page gives only some of them. The note says which are on the page."
+  "grounds": "Optional. Every ground in the section, in full, when a page gives only some of them. The note says which are on the page.",
+  "part": "Optional, in 'used'. Words that mention the rule without giving its whole period: a shorter mention elsewhere on the page, or the page's version history. They must stay on the page. The period is not checked against them."
  },
  "reread_after_days": 183,
  "covers": [
   "pathways/making-a-privacy-complaint/index.html",
   "pathways/after-a-data-breach/index.html",
   "pathways/someone-owes-you-money/index.html",
-  "pathways/challenging-an-foi-decision/index.html"
- ],
- "not_yet": [
+  "pathways/challenging-an-foi-decision/index.html",
   "pathways/going-to-a-tribunal/index.html",
   "pathways/making-an-foi-request/index.html"
  ],
+ "not_yet": [],
  "laws": {
   "cth-privacy-1988": {
    "title": "Privacy Act 1988 (Cth)",
@@ -158,16 +158,16 @@
    "title": "Civil and Administrative Tribunal Act 2013 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2013-002",
    "version_read": "Current version for 30 July 2026 to date",
-   "read_on": "2026-12-20",
-   "how": "Sections 32, 41, 80 and 81 and Schedule 3 clause 15 read in the whole-Act view on the official site, in a browser.",
+   "read_on": "2026-12-27",
+   "how": "Sections 32, 41, 80 and 81 and Schedule 3 clause 15 read in the whole-Act view on the official site, in a browser. On 27 December 2026, sections 41, 50, 62, 78 and 80 read in the version of 1 July 2024 kept in the Open Australian Legal Corpus.",
    "kind": "Act"
   },
   "qld-qcat-act-2009": {
    "title": "Queensland Civil and Administrative Tribunal Act 2009 (Qld)",
    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2009-023",
    "version_read": "Reprint current from 22 October 2026",
-   "read_on": "2026-12-20",
-   "how": "Sections 61, 142, 143, 150 and 151 read in the whole-Act view on the official site, in a browser.",
+   "read_on": "2026-12-27",
+   "how": "Sections 61, 142, 143, 150 and 151 read in the whole-Act view on the official site, in a browser. On 27 December 2026, sections 22, 23, 32, 61, 119, 122, 131, 138, 139 and 143 read in the version of 19 September 2024 kept in the Open Australian Legal Corpus. Sections 61 and 143 were the same as the version read on 20 December 2026.",
    "kind": "Act"
   },
   "nt-ntcat-act-2014": {
@@ -198,8 +198,8 @@
    "title": "Government Information (Public Access) Act 2009 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-052",
    "version_read": "Current version for 28 October 2026 to date",
-   "read_on": "2026-12-21",
-   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself. Section 8 (informal release) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet. On 24 December 2026 Jay passed on a review by GPT that reports reading s 8 in a 2025 consolidation: it authorises informal release, and an agency cannot be made to disclose information, or to consider an informal request, under it. Claude has not read the section: the register refused the page reader again that day.",
+   "read_on": "2026-12-27",
+   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself. Section 8 (informal release) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet. On 24 December 2026 Jay passed on a review by GPT that reports reading s 8 in a 2025 consolidation: it authorises informal release, and an agency cannot be made to disclose information, or to consider an informal request, under it. Claude has not read the section: the register refused the page reader again that day. On 27 December 2026, sections 41, 57, 64, 67, 68, 69, 82 and 83 and the meaning of working day read in the version of 28 November 2023 kept in the Open Australian Legal Corpus.",
    "kind": "Act"
   },
   "cth-foi-1982": {
@@ -262,16 +262,16 @@
    "title": "Limitation Act 1969 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1969-031",
    "version_read": null,
-   "read_on": "2026-12-24",
-   "how": "Sections 14(1)(a), 17 and 54 read in the current view on the official site. That copy showed no currency date. Sections 14 and 54 read again on 26 December 2026 in the version of 16 June 2022 kept in the Open Australian Legal Corpus: the same.",
+   "read_on": "2026-12-27",
+   "how": "Sections 14(1)(a), 17 and 54 read in the current view on the official site. That copy showed no currency date. Sections 14 and 54 read again on 26 December 2026 in the version of 16 June 2022 kept in the Open Australian Legal Corpus: the same. On 27 December 2026, sections 14, 52, 54 and 55 read in the version of 16 June 2022 kept in the Open Australian Legal Corpus.",
    "kind": "Act"
   },
   "nsw-fair-trading-1987": {
    "title": "Fair Trading Act 1987 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1987-068",
    "version_read": "As at 29 June 2026",
-   "read_on": "2026-12-24",
-   "how": "Sections 79D, 79E, 79L and 79S read in Jade's dated copy. The Fair Trading Regulation 2019 cl 13A (as at 26 June 2026) read the same way: it prescribes $100,000 for s 79S.",
+   "read_on": "2026-12-27",
+   "how": "Sections 79D, 79E, 79L and 79S read in Jade's dated copy. The Fair Trading Regulation 2019 cl 13A (as at 26 June 2026) read the same way: it prescribes $100,000 for s 79S. On 27 December 2026, sections 79L and 79S and clause 10 of the consumer guarantee direction schedule read in the version of 20 August 2024 kept in the Open Australian Legal Corpus.",
    "kind": "Act"
   },
   "nsw-local-court-2007": {
@@ -286,8 +286,8 @@
    "title": "Limitation of Actions Act 1974 (Qld)",
    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1974-075",
    "version_read": "Version from 28 April 2026",
-   "read_on": "2026-12-24",
-   "how": "Sections 10(1)(a), 10(4), 35(3) and 36(1) read twice on the official site. Sections 10 and 36 read again on 26 December 2026 in the 20 September 2023 version: the same.",
+   "read_on": "2026-12-27",
+   "how": "Sections 10(1)(a), 10(4), 35(3) and 36(1) read twice on the official site. Sections 10 and 36 read again on 26 December 2026 in the 20 September 2023 version: the same. On 27 December 2026, sections 10, 29, 35, 36 and 38 read in the version of 20 September 2023 kept in the Open Australian Legal Corpus.",
    "kind": "Act"
   },
   "qld-magistrates-courts-1921": {
@@ -302,8 +302,8 @@
    "title": "Queensland Civil and Administrative Tribunal Rules 2009 (Qld)",
    "url": null,
    "version_read": null,
-   "read_on": "2026-12-24",
-   "how": "Rules 19(2)(a) and 45(2)(a)(i) read on the official site. The version was not recorded.",
+   "read_on": "2026-12-27",
+   "how": "Rules 19(2)(a) and 45(2)(a)(i) read on the official site. The version was not recorded. On 27 December 2026, rules 19, 45 and 92 read in the version of 1 February 2024 kept in the Open Australian Legal Corpus.",
    "kind": "rules"
   },
   "qld-ucpr-1999": {
@@ -318,16 +318,16 @@
    "title": "Limitation Act 2005 (WA)",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9389.html",
    "version_read": "Official version as at 1 December 2024",
-   "read_on": "2026-12-24",
-   "how": "Sections 13(1), 46 to 48 and 59 read, section 13 twice.",
+   "read_on": "2026-12-27",
+   "how": "Sections 13(1), 46 to 48 and 59 read, section 13 twice. On 27 December 2026, sections 13, 35, 36, 38 and 45 to 48 read in the version of 1 December 2024, the current one.",
    "kind": "Act"
   },
   "wa-mccpa-2004": {
    "title": "Magistrates Court (Civil Proceedings) Act 2004 (WA)",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9258.html",
    "version_read": null,
-   "read_on": "2026-12-24",
-   "how": "Sections 3(1), 4, 6, 7, 10(2), 26 and 30 read on the official site. The version was not recorded.",
+   "read_on": "2026-12-27",
+   "how": "Sections 3(1), 4, 6, 7, 10(2), 26 and 30 read on the official site. The version was not recorded. On 27 December 2026, section 16(1)(a) read in the version of 1 July 2024 kept in the Open Australian Legal Corpus.",
    "kind": "Act"
   },
   "wa-mc-rules-2005": {
@@ -374,8 +374,8 @@
    "title": "Limitation Act 1974 (Tas)",
    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1974-098",
    "version_read": "Version of 13 May 2020, as the register showed it",
-   "read_on": "2026-12-24",
-   "how": "Sections 4(1)(a), 4(4), 29(4) and 30(1) read on the official site. Section 4 read again on 26 December 2026 in the version of 1 May 2020: the same.",
+   "read_on": "2026-12-27",
+   "how": "Sections 4(1)(a), 4(4), 29(4) and 30(1) read on the official site. Section 4 read again on 26 December 2026 in the version of 1 May 2020: the same. On 27 December 2026, sections 4, 26, 29 and 32 read in the version of May 2020, the current one.",
    "kind": "Act"
   },
   "tas-mccda-1992": {
@@ -398,8 +398,8 @@
    "title": "Magistrates Court (Civil Division) Rules 1998 (Tas)",
    "url": null,
    "version_read": null,
-   "read_on": "2026-12-24",
-   "how": "Rules 40(1), 48(1)(a), 116(1) and 121 read on the official site. The version was not recorded.",
+   "read_on": "2026-12-27",
+   "how": "Rules 40(1), 48(1)(a), 116(1) and 121 read on the official site. The version was not recorded. On 27 December 2026, rule 37 read in the version of 12 March 2014 kept in the Open Australian Legal Corpus.",
    "kind": "rules"
   },
   "act-limitation-1985": {
@@ -510,8 +510,8 @@
    "title": "Freedom of Information Act 1991 (SA)",
    "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Ffreedom+of+information+act+1991",
    "version_read": "Version of 21 October 2021, the current version",
-   "read_on": "2026-12-26",
-   "how": "Sections 29, 39 and 40 read in the official text of the version of 21 October 2021, kept in the Open Australian Legal Corpus. The law watch showed that version still current on 26 December 2026.",
+   "read_on": "2026-12-27",
+   "how": "Sections 29, 39 and 40 read in the official text of the version of 21 October 2021, kept in the Open Australian Legal Corpus. The law watch showed that version still current on 26 December 2026. On 27 December 2026, sections 14, 14A, 19 and 53 read in the same text, with regulations 3 and 5 of the Freedom of Information (Fees and Charges) Regulations 2018 (version of 1 July 2020).",
    "kind": "Act"
   },
   "act-foi-2016": {
@@ -528,6 +528,70 @@
    "version_read": null,
    "read_on": "2026-12-26",
    "how": "Not read. Named because NT Consumer Affairs works under it. The $75 was read on its conciliation request page, not in the Act.",
+   "kind": "Act"
+  },
+  "wa-rta-1987": {
+   "title": "Residential Tenancies Act 1987 (WA)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html",
+   "version_read": "Version of 29 July 2024",
+   "read_on": "2026-12-27",
+   "how": "Sections 11J, 13C and 85 read in the official text of the version of 29 July 2024, kept in the Open Australian Legal Corpus. Sections 11J and 13C were put in by No. 11 of 2024. A later version has not been read.",
+   "kind": "Act"
+  },
+  "wa-sat-act-2004": {
+   "title": "State Administrative Tribunal Act 2004 (WA)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9268.html",
+   "version_read": "Version of 10 January 2025",
+   "read_on": "2026-12-27",
+   "how": "Sections 78, 79, 85 and 105 read in the official text of the version of 10 January 2025, kept in the Open Australian Legal Corpus. The law watch shows a newer version (04-o0-01, from 6 March 2026), which has not been read for these sections.",
+   "kind": "Act"
+  },
+  "sa-sacat-2013": {
+   "title": "South Australian Civil and Administrative Tribunal Act 2013 (SA)",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fsouth+australian+civil+and+administrative+tribunal+act+2013",
+   "version_read": "Version of 1 April 2021",
+   "read_on": "2026-12-27",
+   "how": "Sections 56, 66, 70, 71 and 89 read in the official text of the version of 1 April 2021, kept in the Open Australian Legal Corpus. The law watch shows a newer version (from 1 June 2025), which has not been read for these sections.",
+   "kind": "Act"
+  },
+  "sa-gaa-1993": {
+   "title": "Guardianship and Administration Act 1993 (SA)",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fguardianship+and+administration+act+1993",
+   "version_read": null,
+   "read_on": "2026-12-27",
+   "how": "Not read. SACAT's pages on guardianship decisions and on prescribed medical treatment were read on 27 December 2026. The SA Law Handbook points to section 64.",
+   "kind": "Act"
+  },
+  "tas-tascat-2020": {
+   "title": "Tasmanian Civil and Administrative Tribunal Act 2020 (Tas)",
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2020-024",
+   "version_read": "Version from 26 November 2026",
+   "read_on": "2026-12-27",
+   "how": "Sections 86A, 136 and 137 and Schedule 3 Part 4 clause 9 read through the page reader in the whole-Act view on the official site. Sections 82, 126, 136 and 137 were also read in the version of 1 September 2024 kept in the Open Australian Legal Corpus.",
+   "kind": "Act"
+  },
+  "nt-ada-1992": {
+   "title": "Anti-Discrimination Act 1992 (NT)",
+   "url": "https://legislation.nt.gov.au/en/Legislation/ANTIDISCRIMINATION-ACT-1992",
+   "version_read": null,
+   "read_on": "2026-12-03",
+   "how": "Sections 81 and 128 read in the official PDF on 3 December 2026, when the Going to a Tribunal guide was corrected. The version was not recorded.",
+   "kind": "Act"
+  },
+  "vic-gaa-2019": {
+   "title": "Guardianship and Administration Act 2019 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/guardianship-and-administration-act-2019",
+   "version_read": null,
+   "read_on": "2026-12-27",
+   "how": "Not read: the register blocks automated reading. The rehearing rule rests on VCAT's page and form.",
+   "kind": "Act"
+  },
+  "vic-health-records-2001": {
+   "title": "Health Records Act 2001 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/health-records-act-2001",
+   "version_read": null,
+   "read_on": "2026-12-27",
+   "how": "Not read: the register blocks automated reading. The rule rests on VCAT's health records page.",
    "kind": "Act"
   }
  },
@@ -704,6 +768,12 @@
      "card": [
       "45 days from finding out"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "The 45 days start when you find out"
+     ]
     }
    ],
    "note": "Read in the Act. The 45 days is a ground on which OVIC may decline, not a bar."
@@ -746,6 +816,17 @@
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 7,
      "says": [
+      "OVIC on the 60 days"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "in writing within 60 days of getting its notice",
+      "Treat that deadline as final"
+     ],
+     "step": 2,
+     "card": [
       "OVIC on the 60 days"
      ]
     }
@@ -812,6 +893,12 @@
      "card": [
       "6 months from finding out"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "ask for the internal review within the 6 months"
+     ]
     }
    ],
    "note": "Read in the Act. The application must be in writing, addressed to the agency, give an address in Australia for notices and be lodged within 6 months of first becoming aware (s 53(3)). The IPC fact sheet says an Australian postal or email address will do, which is what step 2 says. Judicial review of a refusal in the Supreme Court is reported as a possible route in a Crown Solicitor's Office guide. The address given for that guide no longer loads, so it was not read: a research question, not on the page.",
@@ -840,6 +927,19 @@
      "step": 4,
      "says": [
       "It should finish within 60 days of receiving your application"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "You need the agency's internal review first, or 60 days with no result"
+     ],
+     "step": 1
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "No result after 60 days"
      ]
     }
    ],
@@ -881,6 +981,14 @@
       "No result after 60 days? You can apply without waiting"
      ],
      "topic": "privacy"
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "Apply within 28 days of being told the internal review result",
+      "If there was no result after 60 days, you have 28 days from the end of the 60 days, or from the result if that comes later"
+     ],
+     "step": 2
     }
    ],
    "note": "Rule 24 read in the rules as in force. Section 41 states no test for an extension: the factors come from case law, not read. The IPC fact sheet warns that NCAT may refuse a late application.",
@@ -912,6 +1020,13 @@
       "but only if you lost money or suffered psychological or physical harm",
       "NCAT cannot order compensation for what an agency did while the person was a convicted inmate"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "NCAT can order up to $40,000"
+     ],
+     "step": 2
     }
    ],
    "note": "Damages only if NCAT is satisfied you suffered financial loss, or psychological or physical harm, because of the conduct (s 55(4)). No damages where the application is about an agency’s conduct towards a convicted inmate while they were one, including an application by a former inmate, relative, friend or associate (s 55(4A)).",
@@ -1060,6 +1175,14 @@
       "within 20 business days of the date on its notice"
      ],
      "topic": "privacy"
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "within 20 business days of the date on its notice",
+      "Ask the OIC for more time"
+     ],
+     "step": 2
     }
    ],
    "open": {
@@ -1089,6 +1212,13 @@
      "says": [
       "up to $100,000"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "QCAT can order up to $100,000"
+     ],
+     "step": 2
     }
    ],
    "note": "For loss or damage, including injury to feelings or humiliation.",
@@ -1147,6 +1277,12 @@
      ],
      "card": [
       "12 months from finding out"
+     ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "treat 12 months as the limit"
      ]
     }
    ],
@@ -1210,6 +1346,13 @@
       "That includes a decision to decline your complaint"
      ],
      "topic": "privacy"
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "Apply within 28 days of the notice of the Commissioner's decision"
+     ],
+     "step": 2
     }
    ],
    "note": "The 28 days comes from the SAT Rules, not the PRIS Act. The extension power is on the page from 20 December 2026, with a link to the rules.",
@@ -1305,6 +1448,12 @@
      ],
      "card": [
       "6 months from finding out"
+     ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "Late on the 6 months"
      ]
     }
    ],
@@ -1612,6 +1761,20 @@
      "says": [
       "the 28 days to ask for referral to NTCAT start when you have both the Commissioner's notice and the mediator's certificate"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [
+      "The 28 days start when you have both",
+      "within 28 days"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [
+      "The 28 days start when you have both",
+      "within 28 days"
+     ]
     }
    ],
    "open": {
@@ -1788,18 +1951,17 @@
    "section": "PRIS Act s 2; proclamation cl 2(a)",
    "basis": "act",
    "checked": "2026-12-20",
-   "changes_on": "2027-01-01",
    "used": [
     {
      "page": "pathways/after-a-data-breach/index.html",
      "place": "all",
      "step": 2,
      "says": [
-      "WA's rules for its agencies start on 1 January 2027"
+      "So must WA agencies, from 1 January 2027"
      ]
     }
    ],
-   "note": "Part 2 Division 6 and Division 10 Subdivision 4 come into operation on 1 January 2027 (cl 2(a)). The sentence on the page goes out of date that day: reword it then."
+   "note": "Part 2 Division 6 and Division 10 Subdivision 4 come into operation on 1 January 2027 (cl 2(a)). The sentence on the page is written to be true before and after that day."
   },
   "act-conciliation-attend": {
    "place": "act",
@@ -2172,6 +2334,21 @@
      "says": [
       "If the law requires the agency to consult someone, that can add up to 10 working days, and so can getting archived records, but no more than 15 working days in all"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "place": "all",
+     "part": [
+      "the 15 working days is the most an agency can add without your agreement"
+     ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "part": [
+      "Required consultation and archived records can add up to 15 working days between them"
+     ]
     }
    ],
    "note": "Consultation counts only where the Act requires it (s 57(2)(a) and note). The agency must give notice of an extension within 5 working days of it (s 57(5))."
@@ -2211,6 +2388,13 @@
      "says": [
       "Ask within 20 working days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 20 working days"
+     ],
+     "step": 8
     }
    ],
    "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85)."
@@ -2255,6 +2439,13 @@
       "Information Commissioner (IPC) within 40 working days",
       "Or go straight to NCAT within 40 working days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "or the Information Commissioner or NCAT within 40 working days"
+     ],
+     "step": 8
     }
    ],
    "note": "An access applicant can go to the Commissioner without an internal review first (s 89(2)(a))."
@@ -2648,6 +2839,13 @@
      "says": [
       "For your own information you can also ask under the privacy Act. It’s free, and the agency must act without excessive delay"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Health records come under a separate Act, and a fee can apply"
+     ],
+     "step": 3
     }
    ],
    "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet.",
@@ -2742,10 +2940,7 @@
    "starts": "n/a",
    "moves": "n/a",
    "if_late": "n/a",
-   "review": null,
-   "open": {
-    "review": "Whether a second request, dealt with as if it were an application for assessed disclosure, carries the review rights of the Right to Information Act 2009. Part 4 of that Act was not read against this on 24 December 2026."
-   },
+   "review": "In the Ombudsman's view, no: clause 6(1)(b) does not make the second request an application under the Right to Information Act (quoted in the Independent Review of Tasmania's Right to Information Framework, September 2025, p 84).",
    "law": "tas-pip-2004",
    "section": "Schedule 1, clause 6(1)",
    "basis": "act",
@@ -2758,10 +2953,20 @@
       "ask again in writing",
       "It must then deal with your request as a formal application"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "the Ombudsman’s view is that you don’t get a formal application’s review rights this way"
+     ],
+     "step": 3
     }
    ],
    "note": "The request must be in writing. On a first request the custodian 'may' give access: it is not bound to (cl 6(1)(a)). If it refuses, or does not respond within 20 working days, then on a further written request it 'must provide the individual with access' as if that request were an application for assessed disclosure under s 13 of the Right to Information Act 2009 (cl 6(1)(b)). Alpha 0.2.4 says the request is in writing and gives the second step; Alpha 0.2.3 said only 'you can apply'. The 20 working days is tas-own-information-20-working-days.",
-   "checked": "2026-12-24"
+   "checked": "2026-12-24",
+   "field_basis": {
+    "review": "regulator"
+   }
   },
   "tas-own-information-no-fee": {
    "place": "tas",
@@ -2899,6 +3104,14 @@
      "card": [
       "For a charges notice you have 30 days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "place": "all",
+     "part": [
+      "The federal note gives the 14 and 30 days"
+     ]
     }
    ],
    "note": "The reply must be in writing and do one of three things: agree to pay, contend that the charge is wrong or should be reduced or not imposed (with reasons), or withdraw the request (s 29(1)(f)). The notice itself must say that silence will be taken as withdrawal (s 29(1)(g)).",
@@ -2944,10 +3157,7 @@
     "moves": "Whether another provision changes the 20 working days. Not looked for beyond the Personal Information Protection Act 2004."
    },
    "if_late": "On a further written request, the custodian must give access as if that request were an application for assessed disclosure under s 13 of the Right to Information Act 2009 (cl 6(1)(b)).",
-   "review": null,
-   "open": {
-    "review": "The same question as tas-own-information-request: whether the second request carries the review rights of the Right to Information Act 2009."
-   },
+   "review": "The same answer as tas-own-information-request.",
    "law": "tas-pip-2004",
    "section": "Schedule 1, clause 6(1)(b)",
    "basis": "act",
@@ -2961,7 +3171,10 @@
     }
    ],
    "note": "The custodian is not bound to answer the first request within 20 working days: the period is what opens the second step. A refusal opens it too (cl 6(1)(b)(i)).",
-   "checked": "2026-12-24"
+   "checked": "2026-12-24",
+   "field_basis": {
+    "review": "regulator"
+   }
   },
   "act-own-information-30-days": {
    "place": "act",
@@ -3018,6 +3231,13 @@
      "says": [
       "It’s free"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Health records come under a separate Act"
+     ],
+     "step": 3
     }
    ],
    "note": "12.7: 'The public sector agency must not charge the individual for the making of the request or for giving access'. The ACT principle has no 12.8. Read the same way as act-own-information-30-days.",
@@ -3111,6 +3331,13 @@
      "says": [
       "The Magistrates' Court can hear debt claims up to $100,000"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "An ordinary civil debt up to $100,000"
+     ],
+     "topic": "money"
     }
    ],
    "note": "The figure was read on the court's page, not in the Act."
@@ -3230,13 +3457,13 @@
    "force": "must",
    "period": "6 years",
    "starts": "When the cause of action first accrues (s 14(1)).",
-   "moves": null,
+   "moves": "No general power to extend for a debt. The time stops while the person owed is under a disability (s 52). It starts again if the other side admits the debt in writing or pays part of it before the time ends (s 54). Fraud or hiding the claim also stops it (s 55).",
    "if_late": "The action is 'not maintainable' (s 14(1)).",
    "review": "n/a: a limitation period, not a decision",
    "law": "nsw-limitation-1969",
    "section": "14(1)(a), 54",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -3254,10 +3481,7 @@
      ]
     }
    ],
-   "note": "A written admission or a part payment counts only if it comes before the period ends (s 54(1)).",
-   "open": {
-    "moves": "Whether a court or tribunal can extend this: not read."
-   }
+   "note": "A written admission or a part payment counts only if it comes before the period ends (s 54(1))."
   },
   "nsw-ncat-consumer-time": {
    "place": "nsw",
@@ -3284,6 +3508,13 @@
      "card": [
       "3 years for an NCAT consumer claim"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "Apply within 3 years of when your claim arose. The goods or services must also have been supplied within the last 10 years"
+     ],
+     "step": 2
     }
    ],
    "other_law": {
@@ -3313,6 +3544,13 @@
       "NCAT hears consumer claims up to $100,000",
       "It must be against a business, not a private person"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "NCAT can hear consumer claims up to $100,000"
+     ],
+     "step": 2
     }
    ],
    "note": "The Act says $40,000 or another prescribed amount. The regulation prescribes $100,000, so it can change without an Act."
@@ -3449,7 +3687,7 @@
    ],
    "note": "Section 78 was read and sets no time. The 6 years is Legal Aid NSW’s statement and the page says so. The Limitation Act 1969 s 17(1) gives 12 years for an action on a judgment.",
    "open": {
-    "moves": "Where the 6 years comes from, and whether it can be extended: not found.",
+    "moves": "Where the 6 years comes from, and whether it can be extended: not found. A lead, not an answer: the Limitation Act 1969 s 14(1)(d) gives 6 years for money recoverable under an Act.",
     "if_late": "What happens after 6 years: not found."
    }
   },
@@ -3461,13 +3699,13 @@
    "force": "must",
    "period": "6 years",
    "starts": "When the cause of action arose (s 10(1)). A loan with no date to pay it back: usually the day it was lent (Haller v Ayre [2005] QCA 224 [2], [20]).",
-   "moves": null,
+   "moves": "No general power to extend for a debt. More time if the person owed was under a disability when the claim arose (s 29). It starts again from a signed written admission or a part payment (ss 35(3), 36). Fraud or mistake can delay the start (s 38).",
    "if_late": "The Act says the action cannot be brought once the period has ended.",
    "review": "n/a: a limitation period, not a decision",
    "law": "qld-limitation-1974",
    "section": "10(1)(a), 35(3), 36(1)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -3483,10 +3721,7 @@
       "6 years to start a claim"
      ]
     }
-   ],
-   "open": {
-    "moves": "Whether a court or tribunal can extend this: not read."
-   }
+   ]
   },
   "qld-qcat-minor-civil-cap": {
    "place": "qld",
@@ -3511,6 +3746,13 @@
       "A set amount of $25,000 or less? QCAT hears it as a minor debt, whoever the two sides are",
       "QCAT hears disputes of $25,000 or less between a consumer and a trader, or between two traders"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "QCAT's limit is $25,000, not counting interest"
+     ],
+     "step": 2
     }
    ],
    "note": "Interest is not counted (s 13(5))."
@@ -3575,13 +3817,13 @@
    "force": "must",
    "period": "90 days",
    "starts": "From when the application is filed.",
-   "moves": null,
-   "if_late": null,
+   "moves": "Yes: QCAT can extend or shorten it, on its own initiative or if a party asks, even after it has passed, unless that would harm a party in a way costs cannot fix (Act s 61; note to r 19).",
+   "if_late": "Ask QCAT to extend the time (Act s 61).",
    "review": "n/a: a step in a case, not a decision",
    "law": "qld-qcat-rules-2009",
    "section": "19(2)(a)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -3590,11 +3832,7 @@
       "you give the claim to the other side within 90 days"
      ]
     }
-   ],
-   "open": {
-    "moves": "Whether QCAT can extend the 90 days: not read.",
-    "if_late": "What happens if the claim is not served in time: not read."
-   }
+   ]
   },
   "qld-qcat-response-28": {
    "place": "qld",
@@ -3604,13 +3842,13 @@
    "force": "must",
    "period": "28 days",
    "starts": "From when they are given the claim.",
-   "moves": null,
+   "moves": "Yes: QCAT can extend it, even after it has passed, unless that would harm a party in a way costs cannot fix (Act s 61).",
    "if_late": "QCAT can decide by default (Queensland Civil and Administrative Tribunal Act 2009 s 50).",
    "review": "n/a: a step in a case, not a decision",
    "law": "qld-qcat-rules-2009",
    "section": "45(2)(a)(i)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -3618,11 +3856,15 @@
      "says": [
       "They have 28 days to respond"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "the other side has 28 days after being served to respond"
+     ],
+     "step": 2
     }
-   ],
-   "open": {
-    "moves": "Whether QCAT can allow a late response: not read."
-   }
+   ]
   },
   "qld-qcat-mediation-1500": {
    "place": "qld",
@@ -3708,13 +3950,13 @@
    "force": "must",
    "period": "6 years",
    "starts": "When the cause of action accrued. A loan with no date to pay it back: when a demand is not met (s 59).",
-   "moves": null,
+   "moves": "Only in some cases: a court can extend it for fraud or improper conduct (s 38), the two sides can agree to (s 45), a signed written admission or part payment starts it again (ss 46 to 48), and it can stop for a person with a mental disability (ss 35, 36).",
    "if_late": "The Act says the action cannot be brought once the period has ended.",
    "review": "n/a: a limitation period, not a decision",
    "law": "wa-limitation-2005",
    "section": "13(1), 46 to 48, 59",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -3731,10 +3973,7 @@
       "6 years to start a claim"
      ]
     }
-   ],
-   "open": {
-    "moves": "Whether a court or tribunal can extend this: not read."
-   }
+   ]
   },
   "wa-demand-14": {
    "place": "wa",
@@ -3824,13 +4063,13 @@
    "force": "must",
    "period": "14 days, or 21 days if served in another state",
    "starts": "From when the claim is served.",
-   "moves": null,
+   "moves": "Yes: the court can extend the time for complying with its rules, even after it has passed (Magistrates Court (Civil Proceedings) Act 2004 s 16(1)(a)).",
    "if_late": "The court can give judgment for a set amount without a hearing.",
    "review": "n/a: a step in a case, not a decision",
    "law": "wa-mc-rules-2005",
    "section": "9(1), 21(1); Service and Execution of Process Act 1992 (Cth) s 17(1)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -3839,10 +4078,7 @@
       "The other side has 14 days to respond, or 21 days if they are served in another state"
      ]
     }
-   ],
-   "open": {
-    "moves": "Whether the court can allow a late response: not read."
-   }
+   ]
   },
   "wa-enforce-12-6": {
    "place": "wa",
@@ -4077,13 +4313,13 @@
    "force": "must",
    "period": "6 years",
    "starts": "When the cause of action accrued (s 4(1)).",
-   "moves": null,
+   "moves": "No general power to extend for a debt. More time if the person owed was under a disability when the claim arose (s 26). It starts again from an acknowledgement or part payment (s 29(4)). Fraud or mistake can delay the start (s 32).",
    "if_late": "The Act says the action cannot be brought once the period has ended.",
    "review": "n/a: a limitation period, not a decision",
    "law": "tas-limitation-1974",
    "section": "4(1)(a), 29(4), 30(1)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -4099,10 +4335,7 @@
       "6 years to start a claim"
      ]
     }
-   ],
-   "open": {
-    "moves": "Whether a court or tribunal can extend this: not read."
-   }
+   ]
   },
   "tas-magistrates-caps": {
    "place": "tas",
@@ -4165,13 +4398,13 @@
    "force": "must",
    "period": "21 days",
    "starts": "From when the claim is served. The court says 23 December to 7 January do not count.",
-   "moves": null,
+   "moves": "Yes: the court can extend or shorten any time limit in its rules (Magistrates Court (Civil Division) Rules 1998 r 37).",
    "if_late": "You can ask for judgment without a hearing (r 116(1)).",
    "review": "n/a: a step in a case, not a decision",
    "law": "tas-mc-rules-1998",
    "section": "48(1)(a), 116(1)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -4180,10 +4413,7 @@
       "The other side has 21 days to file a defence"
      ]
     }
-   ],
-   "open": {
-    "moves": "Whether the court can allow a late defence: not read."
-   }
+   ]
   },
   "tas-enforce-leave": {
    "place": "tas",
@@ -4355,6 +4585,13 @@
      "says": [
       "The other side must respond by the date in ACAT's letter, usually 21 days"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "The other side must respond by the date in ACAT's letter, usually 21 days"
+     ],
+     "step": 2
     }
    ],
    "open": {
@@ -4519,6 +4756,16 @@
       "NTCAT hears small claims of $25,000 or less",
       "Larger claims go to the Local Court, up to $250,000"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [
+      "Up to $25,000 NTCAT hears small claims",
+      "Over $25,000, up to $250,000 Start with the Northern Territory Local Court",
+      "Over $250,000 Start with the Supreme Court of the Northern Territory",
+      "Where claims over $250,000 go"
+     ],
+     "topic": "money"
     }
    ],
    "note": "Costs and interest are not counted (s 5(2))."
@@ -4579,6 +4826,13 @@
      "says": [
       "Ask the agency within 30 days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 30 days"
+     ],
+     "step": 8
     }
    ],
    "note": "A different end date can apply where access was given late or in the wrong form (s 54B(1)(b))."
@@ -4637,6 +4891,13 @@
      "says": [
       "within 60 days of the decision"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "OAIC review within 60 days"
+     ],
+     "step": 8
     }
    ]
   },
@@ -4746,6 +5007,13 @@
      "says": [
       "Apply to OVIC in writing within 28 days of receiving the decision"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Apply to OVIC within 28 days"
+     ],
+     "step": 8
     }
    ],
    "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115). 70 days for some health information (s 49B(2))."
@@ -4927,6 +5195,13 @@
      "says": [
       "Ask within 20 business days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review or OIC review within 20 business days of the date on the decision"
+     ],
+     "step": 8
     }
    ]
   },
@@ -4978,6 +5253,13 @@
      "says": [
       "OIC external review within 20 business days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review or OIC review within 20 business days of the date on the decision"
+     ],
+     "step": 8
     }
    ]
   },
@@ -5035,6 +5317,13 @@
      "says": [
       "Ask within 30 days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 30 days"
+     ],
+     "step": 8
     }
    ]
   },
@@ -5092,6 +5381,13 @@
      "says": [
       "Information Commissioner within 60 days of the internal review decision, or 30 days if you are objecting to the release of your information"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 30 days, then the Information Commissioner within 60 days"
+     ],
+     "step": 8
     }
    ],
    "note": "Internal review normally comes first (s 66(5), (6))."
@@ -5104,19 +5400,27 @@
    "force": "must",
    "period": "30 days",
    "starts": "From when the agency receives the application.",
-   "moves": "The principal officer can extend it in some cases (s 14A).",
+   "moves": "Yes: the principal officer can extend it by written notice within 20 days of getting the application, for a very large request or where the agency must consult (s 14A).",
    "if_late": "The agency is taken to have refused.",
    "review": "Yes: internal review.",
    "law": "sa-foi-1991",
-   "section": "19(2)(b)",
+   "section": "14A, 19(2)",
    "basis": "act",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
      "says": [
-      "No decision within 30 days counts as a refusal"
+      "No decision within 30 days counts as a refusal, unless the agency has written to you to add time"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [],
+     "part": [
+      "no decision within 30 days does not count as a refusal if the agency has written to you to add time"
+     ],
+     "place": "all"
     }
    ]
   },
@@ -5149,6 +5453,13 @@
      "says": [
       "Ask within 30 days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 30 days"
+     ],
+     "step": 8
     }
    ]
   },
@@ -5225,6 +5536,13 @@
      "says": [
       "SACAT, within 30 days of Ombudsman SA's decision"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "then Ombudsman SA or SACAT within 30 days"
+     ],
+     "step": 8
     }
    ],
    "note": "Starting at SACAT bars a later application to the Ombudsman (s 40(4))."
@@ -5283,6 +5601,13 @@
      "says": [
       "Ask within 20 working days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 20 working days"
+     ],
+     "step": 8
     }
    ],
    "note": "10 working days for someone objecting to the release of information about them (s 43).",
@@ -5447,6 +5772,13 @@
       "Ombudsman within 20 working days of getting the decision",
       "you have 20 working days from then"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "then the Ombudsman within 20 working days"
+     ],
+     "step": 8
     }
    ],
    "note": "In Tasmania a missed internal review does not count as a decision, so nothing arrives to tell you the 20 working days have started. Everywhere else in this guide with internal review, a missed one counts as a decision: FOI Act 1982 (Cth) s 54D(2), GIPA Act 2009 (NSW) s 86(5), RTI Act 2009 (Qld) s 83(2), FOI Act 1992 (WA) s 43(2), FOI Act 1991 (SA) s 29(5), Information Act 2002 (NT) s 40(2). Section 44(2) says 'an event', so a late decision may start a new 20 working days. The guide does not rely on that.",
@@ -5500,6 +5832,13 @@
      "says": [
       "the time to apply to the Ombudsman now says 20 working days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "ACT Ombudsman review within 20 working days"
+     ],
+     "step": 8
     }
    ]
   },
@@ -5586,6 +5925,13 @@
      "says": [
       "Ask within 30 days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "Internal review within 30 days"
+     ],
+     "step": 8
     }
    ]
   },
@@ -5646,6 +5992,13 @@
      "says": [
       "Complain to the Information Commissioner within 90 days of the internal review decision"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [
+      "then a complaint to the Information Commissioner within 90 days"
+     ],
+     "step": 8
     }
    ]
   },
@@ -5676,6 +6029,1394 @@
    "open": {
     "moves": "Whether the Supreme Court can extend the 60 days: not recorded when s 129 was read.",
     "if_late": "What happens to a late appeal: not recorded when s 129 was read."
+   }
+  },
+  "all-review-often-28": {
+   "place": "all",
+   "kind": "time limit",
+   "what": "Asking a tribunal to review a government decision",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "Depends on the place: often from being told of the decision or getting its reasons.",
+   "moves": "Depends on the place. The guide has a line on extra time for each tribunal.",
+   "if_late": "Depends on the place.",
+   "review": "n/a: this is the review step",
+   "law": null,
+   "section": null,
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 1,
+     "says": [
+      "For reviews of government decisions it is often 28 days"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Some deadlines are much shorter than 28 days"
+     ]
+    }
+   ],
+   "note": "A general line, not one rule. SAT Rules 2004 (WA) r 9 and the NCAT, ACAT and NTCAT rules set 28 days unless another Act says otherwise.",
+   "open": {
+    "law": "No single law: each place’s own Act or rules set it. The entry is here so the words stay on the page.",
+    "section": "As above."
+   }
+  },
+  "vic-hcc-vcat-60": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Asking the Health Complaints Commissioner to send a complaint to VCAT",
+   "who": "you",
+   "force": "can",
+   "period": "60 days",
+   "starts": "From getting the Commissioner's notice.",
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": "vic-health-records-2001",
+   "section": null,
+   "basis": "regulator",
+   "checked": "2026-12-07",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "privacy",
+     "says": [
+      "It can send a complaint to VCAT too, with the same 60 days"
+     ]
+    }
+   ],
+   "note": "Rests on VCAT's health records page, read when the guide was last checked (1 to 7 December 2026).",
+   "open": {
+    "moves": "Whether the 60 days can be extended: the Act was not read.",
+    "if_late": "What happens to a late request: the Act was not read.",
+    "review": "Whether a refusal to refer can be reviewed: the Act was not read.",
+    "section": "The section that sets the 60 days: the Act was not read."
+   }
+  },
+  "vic-vcat-reasons-14": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Asking VCAT for written reasons",
+   "who": "you",
+   "force": "can",
+   "period": "14 days",
+   "starts": "From the spoken reasons. In a renting case or a small claim, ask before or when the decision is given.",
+   "moves": "In guardianship cases the member can still decide to give them after 14 days, as VCAT puts it.",
+   "if_late": "You may not get written reasons, and asking late does not move the time to appeal.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "vic-vcat-act-1998",
+   "section": "117 (not read)",
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "ask at the start of the hearing, or within 14 days of the spoken reasons",
+      "In renting cases and small claims, ask before or when the decision is given"
+     ]
+    }
+   ],
+   "note": "VCAT's pages on hearing day for guardianship and for renting, read on 27 December 2026. The Act was not read."
+  },
+  "vic-vcat-appeal-28": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Appealing a VCAT decision to the Supreme Court",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From the order. If you ask for written reasons in time, from getting them.",
+   "moves": "Only the court can extend it.",
+   "if_late": "Ask the court for more time.",
+   "review": "n/a: this is the review step",
+   "law": "vic-vcat-act-1998",
+   "section": "148",
+   "basis": "secondary",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Supreme Court, on a question of law only. You need permission. Apply within 28 days",
+      "Asking for written reasons in time can change when the 28 days start"
+     ]
+    }
+   ],
+   "note": "Section 148 read on AustLII on 20 December 2026 and checked against the Supreme Court's guide 'Appealing a VCAT decision'."
+  },
+  "vic-vcat-reopen-14": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Asking VCAT to reopen an order made when you were not there",
+   "who": "you",
+   "force": "can",
+   "period": "14 days",
+   "starts": "From finding out about the order.",
+   "moves": null,
+   "if_late": "VCAT may not agree to reopen it.",
+   "review": "n/a: this is a review step",
+   "law": "vic-vcat-act-1998",
+   "section": "120 (not read)",
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "ask VCAT to reopen the order within 14 days of finding out about it"
+     ]
+    }
+   ],
+   "note": "VCAT's 'Reviews and rehearings' page and its 'Application to reopen an order' form, read on 27 December 2026.",
+   "open": {
+    "moves": "Whether VCAT can take a late application (VCAT Act s 126): not read."
+   }
+  },
+  "vic-vcat-rehearing-28": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Asking for a rehearing of a guardianship or administration order",
+   "who": "you",
+   "force": "can",
+   "period": "28 days",
+   "starts": "From the order, or from getting written reasons if you asked for them.",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: this is a review step",
+   "law": "vic-gaa-2019",
+   "section": null,
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Apply within 28 days after the order, or after written reasons are given if you asked for them"
+     ]
+    }
+   ],
+   "note": "VCAT's 'Reviews and rehearings' page and form, and Victoria Legal Aid's 'Changing or cancelling an order', read on 27 December 2026.",
+   "open": {
+    "moves": "Whether VCAT can take a late application: the Act was not read.",
+    "if_late": "What happens to a late application: the Act was not read.",
+    "section": "The section that sets the 28 days: the Act was not read."
+   }
+  },
+  "nsw-consumer-direction-28": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Asking NCAT to look again at a consumer guarantee direction",
+   "who": "the buyer or the supplier",
+   "force": "can",
+   "period": "28 days",
+   "starts": "From when notice of the direction was given to the supplier.",
+   "moves": "Yes: NCAT can extend a time limit in a law it works under, even after it has passed (NCAT Act s 41). The regulations can also set another period.",
+   "if_late": "Out of time unless NCAT extends it.",
+   "review": "n/a: this is the review step",
+   "law": "nsw-fair-trading-1987",
+   "section": "Consumer guarantee direction schedule cl 10(2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "To redetermine a consumer guarantee direction, apply within 28 days of when the supplier was told of the direction"
+     ]
+    }
+   ],
+   "note": "Applying puts the direction on hold until NCAT decides (cl 10(3))."
+  },
+  "nsw-ncat-reasons-28": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Asking NCAT for written reasons",
+   "who": "you",
+   "force": "can",
+   "period": "28 days",
+   "starts": "From being given notice of the decision.",
+   "moves": "Yes: NCAT can extend it, even after it has passed (s 41).",
+   "if_late": "Ask NCAT to extend the time.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "nsw-cat-act-2013",
+   "section": "62(2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "Ask the Registrar in writing within 28 days of being told the decision"
+     ]
+    }
+   ],
+   "note": "NCAT then has 28 days to give them.",
+   "exceptions": [
+    "Orders made by consent, adjournments, deciding without a hearing, some costs decisions and minor procedural decisions (s 62(2A))."
+   ]
+  },
+  "nsw-ncat-enforce-100000": {
+   "place": "nsw",
+   "kind": "money limit",
+   "what": "Which court enforces an NCAT money order",
+   "who": "the court",
+   "force": "can",
+   "period": "$100,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-local-court-2007",
+   "section": "29(1)(a)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "Register the order with the Local Court, or the District Court if it is over $100,000, and enforce it there"
+     ]
+    }
+   ],
+   "note": "NCAT Act s 78(3): the certificate is filed in a court that can give judgment for a debt of that amount."
+  },
+  "nsw-ncat-appeal-28-14": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "Appealing inside NCAT",
+   "who": "you",
+   "force": "must",
+   "period": "28 days, or 14 days in residential cases",
+   "starts": "The later of being told the decision and first getting reasons, spoken or written.",
+   "moves": "Yes: NCAT can extend it, even after it has passed (s 41).",
+   "if_late": "Ask NCAT to extend the time.",
+   "review": "n/a: this is the review step",
+   "law": "nsw-ncat-rules-2014",
+   "section": "25",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Lodge within 28 days, or 14 days in residential cases such as renting",
+      "Count from the later of being told the decision and first getting reasons, spoken or written"
+     ]
+    }
+   ],
+   "note": "The right to appeal is in NCAT Act s 80."
+  },
+  "qld-qcat-reconsider-28": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "The decision-maker looking at its decision again when QCAT invites it to",
+   "who": "the decision-maker",
+   "force": "can",
+   "period": "28 days",
+   "starts": "From the invitation.",
+   "moves": "Yes: QCAT can extend or shorten it, unless that would harm a party in a way costs cannot fix (s 61).",
+   "if_late": "n/a: the review simply carries on",
+   "review": "n/a: a step inside a review",
+   "law": "qld-qcat-act-2009",
+   "section": "23(2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 4,
+     "says": [
+      "QCAT can ask the decision-maker to look at the decision again. They have 28 days"
+     ]
+    }
+   ]
+  },
+  "qld-qcat-reasons-14": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Asking QCAT for written reasons",
+   "who": "you",
+   "force": "can",
+   "period": "14 days",
+   "starts": "After the decision takes effect (s 127).",
+   "moves": "Yes: QCAT can extend it, even after it has passed, unless that would harm a party in a way costs cannot fix (s 61).",
+   "if_late": "Ask QCAT to extend the time.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "qld-qcat-act-2009",
+   "section": "122(2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "Ask for written reasons within 14 days after the decision takes effect"
+     ]
+    }
+   ],
+   "note": "QCAT then has 45 days to give them, or longer if the president allows (s 122(3))."
+  },
+  "qld-qcat-appeal-28": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Appealing a QCAT decision",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From the relevant day: usually being told of the decision, or getting written reasons if you asked for them (s 143(5)).",
+   "moves": "Yes: QCAT can extend it for its own appeal tribunal (s 61).",
+   "if_late": "Ask QCAT to extend the time.",
+   "review": "n/a: this is the review step",
+   "law": "qld-qcat-act-2009",
+   "section": "143(3), (4)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "the deadline (usually 28 days)"
+     ]
+    }
+   ],
+   "note": "If you need permission and get it, the appeal itself must be filed within 21 days (s 143(4)(a))."
+  },
+  "wa-bond-appeal-7": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Appealing the Commissioner for Consumer Protection's decision",
+   "who": "you",
+   "force": "must",
+   "period": "7 days",
+   "starts": "After the day on which notice of the decision was given to the parties. A posted notice is given when the letter would have been delivered in the ordinary course of post (s 85(2)).",
+   "moves": "Yes: a magistrate can extend it, even after it has passed (s 13C(4)).",
+   "if_late": "Ask the court for more time.",
+   "review": "n/a: this is the review step",
+   "law": "wa-rta-1987",
+   "section": "13C(3), (4); 11J(2)(c); 85(2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "renting",
+     "says": [
+      "You can appeal to the Magistrates Court within 7 days of being given notice of the decision",
+      "You can ask the court for more time"
+     ]
+    }
+   ],
+   "note": "Consumer Protection's page says the 7 days run from the date you received the decision. The Act says from the day notice was given. The guide follows the Act, which can end sooner and so is also the safer reading. That page is linked beside it. The two sources were not raised with Consumer Protection."
+  },
+  "wa-magistrates-75000": {
+   "place": "wa",
+   "kind": "money limit",
+   "what": "The most the Magistrates Court can hear or enforce",
+   "who": "the court",
+   "force": "can",
+   "period": "$75,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "wa-mccpa-2004",
+   "section": "4",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "money",
+     "says": [
+      "An ordinary consumer claim up to $75,000"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "For $75,000 or less, that is the Magistrates Court"
+     ]
+    }
+   ],
+   "note": "SAT Act s 85(1): a money order is filed in a court that can deal with that amount."
+  },
+  "wa-sat-reasons-28": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Asking SAT for written reasons",
+   "who": "you",
+   "force": "can",
+   "period": "28 days",
+   "starts": "After the day the decision is given.",
+   "moves": "Silent: section 78 gives no power to extend.",
+   "if_late": "Silent: section 78 does not say.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "wa-sat-act-2004",
+   "section": "78(1)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "you can ask for them in writing within 28 days of the decision"
+     ]
+    }
+   ],
+   "note": "SAT then has 90 days to give them, or longer if the President allows (s 78(2)).",
+   "other_law": {
+    "moves": "SAT Rules r 10 lets SAT extend the time to start a proceeding. Whether anything reaches the 28 days to ask for reasons: not read.",
+    "if_late": "As above."
+   }
+  },
+  "wa-sat-appeal-28-21": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "Appealing a SAT decision",
+   "who": "you",
+   "force": "must",
+   "period": "28 days to ask for permission, then 21 days to start the appeal",
+   "starts": "From the decision, or from getting written reasons you asked for under s 78. The 21 days start after permission is given.",
+   "moves": "Yes: the court can extend either, even after it has passed (s 105(7)).",
+   "if_late": "Ask the court for more time.",
+   "review": "n/a: this is the review step",
+   "law": "wa-sat-act-2004",
+   "section": "105(5), (6), (7)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Ask for permission within 28 days after SAT's decision",
+      "the 28 days start when you get them",
+      "start the appeal within 21 days"
+     ]
+    }
+   ]
+  },
+  "sa-sacat-review-1-month": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Asking SACAT to review its own decision",
+   "who": "you",
+   "force": "must",
+   "period": "1 month",
+   "starts": "From the making of the decision.",
+   "moves": "Yes: SACAT can waive the limit if that is just and reasonable, even after it has passed (s 70(2)).",
+   "if_late": "Ask SACAT to allow it.",
+   "review": "n/a: this is the review step",
+   "law": "sa-sacat-2013",
+   "section": "70(1), (1a), (2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "You usually need permission, and you usually apply within 1 month of the decision"
+     ]
+    }
+   ],
+   "note": "Permission is needed under s 70(1a). SACAT says no permission is needed for some guardianship decisions: special powers to detain someone, and a consent to prescribed medical treatment (sterilisation or termination of pregnancy)."
+  },
+  "sa-sacat-termination-2": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Asking SACAT to review a consent to a termination of pregnancy",
+   "who": "you",
+   "force": "must",
+   "period": "2 working days",
+   "starts": "From the making of the decision.",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: this is the review step",
+   "law": "sa-gaa-1993",
+   "section": null,
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "For a termination of pregnancy, apply within 2 working days"
+     ]
+    }
+   ],
+   "note": "SACAT's pages 'Guardianship decisions' and 'Prescribed medical treatment', read on 27 December 2026. No permission is needed for this review.",
+   "open": {
+    "moves": "Whether SACAT can accept a late one: the Act was not read.",
+    "if_late": "What happens to a late one: the Act was not read.",
+    "section": "The section that sets the 2 working days: the Act was not read."
+   }
+  },
+  "sa-sacat-appeal-1-month": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Appealing a SACAT decision to the Supreme Court",
+   "who": "you",
+   "force": "must",
+   "period": "1 month",
+   "starts": "From the making of the decision.",
+   "moves": "Yes: the court can waive the limit if that is just and reasonable, even after it has passed (s 71(3)).",
+   "if_late": "Ask the court to allow it.",
+   "review": "n/a: this is the review step",
+   "law": "sa-sacat-2013",
+   "section": "71(1) to (3)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Within 1 month of the decision. Some Acts set different rules"
+     ]
+    }
+   ],
+   "note": "Mental health decisions have their own rules."
+  },
+  "tas-magistrates-50000": {
+   "place": "tas",
+   "kind": "money limit",
+   "what": "The most the Magistrates Court can hear",
+   "who": "the court",
+   "force": "can",
+   "period": "$50,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-mccda-1992",
+   "section": "3, 7(1)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "money",
+     "says": [
+      "An ordinary unpaid debt up to $50,000"
+     ]
+    }
+   ]
+  },
+  "tas-tascat-reasons-28": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Asking TASCAT for written reasons",
+   "who": "you",
+   "force": "can",
+   "period": "28 days",
+   "starts": "After receiving a copy of the decision.",
+   "moves": "Silent: section 86A gives no power to extend. TASCAT can give reasons late if it thinks that is appropriate (s 86A(5)).",
+   "if_late": "Silent: section 86A does not say.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "tas-tascat-2020",
+   "section": "86A(4)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "ask for a statement of reasons within 28 days after you receive your copy"
+     ]
+    }
+   ],
+   "note": "TASCAT then has 28 days to give them (s 86A(4)(b)).",
+   "other_law": {
+    "moves": "Whether another part of the Act or the rules lets TASCAT extend it: not read. The guide says TASCAT has no general power to extend.",
+    "if_late": "As above."
+   }
+  },
+  "tas-tascat-guardianship-reasons-30": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Asking TASCAT for written reasons in a guardianship case",
+   "who": "you, if you can appeal or have a proper interest",
+   "force": "can",
+   "period": "30 days",
+   "starts": "After the making of the determination.",
+   "moves": "Silent: clause 9 gives no power to extend.",
+   "if_late": "Silent: clause 9 does not say.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "tas-tascat-2020",
+   "section": "Schedule 3 Part 4 clause 9(1)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "In a guardianship case, ask within 30 days after the decision is made"
+     ]
+    }
+   ],
+   "note": "TASCAT then has 21 days to give them (cl 9(2)). The general rule in s 86A counts from getting your copy, so this one can end sooner.",
+   "other_law": {
+    "moves": "Whether s 86A also covers guardianship cases: not settled by the words read. Until answered, follow the 30 days.",
+    "if_late": "As above."
+   }
+  },
+  "tas-tascat-appeal-30": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Appealing a TASCAT decision to the Supreme Court",
+   "who": "you",
+   "force": "must",
+   "period": "30 days",
+   "starts": "From the day the decision is made. If you ask in writing for reasons in that time, from getting them.",
+   "moves": "Yes: the court can waive the limit if that is just and reasonable, even after it has passed (s 137(4)).",
+   "if_late": "Ask the court to allow it.",
+   "review": "n/a: this is the review step",
+   "law": "tas-tascat-2020",
+   "section": "137(2), (4)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Within 30 days after the decision",
+      "If you ask in writing for reasons within those 30 days, you have 30 days after you get them"
+     ]
+    }
+   ]
+  },
+  "tas-tascat-termination-2": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "Appealing a decision about consent to a termination of pregnancy",
+   "who": "you",
+   "force": "must",
+   "period": "2 days",
+   "starts": "After the making of the decision.",
+   "moves": "Section 137(4) lets the court waive the period in subsection (1). Whether that reaches the 2 days is not clear from the words.",
+   "if_late": null,
+   "review": "n/a: this is the review step",
+   "law": "tas-tascat-2020",
+   "section": "137(3)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "For a consent decision about a termination of pregnancy under the Guardianship and Administration Act, the limit is 2 days"
+     ]
+    }
+   ],
+   "open": {
+    "if_late": "Whether the court can still take a late one: not settled by the words read. Treat the 2 days as firm."
+   }
+  },
+  "act-acat-25000": {
+   "place": "act",
+   "kind": "money limit",
+   "what": "The most ACAT normally hears",
+   "who": "ACAT",
+   "force": "can",
+   "period": "$25,000",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "act-acat-2008",
+   "section": "18 to 21",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 1,
+     "says": [
+      "ACAT normally hears civil claims up to $25,000"
+     ],
+     "card": [
+      "Civil disputes up to $25,000",
+      "Claim over $25,000? ACAT can still hear it if you give up the amount over $25,000, or if the other parties agree in writing to the higher claim"
+     ]
+    }
+   ]
+  },
+  "act-acat-papers-21": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Telling ACAT what you think before it decides on the papers",
+   "who": "you",
+   "force": "can",
+   "period": "21 days",
+   "starts": "From when ACAT tells you it plans to.",
+   "moves": "ACAT can set a shorter time.",
+   "if_late": "ACAT can go ahead without your view.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "act-acat-2008",
+   "section": "54",
+   "basis": "act",
+   "checked": "2026-12-07",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 5,
+     "says": [
+      "You then have 21 days, or a shorter time it sets, to say what you think"
+     ]
+    }
+   ],
+   "note": "Read when the guide was last checked (1 to 7 December 2026). Not read again on 27 December 2026."
+  },
+  "act-acat-reasons-14": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Asking ACAT for a statement of reasons",
+   "who": "you",
+   "force": "can",
+   "period": "14 days",
+   "starts": "After the order is made.",
+   "moves": null,
+   "if_late": null,
+   "review": "n/a: a step in a case, not a decision",
+   "law": "act-acat-2008",
+   "section": "60",
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "Ask for a written statement of reasons within 14 days of a final order"
+     ]
+    }
+   ],
+   "note": "ACAT's 'Statement of reasons for decision' page, read on 27 December 2026.",
+   "open": {
+    "moves": "Whether ACAT can take a late request (s 60; ACAT rules): not read.",
+    "if_late": "What happens to a late request: not read."
+   }
+  },
+  "act-acat-appeal-28": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "Appealing inside ACAT",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "After the decision is made. Asking for reasons does not stop it.",
+   "moves": "Yes: ACAT can allow more time. Ask while you are still inside the 28 days if you can.",
+   "if_late": "Ask ACAT for permission to appeal late.",
+   "review": "n/a: this is the review step",
+   "law": "act-acat-2008",
+   "section": "79",
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Within 28 days of the decision. Asking for reasons does not stop this clock"
+     ],
+     "card": [
+      "ideally while you are still inside the 28 days"
+     ]
+    }
+   ],
+   "note": "ACAT's 'Appeal an ACAT decision' page, read on 27 December 2026."
+  },
+  "nt-ada-referral-21": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "Asking the Commissioner to send a discrimination complaint to NTCAT",
+   "who": "you",
+   "force": "must",
+   "period": "21 days",
+   "starts": "After receiving the Commissioner's notice.",
+   "moves": "Yes: the Commissioner can give you more time.",
+   "if_late": "The complaint lapses.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "nt-ada-1992",
+   "section": "81",
+   "basis": "act",
+   "checked": "2026-12-03",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 5,
+     "topic": "discrimination",
+     "says": [
+      "Ask within 21 days after you receive the Commissioner's notice",
+      "The Commissioner can give you more time",
+      "If you do not ask in time, the complaint lapses"
+     ]
+    }
+   ],
+   "note": "For complaints from 27 July 2026. Earlier complaints still being dealt with follow the earlier process (s 128)."
+  },
+  "nt-ntcat-decide-28": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "NTCAT giving its decision",
+   "who": "NTCAT",
+   "force": "must",
+   "period": "28 days",
+   "starts": "When the hearing ends, or when NTCAT gets the last written submission it allowed.",
+   "moves": "NTCAT can ask its President for more time.",
+   "if_late": "n/a: the time binds NTCAT, not you",
+   "review": "n/a: not a decision",
+   "law": "nt-ntcat-act-2014",
+   "section": "105",
+   "basis": "regulator",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [
+      "Must decide within 28 days after the hearing ends",
+      "the 28 days start when it gets the last one"
+     ]
+    }
+   ],
+   "note": "NTCAT's 'When you can expect a decision' page, read on 27 December 2026. It names section 105."
+  },
+  "nt-ntcat-review-28": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "Asking NTCAT to review its own decision",
+   "who": "you",
+   "force": "must",
+   "period": "28 days",
+   "starts": "From the decision.",
+   "moves": "Yes: NTCAT can extend it in some circumstances (NTCAT Act s 68; Rules r 13).",
+   "if_late": "Ask NTCAT to extend the time.",
+   "review": "n/a: this is the review step",
+   "law": "nt-ntcat-act-2014",
+   "section": "140",
+   "basis": "act",
+   "checked": "2026-12-20",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Apply within 28 days of the decision"
+     ],
+     "card": [
+      "The 28 days for an internal review can be extended in some circumstances"
+     ]
+    }
+   ],
+   "note": "The President's permission is needed."
+  },
+  "cth-foi-decide-30": {
+   "place": "cth",
+   "kind": "time limit",
+   "what": "The agency deciding a federal FOI request",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 days",
+   "starts": "The day after the request is received (s 15(5)(b)).",
+   "moves": "Yes: 30 more days to consult (s 15(6)), or longer by your agreement or the Information Commissioner’s (ss 15AA to 15AC).",
+   "if_late": "The agency is taken to have refused (s 15AC).",
+   "review": "Yes: OAIC review.",
+   "law": "cth-foi-1982",
+   "section": "15(5), (6); 15AA to 15AC",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "30 days. It can be extended, for example to consult other people or if you agree"
+     ],
+     "card": [
+      "Decision due 30 days"
+     ]
+    }
+   ]
+  },
+  "vic-foi-fee": {
+   "place": "vic",
+   "kind": "fee",
+   "what": "The Victorian FOI application fee",
+   "who": "you",
+   "force": "must",
+   "period": "$34.50",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-foi-1982",
+   "section": "17",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $34.50. It rises each 1 July"
+     ],
+     "card": [
+      "Cost to apply $34.50"
+     ]
+    }
+   ],
+   "note": "Two fee units. The agency can waive or reduce it for hardship.",
+   "changes_on": "2027-07-01"
+  },
+  "vic-foi-decide-30": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "The agency deciding a Victorian FOI request",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 days, then 15 days to consult and up to 30 more if you agree",
+   "starts": "When the agency gets a valid request.",
+   "moves": "Yes: 15 days to consult, and up to 30 more by your agreement.",
+   "if_late": "The agency is taken to have refused, and you can go straight to VCAT.",
+   "review": "Yes: VCAT.",
+   "law": "vic-foi-1982",
+   "section": "21",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "30 days. Consultation can add up to 15 days, and you can agree to up to 30 more"
+     ],
+     "card": [
+      "Decision due 30 days",
+      "Consultation can add 15 days, and you can agree to up to 30 more"
+     ]
+    }
+   ],
+   "note": "As OVIC's FOI Guidelines on section 21 put it."
+  },
+  "nsw-gipa-fee": {
+   "place": "nsw",
+   "kind": "fee",
+   "what": "The NSW access application fee and processing charge",
+   "who": "you",
+   "force": "must",
+   "period": "$30",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "Reviewable where it is a processing charge or an advance deposit (Part 5).",
+   "law": "nsw-gipa-2009",
+   "section": "41(1)(c), 64(1), 67",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $30. Agencies can waive or reduce fees",
+      "Processing charges are $30 an hour, and the first 20 hours are free for your own personal information"
+     ],
+     "card": [
+      "Cost to apply $30"
+     ]
+    }
+   ],
+   "note": "Set in the Act, not each year. The $30 counts towards any processing charge (s 64(3))."
+  },
+  "nsw-gipa-decide-20": {
+   "place": "nsw",
+   "kind": "time limit",
+   "what": "The agency deciding a NSW access application",
+   "who": "the agency",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "After the agency receives the application (s 57(1)).",
+   "moves": "Yes: see nsw-gipa-extension-15.",
+   "if_late": "The agency is taken to have refused to deal with it, and the fee is refunded (s 63(1)).",
+   "review": "Yes: internal review, the Information Commissioner or NCAT.",
+   "law": "nsw-gipa-2009",
+   "section": "57(1), 63(1)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "20 working days."
+     ],
+     "card": [
+      "Decision due 20 working days",
+      "NSW applications are usually decided within 20 working days"
+     ]
+    }
+   ],
+   "note": "A working day leaves out weekends, public holidays and the Christmas closedown the Premier declares (Schedule 4)."
+  },
+  "qld-rti-fee": {
+   "place": "qld",
+   "kind": "fee",
+   "what": "The Queensland application fee",
+   "who": "you",
+   "force": "must",
+   "period": "$59.60",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-rti-2009",
+   "section": "24(2)(a), (4)",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $59.60 from 1 July 2026. It cannot be waived"
+     ],
+     "card": [
+      "Cost to apply $59.60"
+     ]
+    }
+   ],
+   "note": "52.60 fee units in the Right to Information Regulation 2009 as at 21 June 2024. Section 24(4), read again on 27 December 2026, says it may not be waived. It is refunded if the agency does not decide in time (s 46(1)).",
+   "changes_on": "2027-07-01"
+  },
+  "qld-rti-decide-25": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "The agency deciding a Queensland application",
+   "who": "the agency",
+   "force": "must",
+   "period": "25 business days",
+   "starts": "From the day the agency receives the application (s 18).",
+   "moves": "Yes: some periods do not count, such as 10 business days to consult a third party, a transfer, or longer if you agree (ss 18, 35).",
+   "if_late": "The agency is taken to have refused and the fee is refunded (s 46).",
+   "review": "Yes: internal or external review.",
+   "law": "qld-rti-2009",
+   "section": "18, 35, 46",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "25 business days, with extensions in some cases, such as consulting a third party"
+     ],
+     "card": [
+      "Decision due 25 business days",
+      "Queensland applications are usually decided within 25 business days"
+     ]
+    }
+   ]
+  },
+  "wa-foi-fee": {
+   "place": "wa",
+   "kind": "fee",
+   "what": "The WA application fee",
+   "who": "you",
+   "force": "must",
+   "period": "$30",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "wa-foi-1992",
+   "section": "12(1)(e); Freedom of Information Regulations 1993 r 4",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $30, unless you only want your own personal information, which is free"
+     ],
+     "card": [
+      "Cost to apply $30"
+     ]
+    }
+   ],
+   "note": "The regulation charges a fee only for non-personal information."
+  },
+  "wa-foi-decide-45": {
+   "place": "wa",
+   "kind": "time limit",
+   "what": "The agency deciding a WA application",
+   "who": "the agency",
+   "force": "must",
+   "period": "45 days",
+   "starts": "After the application is received (s 13(3)).",
+   "moves": "Yes: by agreement, or the Information Commissioner can shorten or extend it (s 13(3) to (5)).",
+   "if_late": "The agency is taken to have refused (s 13(2)).",
+   "review": "Yes: internal review, then the Commissioner.",
+   "law": "wa-foi-1992",
+   "section": "13(1) to (7)",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "45 days, or longer if you agree or the Information Commissioner allows"
+     ],
+     "card": [
+      "Decision due 45 days",
+      "WA applications are usually decided within 45 days"
+     ]
+    }
+   ]
+  },
+  "sa-foi-fee": {
+   "place": "sa",
+   "kind": "fee",
+   "what": "The South Australian application fee",
+   "who": "you",
+   "force": "must",
+   "period": "$44.70",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "Yes: ask the agency to review a fee, then the Ombudsman (s 53(3), (4)).",
+   "law": "sa-foi-1991",
+   "section": "53; Freedom of Information (Fees and Charges) Regulations 2018 r 5",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $44.70 from 1 July 2026",
+      "It must then waive the fee"
+     ],
+     "card": [
+      "Cost to apply $44.70"
+     ]
+    }
+   ],
+   "note": "The agency must waive it for a concession card holder (which includes a full-time student card) or for financial hardship (r 5).",
+   "changes_on": "2027-07-01"
+  },
+  "sa-foi-decide-30": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "The agency deciding a South Australian application",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 days",
+   "starts": "After the application is received (s 14(2)).",
+   "moves": "Yes: the principal officer can extend it for a reasonable time, by written notice within 20 days of getting the application. Only for a very large request, or where the agency must consult (s 14A).",
+   "if_late": "The agency is taken to have refused, at the end of the 30 days or of the extended time (s 19(2)).",
+   "review": "Yes: internal review. An extension is itself a decision you can have reviewed (s 14A(5)).",
+   "law": "sa-foi-1991",
+   "section": "14(2), 14A, 19(2)",
+   "basis": "act",
+   "checked": "2026-12-27",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "30 days. The agency can add time if it writes to you within 20 days of getting your application",
+      "No decision by the due date counts as a refusal"
+     ],
+     "card": [
+      "Decision due 30 days",
+      "SA applications must be dealt with within 30 days"
+     ]
+    }
+   ]
+  },
+  "tas-rti-fee": {
+   "place": "tas",
+   "kind": "fee",
+   "what": "The Tasmanian application fee",
+   "who": "you",
+   "force": "must",
+   "period": "$49.00",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "tas-rti-2009",
+   "section": "16(1), (2)",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $49.00 from 1 July 2026. It can be waived, for example if you cannot afford it"
+     ],
+     "card": [
+      "Cost to apply $49.00"
+     ]
+    }
+   ],
+   "note": "25 fee units (s 16(1)). It can also be waived for a Member of Parliament, a journalist or a use of general public interest (s 16(2)).",
+   "changes_on": "2027-07-01"
+  },
+  "tas-rti-decide-20": {
+   "place": "tas",
+   "kind": "time limit",
+   "what": "The authority deciding a Tasmanian application",
+   "who": "the authority",
+   "force": "must",
+   "period": "20 working days",
+   "starts": "After the application is accepted: when it is received with the fee paid or waived, or when negotiations about it end (s 15(3), 16(3)).",
+   "moves": "Yes: 20 more working days to consult a third party (s 15(5)), or longer by agreement or if the Ombudsman allows (s 15(4)).",
+   "if_late": "Silent: section 15 does not say.",
+   "review": "Yes: see tas-rti-direct-routes.",
+   "law": "tas-rti-2009",
+   "section": "15",
+   "basis": "act",
+   "checked": "2026-12-26",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "20 working days after your application is accepted. Consulting a third party can add time"
+     ],
+     "card": [
+      "Decision due 20 working days",
+      "Tasmanian applications are usually decided within 20 working days of being accepted"
+     ]
+    }
+   ],
+   "other_law": {
+    "if_late": "Answered elsewhere in the Act: no decision in time lets you go straight to the Ombudsman (s 45). See tas-rti-direct-routes."
+   }
+  },
+  "nt-foi-fee": {
+   "place": "nt",
+   "kind": "fee",
+   "what": "The Northern Territory application fee",
+   "who": "you",
+   "force": "must",
+   "period": "$30",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nt-info-2002",
+   "section": "n/a: the fee is set by regulations, which were not read",
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 5,
+     "says": [
+      "Fee $30, unless you only want your own personal information"
+     ],
+     "card": [
+      "Cost to apply $30"
+     ]
+    }
+   ],
+   "note": "The NT Information Commissioner's 'Fees and charges' page."
+  },
+  "nt-foi-decide-30": {
+   "place": "nt",
+   "kind": "time limit",
+   "what": "The organisation deciding a Northern Territory application",
+   "who": "the organisation",
+   "force": "must",
+   "period": "30 days",
+   "starts": "After receiving the application (s 19).",
+   "moves": "Yes, in some cases.",
+   "if_late": null,
+   "review": "Yes: internal review.",
+   "law": "nt-info-2002",
+   "section": "19",
+   "basis": "act",
+   "checked": "2026-12-24",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "30 days, which can be extended in some cases"
+     ],
+     "card": [
+      "Decision due 30 days",
+      "NT applications are usually decided within 30 days"
+     ]
+    }
+   ],
+   "open": {
+    "if_late": "What follows if there is no decision in time: not recorded when section 19 was read."
+   }
+  },
+  "act-foi-decide-30": {
+   "place": "act",
+   "kind": "time limit",
+   "what": "The agency deciding an ACT application",
+   "who": "the agency",
+   "force": "must",
+   "period": "30 working days",
+   "starts": "After the agency gets the request.",
+   "moves": "Yes: the Act adds time in some cases, such as consulting someone else or asking you to clarify.",
+   "if_late": "The agency is taken to have refused.",
+   "review": "Yes: ACT Ombudsman review.",
+   "law": "act-foi-2016",
+   "section": null,
+   "basis": "regulator",
+   "checked": "2026-12-08",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [
+      "30 working days after the agency gets your request"
+     ],
+     "card": [
+      "Decision due 30 working days",
+      "ACT applications are usually decided within 30 working days"
+     ]
+    }
+   ],
+   "note": "ACT Ombudsman's guide.",
+   "open": {
+    "section": "The section that sets the 30 working days: not noted when the guide was read."
    }
   }
  }

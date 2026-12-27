@@ -56,6 +56,16 @@ def page_loses(path,place,words):
         cr._cache[path]=pg
     return f
 
+def drop_words(rid,words):
+    def f(rules,reg):
+        for u in rules[rid]['used']: u['says']=[p for p in u['says'] if words not in p]
+    return f
+def part(rid,old,new):
+    def f(rules,reg):
+        for u in rules[rid]['used']:
+            if u.get('part'): u['part']=[p.replace(old,new) for p in u['part']]
+    return f
+
 TESTS=[
  # name, change, words that must appear in a failure
  ("A period changed in the register only (6 months to 999 years)", setf('tas-ombudsman-6-months','period','999 years'), "999 years"),
@@ -86,6 +96,10 @@ TESTS=[
  ("A fee changed in the register only ($64 to $94)", setf('nsw-money-fees','period','$94 or $179'), "$94"),
  ("A kind that is not allowed", setf('nsw-money-fees','kind','price'), "kind"),
  ("A money guide limit with no rule behind it", drop_rule('nsw-money-fees'), "no rule holds this limit"),
+ ("A second mention of a limit with no rule behind it (the first mention has one)", drop_words('nt-ntcat-referral','The 28 days start when you have both'), "no rule holds this limit"),
+ ("A shorter mention that has left the page", part('nsw-gipa-extension-15','15 working days','25 working days'), "does not say"),
+ ("The tribunal guide loses a South Australian limit", page_loses('pathways/going-to-a-tribunal/index.html','sa','apply within 2 working days'), "does not say"),
+ ("The FOI request guide changes a fee and the register does not", page_loses('pathways/making-an-foi-request/index.html','sa','Fee $44.70 from 1 July 2026'), "does not say"),
  ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
 ]
 

@@ -9,7 +9,7 @@ What the check ties together, and what it cannot:
   - every phrase in a rule's 'says' must be on the page, in the text for that place;
   - every number in a rule's 'period' (28 days, $60,000) must sit inside the 'says' phrases of
     every page that uses the rule, so the recorded period cannot drift from the page;
-  - every time or money limit on a covered page must sit inside some rule.
+  - every time or money limit on a covered page must sit inside some rule, each mention counted;
   - where a use names a step, its phrases must be in that step for that place, not just on the page;
   - a blank (null) must carry a question in 'open', and on a time limit 'n/a' must carry a reason.
   It cannot tell whether who, must or can, starts, moves, if_late or review are right.
@@ -55,7 +55,7 @@ class Page(HTMLParser):
     def handle_starttag(self,tag,attrs):
         if tag in VOID: return
         a=dict(attrs); step=None
-        if tag=='li' and 'rv-step' in (a.get('class') or '').split():
+        if tag=='li' and {'rv-step','trb-step'} & set((a.get('class') or '').split()):
             self.nstep+=1; step=self.nstep
         self.stack.append((tag,a.get('data-s'),a.get('data-c'),step))
         if tag in('script','style'): self.skip+=1
@@ -118,6 +118,11 @@ def check(reg, today=None):
                 said.setdefault((u['page'],place),[]).append(norm(phrase))
                 if norm(phrase) not in pg.get((place,('outside',0)),''):
                     bad.append(f"{rid}: {u['page']} ({place}, outside the steps) does not say: {phrase}")
+            for phrase in u.get('part',[]):      # a mention without the whole period: it must stay, and it counts as covered
+                said.setdefault((u['page'],place),[]).append(norm(phrase))
+                if norm(phrase) not in pg.get((place,None),''):
+                    bad.append(f"{rid}: {u['page']} ({place}) does not say: {phrase}")
+            if not u['says']+u.get('card',[]): continue
             words=' | '.join(norm(p) for p in u['says']+u.get('card',[]))
             for n in numbers:
                 if not re.search(r'(?<![\d,$])'+re.escape(n)+r'(?!\d|,\d)', words):
@@ -150,13 +155,15 @@ def check(reg, today=None):
             left=(datetime.date.fromisoformat(r['changes_on'])-today).days
             if left<=30: due.append(f"{rid}: the law changes on {r['changes_on']} ({left} days)")
     # Coverage: every time limit and money limit a covered page shows should sit inside a rule.
+    # Counted one by one: a second '28 days' somewhere else on the page needs a rule that holds those words too.
     loose=[]; todo=[]
     for path in reg['covers']:
         for (place,topic),text in sorted(page(path).items(), key=lambda kv:(kv[0][0],str(kv[0][1] or ''))):
             if topic is not None: continue
-            have=' | '.join(said.get((path,place),[]))
-            miss=sorted({m.group(0) for m in MENTION.finditer(text) if norm(m.group(0)) not in have})
-            if miss: loose.append(f"{path} ({place}): {', '.join(miss)}")
+            held=[m.span() for p in set(said.get((path,place),[])) if p for m in re.finditer(re.escape(p),text)]
+            miss=[f"{m.group(0)} ('…{text[max(0,m.start()-40):m.end()+25]}…')" for m in MENTION.finditer(text)
+                  if not any(a<=m.start() and m.end()<=b for a,b in held)]
+            if miss: loose.append(f"{path} ({place}): {'; '.join(miss)}")
     for path in reg.get('not_yet',[]):
         n=sum(len({m.group(0) for m in MENTION.finditer(t)}) for (p,tp),t in page(path).items() if tp is None)
         todo.append(f"{path}: {n} time and money limits, none in the register yet")

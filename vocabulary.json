@@ -1,7 +1,7 @@
 {
  "about": "Decisions about the unusual words, abbreviations and specialist phrases on this site, for WCAG 2.2 success criteria 3.1.3, 3.1.4 and 3.1.5. Read by scripts/check-vocabulary.py and scripts/check-reading.py. Classes: A explained where it is used (\"near\" quotes the explaining words, which must stay on the page). B in the glossary (\"entry\" is the glossary id). E ordinary, with the reason. A word not listed here and not in the glossary fails the check until someone decides.",
  "reviewed": {
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "by": "Claude (an AI tool), at Jay Spudvilas's request. Not a reading test with people."
  },
  "words": {
@@ -52,6 +52,10 @@
   "cybercrime": {
    "class": "E",
    "why": "cyber + crime; the sentence lists it with scams and identity theft"
+  },
+  "detain": {
+   "class": "E",
+   "why": "everyday word, heard in the news; SACAT uses it for these orders"
   },
   "encrypted": {
    "class": "B",
@@ -288,6 +292,10 @@
   "simplification": {
    "class": "E",
    "why": "simplify; position paper wording, published"
+  },
+  "sterilisation": {
+   "class": "E",
+   "why": "the usual name for the operation; a reader needs this step only after a tribunal has used the word in a decision about them"
   },
   "suing": {
    "class": "E",
