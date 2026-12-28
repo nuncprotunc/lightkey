@@ -66,6 +66,16 @@ def part(rid,old,new):
             if u.get('part'): u['part']=[p.replace(old,new) for p in u['part']]
     return f
 
+def only_a_note(rid,field,words,drop):
+    """A deadline is moved from a rule of its own into another rule's background, where no reader sees it."""
+    def f(rules,reg):
+        for x in drop: rules.pop(x,None)
+        rules[rid][field]=words
+    return f
+def left_out(rid,limit,why):
+    def f(rules,reg): rules[rid].setdefault('left_out',{})[limit]=why
+    return f
+
 TESTS=[
  # name, change, words that must appear in a failure
  ("A period changed in the register only (6 months to 999 years)", setf('tas-ombudsman-6-months','period','999 years'), "999 years"),
@@ -98,8 +108,18 @@ TESTS=[
  ("A money guide limit with no rule behind it", drop_rule('nsw-money-fees'), "no rule holds this limit"),
  ("A second mention of a limit with no rule behind it (the first mention has one)", drop_words('nt-ntcat-referral','The 28 days start when you have both'), "no rule holds this limit"),
  ("A shorter mention that has left the page", part('nsw-gipa-extension-15','15 working days','25 working days'), "does not say"),
- ("The tribunal guide loses a South Australian limit", page_loses('pathways/going-to-a-tribunal/index.html','sa','apply within 2 working days'), "does not say"),
+ ("The tribunal guide loses a South Australian limit", page_loses('pathways/going-to-a-tribunal/index.html','sa','ask within 2 working days of the decision'), "does not say"),
  ("The FOI request guide changes a fee and the register does not", page_loses('pathways/making-an-foi-request/index.html','sa','Fee $44.70 from 1 July 2026'), "does not say"),
+ # The mistakes GPT's audit found on 28 December 2026: the register knew, the page did not say, and the check passed.
+ ("Queensland's 21 days known only to the register", only_a_note('qld-qcat-appeal-28','note','If you need permission and get it, the appeal itself must be filed within 21 days (s 143(4)(a)).',['qld-qcat-appeal-after-leave-21']), "qld-qcat-appeal-28: the register names 21 days"),
+ ("The Northern Territory's 60 days known only to the register", only_a_note('nt-ntcat-review-28','review','For an information complaint, appeal to the Supreme Court within 60 days (s 129).',[]), "nt-ntcat-review-28: the register names 60 days"),
+ ("Victoria's second deadline known only to the register", only_a_note('vic-vcat-appeal-28','note','After permission, the appeal must be started within 14 days (s 148(3)).',['vic-vcat-appeal-after-leave-14']), "vic-vcat-appeal-28: the register names 14 days"),
+ ("A limit left off a page with an empty reason", left_out('qld-qcat-reasons-14','45 days',''), "the register names 45 days"),
+ ("A reason kept for a limit nobody mentions", left_out('qld-qcat-reasons-14','99 days','No longer true.'), "nothing is being left out"),
+ ("A reason that points to a rule that is not there", left_out('qld-qcat-reasons-14','45 days','On the page in step 7 (qld-made-up-45).'), "not in the register"),
+ ("A remark recorded as a rule that must be followed", setf('all-review-often-28','force','must'), "A remark is never a deadline"),
+ ("A rule recorded as a mere remark", setf('sa-guardianship-appeal-14','force','indicative'), "A remark is never a deadline"),
+ ("A remark given a law, as if one law set it", setf('all-review-often-28','law','nsw-cat-act-2013'), "a remark cannot carry 'law'"),
  ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
 ]
 

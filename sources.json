@@ -12033,6 +12033,395 @@
     "note": null
    },
    "published": null
+  },
+  "lk-0353": {
+   "title": "Guardianship and Administration Act 1993 (SA)",
+   "publisher": "SA Legislation",
+   "jurisdiction": "sa",
+   "authority": "legislation",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fguardianship+and+administration+act+1993",
+   "urls": [
+    {
+     "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fguardianship+and+administration+act+1993",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "sa-guardianship-review",
+    "sa-sacat-termination-2",
+    "sa-guardianship-appeal-14"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0354": {
+   "title": "Equal Opportunity Act 1984 (SA)",
+   "publisher": "SA Legislation",
+   "jurisdiction": "sa",
+   "authority": "legislation",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fequal+opportunity+act+1984",
+   "urls": [
+    {
+     "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fequal+opportunity+act+1984",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "sa-discrimination-appeal"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0355": {
+   "title": "Residential Tenancies Act 1995 (SA)",
+   "publisher": "SA Legislation",
+   "jurisdiction": "sa",
+   "authority": "legislation",
+   "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fresidential+tenancies+act+1995",
+   "urls": [
+    {
+     "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fresidential+tenancies+act+1995",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "sa-renting-review"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0356": {
+   "title": "Guardianship and Administration Act 1990 (WA)",
+   "publisher": "WA Legislation",
+   "jurisdiction": "wa",
+   "authority": "legislation",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a336.html",
+   "urls": [
+    {
+     "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a336.html",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "wa-guardianship-review-28",
+    "wa-guardianship-appeal-28",
+    "wa-abortion-appeal-2"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0362": {
+   "title": "Residential Tenancy Act 1997 (Tas)",
+   "publisher": "Tasmanian Legislation",
+   "jurisdiction": "tas",
+   "authority": "legislation",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1997-082",
+   "urls": [
+    {
+     "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1997-082",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "tas-bond-appeal-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0363": {
+   "title": "Appealing a rental bond dispute determination",
+   "publisher": "Consumer Affairs Tasmania",
+   "jurisdiction": "tas",
+   "authority": "regulator guidance",
+   "url": "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/appealing-decision",
+   "urls": [
+    {
+     "url": "https://consumeraffairs.tas.gov.au/topics/housing/renting/bonds/disputes-about-a-bond/appealing-decision",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "tas-bond-appeal-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0357": {
+   "title": "Northern Territory Civil and Administrative Tribunal Rules 2016 (NT)",
+   "publisher": "NT Legislation",
+   "jurisdiction": "nt",
+   "authority": "legislation",
+   "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-RULES-2016",
+   "urls": [
+    {
+     "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-RULES-2016",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-ntcat-review-28"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0358": {
+   "title": "Northern Territory Civil and Administrative Tribunal Regulations 2014 (NT) (PDF)",
+   "publisher": "NT Legislation",
+   "jurisdiction": "nt",
+   "authority": "legislation",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12041",
+   "urls": [
+    {
+     "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12041",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-no-internal-review"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0359": {
+   "title": "Residential Tenancies Act 1999 (NT) (PDF)",
+   "publisher": "NT Legislation",
+   "jurisdiction": "nt",
+   "authority": "legislation",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12173",
+   "urls": [
+    {
+     "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12173",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-no-internal-review"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0360": {
+   "title": "Information Act 2002 (NT)",
+   "publisher": "NT Legislation",
+   "jurisdiction": "nt",
+   "authority": "legislation",
+   "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
+   "urls": [
+    {
+     "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-foi-supreme-60"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0361": {
+   "title": "Harris v Rowland [2024] NTSC 97 (PDF)",
+   "publisher": "Supreme Court of the Northern Territory",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://supremecourt.nt.gov.au/__data/assets/pdf_file/0011/1463456/NTSC-97-Kel2410-Harris-v-Rowland-and-Anor-22-Nov.pdf",
+   "urls": [
+    {
+     "url": "https://supremecourt.nt.gov.au/__data/assets/pdf_file/0011/1463456/NTSC-97-Kel2410-Harris-v-Rowland-and-Anor-22-Nov.pdf",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-ntcat-appeal-28"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the judgment",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
   }
  },
  "conflicts": {

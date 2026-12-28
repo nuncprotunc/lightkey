@@ -8,6 +8,11 @@ name: Law watch
 on:
   schedule:
     - cron: '17 19 * * *'   # 6:17 am in Melbourne in summer, 5:17 am in winter
+  # And when a release changes the laws a page relies on, so its light does not wait until morning.
+  # The watch itself never changes these two files, so it cannot set itself off
+  push:
+    branches: [main]
+    paths: [currency.json, sources.json]
   workflow_dispatch:
 
 permissions:

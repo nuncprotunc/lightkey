@@ -11,7 +11,12 @@ What the check ties together, and what it cannot:
     every page that uses the rule, so the recorded period cannot drift from the page;
   - every time or money limit on a covered page must sit inside some rule, each mention counted;
   - where a use names a step, its phrases must be in that step for that place, not just on the page;
-  - a blank (null) must carry a question in 'open', and on a time limit 'n/a' must carry a reason.
+  - a blank (null) must carry a question in 'open', and on a time limit 'n/a' must carry a reason;
+  - a limit that a rule mentions only in its background (starts, moves, review, note and so on) must be
+    on the page in that rule's words, or be a rule of its own that the text names, or have its reason in
+    'left_out'. So the register cannot know a deadline that the page quietly leaves out;
+  - a remark such as 'often 28 days' is kind 'remark', force 'indicative'. It is not a rule, it carries no
+    law, and it is never a deadline.
   It cannot tell whether who, must or can, starts, moves, if_late or review are right.
   Those rest on a person reading the section, and on the 'checked' date.
 A pass means the pages and the register agree. It is not a legal sign-off.
@@ -39,13 +44,38 @@ def status(r, f):
     if str(v).startswith('n/a'): return 'not_applicable'
     if str(v).startswith('Silent:'): return 'provision_silent'
     return 'verified' if (r.get('field_basis') or {}).get(f, r.get('basis')) == 'act' else 'guidance_only'
-KINDS = {'time limit','money limit','fee','gate','no step'}
-FORCES = {'must','should','can','n/a'}
+KINDS = {'time limit','money limit','fee','gate','no step','remark'}
+FORCES = {'must','should','can','n/a','indicative'}
 BASES = {'act','regulator','secondary'}
+BACKGROUND = ['starts','moves','if_late','review','note','exceptions','other_law','open']   # what a reader of the page never sees
+KNOWN = re.compile(r"(?<![\d.,$])\d+\s+(?:business |working |calendar )?(?:days?|weeks?|months?|years?)\b|\$\d[\d,]*(?:\.\d+)?(?<!,)")
 
 def norm(s):
     s = s.replace('\u00a0',' ').replace('\u2019',"'").replace('\u2018',"'")
     return re.sub(r'\s+',' ',s).strip()
+
+def limits(v):
+    """Every limit named in a value, singular and plural alike: '1 month' and '1 months' are one."""
+    if isinstance(v,dict): return {x for w in v.values() for x in limits(w)}
+    if isinstance(v,list): return {x for w in v for x in limits(w)}
+    return {re.sub(r'\b(day|week|month|year)$',r'\1s',norm(m.group(0))) for m in KNOWN.finditer(v)} if isinstance(v,str) else set()
+
+def texts(v):
+    if isinstance(v,dict): return [x for w in v.values() for x in texts(w)]
+    if isinstance(v,list): return [x for w in v for x in texts(w)]
+    return [v] if isinstance(v,str) else []
+
+def kept_back(rid, rules):
+    """The limits this rule names only in its background: not its period, not in its own words on a page,
+    and not covered by another rule that the same text names."""
+    r=rules[rid]; shown=limits(r.get('period')); out=set()
+    for u in r.get('used',[]): shown|=limits([u.get(f) or [] for f in ('says','card','part')])
+    for t in [t for f in BACKGROUND for t in texts(r.get(f))]:
+        named=set()
+        for other in rules:
+            if other!=rid and re.search(r'(?<![\w-])'+re.escape(other)+r'(?![\w-])',t): named|=limits(rules[other].get('period'))
+        out|=limits(t)-shown-named
+    return out
 
 class Page(HTMLParser):
     """Collects the text shown for each place, and for each place and topic."""
@@ -91,13 +121,27 @@ def check(reg, today=None):
         if r.get('place') not in PLACES: bad.append(f"{rid}: place '{r.get('place')}' is not a place")
         if r.get('kind') not in KINDS: bad.append(f"{rid}: kind '{r.get('kind')}' is not one of {sorted(KINDS)}")
         if r.get('force') not in FORCES: bad.append(f"{rid}: force '{r.get('force')}' is not one of {sorted(FORCES)}")
-        if r.get('basis') not in BASES: bad.append(f"{rid}: basis '{r.get('basis')}' is not one of {sorted(BASES)}")
+        if (r.get('kind')=='remark') != (r.get('force')=='indicative'): bad.append(f"{rid}: a remark is kind 'remark' with force 'indicative', and nothing else is. A remark is never a deadline")
+        if r.get('kind')=='remark':
+            for f in ('who','law','section','starts','moves','if_late','review','basis','open'):
+                if r.get(f): bad.append(f"{rid}: a remark cannot carry '{f}'. If it is a rule, record it as one, for its own place")
+            if not r.get('note'): bad.append(f"{rid}: a remark needs a note saying what it rests on")
+        elif r.get('basis') not in BASES: bad.append(f"{rid}: basis '{r.get('basis')}' is not one of {sorted(BASES)}")
         if r.get('law') and r['law'] not in laws: bad.append(f"{rid}: law '{r['law']}' is not in the laws list")
         try:
             d=datetime.date.fromisoformat(r.get('checked') or '')
             if d>today+datetime.timedelta(days=1): bad.append(f"{rid}: checked date {r['checked']} is in the future")
             elif (today-d).days>reg.get('reread_after_days',183): due.append(f"{rid}: last read {(today-d).days} days ago")
         except ValueError: bad.append(f"{rid}: checked '{r.get('checked')}' is not a date")
+        left=r.get('left_out') or {}
+        back=kept_back(rid,rules); named={norm(k):v for k,v in left.items()}
+        for x in sorted(back):
+            if not named.get(x): bad.append(f"{rid}: the register names {x}, and the page does not say it. Put it on the page, give it its own rule, or say why in 'left_out'")
+        for x in named:
+            if x not in back: bad.append(f"{rid}: 'left_out' has {x}, but nothing is being left out under that name")
+        for why in left.values():       # a reason that points to another rule must point to one that exists
+            for m in re.finditer(r'(?<![\w-])(?:'+'|'.join(sorted(PLACES))+r')(?:-[a-z0-9]+){2,}(?![\w-])',str(why)):
+                if m.group(0) not in rules: bad.append(f"{rid}: 'left_out' points to {m.group(0)}, which is not in the register")
         period=norm(r.get('period') or '')
         numbers=[norm(m.group(0)) for m in MENTION.finditer(period)]
         if period!='none' and not numbers:
@@ -127,6 +171,7 @@ def check(reg, today=None):
             for n in numbers:
                 if not re.search(r'(?<![\d,$])'+re.escape(n)+r'(?!\d|,\d)', words):
                     bad.append(f"{rid}: the period '{r['period']}' is not in what {u['page']} ({place}) is recorded as saying")
+        if r.get('kind')=='remark': continue        # no law, no clock: nothing below applies
         blank=[f for f in NEED if r.get(f) in (None,'')]
         if blank: gaps[rid]=blank
         for f in blank:          # a blank must say what is still to be found out
@@ -176,7 +221,8 @@ def main():
         print(page(args[1]).get((args[2], args[3] if len(args)>3 else None),'(nothing)')); return 0
     reg=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
     f=check(reg); rules, laws = reg['rules'], reg['laws']; show='--gaps' in args
-    print(f"{len(rules)} rules, {len(laws)} laws.")
+    remarks=[k for k,r in rules.items() if r.get('kind')=='remark']
+    print(f"{len(rules)-len(remarks)} rules, {len(laws)} laws, {len(remarks)} remark{'' if len(remarks)==1 else 's'} (not rules, never deadlines).")
     print(f"Pages against the register: {'all match' if not f['bad'] else str(len(f['bad']))+' PROBLEMS'}")
     for b in f['bad']: print('  FAIL', b)
     nopen=sum(len(r.get('open') or {}) for r in rules.values())
@@ -195,12 +241,18 @@ def main():
     if show: print('  '+', '.join(f['notact']))
     tally={}
     for r in rules.values():
+        if r.get('kind')=='remark': continue
         for x in STATUS_FIELDS: tally[status(r,x)]=tally.get(status(r,x),0)+1
     print('Field status ('+', '.join(STATUS_FIELDS)+'): '+', '.join(f"{k} {tally.get(k,0)}" for k in ('verified','provision_silent','guidance_only','unresolved','not_applicable')))
     if show:
         print('  provision_silent means the provision read gives no answer. The question about other laws:')
         for rid,r in rules.items():
             for x,q in (r.get('other_law') or {}).items(): print(f"    {rid} / {x}: {q}")
+    nleft=sum(len(r.get('left_out') or {}) for r in rules.values())
+    print(f"Limits a rule mentions and its page leaves out, each with its reason: {nleft}")
+    if show:
+        for rid,r in rules.items():
+            for x,why in (r.get('left_out') or {}).items(): print(f"    {rid} / {x}: {why}")
     print(f"Rules recorded but not on any page yet: {len(f['offpage'])}")
     if show and f['offpage']: print('  '+', '.join(f['offpage']))
     print(f"Laws with no version recorded: {sum(1 for l in laws.values() if not l.get('version_read'))} of {len(laws)}")
