@@ -533,33 +533,33 @@
   "wa-rta-1987": {
    "title": "Residential Tenancies Act 1987 (WA)",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html",
-   "version_read": "Version of 29 July 2024",
-   "read_on": "2026-12-27",
-   "how": "Sections 11J, 13C and 85 read in the official text of the version of 29 July 2024, kept in the Open Australian Legal Corpus. Sections 11J and 13C were put in by No. 11 of 2024. A later version has not been read.",
+   "version_read": "Version of 29 April 2026",
+   "read_on": "2026-12-28",
+   "how": "Section 13C read on 28 December 2026 through a page reader in the official version as at 29 April 2026 (07-a0-01). Sections 11J, 13C and 85 read in the official text of the version of 29 July 2024, kept in the Open Australian Legal Corpus. Sections 11J and 13C were put in by No. 11 of 2024. Sections 11J and 85 have not been read in the newer version.",
    "kind": "Act"
   },
   "wa-sat-act-2004": {
    "title": "State Administrative Tribunal Act 2004 (WA)",
    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9268.html",
-   "version_read": "Version of 10 January 2025",
-   "read_on": "2026-12-27",
-   "how": "Sections 78, 79, 85 and 105 read in the official text of the version of 10 January 2025, kept in the Open Australian Legal Corpus. The law watch shows a newer version (04-o0-01, from 6 March 2026), which has not been read for these sections.",
+   "version_read": "Version of 6 March 2026 (04-o0-01), current",
+   "read_on": "2026-12-28",
+   "how": "Section 78 read on 28 December 2026 through a page reader in the current version (04-o0-01, from 6 March 2026) on the official site. Sections 78, 79, 85 and 105 read in the official text of the version of 10 January 2025, kept in the Open Australian Legal Corpus. Sections 79, 85 and 105 have not been read in the newer version.",
    "kind": "Act"
   },
   "sa-sacat-2013": {
    "title": "South Australian Civil and Administrative Tribunal Act 2013 (SA)",
    "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fsouth+australian+civil+and+administrative+tribunal+act+2013",
-   "version_read": "Version of 1 April 2021",
-   "read_on": "2026-12-27",
-   "how": "Sections 56, 66, 70, 71 and 89 read in the official text of the version of 1 April 2021, kept in the Open Australian Legal Corpus. The law watch shows a newer version (from 1 June 2025), which has not been read for these sections.",
+   "version_read": "Version of 1 June 2025, current",
+   "read_on": "2026-12-28",
+   "how": "Sections 4, 70 and 71 read on 28 December 2026 through a page reader in the authorised PDF of the current version (1 June 2025) on the official site. Sections 56, 66, 70, 71 and 89 read in the official text of the version of 1 April 2021, kept in the Open Australian Legal Corpus. Sections 56, 66 and 89 have not been read in the newer version.",
    "kind": "Act"
   },
   "sa-gaa-1993": {
    "title": "Guardianship and Administration Act 1993 (SA)",
    "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fguardianship+and+administration+act+1993",
-   "version_read": null,
-   "read_on": "2026-12-27",
-   "how": "Not read. SACAT's pages on guardianship decisions and on prescribed medical treatment were read on 27 December 2026. The SA Law Handbook points to section 64.",
+   "version_read": "Version of 9 July 2026, current",
+   "read_on": "2026-12-28",
+   "how": "Sections 61(6) and 64 read on 28 December 2026 through a page reader in the authorised PDF of the current version (9 July 2026) on the official site. SACAT's pages on guardianship decisions and on prescribed medical treatment were read on 27 December 2026.",
    "kind": "Act"
   },
   "tas-tascat-2020": {
@@ -2848,7 +2848,7 @@
      "step": 3
     }
    ],
-   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet.",
+   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet. Health records: the Health Records and Information Privacy Act 2002 (NSW). IPC, Fact sheet: Accessing your health information in NSW (updated June 2023), says asking under that Act 'may be free or there may be a charge' (read 28 December 2026). The Act itself was not read.",
    "checked": "2026-12-24"
   },
   "qld-single-right-of-access": {
@@ -3240,7 +3240,7 @@
      "step": 3
     }
    ],
-   "note": "12.7: 'The public sector agency must not charge the individual for the making of the request or for giving access'. The ACT principle has no 12.8. Read the same way as act-own-information-30-days.",
+   "note": "12.7: 'The public sector agency must not charge the individual for the making of the request or for giving access'. The ACT principle has no 12.8. Read the same way as act-own-information-30-days. Health records: the Health Records (Privacy and Access) Act 1997 (ACT). The ACT Human Rights Commission's page on the Information Privacy Act says personal health information and health records are outside it and come under that Act (read 28 December 2026). Fees can apply there: the ACT sets them by determination, for example DI2024-316 under s 13C. The page does not say so.",
    "checked": "2026-12-24"
   },
   "vic-debt-limitation": {
@@ -6530,7 +6530,7 @@
    "law": "sa-sacat-2013",
    "section": "70(1), (1a), (2)",
    "basis": "act",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -6540,7 +6540,7 @@
      ]
     }
    ],
-   "note": "Permission is needed under s 70(1a). SACAT says no permission is needed for some guardianship decisions: special powers to detain someone, and a consent to prescribed medical treatment (sterilisation or termination of pregnancy)."
+   "note": "Permission is needed under s 70(1a). In guardianship cases the Guardianship and Administration Act 1993 (SA) s 64(c) drops it for decisions about detention, and about giving consent to a sterilisation or a termination of pregnancy. SACAT's guardianship page says the same."
   },
   "sa-sacat-termination-2": {
    "place": "sa",
@@ -6550,13 +6550,13 @@
    "force": "must",
    "period": "2 working days",
    "starts": "From the making of the decision.",
-   "moves": null,
-   "if_late": null,
+   "moves": "Silent: section 64 gives no power to extend.",
+   "if_late": "Silent: section 64 does not say.",
    "review": "n/a: this is the review step",
    "law": "sa-gaa-1993",
-   "section": null,
-   "basis": "regulator",
-   "checked": "2026-12-27",
+   "section": "64(d)",
+   "basis": "act",
+   "checked": "2026-12-28",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -6566,11 +6566,10 @@
      ]
     }
    ],
-   "note": "SACAT's pages 'Guardianship decisions' and 'Prescribed medical treatment', read on 27 December 2026. No permission is needed for this review.",
-   "open": {
-    "moves": "Whether SACAT can accept a late one: the Act was not read.",
-    "if_late": "What happens to a late one: the Act was not read.",
-    "section": "The section that sets the 2 working days: the Act was not read."
+   "note": "No permission is needed for this review (s 64(c)). SACAT must give it priority (s 64(f)). SACAT's pages 'Guardianship decisions' and 'Prescribed medical treatment' give the same limit.",
+   "other_law": {
+    "moves": "SACAT Act s 70(2) lets SACAT waive its own 1 month limit. Whether that reaches the 2 working days: not settled by the words read. Until answered, treat the 2 working days as firm.",
+    "if_late": "As above."
    }
   },
   "sa-sacat-appeal-1-month": {
@@ -6587,7 +6586,7 @@
    "law": "sa-sacat-2013",
    "section": "71(1) to (3)",
    "basis": "act",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -6597,7 +6596,25 @@
      ]
     }
    ],
-   "note": "Mental health decisions have their own rules."
+   "note": "Another Act that deals with the case prevails over this one (s 4). Guardianship and administration cases have 14 days instead: see sa-guardianship-appeal-14. Mental health decisions have their own rules."
+  },
+  "sa-guardianship-appeal-14": {
+   "place": "sa",
+   "kind": "time limit",
+   "what": "Appealing a SACAT decision to the Supreme Court in a guardianship or administration case",
+   "who": "you",
+   "force": "must",
+   "period": "14 days",
+   "starts": "From the decision, or from getting the reasons for it, whichever is later (s 64(h)).",
+   "moves": "Yes: the court can waive the limit if that is just and reasonable, even after it has passed (s 64(h)).",
+   "if_late": "Ask the court to allow it.",
+   "review": "n/a: this is the review step",
+   "law": "sa-gaa-1993",
+   "section": "64(h), (i)",
+   "basis": "act",
+   "checked": "2026-12-28",
+   "used": [],
+   "note": "Found on 28 December 2026. No page says it yet: step 7 of Going to a Tribunal gives the general 1 month and says some Acts set different rules. A decision on an application for consent to a termination of pregnancy cannot be appealed to the Supreme Court (s 64(i))."
   },
   "tas-magistrates-50000": {
    "place": "tas",
