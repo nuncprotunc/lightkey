@@ -22,7 +22,8 @@ What the check ties together, and what it cannot:
     deadline of the same length in a note, "Do not" put in front of an instruction) and the check fails until
     someone has read the rule and the page together:
         python3 scripts/check-rules.py --compared RULE-ID [RULE-ID ...]
-  - words that the page hides (the hidden attribute, or display:none in the tag) are not on the page.
+  - words that the page hides are not on the page: the hidden attribute, display:none in the tag, or
+    aria-hidden, which hides them only from someone using a screen reader.
     print-parity.js opens the page in a browser and does the same for words hidden in any other way;
   - every step a reader takes (an appeal, a review, a reply) has an answer to each question that reviews keep
     asking ('questions'): does it close another option, does it pause the decision, what comes after filing
@@ -138,7 +139,7 @@ class Page(HTMLParser):
         a=dict(attrs); step=None
         if tag=='li' and {'rv-step','trb-step'} & set((a.get('class') or '').split()):
             self.nstep+=1; step=self.nstep
-        gone=tag in('script','style') or 'hidden' in a or bool(re.search(r'display\s*:\s*none|visibility\s*:\s*hidden',a.get('style') or '',re.I))
+        gone=tag in('script','style') or 'hidden' in a or a.get('aria-hidden')=='true' or bool(re.search(r'display\s*:\s*none|visibility\s*:\s*hidden',a.get('style') or '',re.I))
         self.stack.append((tag,a.get('data-s'),a.get('data-c'),step,gone))
         self.skip+=gone; self.line+=tag in LINE
     def handle_endtag(self,tag):

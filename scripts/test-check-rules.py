@@ -161,6 +161,7 @@ TESTS=[
  ("A sentence added after a recorded instruction that takes it back", html(TRIB,'Give copies to VCAT and everyone directly affected straight away.','Give copies to VCAT and everyone directly affected straight away. This is no longer needed.'), "vic-vcat-appeal-copies: this rule, or the line on the page that it relies on, changed"),
  ("A recorded instruction hidden from every reader", html(TRIB,'<li>'+MISSED,'<li hidden>'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
  ("A recorded instruction hidden by its style", html(TRIB,'<li>'+MISSED,'<li style="display: none">'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
+ ("A recorded instruction hidden only from someone using a screen reader", html(TRIB,'<li>'+MISSED,'<li aria-hidden="true">'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
  # The four conditions that sat in the register's notes while the page left them out: every step now has to answer.
  ("Nobody says whether one step closes another", answers('tribunal','qld','closes',None), "no full answer to 'closes'"),
  ("An answer that is not on the page and gives no reason", answers('tribunal','nsw','holds',dict(law='No.')), "no full answer to 'holds'"),
