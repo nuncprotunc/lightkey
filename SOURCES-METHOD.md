@@ -48,9 +48,12 @@ Roles were first set from keywords in the address and title (`"role_set_by": "ke
 - any law that settles it
 - the most likely explanation, marked as not established until the publisher confirms it
 - what LightKey follows in the meantime, and why
+- who the wrong answer could hurt (`who_it_could_hurt`), so the most serious ones come first
 - whether the publisher has been told, and their reply
 
-`status` is `open`, `explained` (the publisher has said which applies) or `resolved` (the sources now agree). While a conflict is open, LightKey follows the reading that is safe under both sources, and says whose instruction it is. It doesn't present that reading as a rule. `scripts/sources.py` checks that each conflict names at least two real sources and says what LightKey follows.
+`status` is `open`, `explained` (the publisher has said which applies) or `resolved` (the sources now agree). While a conflict is open, LightKey follows the reading that is safe under both sources, and says whose instruction it is. It doesn't present that reading as a rule.
+
+**A page against its own Act.** From 28 December 2026 a conflict can also be between an official page and the law it describes. The Act or the rules are then one of the two sources, read in a version dated in the entry. The entry says exactly what the page says, what the section says, and when each was read. An omission is recorded as an omission, not as an error. Nothing is sent to a publisher without Jay's decision. `scripts/sources.py` checks that each conflict names at least two real sources and says what LightKey follows.
 
 **Kept as evidence (`evidence_only`).** A source a page doesn't cite can stay in the register as evidence, for example for a conflict. It holds the reason, starting with the conflict's ID. These sources aren't flagged as uncited, and a page may not cite them while they carry the mark.
 
@@ -95,6 +98,7 @@ Roles were first set from keywords in the address and title (`"role_set_by": "ke
 
 ## Changes to this method
 
+- **28 December 2026.** Conflicts between an official page and its own Act are now recorded, with who the difference could hurt. Nine were added (sc-0003 to sc-0011). They came from checking three guides against the law.
 - **22 December 2026 (second change).** Added `supports`, `conflicts` and `evidence_only`. The first conflict, sc-0001, is QCAT's three days against its 10 business days for applying to attend by phone or video.
 - **22 December 2026.** First version. Baseline cohort recorded. Weekly observations start with the next run.
 - **Two seeded sets start the history.**

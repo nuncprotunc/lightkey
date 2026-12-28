@@ -30,6 +30,8 @@
    14. Line starts  No line starts with a comma, a full stop or another closing
                     mark. (PDFs only. It happens when a no-wrap run, such as a
                     phone number, ends a line and its punctuation sits outside it.)
+                    And no mark is left alone after another one, as in "decision. .":
+                    a link that does not print leaves the full stop that followed it.
 
    Where a rule looks for words on a sheet, it compares letters only, so line
    breaks and spacing in the PDF do not matter. */
@@ -146,8 +148,10 @@ async function read(pdf) {
     for (const t of items) {
       if (!/^[,.;:!?)](\s|$)/.test(t.str.trim())) continue;
       const x = t.transform[4], y = t.transform[5], size = Math.hypot(t.transform[0], t.transform[1]);
-      const before = items.some(u => u !== t && Math.abs(u.transform[5] - y) < size * 0.5 && u.transform[4] < x && u.transform[4] + u.width > x - size * 2);
-      if (!before) stray.push(`sheet ${i}: "${t.str.trim().slice(0, 28)}"`);
+      const before = items.filter(u => u !== t && Math.abs(u.transform[5] - y) < size * 0.5 && u.transform[4] < x && u.transform[4] + u.width > x - size * 2)
+        .sort((a, b) => b.transform[4] - a.transform[4])[0];
+      if (!before) stray.push(`a line starts with punctuation, sheet ${i}: "${t.str.trim().slice(0, 28)}"`);
+      else if (/^[,.;:!?]/.test(t.str.trim()) && /[,.;:!?]$/.test(before.str.trim())) stray.push(`two marks in a row, sheet ${i}: "${before.str.trim().slice(-24)} ${t.str.trim().slice(0, 28)}"`);
     }
     if (i === doc.numPages && i > 1) {
       // Text other than the running head and page number
@@ -202,7 +206,7 @@ async function check(pdf, f, want) {
   for (const u of new Set(links)) {
     if (/^https?:\/\/(?!lightkey\.org\/)[^/]*(\.test|\.localhost|localhost|127\.0\.0\.1)(:\d+)?\//.test(u)) problems.push(`a link leads to the build address, not the live site: ${u}`);
   }
-  for (const t of stray) problems.push(`a line starts with punctuation, ${t}`);
+  problems.push(...stray);
   for (const t of f.faint) problems.push(`hard to read at ${t.ratio}:1 (needs ${t.need}:1): "${t.text}" is ${t.ink} on ${t.ground}`);
   if (want.tagged) {
     const raw = pdf.toString('latin1');

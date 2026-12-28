@@ -15,11 +15,11 @@ cr=importlib.util.module_from_spec(spec); spec.loader.exec_module(cr)
 REG=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
 
 def broken(change):
-    reg=copy.deepcopy(REG); saved=dict(cr._cache)
+    reg=copy.deepcopy(REG); saved,lines=dict(cr._cache),dict(cr._lines)
     try:
         change(reg['rules'],reg); return cr.check(reg)['bad']
-    finally:
-        cr._cache.clear(); cr._cache.update(saved)   # undo any change a test made to a page held in memory
+    finally:                                         # undo any change a test made to a page held in memory
+        cr._cache.clear(); cr._cache.update(saved); cr._lines.clear(); cr._lines.update(lines)
 def setf(rid,field,value):
     def f(rules,reg): rules[rid][field]=value
     return f
@@ -56,6 +56,47 @@ def page_loses(path,place,words):
         cr._cache[path]=pg
     return f
 
+def html(path,old,new):
+    """The code of the page changes, and is read again from the start."""
+    def f(rules,reg):
+        code=(ROOT/path).read_text(encoding='utf-8'); assert old in code,(path,old)
+        cr.load(path,code.replace(old,new))
+    return f
+def answers(fam,place,q,new):
+    """A place's answer to one of the questions is taken away, or changed."""
+    def f(rules,reg):
+        if new is None: del reg['place_answers'][fam][place][q]
+        else: reg['place_answers'][fam][place][q]=new
+    return f
+
+def drop_words(rid,words):
+    def f(rules,reg):
+        for u in rules[rid]['used']: u['says']=[p for p in u['says'] if words not in p]
+    return f
+def part(rid,old,new):
+    def f(rules,reg):
+        for u in rules[rid]['used']:
+            if u.get('part'): u['part']=[p.replace(old,new) for p in u['part']]
+    return f
+
+def only_a_note(rid,field,words,drop):
+    """A deadline is moved from a rule of its own into another rule's background, where no reader sees it."""
+    def f(rules,reg):
+        for x in drop: rules.pop(x,None)
+        rules[rid][field]=words
+    return f
+def add_note(rid,words):
+    def f(rules,reg): rules[rid]['note']=((rules[rid].get('note') or '')+' '+words).strip()
+    return f
+def add_exception(rid,e):
+    def f(rules,reg): rules[rid].setdefault('exceptions',[]).append(e)
+    return f
+def left_out(rid,limit,why):
+    def f(rules,reg): rules[rid].setdefault('left_out',{})[limit]=why
+    return f
+
+TRIB,CHAL='pathways/going-to-a-tribunal/index.html','pathways/challenging-an-foi-decision/index.html'
+MISSED='<span class="trb-after__k">Missed the hearing?</span> If you did not attend and had a reasonable excuse, you can ask QCAT'
 TESTS=[
  # name, change, words that must appear in a failure
  ("A period changed in the register only (6 months to 999 years)", setf('tas-ombudsman-6-months','period','999 years'), "999 years"),
@@ -86,14 +127,63 @@ TESTS=[
  ("A fee changed in the register only ($64 to $94)", setf('nsw-money-fees','period','$94 or $179'), "$94"),
  ("A kind that is not allowed", setf('nsw-money-fees','kind','price'), "kind"),
  ("A money guide limit with no rule behind it", drop_rule('nsw-money-fees'), "no rule holds this limit"),
+ ("A second mention of a limit with no rule behind it (the first mention has one)", drop_words('nt-ntcat-referral','The 28 days start when you have both'), "no rule holds this limit"),
+ ("A shorter mention that has left the page", part('nsw-gipa-extension-15','15 working days','25 working days'), "does not say"),
+ ("The tribunal guide loses a South Australian limit", page_loses('pathways/going-to-a-tribunal/index.html','sa','ask within 2 working days of the decision'), "does not say"),
+ ("The FOI request guide changes a fee and the register does not", page_loses('pathways/making-an-foi-request/index.html','sa','Fee $44.70 from 1 July 2026'), "does not say"),
+ # The mistakes GPT's audit found on 28 December 2026: the register knew, the page did not say, and the check passed.
+ ("Queensland's 21 days known only to the register", only_a_note('qld-qcat-appeal-28','note','If you need permission and get it, the appeal itself must be filed within 21 days (s 143(4)(a)).',['qld-qcat-appeal-after-leave-21']), "qld-qcat-appeal-28: the register names 21 days"),
+ ("The Northern Territory's 60 days known only to the register", only_a_note('nt-ntcat-review-28','review','For an information complaint, appeal to the Supreme Court within 60 days (s 129).',[]), "nt-ntcat-review-28: the register names 60 days"),
+ ("Victoria's second deadline known only to the register", only_a_note('vic-vcat-appeal-28','note','A summons must follow within 7 days (r 4.08(1)).',['vic-vcat-appeal-summons-7']), "vic-vcat-appeal-28: the register names 7 days"),
+ ("A limit left off a page with an empty reason", left_out('qld-qcat-reasons-14','45 days',''), "the register names 45 days"),
+ ("A reason kept for a limit nobody mentions", left_out('qld-qcat-reasons-14','99 days','No longer true.'), "nothing is being left out"),
+ ("A reason that points to a rule that is not there", left_out('qld-qcat-reasons-14','45 days','On the page in step 7 (qld-made-up-45).'), "not in the register"),
+ ("A remark recorded as a rule that must be followed", setf('all-review-often-28','force','must'), "A remark is never a deadline"),
+ ("A rule recorded as a mere remark", setf('sa-guardianship-appeal-14','force','indicative'), "A remark is never a deadline"),
+ ("A remark given a law, as if one law set it", setf('all-review-often-28','law','nsw-cat-act-2013'), "a remark cannot carry 'law'"),
+ # What GPT's second review of 28 December 2026 slipped past the check, and more of the same kind.
+ ("A 19-day limit added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 19 days.'), "the register names 19 days"),
+ ("A limit in hours added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 48 hours.'), "the register names 48 hours"),
+ ("A limit written in words", add_note('wa-bond-appeal-7','The other side has three days to reply.'), "the register names 3 days"),
+ ("A closing time the page does not give", add_note('qld-qcat-reasons-14','The request must arrive by 5:00 pm.'), "the register names 5 pm"),
+ ("A second 28 days with a different start, hidden behind the first", add_note('nt-ntcat-review-28','A second paper is due 28 days after permission is given.'), "changed after they were last compared"),
+ ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."), "changed after they were last compared"),
+ ("Must changed to can in the register only", setf('act-conciliation-attend','force','can'), "changed after they were last compared"),
+ ("The person a rule applies to changed in the register only", setf('tas-rti-internal-objector-10','who','anyone'), "changed after they were last compared"),
+ ("An exception known only to the register", add_exception('nt-no-internal-review',dict(what='Decisions made before July 2020 can still be reviewed.')), "each exception needs 'what', and either"),
+ ("An exception the page has stopped saying", page_loses('pathways/going-to-a-tribunal/index.html','nt','It can still review a decision about a discrimination complaint'), "the words that carry this exception"),
+ ("An exception put back as a bare sentence", add_exception('nt-no-internal-review','Some older complaints are different.'), "each exception needs 'what', and either"),
+ ("The page drops the 4 pm", page_loses('pathways/going-to-a-tribunal/index.html','nt','by 4 pm on the day'), "does not say"),
+ ("A mark borrowed from another rule", setf('wa-bond-appeal-7','compared',dict(on='2026-12-28',mark='0123456789ab')), "changed after they were last compared"),
  ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
+ # What GPT's third review of 28 December 2026 slipped past the check: the words stayed, and the reader got the opposite, or nothing.
+ ("“Do not” put in front of a recorded instruction", html(CHAL,'Give everyone in the review a copy','Do not Give everyone in the review a copy'), "qld-rti-qcat-20: this rule, or the line on the page that it relies on, changed"),
+ ("A sentence added after a recorded instruction that takes it back", html(TRIB,'Give copies to VCAT and everyone directly affected straight away.','Give copies to VCAT and everyone directly affected straight away. This is no longer needed.'), "vic-vcat-appeal-copies: this rule, or the line on the page that it relies on, changed"),
+ ("A recorded instruction hidden from every reader", html(TRIB,'<li>'+MISSED,'<li hidden>'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
+ ("A recorded instruction hidden by its style", html(TRIB,'<li>'+MISSED,'<li style="display: none">'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
+ ("A recorded instruction hidden only from someone using a screen reader", html(TRIB,'<li>'+MISSED,'<li aria-hidden="true">'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
+ # The four conditions that sat in the register's notes while the page left them out: every step now has to answer.
+ ("Nobody says whether one step closes another", answers('tribunal','qld','closes',None), "no full answer to 'closes'"),
+ ("An answer that is not on the page and gives no reason", answers('tribunal','nsw','holds',dict(law='No.')), "no full answer to 'holds'"),
+ ("An answer with no law behind it and no open question", answers('foi','wa','whose',dict(page='If you made the request')), "no full answer to 'whose'"),
+ ("The page stops saying that one option can close another", page_loses(TRIB,'all','Choosing one can close another, or use up its time'), "the words that answer 'closes'"),
+ ("The page stops saying that you can stand firm", page_loses('pathways/making-an-foi-request/index.html','qld','You don’t have to narrow it, but you do have to reply'), "the words that answer 'stand_firm'"),
+ ("A new time limit that nobody has sorted", setf('tas-tascat-appeal-30','step_type',None), "what kind of step this is"),
+ ("An answer changed after the page was last compared with it", answers('tribunal','nt','day_ends',dict(law='At 3 pm.',page='by 4 pm on the day 28 days after the decision')), "changed after they were last compared"),
 ]
 
-# Mistakes the check is known NOT to catch. These fields are prose the check cannot read against the page.
-# If the check ever starts catching one, move it up into TESTS.
+# Mistakes the check is known NOT to catch. If it ever starts catching one, move it up into TESTS.
+# It compares the register with the page. It cannot compare either with the law, so a rule that was read wrongly,
+# or read in an old copy of the Act, passes. REVIEW.md is for those. The two entries here show the edge.
+def read_again(change,rid):
+    """Someone changes a rule and marks it as compared without looking at the page."""
+    def f(rules,reg):
+        change(rules,reg); rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid],reg))
+    return f
 KNOWN_GAPS=[
- ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later.")),
- ("Must changed to can in the register only", setf('act-conciliation-attend','force','can')),
+ ("A trigger changed, and marked as compared by someone who did not look", read_again(setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."),'qld-oic-12-months')),
+ ("A question answered wrongly, and marked as compared", read_again(lambda rules,reg: rules['nsw-guardianship-appeal-28']['asked'].update(holds=dict(law='No.',page='An appeal or review doesn’t usually put the decision on hold')),'nsw-guardianship-appeal-28')),
+ ("A repealed rule that the page and the register both still give", read_again(setf('nsw-ccd-warrant','section','a clause that has been repealed'),'nsw-ccd-warrant')),
 ]
 
 def main():
