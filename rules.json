@@ -622,18 +622,26 @@
   "nt-ntcat-regs-2014": {
    "title": "Northern Territory Civil and Administrative Tribunal Regulations 2014 (NT)",
    "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12041",
-   "version_read": null,
+   "version_read": "As in force at 1 August 2025",
    "read_on": "2026-12-28",
-   "how": "Regulation 6(c) and regulation 7 read in search extracts of the official PDF, and in the amending Regulations of 2022. NTCAT's own list of its jurisdictions (September 2025) says the same.",
+   "how": "Regulations 6 and 7 read through a page reader in the official PDF on 28 December 2026. NTCAT's own list of its jurisdictions (September 2025) says the same.",
    "kind": "regulations"
   },
   "nt-rta-1999": {
    "title": "Residential Tenancies Act 1999 (NT)",
    "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12173",
-   "version_read": null,
+   "version_read": "As in force at 1 August 2025",
    "read_on": "2026-12-28",
-   "how": "The heading of section 136, 'No internal review under this Part', read in the official text of the Residential Tenancies Amendment Act 2018 (NT), which put Part 14 in. GPT's audit of 28 December 2026 read section 136 in the version of 1 August 2025.",
+   "how": "Section 136 read through a page reader in the official PDF on 28 December 2026.",
    "kind": "Act"
+  },
+  "nt-sc-rules-1987": {
+   "title": "Supreme Court Rules 1987 (NT)",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12185",
+   "version_read": "As in force at 23 June 2025",
+   "read_on": "2026-12-28",
+   "how": "Rules 82.04, 82.14, 82.15, 82.16 and 82.25 read through a page reader in the official PDF on 28 December 2026, and rules 82.01 to 82.04 in the amending Rules that put in the present Order 82 (Subordinate Legislation No. 22 of 2022).",
+   "kind": "Rules"
   },
   "tas-rta-1997": {
    "title": "Residential Tenancy Act 1997 (Tas)",
@@ -7990,12 +7998,12 @@
    "who": "you",
    "force": "must",
    "period": "28 days",
-   "starts": "From the decision appealed from.",
-   "moves": "Yes: ask the court, with a proposed notice of appeal, written submissions and an affidavit (Supreme Court Rules r 82.16).",
+   "starts": "After the day the decision is made (rr 82.04(2)(b), 82.15(1)).",
+   "moves": "Yes: ask the court, with a proposed notice of appeal, written submissions that give the reasons for the delay, and an affidavit (rr 82.14, 82.16).",
    "if_late": "Ask the court to extend the time.",
    "review": "n/a: this is the review step",
-   "law": "nt-ntcat-act-2014",
-   "section": "141; Supreme Court Rules 1987 (NT) rr 82.04, 82.16, 82.25",
+   "law": "nt-sc-rules-1987",
+   "section": "rr 82.04(2), 82.14 to 82.16; NTCAT Act s 141",
    "basis": "act",
    "checked": "2026-12-28",
    "used": [
@@ -8010,7 +8018,7 @@
      ]
     }
    ],
-   "note": "Section 141 sets no time. The rules were read as the court applied them in Harris v Rowland [2024] NTSC 97 [5] to [7] (Kelly J, 22 November 2024), not in the rules themselves. Neither review had this limit until 28 December 2026."
+   "note": "Section 141 of the NTCAT Act gives the appeal and sets no time, so the court's own rules do. Applied in Harris v Rowland [2024] NTSC 97 [5] to [7] (Kelly J, 22 November 2024), whose footnote cites rules 82.04 and 82.25. The rule on permission read here is 82.15. Neither review had this limit until 28 December 2026."
   }
  }
 }

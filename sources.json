@@ -12388,6 +12388,41 @@
    },
    "published": null
   },
+  "lk-0364": {
+   "title": "Supreme Court Rules 1987 (NT) (PDF)",
+   "publisher": "NT Legislation",
+   "jurisdiction": "nt",
+   "authority": "legislation",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12185",
+   "urls": [
+    {
+     "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12185",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-ntcat-appeal-28"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
   "lk-0361": {
    "title": "Harris v Rowland [2024] NTSC 97 (PDF)",
    "publisher": "Supreme Court of the Northern Territory",
