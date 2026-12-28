@@ -7266,13 +7266,13 @@
    },
    "exceptions": [
     {
-     "what": "An order made by VCAT’s President, among others, cannot be reheard (s 153, read by GPT).",
-     "left_out": "The page says some people need permission first and that urgent and interim orders cannot be reheard. An order by the President is rare, and VCAT’s page is linked."
+     "what": "An order made by VCAT’s President, among others, cannot be reheard (s 153, read by GPT). VCAT’s page on rehearings about aged care gives the same rule for those cases.",
+     "page": "Urgent and interim orders, and orders made by VCAT’s President, cannot be reheard"
     }
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "082e44bd0f39"
+    "mark": "b59647bdaffd"
    }
   },
   "nsw-consumer-direction-28": {
@@ -10263,29 +10263,12 @@
       "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
      ],
      "print": true
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "step": 6,
-     "place": "all",
-     "says": [
-      "Has your request ended because you missed a date? You can make a new one. You may have to pay the fee again"
-     ],
-     "print": "The sheet says it in the list of things that are easy to get wrong."
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "all",
-     "says": [
-      "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
-     ],
-     "print": true
     }
    ],
    "note": "OVIC's guideline says a person whose application is too late may consider another request, to get fresh review rights. Section 24A lets an agency refuse some repeat requests, mainly where OVIC or VCAT has already confirmed the refusal. Section 24A was not read here.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "5fba7b5ed727"
+    "mark": "98a288cedeb3"
    }
   },
   "nsw-gipa-repeat": {
@@ -10312,46 +10295,12 @@
       "You can usually make a new request for the same information. The new decision comes with new review rights",
       "In some places, the agency can refuse a request that only repeats an old one"
      ]
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "step": 6,
-     "place": "all",
-     "says": [
-      "Has your request ended because you missed a date? You can make a new one. You may have to pay the fee again"
-     ],
-     "print": "The sheet says it in the list of things that are easy to get wrong."
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "all",
-     "says": [
-      "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
-     ],
-     "print": true
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "step": 6,
-     "place": "all",
-     "says": [
-      "Has your request ended because you missed a date? You can make a new one. You may have to pay the fee again"
-     ],
-     "print": "The sheet says it in the list of things that are easy to get wrong."
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "all",
-     "says": [
-      "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
-     ],
-     "print": true
     }
    ],
    "note": "Only if there are no reasonable grounds to expect a different decision. Read in the official text of 28 November 2023.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "043fb100d3f2"
+    "mark": "7fe9b28e6442"
    }
   },
   "qld-rti-repeat": {
@@ -10395,29 +10344,12 @@
       "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
      ],
      "print": true
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "step": 6,
-     "place": "all",
-     "says": [
-      "Has your request ended because you missed a date? You can make a new one. You may have to pay the fee again"
-     ],
-     "print": "The sheet says it in the list of things that are easy to get wrong."
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "all",
-     "says": [
-      "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
-     ],
-     "print": true
     }
    ],
    "note": "Only in the cases section 43 lists, and only if the new request shows no reasonable basis for asking again. A request that ended because you missed a date to reply (s 36(3) or 42(4)) does not count, so you can make it again (s 43(2)(a)). Read in the official text of 31 December 2024, and as the Information Commissioner sets the section out from 1 July 2025: the same rule. The Commissioner reviewed a refusal of this kind in G58 and Department of Justice [2025] QICmr 56.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "3c6b3ca4f6e9"
+    "mark": "414c5af30d03"
    }
   },
   "tas-rti-repeat": {
@@ -10444,46 +10376,12 @@
       "You can usually make a new request for the same information. The new decision comes with new review rights",
       "In some places, the agency can refuse a request that only repeats an old one"
      ]
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "step": 6,
-     "place": "all",
-     "says": [
-      "Has your request ended because you missed a date? You can make a new one. You may have to pay the fee again"
-     ],
-     "print": "The sheet says it in the list of things that are easy to get wrong."
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "all",
-     "says": [
-      "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
-     ],
-     "print": true
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "step": 6,
-     "place": "all",
-     "says": [
-      "Has your request ended because you missed a date? You can make a new one. You may have to pay the fee again"
-     ],
-     "print": "The sheet says it in the list of things that are easy to get wrong."
-    },
-    {
-     "page": "pathways/making-an-foi-request/index.html",
-     "place": "all",
-     "says": [
-      "Missing one can mean your request is treated as withdrawn. If that happens, you can make a new one"
-     ],
-     "print": true
     }
    ],
    "note": "Only if the request shows no reasonable basis for asking again. Read in the version of 6 November 2024.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "29187b80557d"
+    "mark": "4ed37178ca95"
    }
   }
  }
