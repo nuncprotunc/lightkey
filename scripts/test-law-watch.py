@@ -94,11 +94,20 @@ for name, key, reg, body in (
         ('Commonwealth: not JSON', CTH, 'cth', b'<html>'), ('Commonwealth: JSON with nothing in it', CTH, 'cth', b'{}'),
         ('Queensland: no versions listed', QLD, 'qld', b'<html>x</html>'), ('WA: no table', 'wa:s100', 'wa', b'<html>x</html>'),
         ('SA: no current version', 'sa:c/a/x', 'sa', b'<html>x</html>'), ('NT: no reprint', 'nt:FREEDOM', 'nt', b'<html>x</html>'),
-        ('a web page where a PDF should be', 'sa:pdf:x', 'sa', b'<html>x</html>'), ('NT: a web page where a PDF should be', 'nt:pdf:1', 'nt', b'<html>x</html>')):
+        ('a web page where a PDF should be', 'sa:pdf:x', 'sa', b'<html>x</html>'), ('NT: a web page where a PDF should be', 'nt:pdf:1', 'nt', b'<html>x</html>'),
+        ('NT: rules with no reprint number', 'nt:X-RULES-2016', 'nt', b'<html>Status: In Force Reprint No: Remarks: Download</html>')):
     lw.fetch = lambda url, body=body: body
     try: got = lw.read_one(key, reg, 'https://example.org/x')
     except Exception as e: got = e
     ok(f'malformed: {name}', isinstance(got, Exception), got)
+# The Northern Territory labels a reprint one way for an Act and another way for a set of rules
+for name, body, want in (
+        ('an Act', b'<html>Status: In Force Reprint: REPN043 Agency: x</html>', 'Reprint REPN043'),
+        ('a set of rules', b'<html>Tabled in Assembly: 21/07/2026 Reprint No: REPN043R2 Remarks: x</html>', 'Reprint REPN043R2')):
+    lw.fetch = lambda url, body=body: body
+    try: got = lw.read_one('nt:X', 'nt', 'https://example.org/x')[0]
+    except Exception as e: got = e
+    ok(f'NT: the reprint of {name} is read', got == want, got)
 lw.fetch = lambda url: b'%PDF-1.7 x'
 ok('a real PDF is read', lw.read_one('sa:pdf:x', 'sa', 'https://example.org/x')[0].startswith('File '))
 

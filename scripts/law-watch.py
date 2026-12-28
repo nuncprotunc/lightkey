@@ -225,7 +225,10 @@ def read_one(key, reg, url):
         raise ValueError('no current version on the page')
     if reg == 'nt' and not key.startswith('nt:pdf:'):
         t = words(fetch(url))
-        m = re.search(r'Reprint: (REP[A-Z0-9]+)', t)
+        # An Act's page says "Reprint: REPN043". A page of rules or regulations says "Reprint No: REPN043R2"
+        m = re.search(r'Reprint(?: No)?: (REP[A-Z0-9]+)', t)
+        if not m:
+            raise ValueError('no reprint number on the page')
         return f'Reprint {m.group(1)}', None
     # a file with no version on its page: watch its contents
     # It has to be a file: an error page sent with a normal answer is not a new version of the law
