@@ -141,7 +141,9 @@
   "nt:NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-RULES-2016": {
    "register": "nt",
    "url": "https://legislation.nt.gov.au/en/Legislation/NORTHERN-TERRITORY-CIVIL-AND-ADMINISTRATIVE-TRIBUNAL-RULES-2016",
-   "error": "AttributeError: 'NoneType' object has no attribute 'group'"
+   "label": "Reprint REPN043R2",
+   "last_read": "2026-12-29",
+   "since": "2026-06-19"
   },
   "nt:pdf:11897": {
    "register": "nt",
