@@ -6,6 +6,8 @@ Written on 28 December 2026. An outside reviewer had found mistakes that our own
 
 Do this after the change is written and before anyone calls it finished. Go back to the law first and your own notes last.
 
+**Then stop adding.** Three reviews in a row that day found mistakes, and nearly all of them were in lines added since the review before. After a review, fix what it found and ask the same question of every place. Anything else goes on the list for the next release. If a line needs three conditions to be safe, make it shorter and send the reader to the official page.
+
 ## 1. The law
 
 - **Is the section still in force?** Find the latest Act that changed it, and its start date. New wording taken from an old copy is the worst case. An appeal route in New South Wales went onto a page from a 2024 text. It had been repealed in 2025.
@@ -21,8 +23,21 @@ A time limit is not only a number of days. Answer each of these, or say that nob
 - What starts the clock: the decision, the day it reached you, the written reasons, or the last person being told?
 - Do you need permission first? On what grounds?
 - Where does it go, who must get a copy, and by what time of day?
-- Does it put the decision on hold?
 - Can you get more time? Who decides, on what test, and can you ask after the day has passed?
+
+The third review found nine mistakes. Four of them were conditions that we had read and written down in the register, where no reader would see them. So the register now asks these of every step, and `check-rules.py` fails if one has no answer:
+
+- **Can taking one step close another option?** Check whether appealing, asking for permission, accepting an offer, requesting a review or starting another case removes a right the reader would otherwise have. In Queensland, an appeal ends the right to have a missed hearing reopened.
+- **Does it put the decision on hold, and does another law reverse the usual answer?** An appeal does not usually pause a decision. In New South Wales, a guardianship appeal to the Supreme Court does.
+- **What comes after filing?** Copies, more papers, someone to tell.
+- **When does the last day end?** Some tribunals close it at 4 pm or 4.30 pm.
+- **Is the power for everyone?** In Western Australia, only the person who asked for the documents can get more time for an internal review.
+- **What if a representative went to the hearing?** Then you were not absent, in most places.
+- **Can the reader answer without giving in?** In Queensland you can confirm your request as it is. We had told people to change it.
+- **Must it be in writing?**
+- **Does challenging it stop the clock?**
+
+Read the whole rule, too: "2 days" was in the rule, and so was "whichever is the later".
 
 ## 3. The reader
 
@@ -48,8 +63,9 @@ Read every reason in `left_out`, and every exception, as if someone else had wri
 ## 6. The checks
 
 - Think of three mistakes the check was not built for, and try them. Put them in its test file, caught or not. A check tried only on old mistakes shows only that those cannot come back.
-- Read a structured file with a parser, never with a text pattern.
-- Compare the paper with the page: `node scripts/print-parity.js`.
+- **Can the registered words stay on the page while the reader gets the opposite instruction, or cannot see them?** Test the sentence around them, and each printed version they matter to. The third review put "Do not" in front of a recorded line, and then hid one. Both passed.
+- Read a structured file with a parser, never with a text pattern. Look at the page after its scripts have run, not only at its code.
+- Compare the paper and the screen with the register: `node scripts/print-parity.js`. Add `--pdf` before a release, to read the finished sheets.
 
 ## 7. What you may say at the end
 

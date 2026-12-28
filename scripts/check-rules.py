@@ -17,10 +17,17 @@ What the check ties together, and what it cannot:
     'left_out'. So the register cannot know a deadline that the page quietly leaves out. Hours and times
     of day ('48 hours', '4 pm') count as limits here too;
   - every exception a rule records must be on the page in the words it names, or say why it is not;
-  - each rule carries a mark ('compared') made from everything it says about the law and the page. Change
-    any of it (a trigger, must to can, a second deadline of the same length in a note) and the check fails
-    until someone has read the rule and the page together:
+  - each rule carries a mark ('compared') made from everything it says about the law and the page, and from
+    the whole line on the page that its words sit in. Change any of it (a trigger, must to can, a second
+    deadline of the same length in a note, "Do not" put in front of an instruction) and the check fails until
+    someone has read the rule and the page together:
         python3 scripts/check-rules.py --compared RULE-ID [RULE-ID ...]
+  - words that the page hides (the hidden attribute, or display:none in the tag) are not on the page.
+    print-parity.js opens the page in a browser and does the same for words hidden in any other way;
+  - every step a reader takes (an appeal, a review, a reply) has an answer to each question that reviews keep
+    asking ('questions'): does it close another option, does it pause the decision, what comes after filing
+    and so on. Each answer is on the page in the words it names, or says why it is not. A question nobody
+    has answered yet says so in 'open'. It cannot sit in a note;
   - a remark such as 'often 28 days' is kind 'remark', force 'indicative'. It is not a rule, it carries no
     law, and it is never a deadline.
   It cannot tell whether who, must or can, starts, moves, if_late or review are right. The mark shows only
@@ -53,6 +60,7 @@ def status(r, f):
     if str(v).startswith('Silent:'): return 'provision_silent'
     return 'verified' if (r.get('field_basis') or {}).get(f, r.get('basis')) == 'act' else 'guidance_only'
 KINDS = {'time limit','money limit','fee','gate','no step','remark'}
+LINE = {'p','li','div','dt','dd','h1','h2','h3','h4','h5','h6','summary','details','td','th','tr','table','ul','ol','dl','section','article','aside','header','footer','main','nav','figure','figcaption','blockquote','label','legend','fieldset'}   # where one line of a page ends and the next begins
 FORCES = {'must','should','can','n/a','indicative'}
 BASES = {'act','regulator','secondary'}
 BACKGROUND = ['starts','moves','if_late','review','note','exceptions','other_law','open']   # what a reader of the page never sees
@@ -78,10 +86,30 @@ def limits(v):
     return {one(m.group(0)) for m in KNOWN.finditer(SPELT.sub(lambda m:WORDS[m[1].lower()],v))} if isinstance(v,str) else set()
 
 MARKED = ['place','kind','what','who','force','period','starts','moves','if_late','review','law','section','exceptions','note','other_law','open','left_out']
-def mark(r):
-    """A short fingerprint of everything a rule says about the law, and of the words it relies on from each page."""
-    x={f:r.get(f) for f in MARKED}; x['used']=r.get('used')
+def around(r):
+    """The whole of every line on a page that holds words this rule relies on. The words can stay as they are
+    while the line around them turns into its opposite."""
+    out=set()
+    for u in r.get('used') or []:
+        at=page_lines(u['page']).get((u.get('place',r.get('place')),None),[])
+        for phrase in (u.get('says') or [])+(u.get('card') or [])+(u.get('part') or []):
+            hit=[l for l in at if norm(phrase) in l]
+            out|={(u['page'],l) for l in hit or [norm(phrase)]}
+    return sorted(out)
+
+def mark(r, reg):
+    """A short fingerprint of everything a rule says about the law, its answers, and the lines it relies on."""
+    x={f:r.get(f) for f in MARKED}; x['used']=r.get('used'); x['lines']=around(r)
+    x['step_type']=r.get('step_type'); x['answers']={q:answer(r,q,reg) for q in asks(r,reg)}
     return hashlib.sha256(json.dumps(x,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:12]
+
+def asks(r, reg):
+    """The questions this rule must answer."""
+    return (reg.get('questions_for') or {}).get(r.get('step_type'),[])
+
+def answer(r, q, reg):
+    """The rule's own answer to a question, or the one for its place."""
+    return (r.get('asked') or {}).get(q) or ((reg.get('place_answers') or {}).get(r.get('answers_from')) or {}).get(r.get('place'),{}).get(q)
 
 def texts(v):
     if isinstance(v,dict): return [x for w in v.values() for x in texts(w)]
@@ -104,36 +132,43 @@ class Page(HTMLParser):
     """Collects the text shown for each place, and for each place and topic."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.stack=[]; self.text={}; self.skip=0; self.nstep=0
+        self.stack=[]; self.text={}; self.lines={}; self.skip=0; self.nstep=0; self.line=0
     def handle_starttag(self,tag,attrs):
         if tag in VOID: return
         a=dict(attrs); step=None
         if tag=='li' and {'rv-step','trb-step'} & set((a.get('class') or '').split()):
             self.nstep+=1; step=self.nstep
-        self.stack.append((tag,a.get('data-s'),a.get('data-c'),step))
-        if tag in('script','style'): self.skip+=1
+        gone=tag in('script','style') or 'hidden' in a or bool(re.search(r'display\s*:\s*none|visibility\s*:\s*hidden',a.get('style') or '',re.I))
+        self.stack.append((tag,a.get('data-s'),a.get('data-c'),step,gone))
+        self.skip+=gone; self.line+=tag in LINE
     def handle_endtag(self,tag):
         for i in range(len(self.stack)-1,-1,-1):
             if self.stack[i][0]==tag:
-                for t,*_ in self.stack[i:]:
-                    if t in('script','style'): self.skip-=1
+                self.skip-=sum(gone for *_,gone in self.stack[i:]); self.line+=tag in LINE
                 del self.stack[i:]; break
     def handle_data(self,data):
         if self.skip or not data.strip(): return
-        places=[p for _,s,_,_ in self.stack if s for p in s.split()]
-        topics=[c for _,_,c,_ in self.stack if c]
-        steps=[n for *_,n in self.stack if n]
+        places=[p for _,s,_,_,_ in self.stack if s for p in s.split()]
+        topics=[c for _,_,c,_,_ in self.stack if c]
+        steps=[n for *_,n,_ in self.stack if n]
         where=('step',steps[-1]) if steps else ('outside',0)   # inside a numbered step, or outside them (the cards)
         for p in set(places) or {'all'}:
+            here=self.lines.setdefault((p,None),[])
+            if here and here[-1][0]==self.line: here[-1][1].append(data)
+            else: here.append((self.line,[data]))
             for key in {(p,None)} | {(p,t) for t in topics} | {(p,where)}:
                 self.text.setdefault(key,[]).append(data)
 
-_cache={}
+_cache={}; _lines={}
+def load(path, html):
+    p=Page(); p.feed(html)
+    _cache[path]={k:norm(' '.join(v)) for k,v in p.text.items()}
+    _lines[path]={k:[norm(' '.join(t)) for _,t in v] for k,v in p.lines.items()}
 def page(path):
-    if path not in _cache:
-        p=Page(); p.feed((ROOT/path).read_text(encoding='utf-8'))
-        _cache[path]={k:norm(' '.join(v)) for k,v in p.text.items()}
+    if path not in _cache: load(path,(ROOT/path).read_text(encoding='utf-8'))
     return _cache[path]
+def page_lines(path):
+    page(path); return _lines[path]
 
 def check(reg, today=None):
     """Returns the findings. 'bad' is the list that fails the check."""
@@ -156,8 +191,8 @@ def check(reg, today=None):
             if d>today+datetime.timedelta(days=1): bad.append(f"{rid}: checked date {r['checked']} is in the future")
             elif (today-d).days>reg.get('reread_after_days',183): due.append(f"{rid}: last read {(today-d).days} days ago")
         except ValueError: bad.append(f"{rid}: checked '{r.get('checked')}' is not a date")
-        if (r.get('compared') or {}).get('mark')!=mark(r):
-            bad.append(f"{rid}: what the register says about this rule changed after it was last compared with the page. Read them together, fix the page if it is wrong, then run: python3 scripts/check-rules.py --compared {rid}")
+        if (r.get('compared') or {}).get('mark')!=mark(r,reg):
+            bad.append(f"{rid}: this rule, or the line on the page that it relies on, changed after they were last compared. Read them together, fix the page if it is wrong, then run: python3 scripts/check-rules.py --compared {rid}")
         for e in r.get('exceptions') or []:      # an exception is on the page, or has its reason: never only here
             if not isinstance(e,dict) or not e.get('what') or bool(e.get('page'))==bool(e.get('left_out')):
                 bad.append(f"{rid}: each exception needs 'what', and either 'page' (the words on the page) or 'left_out' (why the page does not say it): {str(e)[:90]}"); continue
@@ -165,6 +200,16 @@ def check(reg, today=None):
                 at=e.get('place',r['place'])
                 if not any(norm(e['page']) in page(u['page']).get((at,None),'') for u in r.get('used',[])):
                     bad.append(f"{rid}: no page says '{e['page']}', the words that carry this exception: {e['what'][:90]}")
+        if r.get('kind')=='time limit' and any(u['page'] in reg.get('asked_on',[]) for u in r.get('used',[])) and r.get('step_type') not in reg['questions_for']:
+            bad.append(f"{rid}: say in 'step_type' what kind of step this is ({', '.join(reg['questions_for'])}). It decides which questions it must answer")
+        for q in asks(r,reg):                    # the questions reviews keep asking: each one is answered, or says that it is not
+            a=answer(r,q,reg); what=reg['questions'][q]
+            if not isinstance(a,dict) or bool(a.get('law'))==bool(a.get('open')) or bool(a.get('page'))==bool(a.get('left_out')):
+                bad.append(f"{rid}: no full answer to '{q}' ({what}) It needs 'law' or 'open', and 'page' or 'left_out'"); continue
+            if a.get('page') and not any(norm(a['page']) in page(u['page']).get((at,None),'') for u in r.get('used',[]) for at in (r['place'],'all')):
+                bad.append(f"{rid}: no page says '{a['page']}', the words that answer '{q}'")
+        for q in r.get('asked') or {}:
+            if q not in asks(r,reg): bad.append(f"{rid}: answers '{q}', which is not a question for this kind of step")
         left=r.get('left_out') or {}
         back=kept_back(rid,rules); named={one(k):v for k,v in left.items()}
         for x in sorted(back):
@@ -190,6 +235,8 @@ def check(reg, today=None):
                 said.setdefault((u['page'],place),[]).append(norm(phrase))
                 if norm(phrase) not in text:
                     bad.append(f"{rid}: {u['page']} ({where}) does not say: {phrase}")
+                elif 'step' in u and u.get('topic') and norm(phrase) not in pg.get((place,u['topic']),''):
+                    bad.append(f"{rid}: {u['page']} ({where}) does not say it under '{u['topic']}': {phrase}")
             for phrase in u.get('card',[]):
                 said.setdefault((u['page'],place),[]).append(norm(phrase))
                 if norm(phrase) not in pg.get((place,('outside',0)),''):
@@ -261,7 +308,10 @@ def main():
             for x in ('starts','moves','if_late','review'): print(f"            {x}: {r.get(x)}")
             for e in r.get('exceptions') or []: print(f"            exception: {e.get('what') if isinstance(e,dict) else e}")
             for u in r.get('used',[]): print(f"  THE PAGE  {u['page']}: {' | '.join(u.get('says',[])+u.get('card',[])+u.get('part',[]))}")
-            r['compared']=dict(on=datetime.date.today().isoformat(),mark=mark(r))
+            for q in asks(r,reg):
+                a=answer(r,q,reg) or {}; print(f"  ASKED     {reg['questions'][q]}\n            {a.get('law') or 'NOT ESTABLISHED: '+str(a.get('open'))} | {'on the page: '+a['page'] if a.get('page') else 'left out: '+str(a.get('left_out'))}")
+            for p,l in around(r): print(f"  THE LINE  {p}: {l}")
+            r['compared']=dict(on=datetime.date.today().isoformat(),mark=mark(r,reg))
         path.write_text(json.dumps(reg,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
         print(f"\nMarked as compared today: {len(args)-1}. If a page does not say what its law says, fix the page before you commit."); return 0
     f=check(reg); rules, laws = reg['rules'], reg['laws']; show='--gaps' in args
@@ -292,6 +342,11 @@ def main():
         print('  provision_silent means the provision read gives no answer. The question about other laws:')
         for rid,r in rules.items():
             for x,q in (r.get('other_law') or {}).items(): print(f"    {rid} / {x}: {q}")
+    got=[(rid,q,answer(r,q,reg) or {}) for rid,r in rules.items() for q in asks(r,reg)]
+    print(f"Questions reviews keep asking: {len({x[0] for x in got})} steps, {len(got)} answers. On the page {sum(1 for *_,a in got if a.get('page'))}, left out with a reason {sum(1 for *_,a in got if a.get('left_out'))}. Not established yet: {sum(1 for *_,a in got if a.get('open'))}")
+    if show:
+        for rid,q,a in got:
+            if a.get('open'): print(f"  {rid} / {q}: {a['open']}")
     nleft=sum(len(r.get('left_out') or {}) for r in rules.values())
     print(f"Limits a rule mentions and its page leaves out, each with its reason: {nleft}")
     if show:

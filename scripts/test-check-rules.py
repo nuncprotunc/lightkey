@@ -15,11 +15,11 @@ cr=importlib.util.module_from_spec(spec); spec.loader.exec_module(cr)
 REG=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
 
 def broken(change):
-    reg=copy.deepcopy(REG); saved=dict(cr._cache)
+    reg=copy.deepcopy(REG); saved,lines=dict(cr._cache),dict(cr._lines)
     try:
         change(reg['rules'],reg); return cr.check(reg)['bad']
-    finally:
-        cr._cache.clear(); cr._cache.update(saved)   # undo any change a test made to a page held in memory
+    finally:                                         # undo any change a test made to a page held in memory
+        cr._cache.clear(); cr._cache.update(saved); cr._lines.clear(); cr._lines.update(lines)
 def setf(rid,field,value):
     def f(rules,reg): rules[rid][field]=value
     return f
@@ -56,6 +56,19 @@ def page_loses(path,place,words):
         cr._cache[path]=pg
     return f
 
+def html(path,old,new):
+    """The code of the page changes, and is read again from the start."""
+    def f(rules,reg):
+        code=(ROOT/path).read_text(encoding='utf-8'); assert old in code,(path,old)
+        cr.load(path,code.replace(old,new))
+    return f
+def answers(fam,place,q,new):
+    """A place's answer to one of the questions is taken away, or changed."""
+    def f(rules,reg):
+        if new is None: del reg['place_answers'][fam][place][q]
+        else: reg['place_answers'][fam][place][q]=new
+    return f
+
 def drop_words(rid,words):
     def f(rules,reg):
         for u in rules[rid]['used']: u['says']=[p for p in u['says'] if words not in p]
@@ -82,6 +95,8 @@ def left_out(rid,limit,why):
     def f(rules,reg): rules[rid].setdefault('left_out',{})[limit]=why
     return f
 
+TRIB,CHAL='pathways/going-to-a-tribunal/index.html','pathways/challenging-an-foi-decision/index.html'
+MISSED='<span class="trb-after__k">Missed the hearing?</span> If you did not attend and had a reasonable excuse, you can ask QCAT'
 TESTS=[
  # name, change, words that must appear in a failure
  ("A period changed in the register only (6 months to 999 years)", setf('tas-ombudsman-6-months','period','999 years'), "999 years"),
@@ -131,16 +146,29 @@ TESTS=[
  ("A limit in hours added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 48 hours.'), "the register names 48 hours"),
  ("A limit written in words", add_note('wa-bond-appeal-7','The other side has three days to reply.'), "the register names 3 days"),
  ("A closing time the page does not give", add_note('qld-qcat-reasons-14','The request must arrive by 5:00 pm.'), "the register names 5 pm"),
- ("A second 28 days with a different start, hidden behind the first", add_note('nt-ntcat-review-28','A second paper is due 28 days after permission is given.'), "changed after it was last compared"),
- ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."), "changed after it was last compared"),
- ("Must changed to can in the register only", setf('act-conciliation-attend','force','can'), "changed after it was last compared"),
- ("The person a rule applies to changed in the register only", setf('tas-rti-internal-objector-10','who','anyone'), "changed after it was last compared"),
+ ("A second 28 days with a different start, hidden behind the first", add_note('nt-ntcat-review-28','A second paper is due 28 days after permission is given.'), "changed after they were last compared"),
+ ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."), "changed after they were last compared"),
+ ("Must changed to can in the register only", setf('act-conciliation-attend','force','can'), "changed after they were last compared"),
+ ("The person a rule applies to changed in the register only", setf('tas-rti-internal-objector-10','who','anyone'), "changed after they were last compared"),
  ("An exception known only to the register", add_exception('nt-no-internal-review',dict(what='Decisions made before July 2020 can still be reviewed.')), "each exception needs 'what', and either"),
  ("An exception the page has stopped saying", page_loses('pathways/going-to-a-tribunal/index.html','nt','It can still review a decision about a discrimination complaint'), "the words that carry this exception"),
  ("An exception put back as a bare sentence", add_exception('nt-no-internal-review','Some older complaints are different.'), "each exception needs 'what', and either"),
  ("The page drops the 4 pm", page_loses('pathways/going-to-a-tribunal/index.html','nt','by 4 pm on the day'), "does not say"),
- ("A mark borrowed from another rule", setf('wa-bond-appeal-7','compared',dict(on='2026-12-28',mark='0123456789ab')), "changed after it was last compared"),
+ ("A mark borrowed from another rule", setf('wa-bond-appeal-7','compared',dict(on='2026-12-28',mark='0123456789ab')), "changed after they were last compared"),
  ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
+ # What GPT's third review of 28 December 2026 slipped past the check: the words stayed, and the reader got the opposite, or nothing.
+ ("“Do not” put in front of a recorded instruction", html(CHAL,'Give everyone in the review a copy','Do not Give everyone in the review a copy'), "qld-rti-qcat-20: this rule, or the line on the page that it relies on, changed"),
+ ("A sentence added after a recorded instruction that takes it back", html(TRIB,'Give copies to VCAT and everyone directly affected straight away.','Give copies to VCAT and everyone directly affected straight away. This is no longer needed.'), "vic-vcat-appeal-copies: this rule, or the line on the page that it relies on, changed"),
+ ("A recorded instruction hidden from every reader", html(TRIB,'<li>'+MISSED,'<li hidden>'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
+ ("A recorded instruction hidden by its style", html(TRIB,'<li>'+MISSED,'<li style="display: none">'+MISSED), "qld-qcat-reopen-28: pathways/going-to-a-tribunal/index.html (qld, step 7) does not say"),
+ # The four conditions that sat in the register's notes while the page left them out: every step now has to answer.
+ ("Nobody says whether one step closes another", answers('tribunal','qld','closes',None), "no full answer to 'closes'"),
+ ("An answer that is not on the page and gives no reason", answers('tribunal','nsw','holds',dict(law='No.')), "no full answer to 'holds'"),
+ ("An answer with no law behind it and no open question", answers('foi','wa','whose',dict(page='If you made the request')), "no full answer to 'whose'"),
+ ("The page stops saying that one option can close another", page_loses(TRIB,'all','Choosing one can close another, or use up its time'), "the words that answer 'closes'"),
+ ("The page stops saying that you can stand firm", page_loses('pathways/making-an-foi-request/index.html','qld','You don’t have to narrow it, but you do have to reply'), "the words that answer 'stand_firm'"),
+ ("A new time limit that nobody has sorted", setf('tas-tascat-appeal-30','step_type',None), "what kind of step this is"),
+ ("An answer changed after the page was last compared with it", answers('tribunal','nt','day_ends',dict(law='At 3 pm.',page='by 4 pm on the day 28 days after the decision')), "changed after they were last compared"),
 ]
 
 # Mistakes the check is known NOT to catch. If it ever starts catching one, move it up into TESTS.
@@ -149,10 +177,11 @@ TESTS=[
 def read_again(change,rid):
     """Someone changes a rule and marks it as compared without looking at the page."""
     def f(rules,reg):
-        change(rules,reg); rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid]))
+        change(rules,reg); rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid],reg))
     return f
 KNOWN_GAPS=[
  ("A trigger changed, and marked as compared by someone who did not look", read_again(setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."),'qld-oic-12-months')),
+ ("A question answered wrongly, and marked as compared", read_again(lambda rules,reg: rules['nsw-guardianship-appeal-28']['asked'].update(holds=dict(law='No.',page='An appeal or review doesn’t usually put the decision on hold')),'nsw-guardianship-appeal-28')),
  ("A repealed rule that the page and the register both still give", read_again(setf('nsw-ccd-warrant','section','a clause that has been repealed'),'nsw-ccd-warrant')),
 ]
 

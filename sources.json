@@ -12670,6 +12670,41 @@
    },
    "published": null
   },
+  "lk-0379": {
+   "title": "Information Sheet: Challenging an NTCAT decision (PDF)",
+   "publisher": "NTCAT",
+   "jurisdiction": "nt",
+   "authority": "tribunal or court guidance",
+   "url": "https://ntcat.nt.gov.au/sites/default/files/is7.1_challenging_an_ntcat_decision.pdf",
+   "urls": [
+    {
+     "url": "https://ntcat.nt.gov.au/sites/default/files/is7.1_challenging_an_ntcat_decision.pdf",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nt-ntcat-review-first"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
   "lk-0371": {
    "title": "Setting aside a tribunal order",
    "publisher": "ACAT",
@@ -12983,7 +13018,7 @@
    "likely_explanation": "Not established.",
    "who_it_could_hurt": "A renter who hears the decision in the morning and asks that afternoon. VCAT could refuse, and written reasons can matter for an appeal.",
    "contacted": false,
-   "note": "VCAT's goods and services pages also say to ask 'before they give the final decision', while its general pages allow 14 days for everything except renting. No current provision was found for small claims: the old one, schedule 1 clause 4J, was repealed. That part is unproven, so it is not claimed as an error."
+   "note": "Read VCAT's page again before writing to VCAT: GPT could not open it. VCAT's goods and services pages also say to ask 'before they give the final decision', while its general pages allow 14 days for everything except renting. No current provision was found for small claims: the old one, schedule 1 clause 4J, was repealed. That part is unproven, so it is not claimed as an error."
   },
   "sc-0004": {
    "proposition": "When the 7 days to appeal a Commissioner's decision about a WA rental bond start",
@@ -12998,7 +13033,8 @@
    "law": "Residential Tenancies Act 1987 (WA) s 13C(3), (4).",
    "likely_explanation": "Not established.",
    "who_it_could_hurt": "A renter or landlord whose letter took days to arrive. Counting from the day it came, they could file late. A magistrate can still let them in.",
-   "contacted": false
+   "contacted": false,
+   "note": "A question to ask, not an error to allege: how does “received” fit with the day notice was given? For a posted notice the two can be days apart. For one handed over or emailed they can be the same."
   },
   "sc-0005": {
    "proposition": "How long an agency must give you to pay an advance deposit for a NSW access application",
@@ -13013,7 +13049,8 @@
    "law": "Government Information (Public Access) Act 2009 (NSW) s 68(3)(c): at least 20 working days after the notice is given. Read in the official text of 28 November 2023.",
    "likely_explanation": "Not established. The older fact sheet may keep the wording from before an amendment.",
    "who_it_could_hurt": "Few people. The two lengths are close, and 20 working days is the longer one when there is a public holiday.",
-   "contacted": false
+   "contacted": false,
+   "note": "Read section 68 in the version now in force before writing to the Commission. Neither Claude nor GPT could open the version of 28 October 2026."
   },
   "sc-0006": {
    "proposition": "Whether TASCAT can give more time to start a case",
@@ -13043,8 +13080,9 @@
    "lightkey_follows": "The rules.",
    "law": "Northern Territory Civil and Administrative Tribunal Rules 2016 (NT) rr 15, 15A, 15B; NTCAT Act 2014 (NT) s 68.",
    "likely_explanation": "The page looks older than the rules of 19 June 2026.",
-   "who_it_could_hurt": "A person who thinks an ordinary reason for being late will do, or who files after 4 pm on the last day.",
-   "contacted": false
+   "who_it_could_hurt": "A person who files after 4 pm on the last day, or who thinks an ordinary reason for being late will do.",
+   "contacted": false,
+   "note": "The missing 4 pm is the stronger point. “In some circumstances” is loose, not wrong."
   },
   "sc-0008": {
    "proposition": "When the six months to make a privacy complaint in Tasmania start",
@@ -13059,7 +13097,8 @@
    "law": "Personal Information Protection Act 2004 (Tas) s 18(5).",
    "likely_explanation": "Not established.",
    "who_it_could_hurt": "A person who finds out about a breach a year after it happened. The page tells them they are out of time. The Act says their six months has just begun.",
-   "contacted": false
+   "contacted": false,
+   "note": "The clearest of the eleven, and the one to raise first: the words of the Act and the page cannot both be right."
   },
   "sc-0009": {
    "proposition": "How long a person has to ask OVIC to review a refusal of their own health information",
@@ -13090,13 +13129,14 @@
    "law": "Freedom of Information Act 1992 (WA) s 66(4).",
    "likely_explanation": "It may describe how the Commissioner uses the power, not what the Act says.",
    "who_it_could_hurt": "A person with an ordinary reason who does not bother to ask.",
-   "contacted": false
+   "contacted": false,
+   "note": "Not an error. A decision-maker can have a policy about how it uses a power. The question to ask is whether “exceptional circumstances” is that policy, and whether the page could say so."
   },
   "sc-0011": {
    "proposition": "When the 20 working days start for an ACT FOI review, and when more time is allowed",
    "sources": {
     "lk-0136": "from publication on the disclosure log; a late application 'in special circumstances'; ACAT from the Ombudsman's decision (page modified 26 October 2026)",
-    "lk-0377": "for your own personal information, from the day you are given the decision; for other decisions, from publication; any longer period the Ombudsman allows, with no test (s 74(1)). ACAT: from the day the Ombudsman's decision is published (s 84(2)). Republication 16"
+    "lk-0377": "for your own personal information, from the day you are given the decision; for other decisions, from publication; or any longer period the Ombudsman allows (s 74(1)). ACAT: from the day the Ombudsman's decision is published (s 84(2)). Republication 16"
    },
    "found": "2026-12-28",
    "found_by": "Claude, checking every official page our guides send people to for a deadline",
@@ -13105,7 +13145,8 @@
    "law": "Freedom of Information Act 2016 (ACT) ss 74(1), 84(2); Legislation Act 2001 (ACT) s 151C.",
    "likely_explanation": "The page gives the usual case as if it were the only one.",
    "who_it_could_hurt": "A person who asked for their own records. If the decision is not published in the log, the page gives them no day to count from.",
-   "contacted": false
+   "contacted": false,
+   "note": "The start dates are the point to raise. “In special circumstances” may be how the Ombudsman uses the power, so it is a question, not an error."
   }
  }
 }

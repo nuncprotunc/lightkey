@@ -23,6 +23,9 @@
   "grounds": "Optional. Every ground in the section, in full, when a page gives only some of them. The note says which are on the page.",
   "part": "Optional, in 'used'. Words that mention the rule without giving its whole period: a shorter mention elsewhere on the page, or the page's version history. They must stay on the page. The period is not checked against them.",
   "left_out": "Optional. Limit -> why the page does not say it. Required for every limit a rule names only in its background (starts, moves, if_late, review, note, exceptions, other_law, open), unless the page says it in the rule's own words or the text names the rule that holds it.",
+  "step_type": "On every time limit used on the pages in 'asked_on': 'challenge' (an appeal, a review or a complaint to a reviewer), 'absent' (asking a tribunal to look again after a missed hearing), 'reply' (answering the agency) or 'other'. It decides which questions the rule must answer.",
+  "asked": "The rule's own answers to the questions in 'questions'. An answer has 'law' (what the law says, or that nothing was found and where someone looked) or 'open' (not established). It also has 'page' (the words on the page that carry it) or 'left_out' (why the page does not say it). A question with no answer here takes the one for its place in 'place_answers'.",
+  "answers_from": "Which set in 'place_answers' the rule uses: 'tribunal' or 'foi'.",
   "compared": "'on' is the day someone last read the rule and its page together. 'mark' is a fingerprint of the rule and the words it relies on. If either changes, the check fails until they are read together again (check-rules.py --compared RULE-ID). The first marks, set on 28 December 2026, use each rule's 'checked' date. A mark shows that nothing has changed since. It does not show that the rule is right.",
   "print": "Optional, in 'used'. Words: why the printed sheet leaves this out. true: these words are for everyone and must be on every sheet of the guide, although no step is named. Without either, scripts/print-parity.js fails when the words are not on the sheet for their place."
  },
@@ -708,6 +711,14 @@
    "read_on": "2026-12-28",
    "how": "Professional Standards 5.1 and 5.2 read in search extracts of OVIC's guideline page on 28 December 2026. OVIC makes the standards under Part IB of the Freedom of Information Act 1982 (Vic), and agencies must comply with them.",
    "kind": "standards"
+  },
+  "nt-ntcat-is71": {
+   "title": "NTCAT Information Sheet IS7.1: Challenging an NTCAT decision",
+   "url": "https://ntcat.nt.gov.au/sites/default/files/is7.1_challenging_an_ntcat_decision.pdf",
+   "version_read": "6 August 2025",
+   "read_on": "2026-12-28",
+   "how": "Read through a page reader in the official PDF on 28 December 2026.",
+   "kind": "tribunal information sheet"
   }
  },
  "rules": {
@@ -746,7 +757,7 @@
    "note": "The Act makes complaining to the respondent first a condition of investigation, unless that was not appropriate (s 40(1A)), and lets the OAIC hold off while the respondent has not had an adequate opportunity (s 41(2)). The 30 days is OAIC practice, not in the Act.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "b65e8f33224d"
+    "mark": "ebb3901eb147"
    }
   },
   "cth-oaic-12-months": {
@@ -778,7 +789,7 @@
    ],
    "compared": {
     "on": "2026-12-20",
-    "mark": "e8cf060e35bd"
+    "mark": "3f0b485fd44c"
    }
   },
   "cth-art-review": {
@@ -814,7 +825,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "f5637b7ffbae"
+    "mark": "b7a0ea3dc8ac"
    }
   },
   "cth-tort-limit": {
@@ -847,7 +858,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "ec196f46a4de"
+    "mark": "398fc5c8bdf3"
    }
   },
   "vic-ovic-wait": {
@@ -877,7 +888,7 @@
    "note": "Read in the Act. OVIC may decline a complaint if you have not complained to the organisation (s 62(1)(c)), or if the organisation is dealing with it adequately or has not had an adequate opportunity to (s 62(1)(h)). The Act gives no number of days: the 28 days is OVIC practice, which is why the basis stays regulator. The 45 days to reach OVIC keeps running while you wait (vic-ovic-45-days), which step 3 says.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "e171ecf98358"
+    "mark": "4b3308fe27ad"
    }
   },
   "vic-ovic-45-days": {
@@ -917,7 +928,7 @@
    "note": "Read in the Act. The 45 days is a ground on which OVIC may decline, not a bar.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "1d3f570bb3d0"
+    "mark": "171988239173"
    }
   },
   "vic-vcat-referral": {
@@ -955,15 +966,6 @@
      "topic": "privacy"
     },
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
-     "says": [
-      "in writing within 60 days of getting its notice",
-      "Treat that deadline as final"
-     ],
-     "step": 2,
-     "card": []
-    },
-    {
      "page": "pathways/making-a-privacy-complaint/index.html",
      "step": 7,
      "says": [
@@ -974,20 +976,31 @@
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 2,
+     "topic": "privacy",
+     "says": [
+      "in writing within 60 days of getting its notice",
+      "Treat that deadline as final"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "print": "These are a link’s own words. The sheet gives the 60 days beside it.",
+     "topic": "privacy",
      "says": [],
      "card": [
       "OVIC on the 60 days"
-     ],
-     "print": "These are a link’s own words. The sheet gives the 60 days beside it."
+     ]
     }
    ],
    "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page.",
    "evidence": {
     "moves": "OVIC, 'Privacy complaints at OVIC: guide for respondents', read in a browser on 20 December 2026."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-20",
-    "mark": "1e757b6ce33a"
+    "mark": "31cbf84fb730"
    }
   },
   "vic-ovic-notice": {
@@ -1020,7 +1033,7 @@
    "note": "Three cases: OVIC declines to entertain the complaint (s 62), decides conciliation is not reasonably possible (s 66), or conciliation fails (s 71). OVIC lists the same three on its step 3 page.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "adf9d3520da3"
+    "mark": "08ec007064c2"
    }
   },
   "nsw-review-6-months": {
@@ -1065,7 +1078,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "693b31f72cd9"
+    "mark": "7c7a6196cd1c"
    }
   },
   "nsw-review-60-days": {
@@ -1092,16 +1105,17 @@
      ]
     },
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
-     "says": [
-      "You need the agency's internal review first, or 60 days with no result"
-     ],
-     "step": 1
-    },
-    {
      "page": "pathways/making-a-privacy-complaint/index.html",
      "says": [
       "No result after 60 days"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 1,
+     "topic": "privacy",
+     "says": [
+      "You need the agency's internal review first, or 60 days with no result"
      ]
     }
    ],
@@ -1109,9 +1123,10 @@
    "other_law": {
     "moves": "n/a: the 60 days is not a limit on you. It is the point after which you may go to NCAT, so nothing needs extending. No law was found that lets the agency extend its own time; none was looked for beyond the PPIP Act and the NCAT Rules."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-20",
-    "mark": "01b7f69cd348"
+    "mark": "1f88272bdd49"
    }
   },
   "nsw-ncat-28-days": {
@@ -1150,20 +1165,22 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "privacy",
      "says": [
       "Apply within 28 days of being told the internal review result",
       "If there was no result after 60 days, you have 28 days from the end of the 60 days, or from the result if that comes later"
-     ],
-     "step": 2
+     ]
     }
    ],
    "note": "Rule 24 read in the rules as in force. Section 41 states no test for an extension: the factors come from case law, not read. The IPC fact sheet warns that NCAT may refuse a late application.",
    "evidence": {
     "moves": "Civil and Administrative Tribunal Act 2013 (NSW) s 41, current version for 30 July 2026 to date (nsw-cat-act-2013)."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-20",
-    "mark": "b22a62675c2f"
+    "mark": "d49a8da3a775"
    }
   },
   "nsw-ncat-cap": {
@@ -1193,10 +1210,11 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "privacy",
      "says": [
       "NCAT can order up to $40,000"
-     ],
-     "step": 2
+     ]
     }
    ],
    "note": "Damages only if NCAT is satisfied you suffered financial loss, or psychological or physical harm, because of the conduct (s 55(4)). No damages where the application is about an agency’s conduct towards a convicted inmate while they were one, including an application by a former inmate, relative, friend or associate (s 55(4A)).",
@@ -1208,7 +1226,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "cc7d098fc2f5"
+    "mark": "7e0e9d8494fe"
    }
   },
   "qld-agency-45": {
@@ -1238,7 +1256,7 @@
    ],
    "compared": {
     "on": "2026-12-20",
-    "mark": "e7a3def8bf97"
+    "mark": "f76a69bbf7b0"
    }
   },
   "qld-agency-12-months": {
@@ -1274,7 +1292,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "5699dc821bef"
+    "mark": "7635f988d9ed"
    }
   },
   "qld-oic-12-months": {
@@ -1306,7 +1324,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "21e0a49240a0"
+    "mark": "739a842f84d5"
    }
   },
   "qld-oic-no-wait": {
@@ -1335,7 +1353,7 @@
    ],
    "compared": {
     "on": "2026-12-20",
-    "mark": "375b01a72436"
+    "mark": "7f14571e8eea"
    }
   },
   "qld-qcat-referral": {
@@ -1371,20 +1389,22 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "privacy",
      "says": [
       "within 20 business days of the date on its notice",
       "Ask the OIC for more time"
-     ],
-     "step": 2
+     ]
     }
    ],
    "open": {
     "review": "Can a refusal to extend be reviewed? Not found in the sections read. Lead: QCAT may extend a time limit fixed by an enabling Act for the start of a proceeding, even after it has passed, unless that would cause prejudice that costs or damages cannot remedy (QCAT Act s 61). Whether that reaches the 20 business days for asking the OIC to refer is not settled by the words read."
    },
    "note": "Once asked in time, the OIC must refer the complaint to QCAT within 20 business days (s 176(1)).",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-20",
-    "mark": "177c3c826042"
+    "mark": "09843b077a36"
    }
   },
   "qld-qcat-cap": {
@@ -1412,10 +1432,11 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "privacy",
      "says": [
       "QCAT can order up to $100,000"
-     ],
-     "step": 2
+     ]
     }
    ],
    "note": "For loss or damage, including injury to feelings or humiliation.",
@@ -1427,7 +1448,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "511b59d39381"
+    "mark": "341e5a8b6de7"
    }
   },
   "wa-oic-wait": {
@@ -1458,7 +1479,7 @@
    "note": "The Act lets the OIC decline if you did not complain to the respondent first, or it has not had sufficient time (s 90(1)(a), (b)). The 30 days is OIC practice, not in the Act.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "1d90ee915a97"
+    "mark": "622b23d7f7f8"
    }
   },
   "wa-oic-12-months": {
@@ -1500,7 +1521,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "8d635763574e"
+    "mark": "e833f5958bf8"
    }
   },
   "wa-oic-cap": {
@@ -1530,7 +1551,7 @@
    "note": "For loss or damage from the interference, which may include injury to feelings and humiliation.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "4c91782dbf47"
+    "mark": "9c4858c0d058"
    }
   },
   "wa-sat-review": {
@@ -1568,10 +1589,11 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "privacy",
      "says": [
       "Apply within 28 days of the notice of the Commissioner's decision"
-     ],
-     "step": 2
+     ]
     }
    ],
    "note": "The 28 days comes from the SAT Rules, not the PRIS Act. The extension power is on the page from 20 December 2026, with a link to the rules.",
@@ -1579,9 +1601,10 @@
     "period": "SAT Rules r 9: 28 days. The PRIS Act itself states no time (s 105).",
     "moves": "SAT Rules r 10, version 02-o0-00, current from 2 October 2026."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-20",
-    "mark": "9368c6f41455"
+    "mark": "d8b38024c48e"
    }
   },
   "sa-no-limit": {
@@ -1614,7 +1637,7 @@
    "note": "The Committee's page gives several response times but no deadline for making a complaint. A page being silent does not prove that no deadline exists anywhere, so the pathway says only that none is listed.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "6643476a5305"
+    "mark": "f6d79a50b1e9"
    }
   },
   "sa-no-tribunal": {
@@ -1651,7 +1674,7 @@
    "note": "For the ordinary Privacy Committee process only. Whether SACAT has any other jurisdiction over a privacy matter was not searched.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "8b089060ffa9"
+    "mark": "aae099b6a513"
    }
   },
   "tas-ombudsman-6-months": {
@@ -1691,7 +1714,7 @@
    "note": "Section 18(5) read again in a browser. The Ombudsman’s own page says six months from an alleged breach. The Act says from when the complainant first became aware of the matter. The page follows the Act.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "5d31dfc186ba"
+    "mark": "7c65c4d25662"
    }
   },
   "tas-no-tribunal": {
@@ -1728,7 +1751,7 @@
    "note": "Sections 18 to 22 give no tribunal or court review. The Ombudsman advises and may recommend; the advice is tabled in Parliament (s 22). Whether TASCAT has jurisdiction under another law was not searched.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "3576fef2bebc"
+    "mark": "8a6777f1a506"
    }
   },
   "act-agency-first": {
@@ -1758,7 +1781,7 @@
    "note": "The Act gives the power to the Information Privacy Commissioner. The page says Commission, as the ACT Human Rights Commission does on its own page.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "ac87451ce544"
+    "mark": "bdd2b63f2dae"
    }
   },
   "act-12-months": {
@@ -1793,7 +1816,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "be7174e61dd7"
+    "mark": "42127fac23ea"
    }
   },
   "act-court-notice": {
@@ -1833,7 +1856,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "96045a3dce83"
+    "mark": "3b17dd9b9355"
    }
   },
   "act-court-6-months": {
@@ -1874,9 +1897,10 @@
    "other_law": {
     "moves": "Can the court extend the 6 months under another law, such as the Court Procedures Rules 2006 (ACT) or the Limitation Act 1985 (ACT)? Not read. Until answered, treat the 6 months as firm."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-20",
-    "mark": "54db088bde62"
+    "mark": "66fde23005df"
    }
   },
   "act-court-cap": {
@@ -1909,7 +1933,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "9532b77082ae"
+    "mark": "a87bce469558"
    }
   },
   "nt-organisation-first": {
@@ -1938,7 +1962,7 @@
    ],
    "compared": {
     "on": "2026-12-20",
-    "mark": "68f2af20cd8c"
+    "mark": "84fbeea40a9e"
    }
   },
   "nt-commissioner-12-months": {
@@ -1971,7 +1995,7 @@
    ],
    "compared": {
     "on": "2026-12-20",
-    "mark": "7098b869450c"
+    "mark": "bf803eb7a7a2"
    }
   },
   "nt-ntcat-referral": {
@@ -2050,9 +2074,21 @@
    "other_law": {
     "moves": "NTCAT may extend a time limit set by another Act for doing something in relation to a proceeding (NTCAT Act s 68; NTCAT Rules r 13). Does that reach a request made to the Commissioner before any proceeding exists? Not settled by the words read. Until answered, treat the 28 days as firm."
    },
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "whose": {
+     "law": "The person who complained.",
+     "left_out": "The page speaks to them."
+    },
+    "closes": {
+     "law": "Nothing was found that closes it.",
+     "left_out": "There is nothing to warn about."
+    }
+   },
    "compared": {
     "on": "2026-12-20",
-    "mark": "a7ade5406569"
+    "mark": "6e76d9a7bc1a"
    }
   },
   "nt-ntcat-cap": {
@@ -2082,7 +2118,7 @@
    "note": "For loss or damage, including injury to feelings and humiliation. NTCAT may also order an apology.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "832882ea78a7"
+    "mark": "da21821e4bdd"
    }
   },
   "cth-coverage-3-million": {
@@ -2131,7 +2167,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "f9f522a6b15d"
+    "mark": "7722b6a4d70b"
    }
   },
   "cth-credit-ban-21-days": {
@@ -2163,7 +2199,7 @@
    "checked": "2026-12-20",
    "compared": {
     "on": "2026-12-20",
-    "mark": "fa66411750bb"
+    "mark": "7bbdf653f122"
    }
   },
   "cth-credit-ban-notice": {
@@ -2197,7 +2233,7 @@
    "note": "The notice must give the end date, your right to extend and what is needed to support the fraud allegation (s 17(7)).",
    "compared": {
     "on": "2026-12-20",
-    "mark": "59d1ee94f435"
+    "mark": "4090268f17ae"
    }
   },
   "sa-committee-25-days": {
@@ -2227,7 +2263,7 @@
    "note": "The page says the Executive Officer will seek a response from the agency within 25 business days. It does not promise a reply.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "ba62959970b8"
+    "mark": "dfa37d68ace5"
    }
   },
   "wa-breach-scheme-start": {
@@ -2258,7 +2294,7 @@
    "note": "Part 2 Division 6 and Division 10 Subdivision 4 come into operation on 1 January 2027 (cl 2(a)). The sentence on the page is written to be true before and after that day.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "e92b536d3ffc"
+    "mark": "aae5aa8f5ed6"
    }
   },
   "act-conciliation-attend": {
@@ -2289,7 +2325,7 @@
    "note": "Inserted on 13 September 2025 by A2025-22. Parties are the complainant and the respondent (s 44A). The definition of conciliation in s 44A describes the parties taking part willingly, so whether a person can decline conciliation altogether is not settled here. The exact words of s 44A are still to be read. 'Tell the Commission as soon as you can' on the page is good practice, not a rule.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "47041c35d221"
+    "mark": "68972408a38c"
    }
   },
   "act-conciliation-outcome": {
@@ -2319,7 +2355,7 @@
    "note": "The parties take part willingly and decide the outcome (s 44A). A conciliation ends if agreement is reached, the parties agree to end it, a party withdraws or the Commissioner thinks it is unlikely to succeed (s 44G). Read in summaries of republication R13. The exact words could not be read again on 21 December 2026: the ACT legislation site refuses connections from overseas. An outside review read the current official PDF the same day and reports ss 44A and 44G to the same effect. The page claims only that you need not settle, which both readings support.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "8d21bc1a19f5"
+    "mark": "3272f46d6bc1"
    }
   },
   "tas-amendment-20-days": {
@@ -2358,7 +2394,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "5df62917b1cc"
+    "mark": "f26843820b19"
    }
   },
   "tas-agency-first": {
@@ -2388,7 +2424,7 @@
    "note": "A person may complain to the Ombudsman only after raising the matter with the custodian and not being satisfied with the response.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "e23aff606472"
+    "mark": "1ed36bddff9b"
    }
   },
   "nt-complaint-form": {
@@ -2420,7 +2456,7 @@
    "note": "In writing in a form approved by the Commissioner, with: your name, the respondent, the matter complained of, details and outcomes of attempts to have the organisation resolve it, the reasons and an address for correspondence. The Commissioner’s complaints page lists three approved forms, one of them for a privacy complaint. On the forms page that form is the Privacy Complaint Application. Confirmed in a browser on 20 December 2026.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "e684d69dc59c"
+    "mark": "df46958a26fb"
    }
   },
   "nt-commissioner-90-days": {
@@ -2447,7 +2483,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "c7723ebb977d"
+    "mark": "65f74005b4fa"
    }
   },
   "qld-oic-refer-20-days": {
@@ -2473,7 +2509,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "eebb1112d0fd"
+    "mark": "d2154ff2558a"
    }
   },
   "wa-oic-decline-90-days": {
@@ -2499,7 +2535,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "dd8e326c8f02"
+    "mark": "3787eb5a6700"
    }
   },
   "cth-credit-ban-pass-on": {
@@ -2530,7 +2566,7 @@
    "note": "If you consent, the first body must give your request to each body you name as soon as reasonably practicable, and each treats it as made to it directly.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "bfd0bca5334c"
+    "mark": "8ae07f68dfab"
    }
   },
   "vic-ovic-reply-90-days": {
@@ -2564,7 +2600,7 @@
    "note": "The Act speaks of no substantive response within 90 days of a request (s 64). The page says 'a meaningful answer' so that an acknowledgement with nothing in it is not mistaken for a response.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "0db86f557c33"
+    "mark": "84782a9bfe99"
    }
   },
   "vic-ovic-decline-90-days": {
@@ -2590,7 +2626,7 @@
    "note": "Not on the page yet.",
    "compared": {
     "on": "2026-12-20",
-    "mark": "24b307650185"
+    "mark": "bb18596aba03"
    }
   },
   "vic-vcat-cap": {
@@ -2630,7 +2666,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "ae096259c243"
+    "mark": "38b79b32233e"
    }
   },
   "nsw-review-14-days": {
@@ -2664,7 +2700,7 @@
    },
    "compared": {
     "on": "2026-12-20",
-    "mark": "762b816c1fa2"
+    "mark": "d853b048c915"
    }
   },
   "nsw-gipa-extension-15": {
@@ -2710,9 +2746,10 @@
     "20 working days": "The period being extended: nsw-gipa-decide-20 holds it, and the page says it in the same step.",
     "5 working days": "It binds the agency: how soon it must tell you."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-22",
-    "mark": "75723ff0f146"
+    "mark": "8afe04ed527e"
    }
   },
   "nsw-gipa-internal-review-20": {
@@ -2768,9 +2805,11 @@
     }
    ],
    "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85).",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-22",
-    "mark": "33f82e7361f8"
+    "mark": "2ce1711230ef"
    }
   },
   "nsw-gipa-ic-apply-40": {
@@ -2823,9 +2862,11 @@
     }
    ],
    "note": "An access applicant can go to the Commissioner without an internal review first (s 89(2)(a)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-22",
-    "mark": "82aa044a694a"
+    "mark": "6842eae7525b"
    }
   },
   "nsw-gipa-ic-review-40": {
@@ -2855,9 +2896,10 @@
    "left_out": {
     "20 working days": "The next step’s limit. Step 7 of the page says it: until 20 working days after you’re told the review is finished."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-22",
-    "mark": "c0c1916a7fb7"
+    "mark": "cee032ac07b9"
    }
   },
   "nsw-gipa-ncat-40": {
@@ -2888,9 +2930,17 @@
     }
    ],
    "note": "s 101(3): applying to NCAT while the Commissioner is reviewing the decision ends the Commissioner's review. A person other than the access applicant must use internal review first while it is open (s 100(2)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "whose": {
+     "law": "Someone who objects to a release needs an internal review first, while they can still ask for one (s 100(2)). NCAT can allow anyone more time for a reasonable excuse (s 101(4)).",
+     "page": "NCAT can allow more time if you have a reasonable excuse"
+    }
+   },
    "compared": {
     "on": "2026-12-22",
-    "mark": "494c2784679f"
+    "mark": "926388b7c003"
    }
   },
   "qld-qcat-remote-10": {
@@ -2922,9 +2972,10 @@
    "left_out": {
     "3 days": "What QCAT’s older page says (source conflict sc-0001). Following the 10 business days satisfies both."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-22",
-    "mark": "8697620688d9"
+    "mark": "e0f7ad3b2ffb"
    }
   },
   "cth-own-information-ask": {
@@ -2957,7 +3008,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "0f0a7341171b"
+    "mark": "47326511c4d7"
    }
   },
   "cth-own-information-30-days": {
@@ -2994,9 +3045,10 @@
    "left_out": {
     "30 calendar days": "The same 30 days as the page. The OAIC says they are calendar days."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "14bce25421f1"
+    "mark": "3a57883d831e"
    }
   },
   "cth-own-information-free": {
@@ -3026,7 +3078,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "4126c466b680"
+    "mark": "41ad34960c5b"
    }
   },
   "cth-own-information-refused": {
@@ -3059,7 +3111,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "2a00fad1e7fe"
+    "mark": "8cb50f6a6c23"
    }
   },
   "cth-personnel-records-first": {
@@ -3093,7 +3145,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "53b004b3654c"
+    "mark": "fa14c5b80a5e"
    }
   },
   "cth-informal-ask-no-clock": {
@@ -3124,7 +3176,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "75ae0f1f0e9c"
+    "mark": "7599c03414d9"
    }
   },
   "cth-withdraw-request-continues": {
@@ -3165,7 +3217,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "081944e128f9"
+    "mark": "bc6d86718fd8"
    }
   },
   "cth-business-must-answer": {
@@ -3200,7 +3252,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "ab9c7f5cb2ce"
+    "mark": "3758ce6c1e99"
    }
   },
   "vic-own-information-foi": {
@@ -3230,7 +3282,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "7537052cf7a3"
+    "mark": "cb7a61045131"
    }
   },
   "nsw-informal-release": {
@@ -3258,9 +3310,10 @@
    ],
    "note": "IPC, Fact sheet: Informal release of information (updated September 2020): 'The GIPA Act does not provide a time frame for dealing with informal requests for information.' 'The right to a formal review does not exist in relation to informal release.' 'Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.' Section 8 was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 8 authorises informal release and that an agency cannot be made to disclose information, or to consider an informal request, under it, read in a 2025 consolidation. That is a second reader's report, not a reading of the current version. Alpha 0.2.4 changed 'no time limit and can't be reviewed' to 'no set time limit and no formal review', which is what the fact sheet says.",
    "checked": "2026-12-24",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "ac1a4936466b"
+    "mark": "9d07a7b05cae"
    }
   },
   "nsw-own-information-privacy-act": {
@@ -3295,9 +3348,10 @@
    ],
    "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet. Health records: the Health Records and Information Privacy Act 2002 (NSW). IPC, Fact sheet: Accessing your health information in NSW (updated June 2023), says asking under that Act 'may be free or there may be a charge' (read 28 December 2026). Section 73(1) of the Act lets an organisation charge for a copy, for a chance to inspect and for an amendment. Read in the version of 27 May 2024.",
    "checked": "2026-12-24",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "46c8531d6abd"
+    "mark": "5fdaf94c1030"
    }
   },
   "qld-single-right-of-access": {
@@ -3327,7 +3381,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "fe054fffc2d8"
+    "mark": "6f5cd7c7ed40"
    }
   },
   "wa-ask-not-application-45": {
@@ -3360,9 +3414,10 @@
     "30 days": "On the page in step 8 (wa-foi-internal-30).",
     "60 days": "On the page in step 8 (wa-foi-commissioner-60-30)."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "9d0df63a8331"
+    "mark": "46e39a98c6b7"
    }
   },
   "sa-own-information-foi": {
@@ -3392,7 +3447,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "3fe4e4f35ff7"
+    "mark": "ebe954361bda"
    }
   },
   "tas-own-information-request": {
@@ -3427,7 +3482,7 @@
    },
    "compared": {
     "on": "2026-12-28",
-    "mark": "83f632f73490"
+    "mark": "7ec99d29e3f2"
    }
   },
   "tas-own-information-no-fee": {
@@ -3463,7 +3518,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "49d6f1492385"
+    "mark": "e6de0b175842"
    }
   },
   "tas-informal-ask-no-clock": {
@@ -3498,7 +3553,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "bc3afa623d53"
+    "mark": "139901746da4"
    }
   },
   "nt-informal-ask-no-clock": {
@@ -3532,7 +3587,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "bf3c8e22fb4d"
+    "mark": "2658e9cc0944"
    }
   },
   "cth-narrowing-notice-14-days": {
@@ -3557,7 +3612,7 @@
      "page": "pathways/making-an-foi-request/index.html",
      "step": 6,
      "says": [
-      "If the agency plans to refuse your request as too big or unclear, contact it and reply in writing within 14 days"
+      "If the agency plans to refuse your request as too big or unclear, contact it and reply in writing within 14 days. You don’t have to change your request, but you do have to reply"
      ]
     },
     {
@@ -3569,14 +3624,29 @@
      "print": "Step 6 of the sheet gives the same 14 days."
     }
    ],
-   "note": "A practical refusal reason exists if the work would substantially and unreasonably divert the agency's resources, or the request does not identify the documents (s 24AA(1)). The page says 'too big or unclear'. If the person contacts the contact person in the consultation period, the agency must take reasonable steps to help them revise the request (s 24AB(3)), and the consultation time is not counted in the 30 days to decide (s 24AB(8)).",
+   "note": "A practical refusal reason exists if the work would substantially and unreasonably divert the agency's resources, or the request does not identify the documents (s 24AA(1)). The page says 'too big or unclear'. If the person contacts the contact person in the consultation period, the agency must take reasonable steps to help them revise the request (s 24AB(3)), and the consultation time is not counted in the 30 days to decide (s 24AB(8)). A person can answer that they do not want to change the request (s 24AB(6)(c)). The agency can then refuse it, and that refusal can be reviewed. Added on 28 December 2026 by asking of every government what GPT's third review of 28 December 2026 asked of Queensland.",
    "checked": "2026-12-24",
    "left_out": {
     "30 days": "On the page in step 6 (cth-foi-decide-30)."
    },
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can say they do not want to revise the request (s 24AB(6)(c)). The agency can then refuse it, and that can be reviewed.",
+     "page": "You don’t have to change your request, but you do have to reply"
+    },
+    "in_writing": {
+     "law": "Yes (s 24AB(6)).",
+     "page": "reply in writing within 14 days"
+    },
+    "stops_clock": {
+     "law": "There is nothing to challenge yet. The agency’s own 30 days stop while it waits (s 24AB(8)).",
+     "left_out": "The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-24",
-    "mark": "2ccc97cc0bb1"
+    "mark": "735ab73c376b"
    }
   },
   "cth-charges-notice-30-days": {
@@ -3609,7 +3679,7 @@
      "page": "pathways/making-an-foi-request/index.html",
      "step": 6,
      "says": [
-      "For a charges notice, reply within 30 days. The agency can allow longer. If you miss either, your request is treated as withdrawn"
+      "For a charges notice, reply in writing within 30 days. The agency can allow longer. If you miss either, your request is treated as withdrawn"
      ]
     },
     {
@@ -3623,9 +3693,24 @@
    ],
    "note": "The reply must be in writing and do one of three things: agree to pay, contend that the charge is wrong or should be reduced or not imposed (with reasons), or withdraw the request (s 29(1)(f)). The notice itself must say that silence will be taken as withdrawal (s 29(1)(g)).",
    "checked": "2026-12-24",
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can say that the charge is wrong, or should be reduced or not imposed (s 29(1)(f)(ii)).",
+     "left_out": "On the list for the next release. The page does not say that the person has to give anything up."
+    },
+    "in_writing": {
+     "law": "Yes (s 29(1)(f)).",
+     "page": "reply in writing within 30 days"
+    },
+    "stops_clock": {
+     "open": "Whether asking for a review of a charge stops anything. Not looked for.",
+     "left_out": "The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-24",
-    "mark": "79ac439dc8e9"
+    "mark": "c7e21b9e7392"
    }
   },
   "qld-own-information-ask": {
@@ -3656,7 +3741,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "aa5d03fb5a49"
+    "mark": "8e6bd88a3085"
    }
   },
   "tas-own-information-20-working-days": {
@@ -3690,9 +3775,10 @@
    "field_basis": {
     "review": "regulator"
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "b1fe7be77fa1"
+    "mark": "8e852dcb14dd"
    }
   },
   "act-own-information-30-days": {
@@ -3728,9 +3814,10 @@
    ],
    "note": "12.1: 'If a public sector agency holds personal information about an individual, the agency must, on request by the individual, give the individual access to the information.' 12.2: not to the extent it is required or authorised to refuse under the Freedom of Information Act 2016 or another ACT law that provides for access to documents. 12.4: the agency must '(a) respond to the request for access to the personal information within 30 days after the day the request is made' and (b) give access in the way requested, if that is reasonable and practicable. 12.9: a refusal needs a written notice with the reasons (except to the extent that giving them would be unreasonable) and how to complain. To respond is not to give access: the page says 'answer'. Read on 24 December 2026 through the page reader, in the official PDF of republication R13 (effective 16 December 2025), a stored copy taken on 18 November 2026: exact short quotes, not a browser. Held out of Alpha 0.2.3 because the principle had not been read. GPT's review, passed on by Jay, reports the same provisions.",
    "checked": "2026-12-24",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "b05c6009ed81"
+    "mark": "6ff4fd120ec0"
    }
   },
   "act-own-information-free": {
@@ -3767,7 +3854,7 @@
    "checked": "2026-12-24",
    "compared": {
     "on": "2026-12-24",
-    "mark": "536e63846066"
+    "mark": "44350891816c"
    }
   },
   "vic-debt-limitation": {
@@ -3804,7 +3891,7 @@
    "note": "An admission has to be written and signed; a part payment also restarts the time for a debt (ss 24(3), 25(1)). Neither has to come before the 6 years end.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "e7becb159920"
+    "mark": "99b7151fd77c"
    }
   },
   "vic-vcat-small-claim-time": {
@@ -3841,7 +3928,7 @@
    "note": "A small claim is one not exceeding $15,000, so $15,000 exactly is inside. It is not a ceiling on what VCAT can hear.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "95b01200bbf1"
+    "mark": "252e2f8c654e"
    }
   },
   "vic-magistrates-cap": {
@@ -3878,7 +3965,7 @@
    "note": "The figure was read on the court's page, not in the Act.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "8f5fa9348207"
+    "mark": "f2a06cfd2305"
    }
   },
   "vic-vcat-private-loan": {
@@ -3910,7 +3997,7 @@
    "note": "For: Truong v Mai [2026] VCAT 669; Vida v Sideris [2019] VCAT 490. Against: Jani v Joshi [2018] VCAT 1706. Left open: Myers v Kew Hebrew Congregation Inc [2023] VSC 684. The $50,000 is the amount in Truong v Mai, not a limit.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "3ffb9cdf9644"
+    "mark": "be98f6876e26"
    }
   },
   "vic-vcat-wait": {
@@ -3939,7 +4026,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "336ec405a0d2"
+    "mark": "51ea417488d7"
    }
   },
   "vic-magistrates-defence": {
@@ -3972,7 +4059,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "b44d3968d4fa"
+    "mark": "308140229876"
    }
   },
   "vic-vcat-order-email": {
@@ -4001,7 +4088,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "1a35b7f0f05b"
+    "mark": "9ac87121bcd5"
    }
   },
   "nsw-debt-limitation": {
@@ -4039,7 +4126,7 @@
    "note": "A written admission or a part payment counts only if it comes before the period ends (s 54(1)).",
    "compared": {
     "on": "2026-12-27",
-    "mark": "2e9273f16278"
+    "mark": "fb9c57a6ae42"
    }
   },
   "nsw-ncat-consumer-time": {
@@ -4070,10 +4157,11 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "money",
      "says": [
       "Apply within 3 years of when your claim arose. The goods or services must also have been supplied within the last 10 years"
-     ],
-     "step": 2
+     ]
     }
    ],
    "other_law": {
@@ -4082,9 +4170,10 @@
    "left_out": {
     "6 years": "The time for a claim in court. The money guide gives it (nsw-debt-limitation). The tribunal guide is about NCAT."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "73d65aa2e303"
+    "mark": "6303ee92d54d"
    }
   },
   "nsw-ncat-consumer-cap": {
@@ -4113,10 +4202,11 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "money",
      "says": [
       "NCAT can hear consumer claims up to $100,000"
-     ],
-     "step": 2
+     ]
     }
    ],
    "note": "The Act says $40,000 or another prescribed amount. The regulation prescribes $100,000, so it can change without an Act.",
@@ -4125,7 +4215,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "a8bf0dc953b9"
+    "mark": "255490bdbbb5"
    }
   },
   "nsw-local-court-caps": {
@@ -4155,7 +4245,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "3a09ffc134f8"
+    "mark": "c1e6d1af1cea"
    }
   },
   "nsw-money-fees": {
@@ -4186,7 +4276,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-24",
-    "mark": "c95e4ac61bf4"
+    "mark": "a25d30dadf5d"
    }
   },
   "nsw-local-court-response": {
@@ -4218,7 +4308,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "d51ef193f96f"
+    "mark": "670ab016302b"
    }
   },
   "nsw-ncat-30000": {
@@ -4247,7 +4337,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "fbabe49593dd"
+    "mark": "53c7d6043b9a"
    }
   },
   "nsw-ncat-order-register": {
@@ -4284,7 +4374,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "387dd1a76544"
+    "mark": "4afebbd2c1bf"
    }
   },
   "qld-debt-limitation": {
@@ -4320,7 +4410,7 @@
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "c4b8dad2d7d5"
+    "mark": "0d4dc2cd0658"
    }
   },
   "qld-qcat-minor-civil-cap": {
@@ -4349,16 +4439,17 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "money",
      "says": [
       "QCAT's limit is $25,000, not counting interest"
-     ],
-     "step": 2
+     ]
     }
    ],
    "note": "Interest is not counted (s 13(5)).",
    "compared": {
     "on": "2026-12-24",
-    "mark": "4bb698fcb697"
+    "mark": "e67880b7601c"
    }
   },
   "qld-magistrates-cap": {
@@ -4387,7 +4478,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "cdb0b9be2d45"
+    "mark": "ddcde7f88e57"
    }
   },
   "qld-money-fees": {
@@ -4421,7 +4512,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "17ca6e7626b4"
+    "mark": "b66447d6d4d8"
    }
   },
   "qld-qcat-serve-90": {
@@ -4450,7 +4541,7 @@
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "9fd4263427a8"
+    "mark": "998e6be6ff46"
    }
   },
   "qld-qcat-response-28": {
@@ -4478,15 +4569,17 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "money",
      "says": [
       "the other side has 28 days after being served to respond"
-     ],
-     "step": 2
+     ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "5d9e83a16b88"
+    "mark": "5873acb07054"
    }
   },
   "qld-qcat-mediation-1500": {
@@ -4515,7 +4608,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "86e554437a70"
+    "mark": "9ccc97614c4d"
    }
   },
   "qld-enforce-leave": {
@@ -4544,7 +4637,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "87c3d16a90b7"
+    "mark": "54caa44acc87"
    }
   },
   "wa-home-building-range": {
@@ -4574,7 +4667,7 @@
    "note": "Read on several WA Government pages on 26 December 2026, including Building dispute resolution and the guide to the Act. They describe fixed-price contracts.",
    "compared": {
     "on": "2026-12-26",
-    "mark": "4f8c499e464a"
+    "mark": "f96bc790a9df"
    }
   },
   "wa-debt-limitation": {
@@ -4611,7 +4704,7 @@
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "a0f0cbb23ebd"
+    "mark": "025c8748d22f"
    }
   },
   "wa-demand-14": {
@@ -4641,7 +4734,7 @@
    "note": "The court's Online Forms page, last updated 28 April 2025.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "01fd7bf0434f"
+    "mark": "02804343da74"
    }
   },
   "wa-magistrates-caps": {
@@ -4672,7 +4765,7 @@
    "note": "Interest is disregarded (s 10(2)).",
    "compared": {
     "on": "2026-12-24",
-    "mark": "651f06423733"
+    "mark": "eec60df92aba"
    }
   },
   "wa-money-fees": {
@@ -4703,7 +4796,7 @@
    "note": "As replaced by SL 2026/114, from 1 July 2026.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "6ffd15761e3a"
+    "mark": "466fd50b21e6"
    }
   },
   "wa-response-14-21": {
@@ -4732,7 +4825,7 @@
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "03ae22d843cc"
+    "mark": "2e7fd3cbc77e"
    }
   },
   "wa-enforce-12-6": {
@@ -4762,7 +4855,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "c4c7156bf8bd"
+    "mark": "5566ca51a872"
    }
   },
   "sa-debt-limitation": {
@@ -4798,7 +4891,7 @@
    "note": "The page does not say that a part payment restarts the time here: no source read says it does.",
    "compared": {
     "on": "2026-12-26",
-    "mark": "4e736d19bcc4"
+    "mark": "b965b657b15c"
    }
   },
   "sa-notice-21": {
@@ -4835,7 +4928,7 @@
    "note": "A Final Notice is the alternative, except for personal injury (r 332.2(2)).",
    "compared": {
     "on": "2026-12-24",
-    "mark": "e78728dc505e"
+    "mark": "244275e6015b"
    }
   },
   "sa-magistrates-caps": {
@@ -4865,7 +4958,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "b0b30739c1d2"
+    "mark": "fde9ecd35a50"
    }
   },
   "sa-money-fees": {
@@ -4896,7 +4989,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-24",
-    "mark": "dcf9d9c3fe55"
+    "mark": "89f58d0ef421"
    }
   },
   "sa-final-notice-fee": {
@@ -4926,7 +5019,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-24",
-    "mark": "82960f62b8b1"
+    "mark": "e732555ef18a"
    }
   },
   "sa-defence-28": {
@@ -4958,7 +5051,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "059d6029e16e"
+    "mark": "39b522ae3abd"
    }
   },
   "tas-building-20000": {
@@ -4989,7 +5082,7 @@
    "note": "Read on 26 December 2026 in the in-force view (authorised version dated 23 December 2026). TASCAT can decide only after a notice of dispute has been lodged and dealt with (s 59(2)); a court claim does not need one (s 46(1)).",
    "compared": {
     "on": "2026-12-26",
-    "mark": "40d9af547a7f"
+    "mark": "9717f8cd0e86"
    }
   },
   "tas-debt-limitation": {
@@ -5025,7 +5118,7 @@
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "32a5e080c404"
+    "mark": "27f34d764de4"
    }
   },
   "tas-magistrates-caps": {
@@ -5056,7 +5149,7 @@
    "note": "More than $50,000 needs every party's written consent (s 11(1)).",
    "compared": {
     "on": "2026-12-24",
-    "mark": "388adf07d803"
+    "mark": "0fc73ab3a019"
    }
   },
   "tas-money-fees": {
@@ -5086,7 +5179,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-24",
-    "mark": "dd49bd4dbebb"
+    "mark": "cde1a3112dd1"
    }
   },
   "tas-defence-21": {
@@ -5115,7 +5208,7 @@
    ],
    "compared": {
     "on": "2026-12-27",
-    "mark": "42e084a9908e"
+    "mark": "45bfd2da4693"
    }
   },
   "tas-enforce-leave": {
@@ -5144,7 +5237,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "1919ddb5ac4e"
+    "mark": "13414fe01828"
    }
   },
   "act-debt-limitation": {
@@ -5192,7 +5285,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "384a4c10c97e"
+    "mark": "c6f05df969d1"
    }
   },
   "act-conciliation-5000": {
@@ -5221,7 +5314,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "37fd9a3c5c6b"
+    "mark": "73ec34b8eb92"
    }
   },
   "act-civil-caps": {
@@ -5252,7 +5345,7 @@
    "note": "Interest is not counted. A person owed more can give up the excess (s 20), or the parties can agree to more (s 21).",
    "compared": {
     "on": "2026-12-24",
-    "mark": "91723596bf97"
+    "mark": "80004132fc7c"
    }
   },
   "act-money-fees": {
@@ -5286,7 +5379,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "5ffb5ddc0635"
+    "mark": "bf879bf1bc3d"
    }
   },
   "act-acat-response-21": {
@@ -5314,18 +5407,20 @@
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "topic": "money",
      "says": [
       "The other side must respond by the date in ACAT's letter, usually 21 days"
-     ],
-     "step": 2
+     ]
     }
    ],
    "open": {
     "moves": "Whether ACAT can allow a late response: not read."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "95dc7e45f4bb"
+    "mark": "1229203ee204"
    }
   },
   "act-enforce-7": {
@@ -5354,7 +5449,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "e6712475e01b"
+    "mark": "b39a08a00bdd"
    }
   },
   "act-enforce-leave": {
@@ -5383,7 +5478,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "76316c9a85ba"
+    "mark": "3044dcd09f82"
    }
   },
   "nt-debt-limitation": {
@@ -5421,7 +5516,7 @@
    "note": "'Court' includes a tribunal (Interpretation Act 1978 s 17). No NTCAT decision applying the 3 years was found.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "6b20b40f89fb"
+    "mark": "e5e40055d830"
    }
   },
   "nt-demand-28-14": {
@@ -5451,7 +5546,7 @@
    "note": "The page was last modified in 2017 and still describes the old Local Court process.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "a082590a3d2b"
+    "mark": "45240a1e182c"
    }
   },
   "nt-conciliation-75": {
@@ -5480,7 +5575,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "c99a729de43c"
+    "mark": "27d2532b79ce"
    }
   },
   "nt-civil-caps": {
@@ -5521,7 +5616,7 @@
    "note": "Costs and interest are not counted (s 5(2)).",
    "compared": {
     "on": "2026-12-24",
-    "mark": "a46a7063f7a2"
+    "mark": "aa1c70e6da23"
    }
   },
   "nt-money-fees": {
@@ -5555,7 +5650,7 @@
    },
    "compared": {
     "on": "2026-12-24",
-    "mark": "0a00fc2793dc"
+    "mark": "ef1c2e58b65f"
    }
   },
   "cth-foi-internal-30": {
@@ -5605,9 +5700,11 @@
     }
    ],
    "note": "A different end date can apply where access was given late or in the wrong form (s 54B(1)(b)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "b3fd4c9d1c3f"
+    "mark": "a1916a0448db"
    }
   },
   "cth-foi-internal-decide-30": {
@@ -5634,9 +5731,10 @@
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "f524747d546f"
+    "mark": "202024eb14a9"
    }
   },
   "cth-foi-ic-60": {
@@ -5677,9 +5775,11 @@
      "step": 8
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "a134b2b6bc6d"
+    "mark": "d71d7c7e938d"
    }
   },
   "cth-foi-ic-third-party-30": {
@@ -5706,9 +5806,17 @@
      ]
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "whose": {
+     "law": "Someone who objects to a release, within 30 days. The OAIC can allow more time (s 54T).",
+     "page": "or 30 days if you are a third party objecting to release"
+    }
+   },
    "compared": {
     "on": "2026-12-26",
-    "mark": "64fce9680ce2"
+    "mark": "d650276fa9f5"
    }
   },
   "cth-foi-ic-average": {
@@ -5736,9 +5844,10 @@
     }
    ],
    "note": "OAIC media release of 22 October 2026: 13.5 months in 2024-25, 7 months in 2025-26. It will be out of date each October.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "90bad585cfa3"
+    "mark": "a69952c4e8f4"
    }
   },
   "cth-foi-art-28": {
@@ -5774,9 +5883,25 @@
     }
    ],
    "note": "A different start applies if the Commissioner declines to review because the ART is the better place (ss 54W(b), 57A(2)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "next": {
+     "open": "Whether the person must give anyone a copy. The ART’s practice directions were not read.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "holds": {
+     "law": "Not for a refusal: there is nothing to pause. In other cases the ART can order it (Administrative Review Tribunal Act 2024 s 32).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "whose": {
+     "law": "Anyone affected by the OAIC’s decision. The ART can allow more time.",
+     "page": "The ART can allow more time"
+    }
+   },
    "compared": {
     "on": "2026-12-26",
-    "mark": "805245e37107"
+    "mark": "b51b98567a5a"
    }
   },
   "vic-foi-ovic-28": {
@@ -5826,9 +5951,11 @@
     }
    ],
    "note": "As OVIC's FOI Guidelines quote the section. A longer time applies to some health information: vic-foi-ovic-health-70. OVIC's public page on reviews does not mention it (sc-0009).",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-28",
-    "mark": "27018510c3fa"
+    "mark": "6d173a81d34d"
    }
   },
   "vic-foi-ovic-decide-30": {
@@ -5860,9 +5987,10 @@
    "left_out": {
     "120 days": "The page says it as 120, without repeating the word days."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "7472a0201749"
+    "mark": "fc2394689d24"
    }
   },
   "vic-foi-vcat-60": {
@@ -5894,9 +6022,17 @@
     "moves": "Whether VCAT can extend the 60 days (VCAT Act 1998 s 126): not read for this.",
     "if_late": "What happens to a late application: not read."
    },
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "whose": {
+     "open": "Whether VCAT can allow more time, and for whom.",
+     "left_out": "The register has the question open for this rule."
+    }
+   },
    "compared": {
     "on": "2026-12-26",
-    "mark": "a50ad8454169"
+    "mark": "c413467ea8d3"
    }
   },
   "vic-foi-vcat-override": {
@@ -5961,7 +6097,7 @@
    ],
    "compared": {
     "on": "2026-12-26",
-    "mark": "8bc21080a40c"
+    "mark": "a44206a3688b"
    }
   },
   "vic-foi-vcat-deemed": {
@@ -5990,7 +6126,7 @@
    "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115).",
    "compared": {
     "on": "2026-12-26",
-    "mark": "eae250c22b7e"
+    "mark": "b985da16d5ad"
    }
   },
   "nsw-gipa-internal-review-fee": {
@@ -6020,7 +6156,7 @@
    "note": "Set in the Act, not each year. The agency can waive or reduce it (s 127, as the note to s 85 says). Read on 21 December 2026 and again on 26 December 2026 in the version of 28 November 2023: the same.",
    "compared": {
     "on": "2026-12-26",
-    "mark": "27cae88d250b"
+    "mark": "7c8a43dc7c62"
    }
   },
   "qld-rti-internal-20": {
@@ -6069,9 +6205,11 @@
      ]
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "6edb4d393fdb"
+    "mark": "074e5c9c8b75"
    }
   },
   "qld-rti-internal-decide-20": {
@@ -6099,9 +6237,10 @@
     }
    ],
    "note": "'If an internal review is not decided in time, the original decision stands and you can go to the OIC' rests on s 83(2).",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "f266299403b9"
+    "mark": "2111c327cfb1"
    }
   },
   "qld-rti-external-20": {
@@ -6135,9 +6274,11 @@
      "step": 8
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "1fe40d61fafb"
+    "mark": "573d6fe302eb"
    }
   },
   "qld-rti-qcat-20": {
@@ -6154,13 +6295,13 @@
    "law": "qld-rti-2009",
    "section": "119",
    "basis": "act",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 7,
      "says": [
-      "QCAT appeal, on a question of law only, within 20 business days"
+      "QCAT appeal, on a question of law only. File it within 20 business days after the date of the decision. Give everyone in the review a copy as soon as you can"
      ]
     },
     {
@@ -6172,9 +6313,26 @@
      ]
     }
    ],
+   "note": "The notice of appeal must be served as soon as possible on everyone who took part in the external review, unless the appeal tribunal orders otherwise (s 119). The live guide did not say so before 28 December 2026: found by GPT's third review of 28 December 2026.",
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "next": {
+     "law": "Serve the notice of appeal on everyone in the external review as soon as possible, unless QCAT orders otherwise (s 119).",
+     "page": "Give everyone in the review a copy as soon as you can"
+    },
+    "closes": {
+     "law": "The Commissioner’s review comes first (s 119).",
+     "left_out": "The page puts this step after the review."
+    },
+    "whose": {
+     "law": "Anyone who took part in the external review. QCAT can order otherwise on time (s 119).",
+     "page": "QCAT can allow more time"
+    }
+   },
    "compared": {
-    "on": "2026-12-26",
-    "mark": "e3f137170455"
+    "on": "2026-12-28",
+    "mark": "eeb55abad234"
    }
   },
   "wa-foi-internal-30": {
@@ -6191,7 +6349,7 @@
    "law": "wa-foi-1992",
    "section": "40(2), (3)",
    "basis": "act",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -6219,13 +6377,16 @@
      "step": 2,
      "says": [],
      "part": [
-      "The agency can accept a late internal review, and the Information Commissioner can accept a late complaint"
+      "If you made the request, the agency’s principal officer can allow a late internal review"
      ]
     }
    ],
+   "note": "The power to allow a late application covers only the person who asked for the documents (s 40(3)). The register said so and the page did not, until GPT's third review of 28 December 2026. Someone objecting to a release who is late can still complain to the Commissioner (s 66(4)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "03c98723efe7"
+    "on": "2026-12-28",
+    "mark": "2ebef6b3cf88"
    }
   },
   "wa-foi-internal-decide-15": {
@@ -6252,9 +6413,10 @@
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "16d18f7a4f95"
+    "mark": "97b35251aa7c"
    }
   },
   "wa-foi-commissioner-60-30": {
@@ -6293,12 +6455,22 @@
       "Internal review within 30 days, then the Information Commissioner within 60 days"
      ],
      "step": 8
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 2,
+     "says": [],
+     "part": [
+      "The Information Commissioner can accept a late complaint from anyone"
+     ]
     }
    ],
    "note": "Internal review normally comes first (s 66(5), (6)). The Commissioner's page says a late complaint is allowed 'in exceptional circumstances' (updated 30 June 2026). The Act has no such test (s 66(4)): see the source conflict sc-0010.",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "ac066b9ddcc3"
+    "mark": "0b26c60162c8"
    }
   },
   "sa-foi-deemed-30": {
@@ -6335,9 +6507,10 @@
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "f44181ae705e"
+    "mark": "fa6fe544c318"
    }
   },
   "sa-foi-internal-30": {
@@ -6386,9 +6559,11 @@
      ]
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "0467903a2c27"
+    "mark": "e30ae253685a"
    }
   },
   "sa-foi-internal-decide-14": {
@@ -6418,9 +6593,10 @@
    "other_law": {
     "moves": "n/a: s 29(5) itself says what happens when the 14 days end."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "a81856eb9ddc"
+    "mark": "6d793c00c383"
    }
   },
   "sa-foi-external-30": {
@@ -6478,9 +6654,17 @@
     }
    ],
    "note": "Starting at SACAT bars a later application to the Ombudsman (s 40(4)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "next": {
+     "open": "Whether the person must give the agency a copy of an application to SACAT.",
+     "page": "After you apply, check who must get a copy, and by when"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "f9aab1cc2e4b"
+    "mark": "122e3614880b"
    }
   },
   "sa-foi-ombudsman-aim": {
@@ -6507,9 +6691,10 @@
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "bf40a48068fc"
+    "mark": "ab580eab7cb4"
    }
   },
   "tas-rti-internal-20": {
@@ -6563,9 +6748,11 @@
     "moves": "Whether another provision or the Ombudsman’s guidelines allow a late application: not read.",
     "if_late": "The same question."
    },
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "93f9a0cb746c"
+    "mark": "716d08b6b90c"
    }
   },
   "tas-rti-internal-not-available": {
@@ -6596,7 +6783,7 @@
    "note": "Internal review is only for a decision made by a delegated officer (s 43(1)). A decision by a Minister or principal officer, or on an application made to a Minister, goes straight to the Ombudsman (s 45(1)(a), (ab)). Until Alpha 0.1.3 the guide did not say so.",
    "compared": {
     "on": "2026-12-26",
-    "mark": "266bb381ea1c"
+    "mark": "34c16f447aed"
    }
   },
   "tas-rti-direct-routes": {
@@ -6642,7 +6829,7 @@
    },
    "compared": {
     "on": "2026-12-26",
-    "mark": "d1afb8321cc5"
+    "mark": "e13b17b8bfdf"
    }
   },
   "tas-rti-internal-asap": {
@@ -6673,7 +6860,7 @@
    "note": "Two official sources differ. The Act gives no number of days. The Ombudsman's questions page (updated 8 October 2026) says a decision must be made within 20 working days. The guide gives neither, only what both agree on (tas-rti-no-answer-15). See the source conflict sc-0002.",
    "compared": {
     "on": "2026-12-26",
-    "mark": "21d58c18af53"
+    "mark": "cba57e683beb"
    }
   },
   "tas-rti-no-answer-15": {
@@ -6708,9 +6895,11 @@
     }
    ],
    "note": "The Ombudsman's questions page gives the same 15 working days.",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "b993acad03df"
+    "mark": "8c3537b3d598"
    }
   },
   "tas-rti-ombudsman-20": {
@@ -6768,9 +6957,11 @@
    "left_out": {
     "15 working days": "On the page in steps 3 and 4 (tas-rti-no-answer-15)."
    },
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "faf256242ada"
+    "mark": "6ec5a62d4e23"
    }
   },
   "act-foi-ombudsman-20": {
@@ -6828,9 +7019,11 @@
     }
    ],
    "note": "The Ombudsman's page counts every case from the disclosure log, and speaks of late applications 'in special circumstances'. The Act has neither limit: see the source conflict sc-0011.",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "320ef783d17b"
+    "mark": "c66ef2235126"
    }
   },
   "act-foi-ombudsman-decide-30": {
@@ -6861,9 +7054,10 @@
    "open": {
     "if_late": "What happens if the Ombudsman does not decide in time: section 82 as read does not say."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "471dbb548ff2"
+    "mark": "69607eb7f84a"
    }
   },
   "act-foi-acat-20": {
@@ -6886,7 +7080,7 @@
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 7,
      "says": [
-      "ACAT within 20 working days after the Ombudsman's decision is published"
+      "ACAT within 20 working days after the Ombudsman’s decision is published. File it before 4.30 pm on the last day"
      ]
     },
     {
@@ -6898,9 +7092,26 @@
      ]
     }
    ],
+   "note": "A document that reaches ACAT by email, online or in person after 4.30 pm counts as lodged on the next day the registry is open (ACAT Procedures Rules 2024 r 14(2)).",
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "day_ends": {
+     "law": "Before 4.30 pm. A later document counts as lodged on the next day the registry is open (ACAT Procedures Rules 2024 r 14(2)).",
+     "page": "File it before 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "ACAT can allow more time (ACAT Procedures Rules 2024 r 38).",
+     "page": "ACAT can allow more time"
+    },
+    "closes": {
+     "law": "It comes after the Ombudsman’s review.",
+     "page": "within 20 working days after the Ombudsman’s decision is published"
+    }
+   },
    "compared": {
     "on": "2026-12-26",
-    "mark": "940a0dc27b25"
+    "mark": "51edb6d118bf"
    }
   },
   "nt-foi-internal-30": {
@@ -6941,9 +7152,11 @@
      "step": 8
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "8cae71f65a33"
+    "mark": "8a5fbf6b5ad2"
    }
   },
   "nt-foi-internal-decide-30": {
@@ -6973,9 +7186,10 @@
    "other_law": {
     "moves": "n/a: s 40(2) itself says what happens when the 30 days end."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "e26dccf2d760"
+    "mark": "0089f06db0e2"
    }
   },
   "nt-foi-complaint-90": {
@@ -7024,9 +7238,11 @@
      ]
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "b39bcafe672e"
+    "mark": "58b20d492362"
    }
   },
   "nt-foi-supreme-60": {
@@ -7066,9 +7282,25 @@
     "if_late": "What happens to a late appeal: not recorded when s 129 was read."
    },
    "note": "It covers a decision of the Commissioner and a decision of NTCAT on a complaint sent to it (s 129(4)). Section 141 of the NTCAT Act does not apply (s 129(3)), so no permission is needed.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "Nothing was found that closes this appeal.",
+     "left_out": "There is nothing to warn about."
+    },
+    "next": {
+     "law": "File and serve within the same 60 days (s 129).",
+     "page": "File your appeal and serve it within 60 days after the decision"
+    },
+    "day_ends": {
+     "open": "Whether the court’s filing rules set a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "6f2013dc3095"
+    "mark": "053c94eb3c09"
    }
   },
   "all-review-often-28": {
@@ -7097,7 +7329,7 @@
    "note": "A remark about eight places, kept so the words stay on the page. It is not a rule and never a deadline: each place’s own Act or rules set the time, and those limits have entries of their own.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "4c61b45aab26"
+    "mark": "cf2580f3d6ab"
    }
   },
   "vic-hcc-vcat-60": {
@@ -7130,9 +7362,10 @@
     "if_late": "What happens to a late request: the Act was not read.",
     "review": "Whether a refusal to refer can be reviewed: the Act was not read."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-07",
-    "mark": "7542b20843c4"
+    "mark": "f9f65e059a76"
    }
   },
   "vic-vcat-reasons-14": {
@@ -7161,9 +7394,10 @@
     }
    ],
    "note": "VCAT's own pages do not agree with each other: see the source conflict sc-0003 in sources.json. GPT's second review of 28 December 2026 read section 117(2) and schedule 1 in the version of 28 July 2026: clause 76 covers renting and clause 11 some credit cases. It found no current provision for small claims, and section 172(2) records that clause 4J was repealed. Justice Connect's Homeless Law guide gives the same rule for renting. The page now gives the one instruction that is safe in every case: ask at the hearing, before the decision. It does not say that a later request is impossible: one of VCAT's own pages gives until the end of the hearing day, and a person still inside that day should ask.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "da416bd231fc"
+    "mark": "be5c77defcae"
    }
   },
   "vic-vcat-appeal-28": {
@@ -7197,9 +7431,11 @@
    "left_out": {
     "14 days": "Section 148(3): the time to start an appeal after permission. The notice filed at the start already does that (r 4.08(9)). Printing the 14 days made it look as if a second notice was always needed."
    },
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "d844379adbaf"
+    "mark": "aae6d7bac696"
    }
   },
   "vic-vcat-reopen-14": {
@@ -7230,9 +7466,29 @@
    "open": {
     "moves": "Whether VCAT can take a late application (VCAT Act s 126): not read."
    },
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "open": "Whether asking to reopen pauses the order (VCAT Act s 120). The Act could not be opened.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Who gives out the copies.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether VCAT sets a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "represented": {
+     "law": "Yes: only if the person did not attend and was not represented (VCAT’s page).",
+     "page": "If you did not attend and were not represented"
+    }
+   },
    "compared": {
     "on": "2026-12-27",
-    "mark": "4e3218287325"
+    "mark": "89ed7cc94880"
    }
   },
   "vic-vcat-rehearing-28": {
@@ -7270,9 +7526,29 @@
      "page": "Urgent and interim orders, and orders made by VCAT’s President, cannot be reheard"
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "open": "Whether an application for a rehearing pauses the order. The Act could not be opened.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Who gives out the copies.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether VCAT sets a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "open": "Everyone who can ask. VCAT’s page says some people need permission first.",
+     "page": "Some people need permission first"
+    }
+   },
    "compared": {
     "on": "2026-12-27",
-    "mark": "b59647bdaffd"
+    "mark": "197f4f4e5c55"
    }
   },
   "nsw-consumer-direction-28": {
@@ -7294,15 +7570,17 @@
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 2,
+     "topic": "money",
      "says": [
       "To redetermine a consumer guarantee direction, apply within 28 days of when the supplier was told of the direction"
      ]
     }
    ],
    "note": "Applying puts the direction on hold until NCAT decides (cl 10(3)).",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "6ae526588ed1"
+    "mark": "1ff124e832e0"
    }
   },
   "nsw-ncat-reasons-28": {
@@ -7336,9 +7614,10 @@
      "left_out": "Small procedural orders. A person who asks for reasons for one of these loses nothing by asking."
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "7fbf50cb5727"
+    "mark": "8410621c1d18"
    }
   },
   "nsw-ncat-enforce-100000": {
@@ -7368,7 +7647,7 @@
    "note": "NCAT Act s 78(3): the certificate is filed in a court that can give judgment for a debt of that amount.",
    "compared": {
     "on": "2026-12-27",
-    "mark": "b28121a56528"
+    "mark": "b5f9df6d22fb"
    }
   },
   "nsw-ncat-appeal-28-14": {
@@ -7397,9 +7676,11 @@
     }
    ],
    "note": "The right to appeal is in NCAT Act s 80.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-20",
-    "mark": "d9da6b65851a"
+    "mark": "90e9e895c721"
    }
   },
   "qld-qcat-reconsider-28": {
@@ -7421,14 +7702,16 @@
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 4,
+     "topic": "government",
      "says": [
       "QCAT can ask the decision-maker to look at the decision again. They have 28 days"
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "cb3263b9d10e"
+    "mark": "c62b73a66b53"
    }
   },
   "qld-qcat-reasons-14": {
@@ -7459,9 +7742,10 @@
    "left_out": {
     "45 days": "It binds QCAT: how soon it must give the reasons."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "da4a90c73f38"
+    "mark": "27cc1a91a92f"
    }
   },
   "qld-qcat-appeal-28": {
@@ -7491,9 +7775,11 @@
     }
    ],
    "note": "Once permission is given, a second limit runs: see qld-qcat-appeal-after-leave-21. If a judicial member decided, the appeal goes to the Court of Appeal (s 149).",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "2c8af2adc2d4"
+    "mark": "d897f4fd5ed5"
    }
   },
   "wa-bond-appeal-7": {
@@ -7530,9 +7816,33 @@
     }
    ],
    "note": "Consumer Protection's page (updated 17 August 2026) says the 7 days run from the date you received the decision: see the source conflict sc-0004. The Act says from the day notice was given to the parties, which can end sooner. The guide follows the Act.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "The section gives one way to challenge the decision.",
+     "left_out": "There is nothing to warn about."
+    },
+    "holds": {
+     "law": "No: the bond may already have been paid out, and the person can still appeal (Residential Tenancies Act 1987 s 13C(2)).",
+     "left_out": "On the list for the next release. The page does not say that it is too late once the bond is paid."
+    },
+    "next": {
+     "open": "What the Magistrates Court’s rules ask for after filing (s 13C(6)).",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether the Magistrates Court sets a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "Anyone dissatisfied with the decision (s 13C(1)). A magistrate can allow more time to anyone (s 13C(4)).",
+     "left_out": "The page speaks to a renter."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "1e3f5adcce9d"
+    "mark": "3b82060fdc30"
    }
   },
   "wa-magistrates-75000": {
@@ -7569,7 +7879,7 @@
    "note": "SAT Act s 85(1): a money order is filed in a court that can deal with that amount.",
    "compared": {
     "on": "2026-12-24",
-    "mark": "d346c878d61b"
+    "mark": "705d1e9f1988"
    }
   },
   "wa-sat-reasons-28": {
@@ -7606,9 +7916,10 @@
    "left_out": {
     "90 days": "It binds SAT: how soon it must give the reasons."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "6daaba837370"
+    "mark": "779f3971f649"
    }
   },
   "wa-sat-appeal-28-21": {
@@ -7637,9 +7948,11 @@
      ]
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-27",
-    "mark": "c5dfd61afc9a"
+    "mark": "57dc67ad8516"
    }
   },
   "sa-sacat-review-1-month": {
@@ -7667,9 +7980,21 @@
     }
    ],
    "note": "Permission is needed under s 70(1a). Exceptions: see sa-guardianship-review, sa-discrimination-appeal and sa-renting-review.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "It usually comes before an appeal, for a case that started at SACAT.",
+     "page": "you usually need an internal review first"
+    },
+    "whose": {
+     "law": "In a guardianship case, also the Public Advocate, anyone who gave evidence or made submissions, and anyone with a proper interest (Guardianship and Administration Act 1993 s 64(b)).",
+     "left_out": "On the list for the next release. The page does not say that only a party can ask, so it turns nobody away."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "24cb636c5e86"
+    "mark": "31a52aabb687"
    }
   },
   "sa-sacat-termination-2": {
@@ -7701,9 +8026,17 @@
     "moves": "secondary",
     "if_late": "secondary"
    },
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "law": "The consent has no effect until the time to appeal has passed or the appeal has ended (Guardianship and Administration Act 1993 s 61(6)).",
+     "left_out": "The law already holds the consent back, so nobody has to ask for a stay."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "a2ebf551e780"
+    "mark": "11702980e62b"
    }
   },
   "sa-sacat-appeal-1-month": {
@@ -7734,9 +8067,11 @@
     }
    ],
    "note": "Another Act that deals with the case prevails over this one (s 4). See sa-guardianship-appeal-14 and sa-discrimination-appeal. The Mental Health Act 2009 (SA) and the Advance Care Directives Act 2013 (SA) have the same shorter limit as guardianship cases (versions of 1 January 2024 and 1 March 2024): the guide does not cover those cases, so it says some other Acts set different rules.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "3ab23a2648b2"
+    "mark": "acae3bda8893"
    }
   },
   "sa-guardianship-appeal-14": {
@@ -7772,9 +8107,17 @@
      "page": "You can’t appeal this way about consent to a termination of pregnancy"
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "An internal review usually comes first for a case that started at SACAT.",
+     "page": "you usually need an internal review first"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "dbef835548e8"
+    "mark": "2dc8f2e0215b"
    }
   },
   "tas-magistrates-50000": {
@@ -7803,7 +8146,7 @@
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "820a62dbfbef"
+    "mark": "a75c0d111e71"
    }
   },
   "tas-tascat-reasons-28": {
@@ -7831,9 +8174,10 @@
     }
    ],
    "note": "TASCAT then has 28 days to give them (s 86A(4)(b)).",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "f1f4512f93c8"
+    "mark": "d4718fcd63a4"
    }
   },
   "tas-tascat-guardianship-reasons-30": {
@@ -7865,9 +8209,10 @@
    "left_out": {
     "21 days": "It binds TASCAT: how soon it must give the reasons."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "a661f23f5197"
+    "mark": "67c7f1761b8b"
    }
   },
   "tas-tascat-appeal-30": {
@@ -7900,9 +8245,11 @@
     }
    ],
    "note": "Most appeals are on a question of law. Some discrimination orders and some guardianship orders can be appealed on law or fact, and other guardianship decisions need permission on fact (s 136). Which is which turns on the section the order was made under, so the page points to the Act.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "2fcbf3e1a517"
+    "mark": "7ca9d1a4823a"
    }
   },
   "tas-tascat-termination-2": {
@@ -7932,9 +8279,17 @@
    "open": {
     "if_late": "Whether the court can still take a late one: not settled by the words read. Treat the 2 days as firm."
    },
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "law": "The consent has no effect until the time to appeal has passed or the appeal has ended, unless the treatment is urgent (Guardianship and Administration Act 1995 s 45(3), (4)).",
+     "left_out": "The law already holds the consent back, so nobody has to ask for a stay."
+    }
+   },
    "compared": {
     "on": "2026-12-27",
-    "mark": "f80c7983a0d0"
+    "mark": "c38c0a7fe4f5"
    }
   },
   "act-acat-25000": {
@@ -7956,25 +8311,25 @@
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 1,
-     "says": [
-      "ACAT normally hears civil claims up to $25,000"
-     ],
-     "card": []
-    },
-    {
-     "page": "pathways/going-to-a-tribunal/index.html",
-     "step": 1,
      "says": [],
      "card": [
       "Civil disputes up to $25,000",
       "Claim over $25,000? ACAT can still hear it if you give up the amount over $25,000, or if the other parties agree in writing to the higher claim"
      ],
      "print": "The sheet gives the $25,000 in step 1, for money cases."
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 1,
+     "topic": "money",
+     "says": [
+      "ACAT normally hears civil claims up to $25,000"
+     ]
     }
    ],
    "compared": {
     "on": "2026-12-24",
-    "mark": "e8c013d0d762"
+    "mark": "147ba991027d"
    }
   },
   "act-acat-papers-21": {
@@ -8002,9 +8357,10 @@
     }
    ],
    "note": "Read when the guide was last checked (1 to 7 December 2026). Not read again on 27 December 2026.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-07",
-    "mark": "0fefdbf9f765"
+    "mark": "751372400800"
    }
   },
   "act-acat-reasons-14": {
@@ -8036,9 +8392,10 @@
     "moves": "Whether ACAT can take a late request (s 60; ACAT rules): not read.",
     "if_late": "What happens to a late request: not read."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "712ed8483e37"
+    "mark": "5be58dd518f4"
    }
   },
   "act-acat-appeal-28": {
@@ -8061,17 +8418,19 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "Within 28 days of the decision. Asking for reasons does not stop this clock"
+      "Within 28 days of the decision, and before 4.30 pm on the last day. Asking for reasons does not stop this clock"
      ],
      "card": [
       "ideally while you are still inside the 28 days"
      ]
     }
    ],
-   "note": "ACAT's 'Appeal an ACAT decision' page, read on 27 and 28 December 2026: 28 days after the decision is made. The register used to give section 79 of the ACAT Act, which gives the right to appeal but not the time.",
+   "note": "ACAT's 'Appeal an ACAT decision' page, read on 27 and 28 December 2026: 28 days after the decision is made. The register used to give section 79 of the ACAT Act, which gives the right to appeal but not the time. A document that reaches ACAT by email, online or in person after 4.30 pm counts as lodged on the next day the registry is open (ACAT Procedures Rules 2024 r 14(2)).",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "aa53071f6a0f"
+    "mark": "d7a249f403a6"
    }
   },
   "nt-ada-referral-21": {
@@ -8102,9 +8461,10 @@
     }
    ],
    "note": "For complaints from 27 July 2026. Earlier complaints still being dealt with follow the earlier process (s 128). GPT's audit of 28 December 2026 found the change in the amending Act, No. 27 of 2025, Part 3.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-03",
-    "mark": "bc2bfb729028"
+    "mark": "6150e561db47"
    }
   },
   "nt-ntcat-decide-28": {
@@ -8136,9 +8496,10 @@
    "field_basis": {
     "starts": "regulator"
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "9c08f4cb4e1f"
+    "mark": "18de6582091f"
    }
   },
   "nt-ntcat-review-28": {
@@ -8169,9 +8530,11 @@
     }
    ],
    "note": "The President's permission is needed (s 140(4)). Only a final decision in a case that started at NTCAT (s 140(1), (2)). A review looks only for an error of fact or law (s 140A(1)). Rule 15B began on 19 June 2026. NTCAT's own page still says the time can be extended 'in some circumstances', and gives no hour: see the source conflict sc-0007. The register used to cite rule 13.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "982d7ed6993b"
+    "mark": "6e19f2c3b0d1"
    }
   },
   "cth-foi-decide-30": {
@@ -8201,9 +8564,10 @@
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "583f535de74d"
+    "mark": "6bfc7d2a44b4"
    }
   },
   "vic-foi-fee": {
@@ -8237,7 +8601,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-08",
-    "mark": "78561e557384"
+    "mark": "7c77ff883139"
    }
   },
   "vic-foi-decide-30": {
@@ -8270,9 +8634,10 @@
     }
    ],
    "note": "As OVIC's FOI Guidelines on section 21 put it, read again on 28 December 2026. Alpha 0.2.4 said 'up to 30 more', as if the agreed time could only be added once.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "abec35c8d477"
+    "mark": "815568599bc3"
    }
   },
   "nsw-gipa-fee": {
@@ -8306,7 +8671,7 @@
    "note": "Set in the Act, not each year. The $30 counts towards any processing charge (s 64(3)).",
    "compared": {
     "on": "2026-12-27",
-    "mark": "5081746d99f6"
+    "mark": "c6b582273586"
    }
   },
   "nsw-gipa-decide-20": {
@@ -8338,9 +8703,10 @@
     }
    ],
    "note": "A working day leaves out weekends, public holidays and the Christmas closedown the Premier declares (Schedule 4).",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-27",
-    "mark": "c70c5cb2d342"
+    "mark": "257ffae4fa60"
    }
   },
   "qld-rti-fee": {
@@ -8374,7 +8740,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-08",
-    "mark": "23cbdd50c9b0"
+    "mark": "b21c3f7bf780"
    }
   },
   "qld-rti-decide-25": {
@@ -8409,9 +8775,10 @@
    "left_out": {
     "10 business days": "What consulting a third party adds to the agency’s time. The page says that step adds time, without the number."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "4e530c984cf4"
+    "mark": "840462587d2d"
    }
   },
   "wa-foi-fee": {
@@ -8444,7 +8811,7 @@
    "note": "The regulation charges a fee only for non-personal information.",
    "compared": {
     "on": "2026-12-08",
-    "mark": "7c5f0106a0e1"
+    "mark": "101f87c51d78"
    }
   },
   "wa-foi-decide-45": {
@@ -8475,9 +8842,10 @@
      ]
     }
    ],
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "42e4f844a4a9"
+    "mark": "d0c0e5c60cc9"
    }
   },
   "sa-foi-fee": {
@@ -8512,7 +8880,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-28",
-    "mark": "f8d0262d775d"
+    "mark": "3eadc2b5b468"
    }
   },
   "sa-foi-decide-30": {
@@ -8548,9 +8916,10 @@
     }
    ],
    "note": "The agency can still give access after a deemed refusal (s 19(2a)). GPT's audit of 28 December 2026 found that the earlier draft made a letter sound like enough.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "ce669b6ce351"
+    "mark": "42ba7d11d96f"
    }
   },
   "tas-rti-fee": {
@@ -8584,7 +8953,7 @@
    "changes_on": "2027-07-01",
    "compared": {
     "on": "2026-12-08",
-    "mark": "124604c8cb7b"
+    "mark": "54b385741819"
    }
   },
   "tas-rti-decide-20": {
@@ -8618,9 +8987,10 @@
    "other_law": {
     "if_late": "Answered elsewhere in the Act: no decision in time lets you go straight to the Ombudsman (s 45). See tas-rti-direct-routes."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-26",
-    "mark": "f4cf51089a9f"
+    "mark": "fd98f8b86c61"
    }
   },
   "nt-foi-fee": {
@@ -8653,7 +9023,7 @@
    "note": "Regulation 5(1), as in force at 25 May 2024: an organisation 'may charge' nothing for personal information and $30 for anything else, or for a mix. So the fee is the organisation's choice.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "cd4f1c24c495"
+    "mark": "6923fd4d3d3e"
    }
   },
   "nt-foi-decide-30": {
@@ -8687,9 +9057,10 @@
    "open": {
     "if_late": "What follows if there is no decision in time: not recorded when section 19 was read."
    },
+   "step_type": "other",
    "compared": {
     "on": "2026-12-24",
-    "mark": "ea48edb46ed3"
+    "mark": "a9fb138e9e08"
    }
   },
   "act-foi-decide-30": {
@@ -8721,9 +9092,10 @@
     }
    ],
    "note": "ACT Ombudsman's guide. GPT's audit of 28 December 2026 found it in section 40, version of 16 December 2025.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-08",
-    "mark": "cbd8bacd95c5"
+    "mark": "bb901352b7d8"
    }
   },
   "nsw-guardianship-appeal-28": {
@@ -8761,9 +9133,29 @@
      "page": "Some decisions by a registrar can only go to the Appeal Panel"
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "An appeal to one shuts out the other, unless it is withdrawn with approval (sch 6 cl 12(3), (4)).",
+     "page": "Once you start one, you need approval to withdraw it before you can switch"
+    },
+    "holds": {
+     "law": "Yes, unless the court orders otherwise (sch 6 cl 14(5)).",
+     "page": "An appeal to the Supreme Court usually puts the decision on hold"
+    },
+    "next": {
+     "open": "What the court’s rules ask for after filing.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether the court’s filing rules set a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "86b36bcb2446"
+    "mark": "c1fb48a49f85"
    }
   },
   "nsw-straight-to-court": {
@@ -8793,7 +9185,7 @@
    "note": "The draft of 28 December 2026 gave working with children checks as an example. That was wrong: Act No 56 of 2025 repealed schedule 3 clause 17 on 23 September 2025, and NCAT no longer reviews those decisions. Claude had read the clause in a 2024 text and told the reviewer so, but not the reader. GPT's second review of 28 December 2026 found the repeal. The example never went live.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "225853c9a7a0"
+    "mark": "5b4ee82221db"
    }
   },
   "qld-qcat-appeal-after-leave-21": {
@@ -8821,9 +9213,11 @@
     }
    ],
    "note": "Read in the current version (22 October 2026). Another Act can set a different time (s 6(7); note to s 143(4)).",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-28",
-    "mark": "7de79f46ff0a"
+    "mark": "59193bd9d364"
    }
   },
   "wa-guardianship-review-28": {
@@ -8851,9 +9245,25 @@
     }
    ],
    "note": "A party who is 'aggrieved' by the decision can ask, and the President must arrange the review (s 17A(1)).",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "This review comes before the court for a decision made by one member (ss 18A, 19).",
+     "page": "After that review, or if 3 members made the first decision, you can ask the court for permission to appeal"
+    },
+    "holds": {
+     "open": "Whether asking for the review pauses the decision. Section 17A does not say.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "law": "SAT’s executive officer gives the notice of the review (s 17B).",
+     "left_out": "There is nothing to do."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "5aaf4d46cac7"
+    "mark": "ece9bd601ac5"
    }
   },
   "wa-guardianship-appeal-28": {
@@ -8882,9 +9292,17 @@
     }
    ],
    "note": "Apart from abortion decisions (wa-abortion-appeal-2), the Act gives an appeal only from a decision made by 3 members (ss 18A(3), 19). So a decision by one member goes to 3 members first. The grounds include an error of fact (s 21). The judge who gives permission sets the time to enter the appeal (s 23(a)), so the ordinary limit in wa-sat-appeal-28-21 does not fit here. The page says so.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "For a decision made by one member, the review by 3 members comes first (ss 18A, 19).",
+     "page": "After that review, or if 3 members made the first decision, you can ask the court for permission to appeal"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "518184e24a81"
+    "mark": "2a77d98a38e6"
    }
   },
   "wa-abortion-appeal-2": {
@@ -8912,9 +9330,21 @@
     }
    ],
    "note": "It covers a decision to consent and a decision to refuse (s 25A(1)). Unlike other appeals, it pauses the decision (s 25C).",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "law": "Yes (s 25C).",
+     "page": "The decision is on hold until the appeal ends"
+    },
+    "next": {
+     "law": "Tell SAT’s executive officer about the appeal (s 25A(4)) and give notice to the other parties (s 26).",
+     "page": "After you apply, check who must get a copy, and by when"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "550e2f28428a"
+    "mark": "01cdddfd89a4"
    }
   },
   "sa-guardianship-review": {
@@ -8945,7 +9375,7 @@
    "note": "The words are 'a decision for or affirming the detention of a person or relating to the giving of consent to a sterilisation or a termination of pregnancy'. So it reaches a decision to refuse consent as well. The earlier draft said only 'a consent to'.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "cc9d259d6f91"
+    "mark": "dc568a26329a"
    }
   },
   "sa-discrimination-appeal": {
@@ -8974,9 +9404,17 @@
     }
    ],
    "note": "No internal review (s 96C). The rules on permission, on a review coming first and on the appeal being a rehearing do not apply (s 98A(3)(a) takes out SACAT Act s 71(2), (2a) and (3a)). The rest of section 71 does.",
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "There is no internal review of these decisions (Equal Opportunity Act 1984 s 96C).",
+     "page": "There is no internal review. You can appeal to the Supreme Court without its permission"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "ec2d35254e3f"
+    "mark": "0e42a43b48af"
    }
   },
   "sa-renting-review": {
@@ -9012,7 +9450,7 @@
    ],
    "compared": {
     "on": "2026-12-28",
-    "mark": "d6d0c6699446"
+    "mark": "baf491a45f54"
    }
   },
   "tas-bond-appeal-7": {
@@ -9052,9 +9490,29 @@
     "moves": "Whether the Magistrates Court's rules allow a late appeal: not read.",
     "if_late": "The same question."
    },
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "The section gives one way to challenge the decision.",
+     "left_out": "There is nothing to warn about."
+    },
+    "holds": {
+     "open": "Whether the bond is paid out while an appeal runs. Section 30 does not say.",
+     "left_out": "On the list for the next release. Nobody is told that the bond is safe."
+    },
+    "day_ends": {
+     "open": "Whether the Magistrates Court sets a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "next": {
+     "open": "What the Magistrates Court’s rules ask for after filing.",
+     "page": "After you apply, check who must get a copy, and by when"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "cf3e176abbba"
+    "mark": "546405a390f5"
    }
   },
   "tas-rti-internal-objector-10": {
@@ -9093,9 +9551,17 @@
     "moves": "Whether another provision or the Ombudsman’s guidelines allow a late application: not read.",
     "if_late": "The same question."
    },
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "whose": {
+     "law": "Only someone told that their personal or business information will be released (ss 36, 37, 43(2), (3)).",
+     "page": "You have only 10 working days if the authority told you it will release your personal information, or information that could harm your business"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "e7e48a5c8efa"
+    "mark": "f1de63a7623d"
    }
   },
   "nt-no-internal-review": {
@@ -9131,7 +9597,7 @@
    ],
    "compared": {
     "on": "2026-12-28",
-    "mark": "b6ff938ff188"
+    "mark": "aa5e9239f798"
    }
   },
   "nt-ntcat-appeal-28": {
@@ -9151,11 +9617,12 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "Supreme Court, on a question of law only. You usually need its permission. File your application, and give it to the other parties (“serve” it), within 28 days after the decision. Include a draft notice of appeal, your written arguments and an affidavit (a sworn statement). The court can allow more time"
-     ]
+      "Supreme Court, on a question of law only. You usually need its permission",
+      "File your application, and give it to the other parties (“serve” it), within 28 days after the decision. Include a draft notice of appeal, your written arguments and an affidavit (a sworn statement). The court can allow more time"
+     ],
+     "page": "pathways/going-to-a-tribunal/index.html"
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -9172,9 +9639,21 @@
      "page": "You usually need its permission"
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "next": {
+     "law": "Serve the papers on the other parties within the same 28 days (Supreme Court Rules 1987 r 82.15(1)).",
+     "page": "and give it to the other parties (“serve” it), within 28 days after the decision"
+    },
+    "day_ends": {
+     "open": "Whether the court’s filing rules set a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "b5710a70344f"
+    "mark": "bba80971312b"
    }
   },
   "all-appeal-no-stay": {
@@ -9197,21 +9676,30 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "An appeal doesn’t usually put the decision on hold. If you need that, ask for a “stay”"
+      "An appeal or review doesn’t usually put the decision on hold. If you need that, ask for a “stay”"
      ]
     }
    ],
-   "note": "A line about eight places, each with its own provision: VCAT Act 1998 (Vic) and rule 4.08(10) of the court’s rules; NCAT Act (NSW) s 43; QCAT Act (Qld) s 145; SAT Act (WA) s 106; SACAT Act (SA) s 73; TASCAT Act (Tas) s 139; ACAT’s page on appeals; NTCAT’s information sheet. The one exception found is an appeal about consent to an abortion in Western Australia, which does pause the decision (wa-abortion-appeal-2): the page says so. Neither review had this line until 28 December 2026.",
+   "note": "A line about eight places, each with its own provision: VCAT Act 1998 (Vic) and rule 4.08(10) of the court’s rules; NCAT Act (NSW) s 43; QCAT Act (Qld) ss 22, 145 and 152; SAT Act (WA) s 106; SACAT Act (SA) s 73; TASCAT Act (Tas) s 139; ACAT’s page on appeals; NTCAT Act (NT) ss 140B and 142. “Or review” was added for a person who asks the tribunal itself to look again. The express words are in QCAT Act s 138A (reopening), SACAT Act s 73(1) and NTCAT Act s 140B (internal review). For a missed hearing in the other places, the Acts are silent, so nothing in them pauses the decision. This note used to say there was one exception. There are at least four. GPT's third review of 28 December 2026 found the one in New South Wales. Claude then searched every guardianship Act it holds for the others.",
    "exceptions": [
     {
      "what": "An appeal about consent to an abortion in Western Australia does pause the decision (Guardianship and Administration Act 1990 s 25C).",
      "page": "The decision is on hold until the appeal ends",
      "place": "wa"
+    },
+    {
+     "what": "An appeal about guardianship to the Supreme Court of New South Wales does pause the decision, unless the court orders otherwise (NCAT Act sch 6 cl 14(5)).",
+     "page": "An appeal to the Supreme Court usually puts the decision on hold",
+     "place": "nsw"
+    },
+    {
+     "what": "In South Australia, SACAT’s consent to a sterilisation or a termination of pregnancy has no effect until the time to appeal has passed or the appeal has ended (Guardianship and Administration Act 1993 s 61(6)). In Tasmania, the same goes for a consent to medical or dental treatment, unless it is urgent (Guardianship and Administration Act 1995 s 45(3), (4)). In Western Australia, a sterilisation has to wait until every appeal has ended (Guardianship and Administration Act 1990 s 57).",
+     "left_out": "The page says “usually”. In these cases the law already holds the decision back, so a person who asks for a stay they do not need loses nothing."
     }
    ],
    "compared": {
     "on": "2026-12-28",
-    "mark": "a23ae8d1f3d9"
+    "mark": "5422014a83b0"
    }
   },
   "vic-vcat-appeal-summons-7": {
@@ -9238,13 +9726,11 @@
      ]
     }
    ],
-   "note": "The other side must be given the summons and affidavit at least 14 days before the date in the summons (r 4.08(3)). Neither review had the 7 days until 28 December 2026.",
-   "left_out": {
-    "14 days": "How far ahead of the hearing to serve the papers. The court gives that date when you file, and its own page is linked beside the line."
-   },
+   "note": "The other side must then be given the papers: vic-vcat-appeal-serve-14. Neither review had the 7 days until 28 December 2026.",
+   "step_type": "other",
    "compared": {
     "on": "2026-12-28",
-    "mark": "9ca0f01f7038"
+    "mark": "82e222f5f136"
    }
   },
   "vic-foi-ovic-health-70": {
@@ -9294,9 +9780,11 @@
     }
    ],
    "note": "As OVIC's FOI Guidelines quote the section. GPT's second review of 28 December 2026 read it in the Act (1 September 2026). The register held this only in a note, with the reason that a person who works to the usual limit (vic-foi-ovic-28) is not late. That was right for someone early and wrong for someone who finds the page on day 35.",
+   "step_type": "challenge",
+   "answers_from": "foi",
    "compared": {
     "on": "2026-12-28",
-    "mark": "89e458955059"
+    "mark": "e662f0ffdb36"
    }
   },
   "vic-foi-reply-21": {
@@ -9324,9 +9812,24 @@
     }
    ],
    "note": "The Act itself says only that you must be given a reasonable opportunity to consult (s 25A(6)(b)).",
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the agency must give a chance to consult. Nothing says the person must narrow the request (s 25A(6), as OVIC’s guideline sets it out).",
+     "left_out": "The page does not say that the person has to give anything up."
+    },
+    "in_writing": {
+     "open": "Whether the reply must be in writing. The Act could not be opened.",
+     "left_out": "The page says to reply. A written reply is always safe."
+    },
+    "stops_clock": {
+     "law": "There is nothing to challenge until the agency refuses. That can be reviewed.",
+     "left_out": "The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "e945333af234"
+    "mark": "39113e356883"
    }
   },
   "nsw-ccd-permission": {
@@ -9357,7 +9860,7 @@
    "note": "The Act's words are 'may have suffered a substantial miscarriage of justice'. It covers every decision of the Consumer and Commercial Division. NCAT's Guideline 1 (21 April 2026) says the same at paragraphs 25 to 28.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "206eafc2dd13"
+    "mark": "2bec073543c1"
    }
   },
   "nsw-ccd-warrant": {
@@ -9387,7 +9890,7 @@
    "note": "Found by GPT's second review of 28 December 2026. Clause 12(2)(a) sets the same limit for a company in some credit disputes: the guide is for people, so it leaves that out.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "91cba3ec9016"
+    "mark": "2deb0cd1bf3d"
    }
   },
   "nsw-ncat-absent-7": {
@@ -9424,9 +9927,21 @@
     }
    ],
    "note": "NCAT must be satisfied that your absence meant your case was not adequately put. If NCAT dismissed your own case because you were not there, the time to ask for it back is also 7 days (Civil and Administrative Tribunal Rules 2014 r 36, as reported in a Revenue NSW case note). Neither review had these limits until 28 December 2026.",
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "open": "Whether asking to set the decision aside pauses it. Section 43 covers appeals, not this.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "represented": {
+     "law": "The question is whether the person’s absence meant their case was not adequately put (cl 9(1)(b)).",
+     "page": "If NCAT decided without you and your side wasn’t properly heard"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "91d3799b887c"
+    "mark": "00689fa076b7"
    }
   },
   "nsw-gipa-deposit-20": {
@@ -9459,9 +9974,24 @@
    "left_out": {
     "4 weeks": "What the Information and Privacy Commission’s older fact sheet says (source conflict sc-0005). The page follows the Act."
    },
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can ask for a review of the decision to charge a deposit.",
+     "page": "You can ask for a review of the deposit before it is due"
+    },
+    "in_writing": {
+     "law": "The step is a payment.",
+     "left_out": "There is nothing to write."
+    },
+    "stops_clock": {
+     "law": "Yes: the agency cannot refuse for non-payment while a review asked for before the due date is running (s 70(1)).",
+     "page": "You can ask for a review of the deposit before it is due"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "6e85a1266915"
+    "mark": "6b746546a3cf"
    }
   },
   "qld-qcat-minor-civil-permission": {
@@ -9491,7 +10021,7 @@
    "note": "Permission is also needed for a decision that is not final, about costs, and on a question of fact or mixed law and fact (s 142(3)). QCAT’s appeal table, linked on the page, sets those out. Found by GPT's second review of 28 December 2026.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "ecaed08dbda8"
+    "mark": "4de6c783c6aa"
    }
   },
   "qld-guardianship-appeal": {
@@ -9527,9 +10057,17 @@
      "page": "You can’t appeal a decision to make a limitation order this way"
     }
    ],
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "whose": {
+     "law": "Section 163(3) lists them. It covers more people than the parties.",
+     "page": "Some people who were not a party can appeal too"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "a10789cb8590"
+    "mark": "e10b5cd64a34"
    }
   },
   "qld-qcat-reopen-28": {
@@ -9544,22 +10082,35 @@
    "if_late": "Ask QCAT to extend the time.",
    "review": "n/a: this is a way to have the decision looked at again",
    "law": "qld-qcat-act-2009",
-   "section": "137, 138; QCAT Rules 2009 r 92",
+   "section": "137, 138(5), (6), 143A; QCAT Rules 2009 r 92",
    "basis": "act",
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "If you did not attend and had a reasonable excuse, you can ask QCAT to reopen the case. Ask within 28 days of being told the decision or, if you asked for written reasons, of getting them"
-     ]
+      "If you did not attend and had a reasonable excuse, you can ask QCAT to reopen the case. Ask within 28 days of being told the decision or, if you asked for written reasons, of getting them",
+      "Look at this before you appeal. Once you appeal, or ask for permission to appeal, you can’t ask QCAT to reopen the same decision"
+     ],
+     "page": "pathways/going-to-a-tribunal/index.html"
     }
    ],
-   "note": "You cannot use this once you have appealed or asked for permission to appeal (s 138(5)). Rule 92 read in the text of 1 February 2024.",
+   "note": "You cannot use this once the decision is the subject of an appeal or an application for permission to appeal, even one that has been decided (s 138(5), (6)). The appeal tribunal itself can send an appeal back to be treated as a reopening (s 143A), but you cannot count on it. The register held section 138(5) in this note and the page did not say it, until GPT's third review of 28 December 2026. The other ground, important new evidence, is not on the page: it is not about a missed hearing. Rule 92 read in the text of 1 February 2024.",
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "next": {
+     "law": "Give copies to the other parties, unless QCAT’s registrar does it (s 138(3)).",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "represented": {
+     "law": "The Act asks only whether the party did not appear and had a reasonable excuse (sch 3, “reopening ground”). It does not mention a representative.",
+     "left_out": "The page says what the Act says."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "99b310ce3565"
+    "mark": "da151a6a7c2a"
    }
   },
   "qld-rti-charges-20": {
@@ -9574,29 +10125,45 @@
    "if_late": "You are taken to have withdrawn the application (s 36(5)).",
    "review": "n/a: you can apply again",
    "law": "qld-rti-2009",
-   "section": "36(3), (5)",
+   "section": "36(3) to (5)",
    "basis": "act",
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/making-an-foi-request/index.html",
      "step": 6,
      "says": [
-      "For a charges estimate, reply within 20 business days",
-      "The agency can agree to more time. If you miss either, your request is treated as withdrawn"
-     ]
+      "For a charges estimate, write back within 20 business days to confirm, narrow or withdraw your request",
+      "If you narrow it and get a new estimate, you must answer that one too",
+      "The agency can agree to more time. If you miss the date, your request is treated as withdrawn"
+     ],
+     "page": "pathways/making-an-foi-request/index.html"
     }
    ],
-   "note": "The register held this in a note, with the reason that the page tells people to answer notices by their date. GPT's second review of 28 December 2026 said that was not enough for a limit that ends the application.",
+   "note": "The answer can be to confirm the request as it is (s 36(3)). If you narrow it, the agency must send a new estimate (s 36(4)), at most twice in all (s 36(5)). The first wording said only “reply”.",
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can confirm the request as it is (s 36(3)).",
+     "page": "to confirm, narrow or withdraw your request"
+    },
+    "in_writing": {
+     "law": "The page says to write back, which is always safe.",
+     "page": "write back within 20 business days"
+    },
+    "stops_clock": {
+     "law": "The amount of a charges estimate cannot be reviewed (ss 81(e), 86).",
+     "left_out": "On the list for the next release. The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "1d87e5a4e9a4"
+    "mark": "7f2dd73d5457"
    }
   },
   "qld-rti-narrow-10": {
    "place": "qld",
    "kind": "time limit",
-   "what": "Talking to the agency when it plans to refuse a request as too much work",
+   "what": "Answering the agency when it plans to refuse a request as too much work",
    "who": "you",
    "force": "must",
    "period": "10 business days",
@@ -9610,17 +10177,33 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/making-an-foi-request/index.html",
      "step": 6,
      "says": [
-      "you usually have 10 business days to talk to it and change the request",
-      "The agency can agree to more time. If you miss either, your request is treated as withdrawn"
-     ]
+      "If the agency plans to refuse your request as too much work, write back within 10 business days to confirm it or narrow it. You don’t have to narrow it, but you do have to reply. Count from the date of the notice",
+      "The agency can agree to more time. If you miss the date, your request is treated as withdrawn"
+     ],
+     "page": "pathways/making-an-foi-request/index.html"
     }
    ],
+   "note": "You must write back confirming or narrowing the request. If you only talk to the agency, you are taken not to have consulted (s 42(4), (5)). The draft said to talk to it and change the request, which was wrong twice: a talk is not enough, and you need not change anything. Found by GPT's third review of 28 December 2026.",
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can confirm the request (s 42(2)).",
+     "page": "You don’t have to narrow it, but you do have to reply"
+    },
+    "in_writing": {
+     "law": "Yes: without a written notice, the person is taken not to have consulted (s 42(5)).",
+     "page": "write back within 10 business days to confirm it or narrow it"
+    },
+    "stops_clock": {
+     "law": "There is nothing to challenge until the agency refuses. That can be reviewed.",
+     "left_out": "The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "d7d15c53bf8e"
+    "mark": "1d389b1d286f"
    }
   },
   "wa-guardianship-refer-7": {
@@ -9652,9 +10235,17 @@
     "moves": "Whether section 36 of the Act or the court's rules allow more time: section 36 was read only for the first limit (wa-guardianship-appeal-28).",
     "if_late": "The same question."
    },
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "law": "No. The decision keeps its effect, except a consent to a sterilisation (s 24(2)).",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "a2e30b73253f"
+    "mark": "d83b8742b43a"
    }
   },
   "wa-sat-absent-7": {
@@ -9664,7 +10255,7 @@
    "who": "you",
    "force": "can",
    "period": "7 days",
-   "starts": "From the decision or, if you asked for written reasons, from getting them (r 20(b)). For a decision before the final one, 2 days from the decision if that is later (r 20(a)).",
+   "starts": "From the decision or, if you asked for written reasons, from getting them (r 20(b)). For a decision before the final one, rule 20(a) counts 2 days from the decision, and the rule then says “whichever is the later”. It can be read two ways.",
    "moves": "Yes: SAT can extend it, even after it has passed, unless that would harm a party in a way costs cannot fix (Act s 92; Rules r 22).",
    "if_late": "Ask SAT for more time and say why.",
    "review": "n/a: this is a way to have the decision looked at again",
@@ -9674,17 +10265,36 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "If SAT decided without you and you had a reasonable excuse, you can ask it to look at the decision again. Ask within 7 days of the decision or, if you asked for written reasons, of getting them. For a decision made before the final one, you may have only 2 days. SAT can allow more time"
-     ]
+      "If neither you nor anyone representing you was there, and you had a reasonable excuse, you can ask SAT to look at the decision again. Ask straight away. You usually have 7 days from the decision or, if you asked for written reasons, from getting them. The time is worked out differently for a decision made before the final one. SAT can allow more time"
+     ],
+     "page": "pathways/going-to-a-tribunal/index.html"
     }
    ],
-   "note": "You can ask twice in the same case without permission (r 21). Rule 20 read in the current version (16 August 2025).",
+   "note": "You can ask twice in the same case without permission (r 21). Rule 20 read in the current version (16 August 2025). The draft told readers they “may have only 2 days”. The register had the words “if that is later” and the page did not, and on one reading the 2 days never apply. GPT's third review of 28 December 2026 found it.",
+   "left_out": {
+    "2 days": "Rule 20 can be read two ways, and on one of them the 2 days never cut the 7 short. The page says to ask straight away and that the time is worked out differently, which is safe on both."
+   },
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "represented": {
+     "law": "Yes: only a party who “did not appear and was not represented” (s 84(2)).",
+     "page": "If neither you nor anyone representing you was there"
+    },
+    "next": {
+     "open": "Who gives out the copies.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "holds": {
+     "open": "Whether asking for this review pauses the decision. Section 84 does not say.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "6e9b0bef6d8f"
+    "mark": "87b7a783e9d7"
    }
   },
   "wa-sat-extend": {
@@ -9714,7 +10324,7 @@
    "note": "The register had recorded sections 78 and 84 as giving no power to extend. The power is in section 92, which neither section mentions. Found on 28 December 2026 by reading on past the section that set the limit.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "cc7d479b3929"
+    "mark": "8c9cc81b5a78"
    }
   },
   "wa-foi-charges-30": {
@@ -9734,16 +10344,31 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/making-an-foi-request/index.html",
      "step": 6,
      "says": [
-      "For an estimate of charges or a request for a deposit, reply or pay within 30 days. The agency can allow longer. If you don’t, your request is treated as withdrawn"
-     ]
+      "For an estimate of charges or a request for a deposit, reply or pay within 30 days. The agency can allow longer. If you don’t, your request is treated as withdrawn. If you ask for a review of a deposit, the days the review takes don’t count"
+     ],
+     "page": "pathways/making-an-foi-request/index.html"
     }
    ],
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can go ahead, and a charge or a deposit can be reviewed (s 39).",
+     "left_out": "The page does not say that the person has to give anything up."
+    },
+    "in_writing": {
+     "open": "Whether the reply must be in writing. Section 19 says only that the agency is “notified”.",
+     "left_out": "The page says to reply. A written reply is always safe."
+    },
+    "stops_clock": {
+     "law": "Yes, for a deposit: the days the review takes are not counted (s 19(3)).",
+     "page": "If you ask for a review of a deposit, the days the review takes don’t count"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "0e3daae3feb0"
+    "mark": "efd4a2e08a2f"
    }
   },
   "sa-sacat-absent-7": {
@@ -9763,20 +10388,32 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "If SACAT decided without you and you had a reasonable excuse, you can ask it to look at the decision again. You usually have 7 days from the decision"
-     ]
+      "If neither you nor anyone representing you was there, and you had a reasonable excuse, you can ask SACAT to look at the decision again. You usually have 7 days from the decision"
+     ],
+     "page": "pathways/going-to-a-tribunal/index.html"
     }
    ],
    "note": "The rules were read in SACAT's consolidation of 8 November 2018. SACAT's page 'Applying for review of non-attendance' (24 October 2023) gives the same 7 days.",
    "field_basis": {
     "starts": "regulator"
    },
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "holds": {
+     "open": "Whether asking for this review pauses the decision. Section 85 does not say, and section 73 covers only internal reviews and appeals.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "represented": {
+     "law": "Yes: only a party who “did not appear and was not represented” (s 85(2)).",
+     "page": "If neither you nor anyone representing you was there"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "341c7907e070"
+    "mark": "a3d262b1b7ec"
    }
   },
   "sa-foi-deposit": {
@@ -9804,9 +10441,24 @@
     }
    ],
    "note": "The agency chooses the time and must state it in its request (s 17(5)). The Act sets no number of days.",
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "open": "Whether the person can have a deposit reviewed (s 17). Not looked for.",
+     "left_out": "On the list for the next release. The page does not say that the person has to give anything up."
+    },
+    "in_writing": {
+     "law": "The step is a payment.",
+     "left_out": "There is nothing to write."
+    },
+    "stops_clock": {
+     "open": "The same question.",
+     "left_out": "On the list for the next release. The page says to pay by the date in the letter, which is always safe."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "57b38af697aa"
+    "mark": "8fb8d77a7ed2"
    }
   },
   "tas-tascat-extend": {
@@ -9829,11 +10481,11 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "says": [],
      "part": [
-      "TASCAT can extend a time limit, even after it has passed, unless the law for your case rules that out. Say why you are late. A fee applies, and you can ask TASCAT to waive it"
+      "TASCAT can extend a time limit, even after it has passed, unless the law for your case rules that out. Say why you are late. A fee may apply, and you can ask TASCAT to waive it"
      ]
     }
    ],
-   "note": "The guide used to say TASCAT has 'no general power' to extend the time to apply. That came from TASCAT's own page, which still says so (page dated 15 July 2026): see the source conflict sc-0006. It was not right even then: rule 11 has let TASCAT extend time since 2021, and it was used in QX v Mondelez [2025] TASCAT 120 and Hooper v Property Agents Board [2026] TASCAT 44. Section 115 was replaced from 20 November 2026 (Act No. 26 of 2026 s 9) to say so in the Act. The limit: where another law covers the subject completely, as in Kelleher v MAIB [2025] TASCAT 204. Neither review had this until 28 December 2026. Claude had trusted the page over the Act.",
+   "note": "The guide used to say TASCAT has 'no general power' to extend the time to apply. That came from TASCAT's own page, which still says so (page dated 15 July 2026): see the source conflict sc-0006. It was not right even then: rule 11 has let TASCAT extend time since 2021, and it was used in QX v Mondelez [2025] TASCAT 120 and Hooper v Property Agents Board [2026] TASCAT 44. Section 115 was replaced from 20 November 2026 (Act No. 26 of 2026 s 9) to say so in the Act. The limit: where another law covers the subject completely, as in Kelleher v MAIB [2025] TASCAT 204. Neither review had this until 28 December 2026. Claude had trusted the page over the Act. The rules read do not show that every application for more time has a fee, so the page says “may”.",
    "exceptions": [
     {
      "what": "Not where the law for the case covers time limits completely (Kelleher v MAIB [2025] TASCAT 204).",
@@ -9842,7 +10494,7 @@
    ],
    "compared": {
     "on": "2026-12-28",
-    "mark": "faa7df16bd50"
+    "mark": "e8f60721c88e"
    }
   },
   "tas-tascat-absent-7": {
@@ -9862,17 +10514,29 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "If TASCAT decided without you and you had a reasonable excuse, you can ask it to look at the decision again. Ask within 7 days after the decision. TASCAT can allow more time"
-     ]
+      "If neither you nor anyone representing you was there, and you had a reasonable excuse, you can ask TASCAT to look at the decision again. Ask within 7 days after the decision. TASCAT can allow more time. You need permission to ask a second time"
+     ],
+     "page": "pathways/going-to-a-tribunal/index.html"
     }
    ],
    "note": "You need permission to ask a second time in the same case (r 19(1)).",
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "represented": {
+     "law": "Yes: only a party who “did not appear and was not represented” (s 116(2)).",
+     "page": "If neither you nor anyone representing you was there"
+    },
+    "holds": {
+     "open": "Whether asking for this review pauses the decision. Section 116 does not say.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "f6852ddaf62c"
+    "mark": "31e64dfd3b14"
    }
   },
   "tas-rti-narrow-10": {
@@ -9902,9 +10566,24 @@
    "other_law": {
     "moves": "Whether you and the authority can agree on longer: section 15(4) speaks of the time to decide, not this one."
    },
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the authority can refuse only if the request is still unclear, or too much work, after talking (ss 19, 20(b)).",
+     "left_out": "The page does not say that the person has to give anything up."
+    },
+    "in_writing": {
+     "open": "Whether the reply must be in writing. Section 13 does not say.",
+     "left_out": "The page says to reply straight away. A written reply is always safe."
+    },
+    "stops_clock": {
+     "law": "There is nothing to challenge until the authority refuses. That can be reviewed.",
+     "left_out": "The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "cb5b870195eb"
+    "mark": "1ee43ba15d5f"
    }
   },
   "act-supreme-court-28": {
@@ -9935,9 +10614,25 @@
    "left_out": {
     "3 days": "A step for after filing. It is printed on the court’s form."
    },
+   "step_type": "challenge",
+   "answers_from": "tribunal",
+   "asked": {
+    "closes": {
+     "law": "These decisions have one path: the court.",
+     "left_out": "There is nothing to warn about."
+    },
+    "next": {
+     "law": "The papers are served within 3 days after filing, as the court’s form says (AF2026-54).",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether the court’s filing rules set a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "8f4c9c2cecc2"
+    "mark": "64bffe9b357b"
    }
   },
   "act-acat-extend": {
@@ -9960,14 +10655,14 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "says": [],
      "card": [
-      "ACAT can extend the time to start a case, even after it has passed, unless another law stops it. For a review of a government decision, it can add up to 56 days"
+      "ACAT can extend the time to start a case, even after it has passed, unless another law stops it. For a review of a government decision, it can add up to 56 days. The extra time ends at 4.30 pm on the last day"
      ]
     }
    ],
-   "note": "The 56 days is a ceiling on the extension, not a time limit on you. Neither review had this until 28 December 2026: the card spoke only of appeals.",
+   "note": "The 56 days is a ceiling on the extension, not a time limit on you. It ends at 4.30 pm (r 38(4)), and other laws can stop an extension (r 38(5)). Neither review had this until 28 December 2026: the card spoke only of appeals.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "508dfc15be07"
+    "mark": "e1254ab14d2d"
    }
   },
   "act-acat-absent": {
@@ -9995,9 +10690,21 @@
     }
    ],
    "note": "ACAT's page 'Setting aside a tribunal order' (16 March 2026) says as soon as possible and gives no number of days. You must give the other side a copy.",
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "represented": {
+     "law": "The rule speaks of an order made in a party’s absence (ACAT Procedures Rules 2024 r 70). It does not mention a representative.",
+     "left_out": "The page says what the rule says."
+    },
+    "day_ends": {
+     "law": "There is no last day: ACAT says to ask as soon as possible.",
+     "left_out": "The page says to ask as soon as you can."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "a551999afb77"
+    "mark": "b13c89463786"
    }
   },
   "act-foi-refuse-10": {
@@ -10017,16 +10724,31 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/making-an-foi-request/index.html",
      "step": 6,
      "says": [
-      "If the agency plans to refuse your request, for example as too big, you have 10 working days to talk to it"
-     ]
+      "If the agency plans to refuse your request, for example as too big, you have 10 working days to talk to it, or longer if you both agree"
+     ],
+     "page": "pathways/making-an-foi-request/index.html"
     }
    ],
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the section gives a chance to consult. Nothing says that the person must narrow the request (s 46).",
+     "left_out": "The page does not say that the person has to give anything up."
+    },
+    "in_writing": {
+     "open": "Whether anything must be in writing. Section 46 was read for its times.",
+     "left_out": "The page says to talk to the agency."
+    },
+    "stops_clock": {
+     "law": "There is nothing to challenge until the agency refuses. The Ombudsman can review that.",
+     "left_out": "The page does not say that the person has to give anything up."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "8ab42e3ae711"
+    "mark": "3ef832a5d244"
    }
   },
   "act-foi-clarify-6-weeks": {
@@ -10054,9 +10776,24 @@
     }
    ],
    "note": "The agency can suspend an application only after it has tried all reasonable ways to reach you.",
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "The person has to explain the request, not give any of it up (s 34).",
+     "page": "If it asks what you mean, reply within 6 weeks"
+    },
+    "in_writing": {
+     "open": "Whether the reply must be in writing. Section 34 was read for its times.",
+     "left_out": "The page says to reply. A written reply is always safe."
+    },
+    "stops_clock": {
+     "law": "Nothing is lost for good: the person can apply again (s 34(7)).",
+     "page": "you can apply again"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "935198817e41"
+    "mark": "52eb904c2b9c"
    }
   },
   "nt-ntcat-reopen-28": {
@@ -10076,17 +10813,33 @@
    "checked": "2026-12-28",
    "used": [
     {
-     "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "If you missed the hearing and had a reasonable excuse, you can ask NTCAT to reopen the case. Apply by 4 pm on the day 28 days after the decision. NTCAT can only give you more time in exceptional circumstances. There is no fee"
-     ]
+      "If neither you nor anyone representing you was there, and you had a reasonable excuse, you can ask NTCAT to reopen the case. Apply by 4 pm on the day 28 days after the decision. NTCAT can only give you more time in exceptional circumstances. There is no fee"
+     ],
+     "page": "pathways/going-to-a-tribunal/index.html"
     }
    ],
    "note": "In this form since 19 June 2026.",
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "represented": {
+     "law": "Yes: only a party who “did not appear and was not represented” (NTCAT Act s 80(2)).",
+     "page": "If neither you nor anyone representing you was there"
+    },
+    "closes": {
+     "open": "Whether asking to reopen affects the time for an internal review or an appeal.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "open": "Whether asking to reopen pauses the decision. Section 80 was read for its first two subsections.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "5b3fc3d00620"
+    "mark": "45fe9052de12"
    }
   },
   "nt-ntcat-default-28": {
@@ -10114,9 +10867,25 @@
     }
    ],
    "note": "In this form since 19 June 2026. The page gave no limit until 28 December 2026.",
+   "step_type": "absent",
+   "answers_from": "tribunal",
+   "asked": {
+    "represented": {
+     "law": "It turns on not answering a claim, not on a hearing (r 15A).",
+     "left_out": "The page says when it applies: a default decision."
+    },
+    "closes": {
+     "open": "Whether it affects the time for an internal review.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "open": "Whether asking to set it aside pauses the decision.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "0ee8ab5d4ad5"
+    "mark": "349d2296f476"
    }
   },
   "nt-ntcat-extend": {
@@ -10146,7 +10915,7 @@
    "note": "The three stricter ones are nt-ntcat-review-28, nt-ntcat-reopen-28 and nt-ntcat-default-28. The card used to speak only of the internal review, so a person late for anything else could think there was no way back.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "c5a5b7356d3b"
+    "mark": "e178b754e6b4"
    }
   },
   "nt-foi-third-party-30": {
@@ -10184,9 +10953,17 @@
    "other_law": {
     "moves": "Whether the Commissioner can take a late complaint from a third party: section 106(3)(a) is about a complaint under section 103 (nt-foi-complaint-90), and it is not clear how the two fit."
    },
+   "step_type": "challenge",
+   "answers_from": "foi",
+   "asked": {
+    "whose": {
+     "open": "Whether the Commissioner can take a late complaint from someone who objects.",
+     "left_out": "The register has the question open for this rule. The page gives the 30 days and does not promise more time."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "6119e55f15c9"
+    "mark": "41a064e6d59a"
    }
   },
   "nt-foi-estimate-30": {
@@ -10217,9 +10994,24 @@
    "other_law": {
     "moves": "Whether the organisation can accept a late answer: the regulation does not say."
    },
+   "step_type": "reply",
+   "asked": {
+    "stand_firm": {
+     "law": "Yes: the person can say the estimate is wrong, or ask for the fee to be waived or reduced (reg 7).",
+     "page": "write back within 30 days to say what you want to do"
+    },
+    "in_writing": {
+     "law": "The page says to write back, which is always safe.",
+     "page": "write back within 30 days"
+    },
+    "stops_clock": {
+     "open": "Whether a dispute about the estimate stops the 30 days. The regulation does not say.",
+     "left_out": "The page says to write back within the 30 days, which is always safe."
+    }
+   },
    "compared": {
     "on": "2026-12-28",
-    "mark": "6279e89b6c06"
+    "mark": "fc41e0a7f032"
    }
   },
   "vic-foi-ask-again": {
@@ -10265,10 +11057,10 @@
      "print": true
     }
    ],
-   "note": "OVIC's guideline says a person whose application is too late may consider another request, to get fresh review rights. Section 24A lets an agency refuse some repeat requests, mainly where OVIC or VCAT has already confirmed the refusal. Section 24A was not read here.",
+   "note": "OVIC's guideline says a person whose application is too late may consider another request, to get fresh review rights. Section 24A lets an agency refuse some repeat requests. GPT's third review of 28 December 2026 read it: VCAT must already have confirmed the earlier refusal. Claude has not read section 24A.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "98a288cedeb3"
+    "mark": "e215292c8e22"
    }
   },
   "nsw-gipa-repeat": {
@@ -10300,7 +11092,7 @@
    "note": "Only if there are no reasonable grounds to expect a different decision. Read in the official text of 28 November 2023.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "7fe9b28e6442"
+    "mark": "880951c9f58a"
    }
   },
   "qld-rti-repeat": {
@@ -10349,7 +11141,7 @@
    "note": "Only in the cases section 43 lists, and only if the new request shows no reasonable basis for asking again. A request that ended because you missed a date to reply (s 36(3) or 42(4)) does not count, so you can make it again (s 43(2)(a)). Read in the official text of 31 December 2024, and as the Information Commissioner sets the section out from 1 July 2025: the same rule. The Commissioner reviewed a refusal of this kind in G58 and Department of Justice [2025] QICmr 56.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "414c5af30d03"
+    "mark": "56ff18e84b55"
    }
   },
   "tas-rti-repeat": {
@@ -10381,7 +11173,704 @@
    "note": "Only if the request shows no reasonable basis for asking again. Read in the version of 6 November 2024.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "4ed37178ca95"
+    "mark": "be71b0c7b076"
+   }
+  },
+  "all-one-closes-another": {
+   "place": "all",
+   "kind": "remark",
+   "what": "Whether one way of challenging a decision closes another",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Read all your options first. Choosing one can close another, or use up its time"
+     ]
+    }
+   ],
+   "note": "A line about eight places. The places where it was found: Queensland (qld-qcat-reopen-28), New South Wales guardianship (nsw-guardianship-appeal-28), South Australia, where an internal review usually comes before an appeal, and the Northern Territory (nt-ntcat-review-first). GPT's third review of 28 December 2026 found the Queensland one. Claude then asked the same of every place.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "4cc355c1df7d"
+   }
+  },
+  "all-copies-after-filing": {
+   "place": "all",
+   "kind": "remark",
+   "what": "What to do after filing",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "After you apply, check who must get a copy, and by when"
+     ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 7,
+     "says": [
+      "After you apply, check who must get a copy, and by when"
+     ]
+    }
+   ],
+   "note": "In some places the tribunal gives out the copies. In others you must: Victoria (vic-vcat-appeal-copies), Queensland (QCAT Act s 138(3) for a reopening, RTI Act s 119 for an FOI appeal), Western Australia (SAT Act s 105(8): tell SAT’s executive officer about an appeal) and the Northern Territory (nt-ntcat-appeal-28). The page names the ones that are fixed by law and sends everyone to check.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "6df55b02941a"
+   }
+  },
+  "all-last-day-ends": {
+   "place": "all",
+   "kind": "remark",
+   "what": "When the last day ends",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Some end at 4 pm or 4.30 pm on the last day"
+     ]
+    }
+   ],
+   "note": "Found in the Northern Territory (NTCAT Rules rr 15, 15A, 15B: 4 pm), the ACT (ACAT Procedures Rules rr 14, 38(4): 4.30 pm) and Western Australia (SAT Rules r 6A, for papers that are not filed online: 4.30 pm). No closing time was found in the rules of QCAT and TASCAT. The rules of the other places were not searched for one.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "dcc9ec7daaa8"
+   }
+  },
+  "vic-vcat-appeal-copies": {
+   "place": "vic",
+   "kind": "gate",
+   "what": "Giving copies of a notice of appeal from VCAT",
+   "who": "you",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-sc-mcp-rules-2018",
+   "section": "4.06(2)",
+   "basis": "secondary",
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Give copies to VCAT and everyone directly affected straight away"
+     ]
+    }
+   ],
+   "note": "As GPT's third review of 28 December 2026 read rule 4.06(2) in the version of 1 September 2023: give the notice to VCAT promptly and serve everyone directly affected. Claude could not open rule 4.06. Rule 4.08(9), which it did read, says that no further copy need be served “despite Rule 4.06”. The court can order something else. The page leaves that out: a person with such an order will follow it.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "3ae1dc96c4ff"
+   }
+  },
+  "vic-vcat-appeal-serve-14": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Giving the other side the summons and affidavit in an appeal from VCAT",
+   "who": "you",
+   "force": "must",
+   "period": "14 days",
+   "starts": "Counted back from the hearing date named in the summons (r 4.08(3)).",
+   "moves": "The court can bring the hearing forward (r 4.08(5)).",
+   "if_late": "Ask the court for more time.",
+   "review": "n/a: a step in a case, not a decision",
+   "law": "vic-sc-mcp-rules-2018",
+   "section": "4.08(3), (5)",
+   "basis": "act",
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "Give the other side copies of these, with any attachments, at least 14 days before the hearing date in the summons"
+     ]
+    }
+   ],
+   "note": "The register held the 14 days with the reason that the court gives the date when you file. GPT's third review of 28 December 2026 said that a person needs it on the page, because a late copy can move the hearing.",
+   "step_type": "other",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "960291b16686"
+   }
+  },
+  "nsw-guardianship-appeal-hold": {
+   "place": "nsw",
+   "kind": "gate",
+   "what": "What happens to a guardianship decision while an appeal runs",
+   "who": "n/a",
+   "force": "n/a",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-cat-act-2013",
+   "section": "43; schedule 6 clause 14(5)",
+   "basis": "act",
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "An appeal to the Supreme Court usually puts the decision on hold. An appeal to the Appeal Panel usually doesn’t"
+     ]
+    }
+   ],
+   "note": "Clause 14(5): an appeal to the Supreme Court operates to stay the decision, subject to any order the court makes in the meantime. Read by Claude in the official text of 1 July 2024 and by GPT's third review of 28 December 2026 in the version of 23 September 2025. The version of 30 July 2026 could not be opened, so the page says “usually”. This reverses the general rule (all-appeal-no-stay), which the draft had given without looking for an exception in this state.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "e86c37fde4c9"
+   }
+  },
+  "nsw-gipa-ncat-closes-ipc": {
+   "place": "nsw",
+   "kind": "gate",
+   "what": "Going to the Information Commissioner after NCAT",
+   "who": "you",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-gipa-2009",
+   "section": "98, 101(3)",
+   "basis": "act",
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "If you choose NCAT, you cannot go to the IPC afterwards"
+     ]
+    }
+   ],
+   "note": "The Commissioner cannot review a decision that NCAT is reviewing or has reviewed (s 98). The Commission's fact sheet on review rights (June 2024) says the same. Found on 28 December 2026 by asking of every place what GPT's third review of 28 December 2026 asked of Queensland. South Australia’s line already said it. Internal review also closes once either of them has the decision (s 82(4), (5)): the guide puts internal review in the step before, so it does not repeat that.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "49e3d5beed14"
+   }
+  },
+  "nsw-gipa-objector-internal-first": {
+   "place": "nsw",
+   "kind": "gate",
+   "what": "Internal review first, for someone objecting to a release",
+   "who": "you, if you are not the person who asked for the information",
+   "force": "must",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-gipa-2009",
+   "section": "89(2), 100(2)",
+   "basis": "act",
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 4,
+     "says": [
+      "If you are objecting to a release, ask for an internal review first"
+     ]
+    }
+   ],
+   "note": "Only the person who asked for the information can go straight to the Commissioner. Anyone else needs an internal review first, unless one is not available. For NCAT, they need it while they can still ask for it (s 100(2)). The Commission's fact sheet on review rights (June 2024) says the same. This sat in the notes of nsw-gipa-ic-apply-40 and nsw-gipa-ncat-40, and the page did not say it, until 28 December 2026.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "aabe14be042e"
+   }
+  },
+  "nt-ntcat-review-first": {
+   "place": "nt",
+   "kind": "gate",
+   "what": "Asking NTCAT for an internal review before going to the Supreme Court",
+   "who": "you",
+   "force": "should",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "n/a",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nt-ntcat-is71",
+   "section": "the part on appeals to the Supreme Court",
+   "basis": "regulator",
+   "checked": "2026-12-28",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [
+      "The court can refuse if you should have asked NTCAT for an internal review first"
+     ]
+    }
+   ],
+   "note": "Sections 140 to 142 of the NTCAT Act do not say it. NTCAT’s own sheet does: the court can refuse permission if an internal review was the way to go. A person who goes to court first can run out of time for the review (nt-ntcat-review-28). Found on 28 December 2026 by asking of every place what GPT's third review of 28 December 2026 asked of Queensland. Neither review had it.",
+   "compared": {
+    "on": "2026-12-28",
+    "mark": "4dd3d3a41986"
+   }
+  }
+ },
+ "questions": {
+  "closes": "Does this step close another one, or can another step close this one?",
+  "holds": "Is the decision on hold while it runs? Does any law reverse the usual answer?",
+  "next": "What must the person do after filing: copies, more papers, someone to tell?",
+  "day_ends": "When does the last day end: at midnight, or at a time of day?",
+  "whose": "Who can use it? If a late one can be accepted, is that for everyone?",
+  "represented": "If it turns on being absent, does it matter that someone represented the person?",
+  "stand_firm": "Can the person answer without giving anything up?",
+  "in_writing": "Must the answer be in writing?",
+  "stops_clock": "Does challenging it stop the clock?"
+ },
+ "questions_for": {
+  "challenge": [
+   "closes",
+   "holds",
+   "next",
+   "day_ends",
+   "whose"
+  ],
+  "absent": [
+   "closes",
+   "holds",
+   "next",
+   "day_ends",
+   "whose",
+   "represented"
+  ],
+  "reply": [
+   "stand_firm",
+   "in_writing",
+   "stops_clock"
+  ],
+  "other": []
+ },
+ "asked_on": [
+  "pathways/going-to-a-tribunal/index.html",
+  "pathways/making-an-foi-request/index.html",
+  "pathways/challenging-an-foi-decision/index.html"
+ ],
+ "place_answers": {
+  "tribunal": {
+   "vic": {
+    "closes": {
+     "open": "Whether asking VCAT to reopen an order (VCAT Act s 120), or to rehear it, affects the time to appeal. The Act could not be opened.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "law": "No. The court can order a stay in a proper case (Supreme Court (Miscellaneous Civil Proceedings) Rules 2018 r 4.08(10)).",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "law": "Copies of the notice, then a summons and an affidavit, then copies of those (rr 4.06 to 4.08).",
+     "page": "Give copies to VCAT and everyone directly affected straight away"
+    },
+    "day_ends": {
+     "open": "Whether the court’s filing rules set a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "nsw": {
+    "closes": {
+     "law": "Setting a decision aside is an alternative to appealing (NCAT Guideline 1, paragraph 13). Apart from guardianship, nothing was found in the Act that closes one because of the other.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "law": "No (Act s 43(2)). NCAT can order a stay.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Whether NCAT or the person who files gives out the copies. The current procedural direction was not read.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether NCAT’s rules set a time of day.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "qld": {
+    "closes": {
+     "law": "An appeal, or an application for permission, closes a reopening (s 138(5), (6)). An application to reopen, correct or renew moves the start of the time to appeal (s 143(5)(a)).",
+     "page": "Once you appeal, or ask for permission to appeal, you can’t ask QCAT to reopen the same decision"
+    },
+    "holds": {
+     "law": "No (ss 138A, 145, 152). A stay can be ordered.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Who gives out the copies of an appeal inside QCAT.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "law": "No time of day was found in the QCAT Act or the QCAT Rules 2009.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "wa": {
+    "closes": {
+     "law": "Nothing was found in the SAT Act or the Guardianship and Administration Act 1990 that closes one because of another.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "law": "No (SAT Act s 106(2); Guardianship and Administration Act 1990 s 28(1)). The court can order a stay.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "law": "Tell SAT’s executive officer about an appeal (SAT Act s 105(8)). In a guardianship appeal, give notice to the other parties (Guardianship and Administration Act 1990 s 26).",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "law": "Papers for SAT that are not filed online must arrive before 4.30 pm on an open day (SAT Rules r 6A). The court’s rules were not read for this.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "sa": {
+    "closes": {
+     "law": "For a case that started at SACAT, an internal review usually comes before an appeal. A review for non-attendance is not an internal review, so it uses nothing up (s 85(7)(b)), but the other clocks keep running.",
+     "page": "you usually need an internal review first"
+    },
+    "holds": {
+     "law": "No, for a review or an appeal (s 73(1)). SACAT or the court can order a stay.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Who gives out the copies.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether SACAT’s rules set a time of day. They were read for other points, in the consolidation of 2018.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "tas": {
+    "closes": {
+     "law": "Nothing was found in the TASCAT Act. A review for a missed hearing uses nothing up (s 116(7)(b)), but the 30 days to appeal keep running.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "law": "No (s 139(1)). TASCAT or the court can order a stay.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Who gives out the copies. The court’s rules were not read.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "law": "No time of day was found in the TASCAT Rules 2021. The court’s rules were not read for this.",
+     "page": "Some end at 4 pm or 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "act": {
+    "closes": {
+     "open": "Whether asking ACAT to set an order aside affects the time to appeal. Sections 56, 79 and 86 and rules 38 and 70 do not say.",
+     "page": "Choosing one can close another, or use up its time"
+    },
+    "holds": {
+     "law": "No, as ACAT’s page on appeals says. ACAT can order a stay.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "law": "An application in a case goes to every other party as soon as practicable after it is lodged (ACAT Procedures Rules 2024 r 19(4), as the note to rule 62 gives it).",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "law": "Before 4.30 pm. A later document counts as lodged on the next day the registry is open (ACAT Procedures Rules 2024 r 14(2)).",
+     "page": "before 4.30 pm on the last day"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   },
+   "nt": {
+    "closes": {
+     "law": "The court can refuse permission if an internal review should have come first (NTCAT Information Sheet IS7.1). Sections 140 to 142 of the Act do not say so.",
+     "page": "The court can refuse if you should have asked NTCAT for an internal review first"
+    },
+    "holds": {
+     "law": "No (NTCAT Act ss 140B, 142). NTCAT or the court can order a stay.",
+     "page": "An appeal or review doesn’t usually put the decision on hold"
+    },
+    "next": {
+     "open": "Who gives out the copies of an application to NTCAT.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "law": "At 4 pm (NTCAT Rules rr 15, 15A, 15B).",
+     "page": "by 4 pm on the day 28 days after the decision"
+    },
+    "whose": {
+     "law": "A party to the case.",
+     "left_out": "The guide speaks to someone who is in the case. It does not say that nobody else can ask."
+    }
+   }
+  },
+  "foi": {
+   "cth": {
+    "closes": {
+     "law": "Nothing was found in Parts VI to VIIA of the Act that closes one review because of another.",
+     "left_out": "There is nothing to warn about."
+    },
+    "holds": {
+     "law": "A release waits until the objector’s chances of review have run out (ss 26A to 27A).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "law": "Nothing was found that a person must do after applying to the agency or the OAIC.",
+     "left_out": "There is nothing to do."
+    },
+    "day_ends": {
+     "open": "Whether the OAIC or the ART sets a time of day.",
+     "left_out": "The page gives the number of days and does not say that anyone has until midnight."
+    },
+    "whose": {
+     "law": "The agency and the OAIC can accept a late application from anyone who can apply (ss 54B, 54T).",
+     "page": "The agency can allow a late internal review, and the OAIC can allow a late application to it"
+    }
+   },
+   "vic": {
+    "closes": {
+     "open": "Whether a complaint to OVIC affects a review. The Act could not be opened.",
+     "left_out": "There is one path: OVIC, then VCAT."
+    },
+    "holds": {
+     "open": "Whether a release waits while someone who objects goes to VCAT. The Act could not be opened.",
+     "left_out": "On the list for the next release. The guide says little to someone who objects in Victoria."
+    },
+    "next": {
+     "open": "Whether the person must give the agency a copy of an application to VCAT.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether OVIC or VCAT sets a time of day.",
+     "left_out": "The page gives the number of days and does not say that anyone has until midnight."
+    },
+    "whose": {
+     "law": "OVIC can accept a late application only if the agency or Minister caused the delay (s 49B(3)). It does not depend on who applies.",
+     "page": "OVIC can accept a late application only if the agency or minister caused the delay"
+    }
+   },
+   "nsw": {
+    "closes": {
+     "law": "NCAT closes off the Commissioner (s 98). Either of them closes off an internal review, unless the Commissioner recommends one (s 82(4), (5)).",
+     "page": "If you choose NCAT, you cannot go to the IPC afterwards"
+    },
+    "holds": {
+     "law": "A release waits while the objector’s rights to a review are pending (s 54(6), (7)).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "open": "Whether the person must give the agency a copy of an application to NCAT.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether the IPC or NCAT sets a time of day.",
+     "left_out": "The page gives the number of days and does not say that anyone has until midnight."
+    },
+    "whose": {
+     "law": "Someone who objects to a release needs an internal review first (ss 89(2), 100(2)). An agency can accept a late internal review from anyone (s 83(2)).",
+     "page": "If you are objecting to a release, ask for an internal review first"
+    }
+   },
+   "qld": {
+    "closes": {
+     "law": "Nothing was found in the Act. An internal review is optional (notes to ss 80 and 85).",
+     "page": "You can skip internal review"
+    },
+    "holds": {
+     "law": "A release waits until the objector’s time for a review has passed or the review has ended (s 37(3)(d)).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "law": "Nothing was found that a person must do after applying to the agency or the OIC.",
+     "left_out": "There is nothing to do."
+    },
+    "day_ends": {
+     "law": "No time of day was found in the Act.",
+     "left_out": "There is nothing to warn about."
+    },
+    "whose": {
+     "law": "A late application can be accepted from anyone who can apply (ss 82(c), 88(1)(d)).",
+     "page": "The agency can accept a late internal review, and the OIC can accept a late external review"
+    }
+   },
+   "wa": {
+    "closes": {
+     "law": "Nothing was found in the Act. An internal review comes first, unless the agency head or a minister decided (s 66(5), (6)).",
+     "page": "Not available if the agency head or a minister decided. Then go straight to the Information Commissioner"
+    },
+    "holds": {
+     "law": "A release waits until the decision is final (s 34(1)(e)).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "law": "Nothing was found that a person must do after applying to the agency or the Commissioner.",
+     "left_out": "There is nothing to do."
+    },
+    "day_ends": {
+     "law": "No time of day was found in the Act.",
+     "left_out": "There is nothing to warn about."
+    },
+    "whose": {
+     "law": "A late internal review is only for the person who asked for the documents (s 40(3)). A late complaint can be accepted from anyone (s 66(4)).",
+     "page": "If you made the request, the agency’s principal officer can allow a late internal review"
+    }
+   },
+   "sa": {
+    "closes": {
+     "law": "SACAT closes off the Ombudsman (s 40(4)).",
+     "page": "If you choose SACAT, you cannot go to Ombudsman SA afterwards"
+    },
+    "holds": {
+     "law": "A release waits until the objector’s time for a review has passed or the review has ended (s 26(3)(d)).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "open": "Whether the person must give the agency a copy of an application to SACAT.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "law": "No time of day was found in the Act.",
+     "left_out": "There is nothing to warn about."
+    },
+    "whose": {
+     "law": "The agency and the Ombudsman can accept a late one from anyone who can apply (ss 29(2)(e), 39(4)).",
+     "page": "The agency can allow a late internal review, and Ombudsman SA can give you more time to apply to it"
+    }
+   },
+   "tas": {
+    "closes": {
+     "law": "Nothing was found in the Act. An internal review comes first, with exceptions (ss 43 to 45).",
+     "page": "You can skip internal review if you are told the information does not exist or is not held"
+    },
+    "holds": {
+     "law": "A release waits until the objector’s time for a review has passed or the review has ended (ss 36, 37).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "law": "Nothing was found that a person must do after applying.",
+     "left_out": "There is nothing to do."
+    },
+    "day_ends": {
+     "law": "No time of day was found in the Act.",
+     "left_out": "There is nothing to warn about."
+    },
+    "whose": {
+     "law": "The Act gives no power to accept a late one, from anyone.",
+     "page": "The Act does not say that a late application can be accepted"
+    }
+   },
+   "act": {
+    "closes": {
+     "law": "There is one path: the Ombudsman, then ACAT.",
+     "page": "Decisions go straight to the ACT Ombudsman for review"
+    },
+    "holds": {
+     "open": "Whether a release waits while someone who objects asks for a review. The Act was read only in part.",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "open": "Whether the person must give anyone a copy.",
+     "page": "After you apply, check who must get a copy, and by when"
+    },
+    "day_ends": {
+     "open": "Whether the Ombudsman sets a time of day.",
+     "left_out": "The page gives the number of days and does not say that anyone has until midnight."
+    },
+    "whose": {
+     "law": "The Ombudsman can allow a longer period (s 74(1)). The section does not limit who can ask.",
+     "left_out": "There is nothing to warn about."
+    }
+   },
+   "nt": {
+    "closes": {
+     "law": "Nothing was found in the sections read (30, 39, 103, 106, 113A and 129).",
+     "left_out": "There is nothing to warn about."
+    },
+    "holds": {
+     "law": "A release waits for the objector’s 30 days (s 30(5)).",
+     "left_out": "Someone who asked for documents loses nothing by not knowing. Someone who objects is protected if they apply in time, and the page gives the time."
+    },
+    "next": {
+     "law": "Nothing was found that a person must do after applying to the organisation or the Commissioner.",
+     "left_out": "There is nothing to do."
+    },
+    "day_ends": {
+     "open": "Whether the Commissioner sets a time of day.",
+     "left_out": "The page gives the number of days and does not say that anyone has until midnight."
+    },
+    "whose": {
+     "law": "The organisation can accept a late internal review (s 39(2)) and the Commissioner a late complaint (s 106(3)). For someone who objects, see nt-foi-third-party-30.",
+     "page": "A late internal review or a late complaint can be refused, but does not have to be"
+    }
    }
   }
  }
