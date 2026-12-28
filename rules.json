@@ -2809,7 +2809,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-22",
-    "mark": "2ce1711230ef"
+    "mark": "8d790d17ed74"
    }
   },
   "nsw-gipa-ic-apply-40": {
@@ -2866,7 +2866,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-22",
-    "mark": "6842eae7525b"
+    "mark": "07cdd233ed0c"
    }
   },
   "nsw-gipa-ic-review-40": {
@@ -6386,7 +6386,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-28",
-    "mark": "2ebef6b3cf88"
+    "mark": "fe68a02b4a05"
    }
   },
   "wa-foi-internal-decide-15": {
@@ -6461,16 +6461,16 @@
      "step": 2,
      "says": [],
      "part": [
-      "The Information Commissioner can accept a late complaint from anyone"
+      "The Information Commissioner can also accept a late complaint from someone entitled to make one"
      ]
     }
    ],
-   "note": "Internal review normally comes first (s 66(5), (6)). The Commissioner's page says a late complaint is allowed 'in exceptional circumstances' (updated 30 June 2026). The Act has no such test (s 66(4)): see the source conflict sc-0010.",
+   "note": "Internal review normally comes first (s 66(5), (6)). The Commissioner's page says a late complaint is allowed 'in exceptional circumstances' (updated 30 June 2026). The Act has no such test (s 66(4)): see the source conflict sc-0010. Only the person who asked for the documents or a third party can complain about a decision on access (s 65(2)). The draft said “from anyone”, which was too wide: corrected on the last check of 28 December 2026.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-26",
-    "mark": "0b26c60162c8"
+    "mark": "2f3fb8e0bdf2"
    }
   },
   "sa-foi-deemed-30": {
@@ -11391,7 +11391,7 @@
    "note": "The Commissioner cannot review a decision that NCAT is reviewing or has reviewed (s 98). The Commission's fact sheet on review rights (June 2024) says the same. Found on 28 December 2026 by asking of every place what GPT's third review of 28 December 2026 asked of Queensland. South Australia’s line already said it. Internal review also closes once either of them has the decision (s 82(4), (5)): the guide puts internal review in the step before, so it does not repeat that.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "49e3d5beed14"
+    "mark": "9546b8ad74d6"
    }
   },
   "nsw-gipa-objector-internal-first": {
@@ -11414,14 +11414,14 @@
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 4,
      "says": [
-      "If you are objecting to a release, ask for an internal review first"
+      "If you are objecting to a release, seek an internal review first if one is available to you"
      ]
     }
    ],
-   "note": "Only the person who asked for the information can go straight to the Commissioner. Anyone else needs an internal review first, unless one is not available. For NCAT, they need it while they can still ask for it (s 100(2)). The Commission's fact sheet on review rights (June 2024) says the same. This sat in the notes of nsw-gipa-ic-apply-40 and nsw-gipa-ncat-40, and the page did not say it, until 28 December 2026.",
+   "note": "Only the person who asked for the information can go straight to the Commissioner. Anyone else needs an internal review first, unless one is not available. For NCAT, they need it while they can still ask for it (s 100(2)). The Commission's fact sheet on review rights (June 2024) says the same. This sat in the notes of nsw-gipa-ic-apply-40 and nsw-gipa-ncat-40, and the page did not say it, until 28 December 2026. The words “if one is available to you” were added on the last check that day: section 89(2)(b) and section 100(2) both turn on it.",
    "compared": {
     "on": "2026-12-28",
-    "mark": "aabe14be042e"
+    "mark": "7592f678c112"
    }
   },
   "nt-ntcat-review-first": {
@@ -11736,8 +11736,8 @@
      "left_out": "The page gives the number of days and does not say that anyone has until midnight."
     },
     "whose": {
-     "law": "Someone who objects to a release needs an internal review first (ss 89(2), 100(2)). An agency can accept a late internal review from anyone (s 83(2)).",
-     "page": "If you are objecting to a release, ask for an internal review first"
+     "law": "Someone who objects to a release needs an internal review first, if one is available to them (ss 89(2), 100(2)). An agency can accept a late internal review from anyone (s 83(2)).",
+     "page": "If you are objecting to a release, seek an internal review first if one is available to you"
     }
    },
    "qld": {
@@ -11780,7 +11780,7 @@
      "left_out": "There is nothing to warn about."
     },
     "whose": {
-     "law": "A late internal review is only for the person who asked for the documents (s 40(3)). A late complaint can be accepted from anyone (s 66(4)).",
+     "law": "A late internal review is only for the person who asked for the documents (s 40(3)). A late complaint can be accepted from the person who asked for the documents or a third party (ss 65(2), 66(4)).",
      "page": "If you made the request, the agency’s principal officer can allow a late internal review"
     }
    },
