@@ -72,6 +72,12 @@ def only_a_note(rid,field,words,drop):
         for x in drop: rules.pop(x,None)
         rules[rid][field]=words
     return f
+def add_note(rid,words):
+    def f(rules,reg): rules[rid]['note']=((rules[rid].get('note') or '')+' '+words).strip()
+    return f
+def add_exception(rid,e):
+    def f(rules,reg): rules[rid].setdefault('exceptions',[]).append(e)
+    return f
 def left_out(rid,limit,why):
     def f(rules,reg): rules[rid].setdefault('left_out',{})[limit]=why
     return f
@@ -113,21 +119,41 @@ TESTS=[
  # The mistakes GPT's audit found on 28 December 2026: the register knew, the page did not say, and the check passed.
  ("Queensland's 21 days known only to the register", only_a_note('qld-qcat-appeal-28','note','If you need permission and get it, the appeal itself must be filed within 21 days (s 143(4)(a)).',['qld-qcat-appeal-after-leave-21']), "qld-qcat-appeal-28: the register names 21 days"),
  ("The Northern Territory's 60 days known only to the register", only_a_note('nt-ntcat-review-28','review','For an information complaint, appeal to the Supreme Court within 60 days (s 129).',[]), "nt-ntcat-review-28: the register names 60 days"),
- ("Victoria's second deadline known only to the register", only_a_note('vic-vcat-appeal-28','note','After permission, the appeal must be started within 14 days (s 148(3)).',['vic-vcat-appeal-after-leave-14']), "vic-vcat-appeal-28: the register names 14 days"),
+ ("Victoria's second deadline known only to the register", only_a_note('vic-vcat-appeal-28','note','A summons must follow within 7 days (r 4.08(1)).',['vic-vcat-appeal-summons-7']), "vic-vcat-appeal-28: the register names 7 days"),
  ("A limit left off a page with an empty reason", left_out('qld-qcat-reasons-14','45 days',''), "the register names 45 days"),
  ("A reason kept for a limit nobody mentions", left_out('qld-qcat-reasons-14','99 days','No longer true.'), "nothing is being left out"),
  ("A reason that points to a rule that is not there", left_out('qld-qcat-reasons-14','45 days','On the page in step 7 (qld-made-up-45).'), "not in the register"),
  ("A remark recorded as a rule that must be followed", setf('all-review-often-28','force','must'), "A remark is never a deadline"),
  ("A rule recorded as a mere remark", setf('sa-guardianship-appeal-14','force','indicative'), "A remark is never a deadline"),
  ("A remark given a law, as if one law set it", setf('all-review-often-28','law','nsw-cat-act-2013'), "a remark cannot carry 'law'"),
+ # What GPT's second review of 28 December 2026 slipped past the check, and more of the same kind.
+ ("A 19-day limit added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 19 days.'), "the register names 19 days"),
+ ("A limit in hours added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 48 hours.'), "the register names 48 hours"),
+ ("A limit written in words", add_note('wa-bond-appeal-7','The other side has three days to reply.'), "the register names 3 days"),
+ ("A closing time the page does not give", add_note('qld-qcat-reasons-14','The request must arrive by 5:00 pm.'), "the register names 5 pm"),
+ ("A second 28 days with a different start, hidden behind the first", add_note('nt-ntcat-review-28','A second paper is due 28 days after permission is given.'), "changed after it was last compared"),
+ ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."), "changed after it was last compared"),
+ ("Must changed to can in the register only", setf('act-conciliation-attend','force','can'), "changed after it was last compared"),
+ ("The person a rule applies to changed in the register only", setf('tas-rti-internal-objector-10','who','anyone'), "changed after it was last compared"),
+ ("An exception known only to the register", add_exception('nt-no-internal-review',dict(what='Decisions made before July 2020 can still be reviewed.')), "each exception needs 'what', and either"),
+ ("An exception the page has stopped saying", page_loses('pathways/going-to-a-tribunal/index.html','nt','It can still review a decision about a discrimination complaint'), "the words that carry this exception"),
+ ("An exception put back as a bare sentence", add_exception('nt-no-internal-review','Some older complaints are different.'), "each exception needs 'what', and either"),
+ ("The page drops the 4 pm", page_loses('pathways/going-to-a-tribunal/index.html','nt','by 4 pm on the day'), "does not say"),
+ ("A mark borrowed from another rule", setf('wa-bond-appeal-7','compared',dict(on='2026-12-28',mark='0123456789ab')), "changed after it was last compared"),
  ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
 ]
 
-# Mistakes the check is known NOT to catch. These fields are prose the check cannot read against the page.
-# If the check ever starts catching one, move it up into TESTS.
+# Mistakes the check is known NOT to catch. If it ever starts catching one, move it up into TESTS.
+# It compares the register with the page. It cannot compare either with the law, so a rule that was read wrongly,
+# or read in an old copy of the Act, passes. REVIEW.md is for those. The two entries here show the edge.
+def read_again(change,rid):
+    """Someone changes a rule and marks it as compared without looking at the page."""
+    def f(rules,reg):
+        change(rules,reg); rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid]))
+    return f
 KNOWN_GAPS=[
- ("A trigger swapped in the register only (earlier to later)", setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later.")),
- ("Must changed to can in the register only", setf('act-conciliation-attend','force','can')),
+ ("A trigger changed, and marked as compared by someone who did not look", read_again(setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."),'qld-oic-12-months')),
+ ("A repealed rule that the page and the register both still give", read_again(setf('nsw-ccd-warrant','section','a clause that has been repealed'),'nsw-ccd-warrant')),
 ]
 
 def main():

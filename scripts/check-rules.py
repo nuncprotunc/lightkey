@@ -14,15 +14,23 @@ What the check ties together, and what it cannot:
   - a blank (null) must carry a question in 'open', and on a time limit 'n/a' must carry a reason;
   - a limit that a rule mentions only in its background (starts, moves, review, note and so on) must be
     on the page in that rule's words, or be a rule of its own that the text names, or have its reason in
-    'left_out'. So the register cannot know a deadline that the page quietly leaves out;
+    'left_out'. So the register cannot know a deadline that the page quietly leaves out. Hours and times
+    of day ('48 hours', '4 pm') count as limits here too;
+  - every exception a rule records must be on the page in the words it names, or say why it is not;
+  - each rule carries a mark ('compared') made from everything it says about the law and the page. Change
+    any of it (a trigger, must to can, a second deadline of the same length in a note) and the check fails
+    until someone has read the rule and the page together:
+        python3 scripts/check-rules.py --compared RULE-ID [RULE-ID ...]
   - a remark such as 'often 28 days' is kind 'remark', force 'indicative'. It is not a rule, it carries no
     law, and it is never a deadline.
-  It cannot tell whether who, must or can, starts, moves, if_late or review are right.
-  Those rest on a person reading the section, and on the 'checked' date.
+  It cannot tell whether who, must or can, starts, moves, if_late or review are right. The mark shows only
+  that they have not changed since someone last compared them with the page.
+  Whether they are right rests on a person reading the section, and on the 'checked' date. REVIEW.md has
+  the questions to ask.
 A pass means the pages and the register agree. It is not a legal sign-off.
 scripts/test-check-rules.py breaks the register on purpose and expects this check to fail.
 """
-import json, re, sys, datetime
+import json, re, sys, datetime, hashlib
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -48,17 +56,32 @@ KINDS = {'time limit','money limit','fee','gate','no step','remark'}
 FORCES = {'must','should','can','n/a','indicative'}
 BASES = {'act','regulator','secondary'}
 BACKGROUND = ['starts','moves','if_late','review','note','exceptions','other_law','open']   # what a reader of the page never sees
-KNOWN = re.compile(r"(?<![\d.,$])\d+\s+(?:business |working |calendar )?(?:days?|weeks?|months?|years?)\b|\$\d[\d,]*(?:\.\d+)?(?<!,)")
+KNOWN = re.compile(r"(?<![\d.,$])\d+\s+(?:business |working |calendar )?(?:minutes?|hours?|days?|weeks?|months?|years?)\b"
+                   r"|(?<![\d.:])\d{1,2}(?:[:.]\d{2})?\s?(?:am|pm|a\.m\.|p\.m\.)(?![a-z])|\b(?:noon|midnight)\b|\$\d[\d,]*(?:\.\d+)?(?<!,)", re.I)
+WORDS = {w:str(i) for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve'.split())}
+SPELT = re.compile(r'\b('+'|'.join(WORDS)+r')(?=\s+(?:business |working |calendar )?(?:minutes?|hours?|days?|weeks?|months?|years?)\b)', re.I)
 
 def norm(s):
     s = s.replace('\u00a0',' ').replace('\u2019',"'").replace('\u2018',"'")
     return re.sub(r'\s+',' ',s).strip()
 
+def one(x):
+    """One spelling for one limit: '1 month' and '1 months', '4 pm' and '4:00 p.m.' are the same."""
+    x=norm(x).lower(); x=re.sub(r'\b(minute|hour|day|week|month|year)$',r'\1s',x)
+    m=re.fullmatch(r'(\d{1,2})(?:[:.](\d{2}))?\s?([ap])\.?m\.?',x)
+    return f"{int(m[1])}{'' if m[2] in (None,'00') else ':'+m[2]} {m[3]}m" if m else x
+
 def limits(v):
-    """Every limit named in a value, singular and plural alike: '1 month' and '1 months' are one."""
+    """Every limit named in a value: days, weeks, months, years, hours, times of day and amounts, in figures or words."""
     if isinstance(v,dict): return {x for w in v.values() for x in limits(w)}
     if isinstance(v,list): return {x for w in v for x in limits(w)}
-    return {re.sub(r'\b(day|week|month|year)$',r'\1s',norm(m.group(0))) for m in KNOWN.finditer(v)} if isinstance(v,str) else set()
+    return {one(m.group(0)) for m in KNOWN.finditer(SPELT.sub(lambda m:WORDS[m[1].lower()],v))} if isinstance(v,str) else set()
+
+MARKED = ['place','kind','what','who','force','period','starts','moves','if_late','review','law','section','exceptions','note','other_law','open','left_out']
+def mark(r):
+    """A short fingerprint of everything a rule says about the law, and of the words it relies on from each page."""
+    x={f:r.get(f) for f in MARKED}; x['used']=r.get('used')
+    return hashlib.sha256(json.dumps(x,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:12]
 
 def texts(v):
     if isinstance(v,dict): return [x for w in v.values() for x in texts(w)]
@@ -133,8 +156,17 @@ def check(reg, today=None):
             if d>today+datetime.timedelta(days=1): bad.append(f"{rid}: checked date {r['checked']} is in the future")
             elif (today-d).days>reg.get('reread_after_days',183): due.append(f"{rid}: last read {(today-d).days} days ago")
         except ValueError: bad.append(f"{rid}: checked '{r.get('checked')}' is not a date")
+        if (r.get('compared') or {}).get('mark')!=mark(r):
+            bad.append(f"{rid}: what the register says about this rule changed after it was last compared with the page. Read them together, fix the page if it is wrong, then run: python3 scripts/check-rules.py --compared {rid}")
+        for e in r.get('exceptions') or []:      # an exception is on the page, or has its reason: never only here
+            if not isinstance(e,dict) or not e.get('what') or bool(e.get('page'))==bool(e.get('left_out')):
+                bad.append(f"{rid}: each exception needs 'what', and either 'page' (the words on the page) or 'left_out' (why the page does not say it): {str(e)[:90]}"); continue
+            if e.get('page'):
+                at=e.get('place',r['place'])
+                if not any(norm(e['page']) in page(u['page']).get((at,None),'') for u in r.get('used',[])):
+                    bad.append(f"{rid}: no page says '{e['page']}', the words that carry this exception: {e['what'][:90]}")
         left=r.get('left_out') or {}
-        back=kept_back(rid,rules); named={norm(k):v for k,v in left.items()}
+        back=kept_back(rid,rules); named={one(k):v for k,v in left.items()}
         for x in sorted(back):
             if not named.get(x): bad.append(f"{rid}: the register names {x}, and the page does not say it. Put it on the page, give it its own rule, or say why in 'left_out'")
         for x in named:
@@ -219,7 +251,19 @@ def main():
     args=sys.argv[1:]
     if args[:1]==['--dump']:
         print(page(args[1]).get((args[2], args[3] if len(args)>3 else None),'(nothing)')); return 0
-    reg=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
+    path=ROOT/'rules.json'; reg=json.loads(path.read_text(encoding='utf-8'))
+    if args[:1]==['--compared']:
+        if not args[1:]: print('Name each rule you have read against its page.'); return 1
+        for rid in args[1:]:
+            if rid not in reg['rules']: print(f'{rid}: not in the register'); return 1
+            r=reg['rules'][rid]
+            print(f"\n{rid} ({r['place']}): {r.get('what')}\n  THE LAW   who: {r.get('who')} | force: {r.get('force')} | period: {r.get('period')}")
+            for x in ('starts','moves','if_late','review'): print(f"            {x}: {r.get(x)}")
+            for e in r.get('exceptions') or []: print(f"            exception: {e.get('what') if isinstance(e,dict) else e}")
+            for u in r.get('used',[]): print(f"  THE PAGE  {u['page']}: {' | '.join(u.get('says',[])+u.get('card',[])+u.get('part',[]))}")
+            r['compared']=dict(on=datetime.date.today().isoformat(),mark=mark(r))
+        path.write_text(json.dumps(reg,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
+        print(f"\nMarked as compared today: {len(args)-1}. If a page does not say what its law says, fix the page before you commit."); return 0
     f=check(reg); rules, laws = reg['rules'], reg['laws']; show='--gaps' in args
     remarks=[k for k,r in rules.items() if r.get('kind')=='remark']
     print(f"{len(rules)-len(remarks)} rules, {len(laws)} laws, {len(remarks)} remark{'' if len(remarks)==1 else 's'} (not rules, never deadlines).")

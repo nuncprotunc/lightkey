@@ -12457,6 +12457,477 @@
     "note": null
    },
    "published": null
+  },
+  "lk-0365": {
+   "title": "Appeal a decision made by VCAT",
+   "publisher": "Supreme Court of Victoria",
+   "jurisdiction": "vic",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.supremecourt.vic.gov.au/going-to-court/help-with-court-processes/appeal-or-review-a-decision/appeal-a-decision-made-by-vcat",
+   "urls": [
+    {
+     "url": "https://www.supremecourt.vic.gov.au/going-to-court/help-with-court-processes/appeal-or-review-a-decision/appeal-a-decision-made-by-vcat",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "vic-vcat-appeal-28",
+    "vic-vcat-appeal-summons-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "a web search",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0366": {
+   "title": "Set aside or vary decision",
+   "publisher": "NCAT",
+   "jurisdiction": "nsw",
+   "authority": "tribunal or court guidance",
+   "url": "https://ncat.nsw.gov.au/how-ncat-works/appeal-an-ncat-decision/set-aside-or-vary-decision.html",
+   "urls": [
+    {
+     "url": "https://ncat.nsw.gov.au/how-ncat-works/appeal-an-ncat-decision/set-aside-or-vary-decision.html",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nsw-ncat-absent-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0367": {
+   "title": "Civil and Administrative Tribunal Regulation 2022 (NSW)",
+   "publisher": "NSW Legislation",
+   "jurisdiction": "nsw",
+   "authority": "legislation",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2022-0481",
+   "urls": [
+    {
+     "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2022-0481",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "nsw-ncat-absent-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0368": {
+   "title": "Guardianship and Administration Act 2000 (Qld)",
+   "publisher": "Queensland Legislation",
+   "jurisdiction": "qld",
+   "authority": "legislation",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2000-008",
+   "urls": [
+    {
+     "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2000-008",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "qld-guardianship-appeal"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0369": {
+   "title": "Applying for review of non-attendance",
+   "publisher": "SACAT",
+   "jurisdiction": "sa",
+   "authority": "tribunal or court guidance",
+   "url": "https://sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/applying-for-review-of-non-attendance",
+   "urls": [
+    {
+     "url": "https://sacat.sa.gov.au/case-type/reviews-of-sacat-decisions/applying-for-review-of-non-attendance",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "sa-sacat-absent-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0370": {
+   "title": "Tasmanian Civil and Administrative Tribunal Rules 2021 (Tas)",
+   "publisher": "Tasmanian Legislation",
+   "jurisdiction": "tas",
+   "authority": "legislation",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-086",
+   "urls": [
+    {
+     "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-086",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "tas-tascat-extend",
+    "tas-tascat-absent-7"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0371": {
+   "title": "Setting aside a tribunal order",
+   "publisher": "ACAT",
+   "jurisdiction": "act",
+   "authority": "tribunal or court guidance",
+   "url": "https://www.acat.act.gov.au/what-to-expect/missed-conference-or-hearing",
+   "urls": [
+    {
+     "url": "https://www.acat.act.gov.au/what-to-expect/missed-conference-or-hearing",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "act-acat-absent"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 28 December 2026, checking step 7 against the law",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0373": {
+   "title": "Residential Tenancies Act 1987 (WA)",
+   "publisher": "WA Legislation",
+   "jurisdiction": "wa",
+   "authority": "legislation",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html",
+   "urls": [
+    {
+     "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0004: section 13C sets the time limit for the appeal."
+  },
+  "lk-0376": {
+   "title": "Freedom of Information Act 1992 (WA)",
+   "publisher": "WA Legislation",
+   "jurisdiction": "wa",
+   "authority": "legislation",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html",
+   "urls": [
+    {
+     "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a290.html",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0010: section 66(4) lets the Commissioner take a late complaint."
+  },
+  "lk-0377": {
+   "title": "Freedom of Information Act 2016 (ACT)",
+   "publisher": "ACT Legislation Register",
+   "jurisdiction": "act",
+   "authority": "legislation",
+   "url": "https://www.legislation.act.gov.au/a/2016-55/",
+   "urls": [
+    {
+     "url": "https://www.legislation.act.gov.au/a/2016-55/",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0011: sections 74 and 84 set when each time starts."
+  },
+  "lk-0378": {
+   "title": "Personal Information Protection Act 2004",
+   "publisher": "Tasmanian Legislation",
+   "jurisdiction": "tas",
+   "authority": "legislation",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2004-046",
+   "urls": [
+    {
+     "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2004-046",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0008: section 18(5) sets when the six months start."
+  },
+  "lk-0372": {
+   "title": "Appealing a Commissioner's decision",
+   "publisher": "Consumer Protection WA",
+   "jurisdiction": "wa",
+   "authority": "regulator guidance",
+   "url": "https://www.consumerprotection.wa.gov.au/appealing-commissioners-decision",
+   "urls": [
+    {
+     "url": "https://www.consumerprotection.wa.gov.au/appealing-commissioners-decision",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0004: it counts the 7 days from the day you receive the decision."
+  },
+  "lk-0374": {
+   "title": "Fact Sheet - GIPA Act Fees and Charges",
+   "publisher": "IPC NSW",
+   "jurisdiction": "nsw",
+   "authority": "regulator guidance",
+   "url": "https://www.ipc.nsw.gov.au/node/2710",
+   "urls": [
+    {
+     "url": "https://www.ipc.nsw.gov.au/node/2710",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0005: it gives four weeks to pay an advance deposit."
+  },
+  "lk-0375": {
+   "title": "Making a complaint about a breach of personal information protection principles (PIPP)",
+   "publisher": "Ombudsman Tasmania",
+   "jurisdiction": "tas",
+   "authority": "regulator guidance",
+   "url": "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints/making-a-complaint-about-a-breach-of-pipp",
+   "urls": [
+    {
+     "url": "https://www.ombudsman.tas.gov.au/complaints/personal-information-protection-complaints/making-a-complaint-about-a-breach-of-pipp",
+     "from": "2026-12-28",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [],
+   "rules": [],
+   "role": "evidence",
+   "risk": "low",
+   "role_set_by": "read on 28 December 2026 for a source conflict",
+   "cohort": null,
+   "first_observed": "2026-12-28",
+   "title_read": "2026-12-28",
+   "title_read_by": "the page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null,
+   "evidence_only": "sc-0008: it counts the six months from the breach."
   }
  },
  "conflicts": {
@@ -12497,6 +12968,144 @@
    "likely_explanation": "Not established. Section 43(5) says a review decision is given in the same manner as the original decision, and section 15(1) gives 20 working days for an original decision. The Ombudsman's page may read the two together.",
    "contacted": false,
    "note": "Until Alpha 0.1.3 the guide gave the Ombudsman's 20 working days as a rule, with no source named. Both pages read through the page reader on 26 December 2026."
+  },
+  "sc-0003": {
+   "proposition": "When a renter must ask VCAT for written reasons",
+   "sources": {
+    "lk-0204": "'by the end of the hearing day' for residential tenancies disputes; otherwise within 14 days of the hearing (page undated, read 28 December 2026)",
+    "lk-0200": "for renting, before or at the time the decision is made; for all other cases, at the start of the hearing or within 14 days of the spoken reasons (page undated, read 28 December 2026)"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The strictest one, which is safe under every page: ask at the hearing, before the decision is given.",
+   "law": "Victorian Civil and Administrative Tribunal Act 1998 (Vic) s 117(2) and schedule 1 clause 76: in a residential tenancy case, before or at the time the decision is given. Read by GPT in the version of 28 July 2026 and set out by Justice Connect's Homeless Law service. Claude has not read the clause itself.",
+   "likely_explanation": "Not established.",
+   "who_it_could_hurt": "A renter who hears the decision in the morning and asks that afternoon. VCAT could refuse, and written reasons can matter for an appeal.",
+   "contacted": false,
+   "note": "VCAT's goods and services pages also say to ask 'before they give the final decision', while its general pages allow 14 days for everything except renting. No current provision was found for small claims: the old one, schedule 1 clause 4J, was repealed. That part is unproven, so it is not claimed as an error."
+  },
+  "sc-0004": {
+   "proposition": "When the 7 days to appeal a Commissioner's decision about a WA rental bond start",
+   "sources": {
+    "lk-0372": "'from the date you received the Commissioner's decision' (page last updated 17 August 2026)",
+    "lk-0373": "after the day on which notice of the decision was given to the parties (s 13C(3)); a magistrate can extend it, even after it has passed (s 13C(4)). Version of 29 April 2026"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The Act, which can end sooner.",
+   "law": "Residential Tenancies Act 1987 (WA) s 13C(3), (4).",
+   "likely_explanation": "Not established.",
+   "who_it_could_hurt": "A renter or landlord whose letter took days to arrive. Counting from the day it came, they could file late. A magistrate can still let them in.",
+   "contacted": false
+  },
+  "sc-0005": {
+   "proposition": "How long an agency must give you to pay an advance deposit for a NSW access application",
+   "sources": {
+    "lk-0374": "'at least four weeks after the date the notice is given' (fact sheet of August 2020)",
+    "lk-0093": "'at least 20 working days for payment' (fact sheet of October 2022)"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "20 working days, as the Act says.",
+   "law": "Government Information (Public Access) Act 2009 (NSW) s 68(3)(c): at least 20 working days after the notice is given. Read in the official text of 28 November 2023.",
+   "likely_explanation": "Not established. The older fact sheet may keep the wording from before an amendment.",
+   "who_it_could_hurt": "Few people. The two lengths are close, and 20 working days is the longer one when there is a public holiday.",
+   "contacted": false
+  },
+  "sc-0006": {
+   "proposition": "Whether TASCAT can give more time to start a case",
+   "sources": {
+    "lk-0059": "'no general power to extend time for the lodgement of proceedings' (page text dated 15 July 2026)",
+    "lk-0370": "the Tribunal may extend the time in which an action may or must be taken under the rules, the Act or a relevant Act (r 11)",
+    "lk-0100": "section 115, as replaced from 20 November 2026 by Act No. 26 of 2026 s 9: TASCAT may extend a time limit, even after it has passed"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The Act and the rules. LightKey used to follow TASCAT's page, and said the same wrong thing until this was found.",
+   "law": "Tasmanian Civil and Administrative Tribunal Act 2020 (Tas) s 115; TASCAT Rules 2021 (Tas) rr 5(4), 11. TASCAT used rule 11 in QX v Mondelez [2025] TASCAT 120 and Hooper v Property Agents Board [2026] TASCAT 44. The limit: where another law covers the subject completely (Kelleher v MAIB [2025] TASCAT 204).",
+   "likely_explanation": "Partly established: the page is older than the new section 115. It does not explain rule 11, which dates from 2021.",
+   "who_it_could_hurt": "The most serious one. A person who is a day late could read it and give up a case they still have.",
+   "contacted": false
+  },
+  "sc-0007": {
+   "proposition": "When NTCAT can give more time for an internal review, or to reopen a case",
+   "sources": {
+    "lk-0032": "28 days, which 'can be extended in some circumstances' (page undated, read 28 December 2026)",
+    "lk-0357": "by 4 pm on the day 28 days after the decision, extended only in exceptional circumstances (rr 15, 15B, in this form since 19 June 2026)"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The rules.",
+   "law": "Northern Territory Civil and Administrative Tribunal Rules 2016 (NT) rr 15, 15A, 15B; NTCAT Act 2014 (NT) s 68.",
+   "likely_explanation": "The page looks older than the rules of 19 June 2026.",
+   "who_it_could_hurt": "A person who thinks an ordinary reason for being late will do, or who files after 4 pm on the last day.",
+   "contacted": false
+  },
+  "sc-0008": {
+   "proposition": "When the six months to make a privacy complaint in Tasmania start",
+   "sources": {
+    "lk-0375": "'within six months of an alleged breach', or longer if the Ombudsman allows (page last updated 8 October 2026)",
+    "lk-0378": "within 6 months, or any further period the Ombudsman may allow, from when the complainant first became aware of the matter (s 18(5))"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The Act.",
+   "law": "Personal Information Protection Act 2004 (Tas) s 18(5).",
+   "likely_explanation": "Not established.",
+   "who_it_could_hurt": "A person who finds out about a breach a year after it happened. The page tells them they are out of time. The Act says their six months has just begun.",
+   "contacted": false
+  },
+  "sc-0009": {
+   "proposition": "How long a person has to ask OVIC to review a refusal of their own health information",
+   "sources": {
+    "lk-0049": "28 days from receiving the decision, with no longer time mentioned (page last updated 26 November 2026)",
+    "lk-0045": "quotes section 49B(2): 70 days where access was refused under section 36 of the Health Records Act"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The Act.",
+   "law": "Freedom of Information Act 1982 (Vic) s 49B(2); Health Records Act 2001 (Vic) s 36.",
+   "likely_explanation": "The public page gives the usual case and leaves the exception to the guidelines.",
+   "who_it_could_hurt": "A person refused their own health records who looks at day 35. The page tells them to contact OVIC to discuss options, which softens it.",
+   "contacted": false,
+   "note": "An omission, not a wrong statement. LightKey made the same one until 28 December 2026."
+  },
+  "sc-0010": {
+   "proposition": "When the WA Information Commissioner can take a late complaint",
+   "sources": {
+    "lk-0215": "'In exceptional circumstances', citing section 66 (page last updated 30 June 2026)",
+    "lk-0376": "the Commissioner may allow a complaint to be lodged after the period has expired (s 66(4)), with no test. Version of 1 July 2026"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The Act: the Commissioner can accept a late complaint.",
+   "law": "Freedom of Information Act 1992 (WA) s 66(4).",
+   "likely_explanation": "It may describe how the Commissioner uses the power, not what the Act says.",
+   "who_it_could_hurt": "A person with an ordinary reason who does not bother to ask.",
+   "contacted": false
+  },
+  "sc-0011": {
+   "proposition": "When the 20 working days start for an ACT FOI review, and when more time is allowed",
+   "sources": {
+    "lk-0136": "from publication on the disclosure log; a late application 'in special circumstances'; ACAT from the Ombudsman's decision (page modified 26 October 2026)",
+    "lk-0377": "for your own personal information, from the day you are given the decision; for other decisions, from publication; any longer period the Ombudsman allows, with no test (s 74(1)). ACAT: from the day the Ombudsman's decision is published (s 84(2)). Republication 16"
+   },
+   "found": "2026-12-28",
+   "found_by": "Claude, checking every official page our guides send people to for a deadline",
+   "status": "open",
+   "lightkey_follows": "The Act.",
+   "law": "Freedom of Information Act 2016 (ACT) ss 74(1), 84(2); Legislation Act 2001 (ACT) s 151C.",
+   "likely_explanation": "The page gives the usual case as if it were the only one.",
+   "who_it_could_hurt": "A person who asked for their own records. If the decision is not published in the log, the page gives them no day to count from.",
+   "contacted": false
   }
  }
 }
