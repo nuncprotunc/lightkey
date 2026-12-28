@@ -141,7 +141,7 @@ const LK = {
               <a href="/glossary/">Glossary</a>
               <a href="/corrections/">Corrections</a>
               <a href="/legal/">Use, Privacy &amp; Legal</a>
-              <a href="#" data-on-click="resetAnalyticsConsent">Cookie settings</a>
+              <a href="#" data-on-click="resetAnalyticsConsent">Cookie Settings</a>
             </div>
           </nav>
         </div>
