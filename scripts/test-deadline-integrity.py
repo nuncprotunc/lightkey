@@ -186,15 +186,39 @@ def alone_ok(rules,reg): pass
 fine("A summary for the person who made the request, with its recorded reason for leaving out the objector's limit", alone_ok)
 
 # Mistakes the check cannot notice. Each is tried, so nobody takes a pass for more than it is.
+# ---- The start beside a limit, the labelled reasons and the counting table (added with the 74 limits whose own words gave no start)
+MONEY='pathways/someone-owes-you-money/index.html'
+def shared_gone(rules,reg): on_page(MONEY,'The time runs from the day your right to claim arose.',''); remark(rules)
+caught("The money guide's shared sentence on when the time runs is deleted, and the eight debt limits that lean on it are left as they are", shared_gone, "gives words that are not in a line with this limit")
+def beside_wrong(rules,reg): rules['qld-rti-charges-20']['runs_from']='received'; remark(rules)
+caught("A rule's start is changed to 'received' while the words beside its limit still say to count from the date of the notice", beside_wrong, "the wrong start on")
+def bare_reason(rules,reg): rules['cth-foi-internal-decide-30']['start_unstated'][FOI]='It is fine as it is.'; remark(rules)
+caught("A page with no start is waved through with a reason that carries no label", bare_reason, "must begin with one of")
+def elsewhere_lost(rules,reg): reword(rules,'wa-foi-internal-30','Ask within 30 days after you are given written notice of the decision','Ask within 30 days')
+caught("WA's internal review line loses its start again, while Making an FOI Request still says the other guide gives it", elsewhere_lost, "no other page of this rule does")
+def two_days(rules,reg): reword(rules,'tas-tascat-termination-2','the limit is 2 days after the decision is made','the limit is 2 days after you are told the decision')
+caught("Tasmania's 2-day appeal limit is counted from being told, on the page and in the register's record of the page", two_days, "the wrong start on")
+def guessed(rules,reg): reg['counting']['places']['vic'].update(first_day='excluded',last_day='moves',skips=['sat','sun','holiday'])
+caught("Victoria's counting rule is filled in from the other states, though its law was not read", guessed, "the law was not read, and the entry still gives a counting rule")
+def no_table(rules,reg): del reg['counting']
+caught("The record of how each place counts days is deleted", no_table, "has no 'counting'")
+fine("Every line that says 'after you are given notice of the decision' is reworded to 'after you are notified of the decision'",
+     lambda rules,reg: reword(rules,'cth-foi-internal-30','after you are given notice of the decision','after you are notified of the decision'))
+
 def gap(name, change, **kw):
     bad=run(change,**kw)['bad']; print(('KNOWN GAP, not caught ' if not bad else 'NOW CAUGHT (move it up) ')+name); results.append((not bad,name))
 def both_wrong(rules,reg):
     reword(rules,'cth-foi-art-28',"is 28 days after you are given written notice of the OAIC's decision","is 28 days after the OAIC's decision")
     r=rules['cth-foi-art-28']; r['runs_from']=['decision','reasons']; r['starts']='From the decision.'; remark(rules)
 gap('The register and the page are changed to the same wrong start, and marked as compared', both_wrong)
-def unsaid_wrong(rules,reg):
+def said_now(rules,reg):
     rules['cth-foi-internal-30']['runs_from']='decision'; remark(rules)
+caught("A start recorded wrongly for a limit whose page now says the start (this was a known gap until the page said it)", said_now, "the wrong start on")
+def unsaid_wrong(rules,reg):
+    rules['cth-foi-internal-decide-30']['runs_from']='decision'; remark(rules)
 gap('A start recorded wrongly for a limit whose page gives only the number', unsaid_wrong)
+def false_reason(rules,reg): rules['cth-foi-internal-decide-30']['start_unstated'][FOI]='Context: the line names the day the time starts.'; remark(rules)
+gap("A 'Context' reason that is not true: the check reads the label, and only a person can judge the reason", false_reason)
 def both_gone(rid):
     def f(rules,reg):
         for u in rules[rid]['used']:

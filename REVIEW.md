@@ -48,11 +48,25 @@ So every time limit now says in `runs_from` what starts it, in the law's own ter
 - **Read the verb in the section.** "Given", "received", "notified", "informed", "the date of the notice" and "the decision" are different days. Write the one the law uses. If it uses a word that is neither given nor received ("informed"), write `notice`.
 - **Check every place the limit is stated**: the step, the summary in step 1, the cards, the other guide that names the next step, and the printed sheets. A summary is where the federal 30 days for someone objecting went missing.
 - **A shorter limit for some people goes beside the main one** every time. Record it with `instead_of`.
-- **A number with no start is recorded, not waved through.** If a page says only "Ask within 30 days", `start_unstated` must say so. Adding the start is new wording, so it needs approval.
+- **A number with no start is sorted, not waved through.** Ask one question: does the line tell the reader which day to count from?
+  - The start is in the next sentence, or in the page's shared text: record those words in `start_said`. The check finds them on the page.
+  - The line names what sets the time off (your own request, a named notice, a judgment), or it is the other party's time after your own step, where counting early is the only mistake a reader can make: record it in `start_unstated` as `Context:` with the reason.
+  - Another guide gives the start and this page repeats the number: `Elsewhere:`. The check makes sure the other guide still says it.
+  - It is the reader's own deadline and nothing names the day: the start is missing. Put the law's start on the page.
+  - The law's start cannot be found in an authoritative source: `Unresolved:`, and say so in the pull request.
+- **Sent, received, accepted and served are different days.** QCAT's 90 days to give a claim run from QCAT accepting the application, not from filing it. Read the section before you write the start.
 - **Never mark a rule as compared to make the check pass.** The mark only says nothing changed since someone looked. On 28 December it was made while six lines were wrong.
 - **If the law watch says a law changed**, the rules that cite it stop counting as verified. Read the section again, or record in `currency.json` that the change does not touch the page.
 
 `python3 scripts/test-deadline-integrity.py` makes each of these mistakes on purpose. Add a test for any new kind.
+
+**Which day is the last day.** `counting` in `rules.json` records how each place counts a period: whether the first day is left out, and whether a last day on a weekend or holiday moves. Each entry says which law was read, which version and where. Three things to remember:
+
+- **A weekend does not always move the last day.** Tasmania's Act lists Sunday and holidays, not Saturday.
+- **A court's rules can replace the interpretation Act.** The NSW court rules do, and they leave out closed days for periods of 5 days or less.
+- **A place whose law was not read has no rule.** Do not fill it in from the other states. Victoria and the ACT are not read yet.
+
+`python3 scripts/test-counting.py` works out last days from these rules and compares them with dates worked out by hand. It is a test for the register. It is not a calculator, and no page uses it.
 
 ## 3. The reader
 

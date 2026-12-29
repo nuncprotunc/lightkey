@@ -590,7 +590,7 @@
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) { --lk-k-wide: 1.307; --lk-k-narrow: 1.391; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) body { page: lk-rv-vic; }
 @page lk-rv-vic { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nsw:checked) { --lk-k-wide: 1.347; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nsw:checked) { --lk-k-wide: 1.307; --lk-k-narrow: 1.391; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nsw:checked) body { page: lk-rv-nsw; }
 @page lk-rv-nsw { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · New South Wales"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-qld:checked) { --lk-k-wide: 1.391; --lk-k-narrow: 1.431; } /* two sheets landscape, two sheets portrait, prints portrait */
@@ -599,10 +599,10 @@
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-wa:checked) { --lk-k-wide: 1.427; --lk-k-narrow: 1.431; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-wa:checked) body { page: lk-rv-wa; }
 @page lk-rv-wa { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Western Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-sa:checked) { --lk-k-wide: 1.347; --lk-k-narrow: 1.391; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-sa:checked) { --lk-k-wide: 1.319; --lk-k-narrow: 1.391; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-sa:checked) body { page: lk-rv-sa; }
 @page lk-rv-sa { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · South Australia"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-tas:checked) { --lk-k-wide: 1.351; --lk-k-narrow: 1.355; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-tas:checked) { --lk-k-wide: 1.319; --lk-k-narrow: 1.351; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-tas:checked) body { page: lk-rv-tas; }
 @page lk-rv-tas { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Tasmania"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-act:checked) { --lk-k-wide: 1.391; --lk-k-narrow: 1.407; } /* two sheets landscape, two sheets portrait, prints portrait */
