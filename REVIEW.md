@@ -48,12 +48,15 @@ So every time limit now says in `runs_from` what starts it, in the law's own ter
 - **Read the verb in the section.** "Given", "received", "notified", "informed", "the date of the notice" and "the decision" are different days. Write the one the law uses. If it uses a word that is neither given nor received ("informed"), write `notice`.
 - **Check every place the limit is stated**: the step, the summary in step 1, the cards, the other guide that names the next step, and the printed sheets. A summary is where the federal 30 days for someone objecting went missing.
 - **A shorter limit for some people goes beside the main one** every time. Record it with `instead_of`.
-- **A number with no start is sorted, not waved through.** Ask one question: does the line tell the reader which day to count from?
-  - The start is in the next sentence, or in the page's shared text: record those words in `start_said`. The check finds them on the page.
-  - The line names what sets the time off (your own request, a named notice, a judgment), or it is the other party's time after your own step, where counting early is the only mistake a reader can make: record it in `start_unstated` as `Context:` with the reason.
-  - Another guide gives the start and this page repeats the number: `Elsewhere:`. The check makes sure the other guide still says it.
-  - It is the reader's own deadline and nothing names the day: the start is missing. Put the law's start on the page.
+- **Every step that gives a limit must get its start.** The unit is a page and a step, because that is where a reader acts. On 29 December a start in step 7 let step 4 pass with none, on a different route. Ask of each step: where does the reader get the day to count from?
+  - In the next sentence, or in the page's shared text: record those words in `start_said`. The check finds them beside that step's limit.
+  - Another step of the same page gives it, for the same deadline on the same route: `Step N:`. The check makes sure step N does. A different route needs its own start on the page.
+  - The line names what sets the time off ("If OVIC asks you for a response"): `Named:` with the words in quotes. The check finds them in the line.
+  - Another guide gives it and this page repeats the number: `Elsewhere:`. Checked.
+  - The page does not say, and a reader is unlikely to be late (an agency's time after your own request): `Assumed:` with the reason. This is your reasoning. It is counted as **not told to the reader**, and it is never the answer for a deadline the reader must meet.
   - The law's start cannot be found in an authoritative source: `Unresolved:`, and say so in the pull request.
+- **Read the whole subsection, and the next one.** The federal internal review time has a longer alternative in paragraph (b) of the subsection whose paragraph (a) was on the page. South Australia's s 39(3) has two starts, and s 40(3) a third.
+- **When a register refuses to be read, look for the section elsewhere before saying it cannot be read**: a regulator that extracts the section, the drafting office's guide, a copy already held. Record which it was. Guidance that leaves a point open leaves the rule open.
 - **Sent, received, accepted and served are different days.** QCAT's 90 days to give a claim run from QCAT accepting the application, not from filing it. Read the section before you write the start.
 - **Never mark a rule as compared to make the check pass.** The mark only says nothing changed since someone looked. On 28 December it was made while six lines were wrong.
 - **If the law watch says a law changed**, the rules that cite it stop counting as verified. Read the section again, or record in `currency.json` that the change does not touch the page.
@@ -64,7 +67,8 @@ So every time limit now says in `runs_from` what starts it, in the law's own ter
 
 - **A weekend does not always move the last day.** Tasmania's Act lists Sunday and holidays, not Saturday.
 - **A court's rules can replace the interpretation Act.** The NSW court rules do, and they leave out closed days for periods of 5 days or less.
-- **A place whose law was not read has no rule.** Do not fill it in from the other states. Victoria and the ACT are not read yet.
+- **A short period can be counted differently.** In Tasmania a Sunday or holiday is not counted at all in a time of 6 days or less.
+- **A place whose law was not read has no rule.** Do not fill it in from the other states. Victoria is recorded from OVIC's extract of the section. The ACT is recorded from the drafting office's guide, which leaves day 1 open, so no ACT date is worked out.
 
 `python3 scripts/test-counting.py` works out last days from these rules and compares them with dates worked out by hand. It is a test for the register. It is not a calculator, and no page uses it.
 
