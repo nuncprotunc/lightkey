@@ -597,7 +597,7 @@
    "url": "https://www.legislation.vic.gov.au/in-force/acts/health-records-act-2001",
    "version_read": "Authorised Version No. 050, incorporating amendments as at 1 May 2026",
    "read_on": "2026-12-30",
-   "how": "Sections 51, 56, 57, 63, 64 and 65 read on 30 December 2026 in the copy of authorised version 050 that the Health Complaints Commissioner publishes (hcc.vic.gov.au). The official register confirms that version 050 is in force from 1 May 2026, but it refuses automated reading of its own PDF, so that file was not read. GPT's audit of 30 December 2026 read the official PDF and gives the same sections, people and periods. The rest of the Act was not read.",
+   "how": "Sections 51, 53, 54, 56, 57, 63 to 65 and 73 to 76 read on 30 December 2026 in the copy of authorised version 050 that the Health Complaints Commissioner publishes (hcc.vic.gov.au). The official register confirms that version 050 is in force from 1 May 2026, but it refuses automated reading of its own PDF, so that file was not read. GPT's audit of 30 December 2026 read the official PDF and gives the same sections, people and periods. The rest of the Act was not read.",
    "kind": "Act"
   },
   "wa-gaa-1990": {
@@ -999,8 +999,8 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "60428a835679"
+    "on": "2026-12-30",
+    "mark": "5a6552848262"
    }
   },
   "vic-ovic-notice": {
@@ -11427,7 +11427,7 @@
    "period": "60 days",
    "starts": "After you receive the Commissioner's notice declining to entertain the complaint (s 51(5)). The request is a written notice to the Commissioner, who must comply (s 51(6)).",
    "moves": "Silent: the sections read give no power to extend this time.",
-   "if_late": null,
+   "if_late": "If you give no notice, the Commissioner may dismiss the complaint (s 51(7)). It is a power, not a duty. After a dismissal you can take no further action under the Act (s 51(9)).",
    "review": null,
    "law": "vic-health-records-2001",
    "section": "51(5), (6)",
@@ -11439,22 +11439,22 @@
      "topic": "privacy",
      "says": [
       "The Commissioner will not take your complaint, or will take it no further: 60 days",
-      "Count from the day you receive it"
+      "The day after you receive the notice is day 1",
+      "If you do not ask in that time, the Commissioner can dismiss your complaint"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
    "other_law": {
     "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
    },
    "open": {
-    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
-    "if_late": "What happens to a late notice: the sections read do not say."
+    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "999ec33fd343"
+    "on": "2026-12-30",
+    "mark": "22f84de00cde"
    }
   },
   "vic-hcc-vcat-no-further-60": {
@@ -11466,7 +11466,7 @@
    "period": "60 days",
    "starts": "After you receive the Commissioner's written notice of its decision under s 56(1) (ss 56(4), 57(1)). The notice must say you can require referral (s 56(5)). The Commissioner must comply (s 57(2)).",
    "moves": "Silent: the sections read give no power to extend this time.",
-   "if_late": "If you give no notice, the Commissioner may dismiss the complaint, and you can then take no further action under the Act (s 57(3), (5)).",
+   "if_late": "If you give no notice, the Commissioner may dismiss the complaint (s 57(3)). It is a power, not a duty. After a dismissal you can take no further action under the Act (s 57(5)).",
    "review": null,
    "law": "vic-health-records-2001",
    "section": "56(1), (4), (5); 57(1)-(5)",
@@ -11478,11 +11478,12 @@
      "topic": "privacy",
      "says": [
       "The Commissioner will not take your complaint, or will take it no further: 60 days",
-      "Count from the day you receive it"
+      "The day after you receive the notice is day 1",
+      "If you do not ask in that time, the Commissioner can dismiss your complaint"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Section 57(1) is worded to follow any s 56(4) notice. Its heading points to the case where conciliation or a ruling is inappropriate (s 56(1)(c)). The page states only that case.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Section 57(1) is worded to follow any s 56(4) notice. Its heading points to the case where conciliation or a ruling is inappropriate (s 56(1)(c)). The page states only that case. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
    "other_law": {
     "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
    },
@@ -11491,8 +11492,8 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "ff26b2c04e21"
+    "on": "2026-12-30",
+    "mark": "71d661f85b8a"
    }
   },
   "vic-hcc-vcat-conciliation-60": {
@@ -11504,7 +11505,7 @@
    "period": "60 days",
    "starts": "After you receive the Commissioner's notice under s 63(1). If it proposes no further action, you may require referral (s 63(3)). If it proposes to investigate, you either object and require referral, or agree (s 63(4)). The Commissioner must comply with a notice requiring referral (s 63(5)).",
    "moves": "Silent: the sections read give no power to extend this time.",
-   "if_late": "If you give no notice, the Commissioner must dismiss the complaint (s 63(6)). It must also dismiss it if you object to an investigation without requiring referral (s 63(7)). After a dismissal you can take no further action under the Act (s 63(9)).",
+   "if_late": "Dismissal is mandatory here, unlike under ss 51 and 57. If you give no notice, the Commissioner must dismiss the complaint (s 63(6)). It must also dismiss it if you object to an investigation without requiring referral (s 63(7)). After a dismissal you can take no further action under the Act (s 63(9)).",
    "review": null,
    "law": "vic-health-records-2001",
    "section": "63(1)-(9)",
@@ -11517,12 +11518,13 @@
      "says": [
       "Conciliation failed: 60 days",
       "Write back in that time, even if you agree to an investigation",
-      "If you object to one, say you want VCAT",
-      "If you do not write back, the Commissioner must dismiss your complaint"
+      "If you object to an investigation, ask for VCAT as well",
+      "If you object without asking for VCAT, or do not write back, the Commissioner must dismiss your complaint",
+      "The day after you receive the notice is day 1"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
    "other_law": {
     "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
    },
@@ -11531,8 +11533,8 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "2b740b4c5b7b"
+    "on": "2026-12-30",
+    "mark": "7334cea3c056"
    }
   },
   "vic-hcc-vcat-ruling-60": {
@@ -11555,11 +11557,12 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "topic": "privacy",
      "says": [
-      "The Commissioner made a ruling: 60 days. The other side can ask too"
+      "The Commissioner made a ruling: 60 days. The other side can ask too",
+      "The day after you receive the notice is day 1"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
    "other_law": {
     "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
    },
@@ -11572,8 +11575,8 @@
     "14 days": "The Commissioner's time to serve notice of its ruling (s 64(2)), not a deadline for the reader. The reader's 60 days run from receiving that notice."
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "91e8c740e8d8"
+    "on": "2026-12-30",
+    "mark": "d3bc8aba3736"
    }
   },
   "vic-hcc-vcat-failure-30": {
@@ -11596,19 +11599,21 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "topic": "privacy",
      "says": [
-      "30 days after you receive the Commissioner’s notice about its report, or that there was none",
-      "Only the person who complained can ask"
+      "30 days after you receive the Commissioner’s notice of what the other side reported, or that it did not report",
+      "Only the person who complained can ask",
+      "The day after you receive the notice is day 1"
      ]
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "place": "all",
      "says": [
-      "One time limit is 30 days, not 60"
+      "One time limit is 30 days, not 60",
+      "The notice that starts the 30 days is described more exactly"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. GPT's audit of 30 December 2026 found this limit missing from the page and its PDF.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. GPT's audit of 30 December 2026 found this limit missing from the page and its PDF. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
    "other_law": {
     "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
    },
@@ -11621,8 +11626,8 @@
     "7 days": "The respondent's time to report and the Commissioner's time to tell the complainant (s 64(7), (8)), not deadlines for the reader. The reader's 30 days run from receiving the Commissioner's notice."
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "cef3689edcbc"
+    "on": "2026-12-30",
+    "mark": "abac0a6ee07d"
    }
   }
  },
