@@ -25,14 +25,19 @@ What the check ties together, and what it cannot:
   - words that the page hides are not on the page: the hidden attribute, display:none in the tag, or
     aria-hidden, which hides them only from someone using a screen reader.
     print-parity.js opens the page in a browser and does the same for words hidden in any other way;
+  - what starts the clock. A rule with 'runs_from' says whether the law counts from being told ('notice'), from the
+    decision itself, or from its publication. The page may leave the start out. It may not count a limit from the
+    decision when the law counts it from notice, or the other way round. Every appeal, review or complaint on the
+    pages in 'runs_from_on' must have it;
   - every step a reader takes (an appeal, a review, a reply) has an answer to each question that reviews keep
     asking ('questions'): does it close another option, does it pause the decision, what comes after filing
     and so on. Each answer is on the page in the words it names, or says why it is not. A question nobody
     has answered yet says so in 'open'. It cannot sit in a note;
   - a remark such as 'often 28 days' is kind 'remark', force 'indicative'. It is not a rule, it carries no
     law, and it is never a deadline.
-  It cannot tell whether who, must or can, starts, moves, if_late or review are right. The mark shows only
-  that they have not changed since someone last compared them with the page.
+  It cannot tell whether who, must or can, starts, moves, if_late or review are right. 'runs_from' ties one part
+  of 'starts' to the page, not to the law. The mark shows only that they have not changed since someone last
+  compared them with the page.
   Whether they are right rests on a person reading the section, and on the 'checked' date. REVIEW.md has
   the questions to ask.
 A pass means the pages and the register agree. It is not a legal sign-off.
@@ -85,6 +90,18 @@ def limits(v):
     if isinstance(v,dict): return {x for w in v.values() for x in limits(w)}
     if isinstance(v,list): return {x for w in v for x in limits(w)}
     return {one(m.group(0)) for m in KNOWN.finditer(SPELT.sub(lambda m:WORDS[m[1].lower()],v))} if isinstance(v,str) else set()
+
+RUNS = {'notice','decision','published','either','other'}   # what starts a time limit. 'either': the law gives two starts. 'other': the note in 'starts' says what
+BY_DECISION = re.compile(r"\s*(?:of|after|from)(?:\s+[\w']+){0,6}?\s+(?:decision|determination|order|outcome|result|refusal)\b", re.I)
+BEING_TOLD = re.compile(r"\b(?:notice|notif\w+|told|given|get|getting|receiv\w+|sent)\b", re.I)
+def wrong_start(runs, phrase):
+    """The first limit in a phrase that the page counts from the wrong event: 'within 60 days of the decision' when the
+    law counts from notice of it. Reads the words after the number, as far as the next comma or full stop."""
+    p=norm(phrase)
+    for m in MENTION.finditer(p):
+        after=re.split(r'[.,;:(]',p[m.end():])[0]; told=bool(BEING_TOLD.search(after))
+        if runs=='notice' and BY_DECISION.match(after) and not told: return f"'{m.group(0)}{after}' counts from the decision, and the law counts from notice of it"
+        if runs in ('decision','published') and told: return f"'{m.group(0)}{after}' counts from being told, and the law does not"
 
 MARKED = ['place','kind','what','who','force','period','starts','moves','if_late','review','law','section','exceptions','note','other_law','open','left_out']
 def around(r):
@@ -203,6 +220,13 @@ def check(reg, today=None):
                     bad.append(f"{rid}: no page says '{e['page']}', the words that carry this exception: {e['what'][:90]}")
         if r.get('kind')=='time limit' and any(u['page'] in reg.get('asked_on',[]) for u in r.get('used',[])) and r.get('step_type') not in reg['questions_for']:
             bad.append(f"{rid}: say in 'step_type' what kind of step this is ({', '.join(reg['questions_for'])}). It decides which questions it must answer")
+        if r.get('kind')=='time limit' and r.get('step_type')=='challenge' and any(u['page'] in reg.get('runs_from_on',[]) for u in r.get('used',[])) and not r.get('runs_from'):
+            bad.append(f"{rid}: say in 'runs_from' what starts this time limit ({', '.join(sorted(RUNS))})")
+        if r.get('runs_from') and r['runs_from'] not in RUNS: bad.append(f"{rid}: runs_from '{r['runs_from']}' is not one of {sorted(RUNS)}")
+        for u in r.get('used',[]):               # the right number of days, counted from the wrong day
+            for phrase in u['says']+u.get('card',[])+u.get('part',[]):
+                wrong=wrong_start(u.get('runs_from',r.get('runs_from')),phrase)
+                if wrong: bad.append(f"{rid}: the wrong start on {u['page']}: {wrong}")
         for q in asks(r,reg):                    # the questions reviews keep asking: each one is answered, or says that it is not
             a=answer(r,q,reg); what=reg['questions'][q]
             if not isinstance(a,dict) or bool(a.get('law'))==bool(a.get('open')) or bool(a.get('page'))==bool(a.get('left_out')):
