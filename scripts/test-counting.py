@@ -27,10 +27,12 @@ def skipped(day, skips, holidays, closed):
 def last_day(event, n, rule, holidays=(), closed=(), filing=False):
     """The last day of n days counted from an event. None when the law was not read."""
     if rule.get('read')=='not_read' or not rule.get('first_day'): return None       # not read, or the guidance leaves day 1 open
-    skips=set(rule.get('skips',[]))|(set(rule.get('filing_skips',[])) if filing else set())
-    if n<=rule.get('short_days',0):       # a short period: the days the rule skips are not counted at all
-        return nth_working_day(event if rule['first_day']=='excluded' else event-ONE, n, lambda d: skipped(d,skips,set(holidays),set(closed)))
-    end=event+dt.timedelta(days=n if rule['first_day']=='excluded' else n-1)
+    base=set(rule.get('skips',[])); holidays,closed=set(holidays),set(closed)
+    # Which days move a last day. A filing may look only at whether the office is open (Queensland), or at that as well (Tasmania, federal).
+    skips=set(rule['filing_instead']) if filing and rule.get('filing_instead') else base|(set(rule.get('filing_skips',[])) if filing else set())
+    if n<=rule.get('short_days',0):       # a short period: excluded days are not counted at all. A closed office is not an excluded day
+        end=nth_working_day(event if rule['first_day']=='excluded' else event-ONE, n, lambda d: skipped(d,base,holidays,closed))
+    else: end=event+dt.timedelta(days=n if rule['first_day']=='excluded' else n-1)
     while rule['last_day']=='moves' and skipped(end,skips,set(holidays),set(closed)): end+=ONE
     return end
 def nth_working_day(event, n, not_counted):
@@ -90,6 +92,14 @@ same("Tasmania, under the interpretation Act alone, 2 days from Friday 11 Decemb
      last_day(D(2026,12,11),2,tas), D(2026,12,14))
 same("Tasmania, 7 days is not a short period: from Thursday 10 December 2026 the last day is Thursday 17 December",
      last_day(D(2026,12,10),7,tas), D(2026,12,17))
+same("Tasmania, 3 days from Thursday 10 December 2026, filing at an office closed on Saturday and Sunday: Saturday is still counted, so Monday 14 December",
+     last_day(D(2026,12,10),3,tas,closed={D(2026,12,12),D(2026,12,13)},filing=True), D(2026,12,14))
+# 5a2. Queensland: a filing looks at whether the office is closed, and any other act at whether the day is a business day (s 38(5))
+qld=PLACE['qld']
+same("Queensland, 2 days from Tuesday 1 December 2026 with the office closed on Thursday: a filing moves to Friday 4 December",
+     last_day(D(2026,12,1),2,qld,closed={D(2026,12,3)},filing=True), D(2026,12,4))
+same("Queensland, the same 2 days for an act that is not a filing: Thursday is a business day, so it stays Thursday 3 December",
+     last_day(D(2026,12,1),2,qld,closed={D(2026,12,3)}), D(2026,12,3))
 # 5b. Victoria, from OVIC's extract of s 44
 vic=PLACE['vic']
 same("Victoria, notice given Friday 4 December 2026, 28 days: day 28 is New Year's Day, a public holiday on a Friday, so the last day is Monday 4 January 2027",
@@ -127,6 +137,16 @@ same("The same decision in Queensland: the external review time counts from the 
      start_day('qld-rti-external-20',days), D(2026,12,1))
 same("Federal, 30 days from the day notice was given: Monday 4 January 2027. Counted from the decision it would be 31 December, 4 days too early",
      (last_day(start_day('cth-foi-internal-30',days),30,cth), last_day(D(2026,12,1),30,cth)), (D(2027,1,4),D(2026,12,31)))
+# 9a. A filing that arrives after a cut-off time, as the register records ACAT's rule
+cut=OTHER['cut_off']
+if '4.30 pm' in cut.get('words',''):
+    def lodged(day, hhmm, cutoff=(16,30)):
+        if hhmm<=cutoff: return day
+        day+=ONE
+        while weekend(day): day+=ONE          # the next day the registry is open, with the registry shut at the weekend
+        return day
+    same("ACAT, by email, online or in person: a document that arrives at 4.15 pm on Friday 11 December 2026 is lodged that day", lodged(D(2026,12,11),(16,15)), D(2026,12,11))
+    same("ACAT, by email, online or in person: a document that arrives at 4.45 pm on Friday 11 December 2026 counts as lodged on Monday 14 December", lodged(D(2026,12,11),(16,45)), D(2026,12,14))
 # 10. Nothing is worked out where the law was not read
 for pl in sorted(k for k,e in PLACE.items() if e.get('read')=='not_read' or not e.get('first_day')):
     same(f"{pl.upper()}: the Act was not read, or the guidance leaves day 1 open, so no last day is worked out", last_day(D(2026,12,4),30,PLACE[pl]), None)

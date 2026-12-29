@@ -53,6 +53,13 @@ def reword(rules, rid, old, new, page=None):
             if r.get(f): r[f]=swap(r[f],old,new)
     on_page(page, old, new); remark(rules)
 
+def reword_all(rules, rid, old, new):
+    """A careful rewording: the page, the words recorded for it, and the pointers and required words that quote them, all changed together."""
+    for r in rules.values():
+        for f in ('start_unstated','start_said','start_must'):
+            if r.get(f): r[f]=swap(r[f],old,new)
+    reword(rules,rid,old,new)
+
 results=[]
 def caught(name, change, must_say, **kw):
     bad=run(change,**kw)['bad']; hit=[b for b in bad if must_say in b]
@@ -177,7 +184,7 @@ fine("'Told' for notice given (the OAIC: after you are told the decision)",
      lambda rules,reg: reword(rules,'cth-foi-ic-60',"within 60 days after you are given notice of the decision","within 60 days after you are told the decision"))
 fine("A notice named without a verb, for a limit that runs from receiving it (the Northern Territory: 30 days of that notice)", lambda rules,reg: None)
 fine("The date on the notice, where the law counts from it (Queensland: from the date on the decision)",
-     lambda rules,reg: reword(rules,'qld-rti-internal-20',"20 business days from the date on the decision, not the day you got it","20 business days from the date on the decision"))
+     lambda rules,reg: reword_all(rules,'qld-rti-internal-20',"from the date on the decision, not the day you got it","from the date on the decision"))
 fine("Reasons that are 'given' or that you 'get' (the ART: from when you get that statement)",
      lambda rules,reg: reword(rules,'cth-foi-art-28',"count 28 days from when you are given that statement","count 28 days from when you get that statement"))
 fine("A choice written as a choice in other words (the ART may allow more time)",
@@ -214,8 +221,25 @@ def named_not_there(rules,reg): rules['wa-guardianship-refer-7']['start_unstated
 caught("A reason says the line names what sets the time off, and quotes words that are not in the line", named_not_there, "they must be in the line")
 def summary_loses_step(rules,reg): reword(rules,'nt-foi-internal-30','Ask within 30 days after you are given notice of the decision','Ask within 30 days')
 caught("A step that the summary points to loses its start", summary_loses_step, "which does not give the start for this rule")
-def fed_alt_gone(rules,reg): on_page(FOI,' For some decisions that give access to documents, you have until 15 days after the access was given, or the agency said it was given, if that is later.',''); remark(rules)
+def fed_alt_gone(rules,reg): on_page(FOI,' Then you have until 15 days after the day the access was given, or the day the agency says it was given, if that is later.',''); remark(rules)
 caught("The federal 15-day alternative is taken off the page while the register still records it as said there", fed_alt_gone, "does not say")
+
+# ---- Each deadline and each route needs its own trigger. An outside audit of commit ae225a1 made nine changes the check accepted.
+caught("A1. South Australia, step 4: only the Ombudsman SA trigger is removed", lambda rules,reg: reword(rules,'sa-foi-external-30',*SA4[0]), "with no start, while another limit in the same step has one")
+caught("A2. South Australia, step 4: only the SACAT trigger is removed", lambda rules,reg: reword(rules,'sa-foi-external-30',*SA4[1]), "with no start, while another limit in the same step has one")
+def sa1_to_7(rules,reg):
+    q=rules['sa-foi-external-30']['start_unstated']; q[FOI+'#1']=q[FOI+'#1'].replace('Step 4:','Step 7:'); remark(rules)
+caught("A3. South Australia, step 1 is pointed to step 7, which is a different route", sa1_to_7, "Quote the words in that step that give the start")
+def wrong_guide(rules,reg): rules['cth-foi-internal-30']['start_unstated'][ASK]='Elsewhere: Going to a Tribunal gives the start.'; remark(rules)
+caught("A4. 'Elsewhere' names a guide that does not give the start for the rule", wrong_guide, "must name the guide that gives the start")
+def you_can(rules,reg): rules['wa-guardianship-refer-7']['start_unstated'][TRIB]='Named: "You can ask for more time". The line names what sets the time off.'; remark(rules)
+caught("A5. 'You can' is offered as the words that name what sets the time off", you_can, "does not name an event")
+caught("A6. Queensland: QCAT accepting the application is replaced with filing it", lambda rules,reg: reword(rules,'qld-qcat-serve-90','no later than 90 days after QCAT accepts it','no later than 90 days after you file it'), "('start_must')")
+caught("A7. Federal: the later of the two times is reversed to the earlier", lambda rules,reg: reword(rules,'cth-foi-internal-30','if that is later','if that is earlier'), "('start_must')")
+caught("A8. Federal: the 30-day trigger is removed while the 15-day alternative stays", lambda rules,reg: reword(rules,'cth-foi-internal-30','Ask the agency in writing within 30 days after you are given notice of the decision','Ask the agency in writing within 30 days'), "with no start, while another limit in the same step has one")
+caught("A9. WA: the judgment taking effect is replaced with the judgment being made", lambda rules,reg: reword(rules,'wa-enforce-12-6','since the judgment took effect','since the judgment was made'), "('start_must')")
+def both_changed(rules,reg):
+    q=rules['sa-foi-external-30']['start_unstated']; q[FOI+'#1']='Step 7: "after you are given notice of Ombudsman SA’s decision". The same deadline on the same route.'; remark(rules)
 
 def guessed(rules,reg): reg['counting']['others']['tas-rti-2009'].update(words='A working day is any day that is not a Saturday or a Sunday.')
 caught("Tasmania's working day is filled in from the other states, though no definition was read", guessed, "the law was not read, and the entry still gives a counting rule")
@@ -224,7 +248,7 @@ caught("A place recorded from guidance has its first day left blank with no open
 def no_table(rules,reg): del reg['counting']
 caught("The record of how each place counts days is deleted", no_table, "has no 'counting'")
 fine("Every line that says 'after you are given notice of the decision' is reworded to 'after you are notified of the decision'",
-     lambda rules,reg: reword(rules,'cth-foi-internal-30','after you are given notice of the decision','after you are notified of the decision'))
+     lambda rules,reg: reword_all(rules,'cth-foi-internal-30','after you are given notice of the decision','after you are notified of the decision'))
 
 def gap(name, change, **kw):
     bad=run(change,**kw)['bad']; print(('KNOWN GAP, not caught ' if not bad else 'NOW CAUGHT (move it up) ')+name); results.append((not bad,name))
@@ -240,6 +264,7 @@ def unsaid_wrong(rules,reg):
 gap('A start recorded wrongly for a limit whose page gives only the number', unsaid_wrong)
 def false_reason(rules,reg): rules['cth-foi-internal-decide-30']['start_unstated'][FOI]='Assumed: nobody could be late because of this.'; remark(rules)
 gap("An 'Assumed' reason that is not true: the check counts the step as not told to the reader, and only a person can say the start belongs on the page", false_reason)
+gap("A pointer changed to another route's step together with that step's own words: the check sees a real step and real words, and only a person knows the route", both_changed)
 def both_gone(rid):
     def f(rules,reg):
         for u in rules[rid]['used']:

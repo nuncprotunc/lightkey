@@ -33,7 +33,8 @@
   "instead_of": "Optional. The rule whose limit this one replaces for some people (someone objecting to a release has 30 days, not 60). Wherever a page gives the main limit, this one must be in the same line or one of the next two, unless that use of the main rule says why in 'alone' (rule -> why).",
   "not_covered": "At the top of the file. Page -> why, for each page that gives a time or money limit and holds no rule of ours. A page with a limit must be in 'covers' or here.",
   "start_said": "Start words that sit beside a limit and not inside it: the next sentence of the same line, or the page's shared text. The key is a page, or a page and step. The check finds the words in a line with that step's limit, or in the shared text, and reads them against runs_from.",
-  "counting": "Top level, not a field of a rule. How each place counts a period: whether the first day is left out, whether a last day on a weekend or holiday moves, and where the words were read. Used by scripts/test-counting.py. Readers do not see it."
+  "counting": "Top level, not a field of a rule. How each place counts a period: whether the first day is left out, whether a last day on a weekend or holiday moves, and where the words were read. Used by scripts/test-counting.py. Readers do not see it.",
+  "start_must": "Words that must be in what a step says, by page and step: the part of the start that the check cannot read for itself, such as 'QCAT accepts', 'took effect' or 'if that is later'. Each is a pattern that the recorded words must match. It is a second record of the legal fact, so changing the page and its recorded words together still fails unless this is changed too."
  },
  "reread_after_days": 183,
  "covers": [
@@ -870,12 +871,17 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "68d1b264bd26"
+    "mark": "943e4fc6bf2f"
    },
    "runs_from": [
     "aware",
     "event"
-   ]
+   ],
+   "start_must": {
+    "pathways/making-a-privacy-complaint/index.html#7": [
+     "of\\ when\\ it\\ happened,\\ whichever"
+    ]
+   }
   },
   "vic-ovic-wait": {
    "place": "vic",
@@ -1096,11 +1102,11 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "89d3c1b05899"
+    "mark": "e5bb66d4d851"
    },
    "runs_from": "aware",
    "start_unstated": {
-    "pathways/making-a-privacy-complaint/index.html#0": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/making-a-privacy-complaint/index.html#0": "Step 3: \"of finding out\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "nsw-review-60-days": {
@@ -1148,12 +1154,12 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "64364ff20df5"
+    "mark": "363b9300d88d"
    },
    "runs_from": "request",
    "start_unstated": {
     "pathways/going-to-a-tribunal/index.html": "Elsewhere: Making a Privacy Complaint gives the start.",
-    "pathways/making-a-privacy-complaint/index.html#0": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/making-a-privacy-complaint/index.html#0": "Step 4: \"of receiving your application\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
    }
   },
   "nsw-ncat-28-days": {
@@ -1215,12 +1221,21 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "f5a9b3294929"
+    "mark": "f24623c0ee93"
    },
    "runs_from": [
     "given",
     "event"
-   ]
+   ],
+   "start_must": {
+    "pathways/making-a-privacy-complaint/index.html#7": [
+     "from\\ the\\ end\\ of\\ the"
+    ],
+    "pathways/going-to-a-tribunal/index.html#2": [
+     "from\\ the\\ end\\ of\\ the",
+     ",\\ or\\ from\\ the\\ result"
+    ]
+   }
   },
   "nsw-ncat-cap": {
    "place": "nsw",
@@ -1368,9 +1383,14 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "3ee3fb1e60f1"
+    "mark": "79b1c9f6b044"
    },
-   "runs_from": "event"
+   "runs_from": "event",
+   "start_must": {
+    "pathways/making-a-privacy-complaint/index.html#3": [
+     "have\\ passed\\ since\\ the\\ agency"
+    ]
+   }
   },
   "qld-oic-no-wait": {
    "place": "qld",
@@ -1568,11 +1588,11 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "7fd6343a81c1"
+    "mark": "26783879b5f4"
    },
    "runs_from": "aware",
    "start_unstated": {
-    "pathways/making-a-privacy-complaint/index.html#0": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/making-a-privacy-complaint/index.html#0": "Step 3: \"from finding out\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "wa-oic-cap": {
@@ -1766,11 +1786,11 @@
    "note": "Section 18(5) read again in a browser. The Ombudsman’s own page says six months from an alleged breach. The Act says from when the complainant first became aware of the matter. The page follows the Act.",
    "compared": {
     "on": "2026-12-29",
-    "mark": "45203ccf93bc"
+    "mark": "5b3379dff8f4"
    },
    "runs_from": "aware",
    "start_unstated": {
-    "pathways/making-a-privacy-complaint/index.html#0": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/making-a-privacy-complaint/index.html#0": "Step 3: \"of finding out\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "tas-no-tribunal": {
@@ -2148,10 +2168,15 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "7212f5b0c8b0"
+    "mark": "a5aa6c5064ab"
    },
    "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 0: the same deadline on the same route. The summary repeats the number, and step the text outside the steps gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 0: \"from that notice\". the same deadline on the same route. The summary repeats the number, and step the text outside the steps gives the start."
+   },
+   "start_said": {
+    "pathways/making-a-privacy-complaint/index.html#7": "The 28 days start when you have both",
+    "pathways/making-a-privacy-complaint/index.html#0": "The 28 days start when you have both",
+    "pathways/challenging-an-foi-decision/index.html#0": "The 28 days start when you have both"
    }
   },
   "nt-ntcat-cap": {
@@ -2269,12 +2294,12 @@
    "checked": "2026-12-20",
    "compared": {
     "on": "2026-12-29",
-    "mark": "44db742a619e"
+    "mark": "7bb96066d0ef"
    },
    "runs_from": "request",
    "start_unstated": {
-    "pathways/after-a-data-breach/index.html": "Named: \"The first ban lasts\". How long a ban lasts, from the day you ask for it (s 20K(3)). The next line says the credit reporting body must tell you before it ends.",
-    "glossary/index.html": "Named: \"A free request that stops your credit report being shared\". How long a ban lasts, from the day you ask for it (s 20K(3)). The next line says the credit reporting body must tell you before it ends."
+    "pathways/after-a-data-breach/index.html": "Assumed: How long a ban lasts, from the day you ask for it (s 20K(3)). The next line says the credit reporting body must tell you before it ends.",
+    "glossary/index.html": "Assumed: How long a ban lasts, from the day you ask for it (s 20K(3)). The next line says the credit reporting body must tell you before it ends."
    }
   },
   "cth-credit-ban-notice": {
@@ -2308,9 +2333,14 @@
    "note": "The notice must give the end date, your right to extend and what is needed to support the fraud allegation (s 17(7)).",
    "compared": {
     "on": "2026-12-29",
-    "mark": "11da596ba226"
+    "mark": "e61b86b8138d"
    },
-   "runs_from": "event"
+   "runs_from": "event",
+   "start_must": {
+    "pathways/after-a-data-breach/index.html#4": [
+     "before\\ the\\ ban\\ ends"
+    ]
+   }
   },
   "sa-committee-25-days": {
    "place": "sa",
@@ -2785,9 +2815,14 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "92acf9ce38bf"
+    "mark": "3bd4d115a9f6"
    },
-   "runs_from": "event"
+   "runs_from": "event",
+   "start_must": {
+    "pathways/making-a-privacy-complaint/index.html#4": [
+     "of\\ finishing"
+    ]
+   }
   },
   "nsw-gipa-extension-15": {
    "place": "nsw",
@@ -2835,11 +2870,11 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "f2ac7f6f5f7f"
+    "mark": "0ad339880213"
    },
    "runs_from": "request",
    "start_unstated": {
-    "pathways/making-an-foi-request/index.html": "Named: \"that can add up to\". Time added to the agency's 20 working days. It is not counted from a day of its own."
+    "pathways/making-an-foi-request/index.html": "Assumed: Time added to the agency's 20 working days. It is not counted from a day of its own."
    }
   },
   "nsw-gipa-internal-review-20": {
@@ -2853,7 +2888,10 @@
    "force": "can",
    "period": "20 working days",
    "starts": "From when notice of the decision is given to you, or from a deemed refusal (s 83(1)). A posted notice is given when it is posted (s 126(2)).",
-   "runs_from": "given",
+   "runs_from": [
+    "given",
+    "decision"
+   ],
    "moves": "Yes: the agency can agree to accept a late application (s 83(2)).",
    "if_late": "Out of time unless the agency agrees to accept it (s 83(2)).",
    "review": "n/a: this is a review step",
@@ -2879,7 +2917,9 @@
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 3,
      "says": [
-      "Ask within 20 working days after you are given notice of the decision"
+      "Ask within 20 working days after you are given notice of the decision",
+      "If the agency missed its deadline and that counts as a refusal, ask within 20 working days after that refusal",
+      "You do not need to wait for a letter"
      ]
     },
     {
@@ -2898,16 +2938,22 @@
      ]
     }
    ],
-   "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release.",
+   "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release. For a deemed refusal the 20 working days run from the deemed refusal (s 83(1), read on 30 December 2026 in a copy dated 28 November 2023; the current NSW text could not be opened).",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "772f0c1252e4"
+    "mark": "7522f3aa4398"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+   },
+   "start_must": {
+    "pathways/challenging-an-foi-decision/index.html#3": [
+     "after you are given notice of the decision",
+     "after that refusal"
+    ]
    }
   },
   "nsw-gipa-ic-apply-40": {
@@ -2965,11 +3011,14 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "7116377475e4"
+    "mark": "4b86947518ec"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+   },
+   "start_said": {
+    "pathways/challenging-an-foi-decision/index.html#4": "after you are given notice of the decision"
    }
   },
   "nsw-gipa-ic-review-40": {
@@ -4319,9 +4368,18 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "4fa99cc0f16f"
+    "mark": "b43c2c799508"
    },
-   "runs_from": "event"
+   "runs_from": "event",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#4": [
+     "after\\ the\\ claim\\ arose,\\ or",
+     "after\\ the\\ goods\\ or\\ services"
+    ],
+    "pathways/going-to-a-tribunal/index.html#2": [
+     "of\\ when\\ your\\ claim\\ arose"
+    ]
+   }
   },
   "nsw-ncat-consumer-cap": {
    "place": "nsw",
@@ -4530,9 +4588,14 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "6b77447489ce"
+    "mark": "43cbbc3d426a"
    },
-   "runs_from": "decision"
+   "runs_from": "decision",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#9": [
+     "date of the order"
+    ]
+   }
   },
   "qld-debt-limitation": {
    "place": "qld",
@@ -4709,10 +4772,18 @@
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "588616bde45b"
+    "mark": "ee9dacc99e53"
    },
    "runs_from": "event",
-   "note": "Read again on 29 December 2026 in the current Rules on the Queensland legislation website: r 19(1)(b)(ii) says \"no later than the prescribed period after the application or referral is accepted under section 35 of the Act\". The register had said the time ran from filing."
+   "note": "Read again on 29 December 2026 in the current Rules on the Queensland legislation website: r 19(1)(b)(ii) says \"no later than the prescribed period after the application or referral is accepted under section 35 of the Act\". The register had said the time ran from filing.",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#8": [
+     "QCAT accepts"
+    ],
+    "pathways/someone-owes-you-money/index.html#0": [
+     "QCAT accepts"
+    ]
+   }
   },
   "qld-qcat-response-28": {
    "place": "qld",
@@ -4811,10 +4882,15 @@
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "a78ecc821467"
+    "mark": "aa8fc0de4297"
    },
    "runs_from": "decision",
-   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 13 September 2024, and an outside reviewer confirmed them the same day."
+   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 13 September 2024, and an outside reviewer confirmed them the same day.",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#9": [
+     "money order was made"
+    ]
+   }
   },
   "wa-home-building-range": {
    "place": "wa",
@@ -5032,17 +5108,24 @@
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 9,
      "says": [
-      "Once 12 years have passed since the judgment took effect, you cannot enforce it",
-      "Once 6 years have passed, you need the court’s permission"
+      "Once 6 years have passed since the judgment took effect, you need the court’s permission",
+      "Once 12 years have passed since the judgment took effect, the court cannot make an order to enforce it"
      ]
     }
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "8c57c6cb316d"
+    "mark": "423f2651bebe"
    },
    "runs_from": "decision",
-   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 1 July 2022, and an outside reviewer confirmed them the same day."
+   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 1 July 2022, and an outside reviewer confirmed them the same day.",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#9": [
+     "6 years have passed since the judgment took effect",
+     "12 years have passed since the judgment took effect",
+     "cannot make an order"
+    ]
+   }
   },
   "sa-debt-limitation": {
    "place": "sa",
@@ -5439,10 +5522,15 @@
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "8201902b8501"
+    "mark": "dcdd06b823e4"
    },
    "runs_from": "decision",
-   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 12 March 2014, and an outside reviewer confirmed them the same day."
+   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 12 March 2014, and an outside reviewer confirmed them the same day.",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#9": [
+     "since the judgment"
+    ]
+   }
   },
   "act-debt-limitation": {
    "place": "act",
@@ -5691,9 +5779,14 @@
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "87ce1f549374"
+    "mark": "69498bbfb32e"
    },
-   "runs_from": "decision"
+   "runs_from": "decision",
+   "start_must": {
+    "pathways/someone-owes-you-money/index.html#9": [
+     "order was made"
+    ]
+   }
   },
   "nt-debt-limitation": {
    "place": "nt",
@@ -5900,7 +5993,8 @@
      "step": 3,
      "says": [
       "Ask the agency in writing within 30 days after you are given notice of the decision",
-      "For some decisions that give access to documents, you have until 15 days after the access was given, or the agency said it was given, if that is later"
+      "You have longer if the decision gave you only some of the documents, said it gave you all of them when it did not, or gave them to a qualified person, such as a doctor, instead of to you",
+      "Then you have until 15 days after the day the access was given, or the day the agency says it was given, if that is later"
      ]
     },
     {
@@ -5931,12 +6025,23 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "10eab68ac8d3"
+    "mark": "f8767727475f"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#0": "Step 3: the same deadline on the same route. The note on what changed repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start.",
+    "pathways/challenging-an-foi-decision/index.html#0": "Step 3: \"after you are given notice of the decision\". the same deadline on the same route. The note on what changed repeats the number, and step 3 gives the start."
+   },
+   "start_must": {
+    "pathways/challenging-an-foi-decision/index.html#3": [
+     "30 days after you are given notice of the decision",
+     "if that is later",
+     "only some of the documents",
+     "when it did not",
+     "qualified person",
+     "after the day the access was given",
+     "the day the agency says it was given"
+    ]
    }
   },
   "cth-foi-internal-decide-30": {
@@ -5966,7 +6071,7 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "53d0cdcc3379"
+    "mark": "deb3a114e169"
    },
    "runs_from": "request",
    "start_unstated": {
@@ -6020,7 +6125,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "09bab7dbdb65"
+    "mark": "8200e45182b2"
    },
    "exceptions": [
     {
@@ -6030,7 +6135,7 @@
    ],
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
    }
   },
   "cth-foi-ic-third-party-30": {
@@ -6075,11 +6180,11 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "4566640f976b"
+    "mark": "29217f3ad315"
    },
    "instead_of": "cth-foi-ic-60",
    "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you are given notice of the decision to release\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
    }
   },
   "cth-foi-ic-average": {
@@ -6447,7 +6552,7 @@
    "note": "Set in the Act, not each year. The agency can waive or reduce it (s 127, as the note to s 85 says). Read on 21 December 2026 and again on 26 December 2026 in the version of 28 November 2023: the same.",
    "compared": {
     "on": "2026-12-29",
-    "mark": "5379882320fe"
+    "mark": "86cf2c9be46e"
    }
   },
   "qld-rti-internal-20": {
@@ -6501,10 +6606,10 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "f9b817b267f6"
+    "mark": "259989c855da"
    },
    "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html#3": "Step 1: the same deadline on the same route. This step repeats the number, and step 1 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#3": "Step 1: \"from the date on the decision, not the day you got it\". the same deadline on the same route. This step repeats the number, and step 1 gives the start."
    }
   },
   "qld-rti-internal-decide-20": {
@@ -6691,11 +6796,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "b922e78dc7de"
+    "mark": "a0ddf471b0b5"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"after you are given written notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "wa-foi-internal-decide-15": {
@@ -6785,11 +6890,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "9090600aa927"
+    "mark": "1d4facc0f17c"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you are given written notice of the decision, or 30 days if you are objecting to the release of your information\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
    }
   },
   "sa-foi-deemed-30": {
@@ -6887,11 +6992,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "60f5fb06ec68"
+    "mark": "0ae45004745c"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "sa-foi-internal-decide-14": {
@@ -7004,12 +7109,21 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "2ed971823262"
+    "mark": "e7552cd397c5"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#2": "Step 4: the same deadline on the same route. This step repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you are given notice of the internal review decision\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start.",
+    "pathways/challenging-an-foi-decision/index.html#2": "Step 4: \"after you are given notice of the internal review decision\". the same deadline on the same route. This step repeats the number, and step 4 gives the start."
+   },
+   "start_must": {
+    "pathways/challenging-an-foi-decision/index.html#4": [
+     "Ombudsman SA within 30 days after you are given notice of the internal review decision",
+     "SACAT within 30 days after you are given notice of the decision"
+    ],
+    "pathways/challenging-an-foi-decision/index.html#7": [
+     "notice of Ombudsman SA"
+    ]
    }
   },
   "sa-foi-ombudsman-aim": {
@@ -7101,11 +7215,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "c6b76c47d729"
+    "mark": "8cb4eddb8a1e"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "tas-rti-internal-not-available": {
@@ -7260,10 +7374,10 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "a4ec12e7df53"
+    "mark": "1480e7eaebae"
    },
    "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html#0": "Step 3: the same deadline on the same route. The note on what changed repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#0": "Step 3: \"after you asked\". the same deadline on the same route. The note on what changed repeats the number, and step 3 gives the start."
    }
   },
   "tas-rti-ombudsman-20": {
@@ -7329,11 +7443,16 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "fad0b784fd3e"
+    "mark": "923d23aa584d"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"of getting the decision\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+   },
+   "start_must": {
+    "pathways/challenging-an-foi-decision/index.html#4": [
+     "from\\ then"
+    ]
    }
   },
   "act-foi-ombudsman-20": {
@@ -7399,13 +7518,13 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "bfde80c0e776"
+    "mark": "0cbe7f1bbc53"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#2": "Step 1: the same deadline on the same route. This step repeats the number, and step 1 gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#4": "Step 1: the same deadline on the same route. This step repeats the number, and step 1 gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#0": "Step 1: the same deadline on the same route. The summary repeats the number, and step 1 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#2": "Step 1: \"count from the day the decision is published\". the same deadline on the same route. This step repeats the number, and step 1 gives the start.",
+    "pathways/challenging-an-foi-decision/index.html#4": "Step 1: \"count from the day the decision is published\". the same deadline on the same route. This step repeats the number, and step 1 gives the start.",
+    "pathways/challenging-an-foi-decision/index.html#0": "Step 1: \"count from the day the decision is published\". the same deadline on the same route. The summary repeats the number, and step 1 gives the start."
    },
    "start_said": {
     "pathways/challenging-an-foi-decision/index.html#1": "count from the day the decision is published"
@@ -7547,11 +7666,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "19c7b465de1b"
+    "mark": "62fb9671eb9c"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"after you are given notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "nt-foi-internal-decide-30": {
@@ -7645,11 +7764,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "2e34eeec3bc8"
+    "mark": "11e52e13142d"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you are notified of the internal review outcome\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
    }
   },
   "nt-foi-supreme-60": {
@@ -7659,7 +7778,7 @@
    "who": "you",
    "force": "must",
    "period": "60 days",
-   "starts": "From the day the decision is made (s 129(1A)).",
+   "starts": "Within 60 days after the appealable decision is made (s 129(1A), read on 30 December 2026 in the official version as in force at 1 June 2026).",
    "runs_from": "decision",
    "moves": null,
    "if_late": null,
@@ -7667,13 +7786,13 @@
    "law": "nt-info-2002",
    "section": "113A, 129",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 7,
      "says": [
-      "you can appeal to the Supreme Court only on a question of law, within 60 days"
+      "you can appeal to the Supreme Court only on a question of law, within 60 days after NTCAT makes its decision"
      ]
     },
     {
@@ -7708,10 +7827,12 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "2eb5256362a3"
+    "mark": "19b1327f1070"
    },
-   "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html": "Elsewhere: Going to a Tribunal gives the start."
+   "start_must": {
+    "pathways/challenging-an-foi-decision/index.html#7": [
+     "after NTCAT makes its decision"
+    ]
    }
   },
   "all-review-often-28": {
@@ -7776,11 +7897,11 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "bc3acb14804b"
+    "mark": "a07f938d52cb"
    },
    "runs_from": "received",
    "start_unstated": {
-    "pathways/going-to-a-tribunal/index.html": "Named: \"with the same 60 days\". 'the same 60 days' points to the card beside it, which counts from getting the notice. The Health Records Act sections were not read."
+    "pathways/going-to-a-tribunal/index.html": "Assumed: 'the same 60 days' points to the card beside it, which counts from getting the notice. The Health Records Act sections were not read."
    }
   },
   "vic-vcat-reasons-14": {
@@ -8145,11 +8266,11 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "9cc08a43bc04"
+    "mark": "5654b52fec22"
    },
    "runs_from": "event",
    "start_unstated": {
-    "pathways/going-to-a-tribunal/index.html": "Named: \"QCAT can ask the decision-maker to look at the decision again\". The decision-maker's time after QCAT invites them to look again (s 23(2)). It is not a time the reader counts."
+    "pathways/going-to-a-tribunal/index.html": "Assumed: The decision-maker's time after QCAT invites them to look again (s 23(2)). It is not a time the reader counts."
    }
   },
   "qld-qcat-reasons-14": {
@@ -8218,12 +8339,15 @@
    "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-29",
-    "mark": "a66847b5e1f6"
+    "mark": "d3b479eef5f4"
    },
    "runs_from": [
     "given",
     "reasons"
-   ]
+   ],
+   "start_said": {
+    "pathways/going-to-a-tribunal/index.html#7": "The 28 days usually start when you are told the decision"
+   }
   },
   "wa-bond-appeal-7": {
    "place": "wa",
@@ -8397,13 +8521,16 @@
    "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-29",
-    "mark": "5357aca7fe7f"
+    "mark": "a68e91d971a6"
    },
    "runs_from": [
     "decision",
     "reasons",
     "event"
-   ]
+   ],
+   "start_said": {
+    "pathways/going-to-a-tribunal/index.html#7": "Once you have permission"
+   }
   },
   "sa-sacat-review-1-month": {
    "place": "sa",
@@ -8973,12 +9100,17 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "73b19ee7cb36"
+    "mark": "02732ae0326f"
    },
    "runs_from": [
     "event",
     "received"
-   ]
+   ],
+   "start_must": {
+    "pathways/going-to-a-tribunal/index.html#6": [
+     "after\\ the\\ hearing\\ ends"
+    ]
+   }
   },
   "nt-ntcat-review-28": {
    "place": "nt",
@@ -9269,9 +9401,12 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "d9371bffe220"
+    "mark": "25225391f92a"
    },
-   "runs_from": "request"
+   "runs_from": "request",
+   "start_said": {
+    "pathways/making-an-foi-request/index.html#6": "The time limit usually starts when the agency receives a valid request"
+   }
   },
   "wa-foi-fee": {
    "place": "wa",
@@ -9415,9 +9550,12 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "aeda924ecf7c"
+    "mark": "685c3511b90f"
    },
-   "runs_from": "request"
+   "runs_from": "request",
+   "start_said": {
+    "pathways/making-an-foi-request/index.html#6": "The time limit usually starts when the agency receives a valid request"
+   }
   },
   "tas-rti-fee": {
    "place": "tas",
@@ -9597,9 +9735,12 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "078249f53e10"
+    "mark": "90ce508195df"
    },
-   "runs_from": "request"
+   "runs_from": "request",
+   "start_said": {
+    "pathways/making-an-foi-request/index.html#6": "The time limit usually starts when the agency receives a valid request"
+   }
   },
   "nsw-guardianship-appeal-28": {
    "place": "nsw",
@@ -10081,14 +10222,14 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "ee9cd0abddab"
+    "mark": "de7b8a9bbfe0"
    },
    "instead_of": "tas-rti-internal-20",
    "start_said": {
     "pathways/challenging-an-foi-decision/index.html#3": "Count from getting that notice"
    },
    "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 3: \"Count from getting that notice\". the same deadline on the same route. The summary repeats the number, and step 3 gives the start."
    }
   },
   "nt-no-internal-review": {
@@ -10180,11 +10321,11 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "b4cbae7c6731"
+    "mark": "6f866ec50a64"
    },
    "runs_from": "decision",
    "start_unstated": {
-    "pathways/going-to-a-tribunal/index.html#0": "Step 7: the same deadline on the same route. The summary repeats the number, and step 7 gives the start."
+    "pathways/going-to-a-tribunal/index.html#0": "Step 7: \"after the decision\". the same deadline on the same route. The summary repeats the number, and step 7 gives the start."
    }
   },
   "all-appeal-no-stay": {
@@ -10317,12 +10458,12 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "b1b1b0e687ba"
+    "mark": "22b927f5531b"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start.",
-    "pathways/challenging-an-foi-decision/index.html#0": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after the day you are given written notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start.",
+    "pathways/challenging-an-foi-decision/index.html#0": "Step 4: \"after the day you are given written notice of the decision\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
    },
    "start_said": {
     "pathways/challenging-an-foi-decision/index.html#4": "after the day you are given written notice of the decision"
@@ -10486,11 +10627,11 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "d89326488b91"
+    "mark": "7e46fc560a49"
    },
    "runs_from": "decision",
    "start_unstated": {
-    "pathways/going-to-a-tribunal/index.html#0": "Step 7: the same deadline on the same route. The summary repeats the number, and step 7 gives the start."
+    "pathways/going-to-a-tribunal/index.html#0": "Step 7: \"after the decision\". the same deadline on the same route. The summary repeats the number, and step 7 gives the start."
    }
   },
   "nsw-gipa-deposit-20": {
@@ -10620,9 +10761,14 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "3a34c02e3691"
+    "mark": "2f00aa0e1d8c"
    },
-   "runs_from": "event"
+   "runs_from": "event",
+   "start_must": {
+    "pathways/going-to-a-tribunal/index.html#7": [
+     "from\\ the\\ end\\ of\\ that"
+    ]
+   }
   },
   "qld-qcat-reopen-28": {
    "place": "qld",
@@ -11517,7 +11663,7 @@
    "who": "you, if the organisation consulted you",
    "force": "must",
    "period": "30 days",
-   "starts": "From getting the notice of the decision (s 30(5), (6)).",
+   "starts": "Within 30 days after the third party receives the notice of decision (s 30(5)(a), (6), read on 30 December 2026 in the official version as in force at 1 June 2026).",
    "runs_from": "received",
    "moves": "Silent: section 30 gives no power to extend it.",
    "if_late": "The organisation can give access once the 30 days have passed (s 30(5)).",
@@ -11525,7 +11671,7 @@
    "law": "nt-info-2002",
    "section": "30(5), (6)",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -11538,7 +11684,7 @@
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 4,
      "says": [
-      "If you were told that information about you will be released and you object, complain straight to the Commissioner within 30 days of that notice"
+      "If you were told that information about you will be released and you object, complain straight to the Commissioner within 30 days after you receive that notice"
      ]
     }
    ],
@@ -11556,11 +11702,16 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "2990918b440f"
+    "mark": "e2f6a7dc4a7e"
    },
    "instead_of": "nt-foi-complaint-90",
    "start_unstated": {
-    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+    "pathways/challenging-an-foi-decision/index.html#1": "Step 4: \"after you receive that notice\". the same deadline on the same route. The summary repeats the number, and step 4 gives the start."
+   },
+   "start_must": {
+    "pathways/challenging-an-foi-decision/index.html#4": [
+     "after you receive that notice"
+    ]
    }
   },
   "nt-foi-estimate-30": {
@@ -11932,9 +12083,14 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "feaadef97444"
+    "mark": "b504cb185f4e"
    },
-   "runs_from": "event"
+   "runs_from": "event",
+   "start_must": {
+    "pathways/going-to-a-tribunal/index.html#7": [
+     "before\\ the\\ hearing\\ date\\ in"
+    ]
+   }
   },
   "nsw-guardianship-appeal-hold": {
    "place": "nsw",
@@ -12492,13 +12648,15 @@
     "skips": [
      "sat",
      "sun",
-     "holiday",
-     "office_closed"
+     "holiday"
     ],
     "read": "copy",
     "on": "2026-12-29",
-    "version": "Compilation dated 11 December 2024, held here. The current compilation was not read again.",
-    "words": "A period expressed to begin from or after a specified day does not include that day. If the last day is a Saturday, a Sunday or a holiday, the thing may be done on the next day that is not. Holiday means a public holiday in the place, or a day the office where the thing is done is closed all day."
+    "version": "Compilation dated 11 December 2024, held here. The current compilation was not read again. An outside auditor reports reading s 36 in the current compilation, C39 of 28 March 2026.",
+    "words": "A period expressed to begin from or after a specified day does not include that day. If the last day is a Saturday, a Sunday or a holiday, the thing may be done on the next day that is not. Holiday means a public holiday in the place, or a day the office where the thing is done is closed all day.",
+    "filing_skips": [
+     "office_closed"
+    ]
    },
    "nsw": {
     "law": "Interpretation Act 1987 (NSW)",
@@ -12523,13 +12681,15 @@
     "skips": [
      "sat",
      "sun",
-     "holiday",
-     "office_closed"
+     "holiday"
     ],
     "read": "copy",
     "on": "2026-12-29",
     "version": "Reprint current from 1 February 2024, held here. The current reprint was not read again.",
-    "words": "The day of the act or event is left out. A last day on an excluded day moves to the next day that is not one. For filing, an excluded day is a day the office is closed. Otherwise it is a day that is not a business day in the place. A business day is not a Saturday, a Sunday, or a public, special or bank holiday in the place."
+    "words": "The day of the act or event is left out. A last day on an excluded day moves to the next day that is not one. For filing, an excluded day is a day the office is closed. Otherwise it is a day that is not a business day in the place. A business day is not a Saturday, a Sunday, or a public, special or bank holiday in the place. The two are separate: a filing looks only at whether the office is closed, and any other act only at whether the day is a business day.",
+    "filing_instead": [
+     "office_closed"
+    ]
    },
    "wa": {
     "law": "Interpretation Act 1984 (WA)",
@@ -12576,7 +12736,7 @@
     "read": "copy",
     "on": "2026-12-29",
     "version": "Copy dated 24 October 2022, held here. The register's page for the Act lists 26 October 2022 as its latest authorised version, so this is very likely the current text.",
-    "words": "The day of the act or event is left out. A last day on a Sunday, a statutory holiday or a public holiday moves to the next day that is none of those. Saturday is not on that list. For filing or registering a document, a last day when the office is not open moves to the next day it is open. For a time of 6 days or less, excluded days are not counted at all (s 29(6)).",
+    "words": "The day of the act or event is left out. A last day on a Sunday, a statutory holiday or a public holiday moves to the next day that is none of those. Saturday is not on that list. For filing or registering a document, a last day when the office is not open moves to the next day it is open. For a time of 6 days or less, excluded days are not counted at all (s 29(6)). The rule for a closed office applies to the last day only: a day the office is closed in the middle of a short period is still counted.",
     "trap": "A Tasmanian period counted in days that ends on a Saturday does not move under s 29(3). It moves only if the step is filing or registering a document at an office that is closed that day (s 29(4)), or if the law that sets the period has its own rule.",
     "short_days": 6
    },
@@ -12658,11 +12818,12 @@
     "open": "The copies held here define 'working day' nowhere, in this Act or in the Acts Interpretation Act 1931. Where is it defined, and does it leave out any closedown?"
    },
    "cut_off": {
-    "applies": "A filing made after a registry or portal cut-off time",
-    "read": "not_read",
-    "on": "2026-12-29",
-    "version": "No rule on a cut-off time has been read for any law in this register.",
-    "open": "Which courts and tribunals in this register treat a document lodged after a set time as filed the next day?"
+    "applies": "A filing that arrives after a registry cut-off time. Coverage is partial: two tribunals only, and only the ways of lodging that each rule names",
+    "section": "ACAT Procedures Rules 2024 r 14(2); NTCAT Rules r 15B(1)",
+    "read": "copy",
+    "on": "2026-12-30",
+    "version": "As the rules act-acat-appeal-28, act-foi-acat-20 and nt-ntcat-review-28 record them. They were not read again for this table.",
+    "words": "ACAT: a document that reaches ACAT by email, online or in person after 4.30 pm counts as lodged on the next day the registry is open (ACAT Procedures Rules 2024 r 14(2)). The rule does not speak for a document sent by post. NTCAT: an application to review must be filed with the Registrar by 4.00 pm on the last day (r 15B(1)); how it is delivered is not recorded here. No cut-off time has been read for any other court or tribunal in this register."
    },
    "tas-tascat-appeal-2": {
     "applies": "Tasmania's 2-day appeal to the Supreme Court about consent to a termination of pregnancy (TASCAT Act s 137(3))",
