@@ -140,9 +140,12 @@ def page_start(phrase, m):
     for name,rx in SAYS_START:
         if re.search(rx, said.group(1), re.I): return name
     return 'event'
-# A page that gives a limit with no start in the limit's own words has to say why that is safe, under one of these.
-QUIET = {'Elsewhere':'another guide gives the start, and this page only repeats the number',
-         'Context':'the line names what sets the time off, or it is another party\'s time after the reader\'s own step',
+# A step that gives a limit with no start in the limit's own words has to say where the reader gets the start, under one of
+# these. Only the first three are something the reader is told. 'Assumed' is the reviewer's reasoning and is counted as not told.
+QUIET = {'Step':'another step of the same page gives the start for this same deadline on the same route (the check makes sure that step does)',
+         'Named':'the line names what sets the time off, in the quoted words (the check finds them in the line)',
+         'Elsewhere':'another guide gives the start, and this page only repeats the number (the check makes sure another page does)',
+         'Assumed':'the page does not say. The reason records why a reader is unlikely to be late. This is not told to the reader',
          'Unresolved':'the start could not be established from an authoritative source'}
 def said_class(words):
     for name,rx in SAYS_START:
@@ -151,56 +154,90 @@ def said_class(words):
 def runs(r, u=None):
     v=(u or {}).get('runs_from') or r.get('runs_from') or []
     return [v] if isinstance(v,str) else list(v)
+def start_units(r):
+    """Each place a rule gives its limit to a reader: one unit for each page and step. Returns which units state the start in
+    the limit's own words, each unit's limit phrases, and every start that was read."""
+    own={}; lims={}; found=[]
+    for u in r.get('used',[]):
+        key=(u['page'],u.get('step'))
+        for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
+            p=norm(phrase)
+            for m in MENTION.finditer(p):
+                if m.group(0).startswith('$'): continue
+                own.setdefault(key,False); lims.setdefault(key,[]).append((p,u.get('place',r.get('place'))))
+                c=page_start(p,m)
+                if c: own[key]=True; found.append((u,p,m,c))
+    return own,lims,found
+def unit_key(pg, step): return f"{pg}#{0 if step is None else step}"
+def start_states(rid, r):
+    """How each unit gets its start: own (the limit's own words), beside (start_said, found on the page), step, named,
+    elsewhere, assumed, unresolved, or missing. Also returns what is wrong."""
+    out=[]; own,lims,found=start_units(r); state={}
+    none=str(r.get('starts') or 'n/a').startswith('n/a'); want=runs(r)
+    said=r.get('start_said') or {}; quiet=r.get('start_unstated') or {}
+    pages={u['page'] for u in r.get('used',[])}
+    def pick(d, key):
+        k=unit_key(*key); return (k,d[k]) if k in d else ((key[0],d[key[0]]) if key[0] in d else (None,None))
+    def in_line(words, key):
+        w=norm(words); pl=page_lines(key[0])
+        return any(w in l for l in pl.get(('all',None),[])) or any(w in l and p in l for p,place in lims[key] for l in pl.get((place,None),[]))
+    for key,ok in own.items():
+        if ok: state[key]='own'; continue
+        k,words=pick(said,key)
+        if words is None: continue
+        if not in_line(words,key): out.append(f"{rid}: 'start_said' for {k} gives words that are not in a line with this limit, nor in the page's shared text: {words}"); state[key]='missing'; continue
+        c=said_class(norm(words))
+        if none: out.append(f"{rid}: 'start_said' gives a start on {k}, and the register records no start")
+        elif c!='event' and want and not any(c in FITS.get(x,{x}) for x in want):
+            out.append(f"{rid}: the wrong start on {k}: '{words}' counts from {c} ({RUNS.get(c,c)}), and the law counts from {' or '.join(want)}")
+        state[key]='beside'
+    told={k for k,v in state.items() if v in ('own','beside')}
+    for key in own:
+        if key in state or none: continue
+        k,why=pick(quiet,key); where=f"{key[0]} (step {key[1]})" if key[1] is not None else f"{key[0]} (outside the steps)"
+        if why is None: out.append(f"{rid}: {where} gives this limit as a number with no start. Put the start on the page, or record in 'start_unstated' where the reader gets it, and why"); state[key]='missing'; continue
+        label=str(why).split(':')[0].strip(); kind=label.split(' ')[0]
+        if kind not in QUIET or len(str(why))<len(label)+12: out.append(f"{rid}: 'start_unstated' for {k} must begin with one of {sorted(QUIET)}, a colon and the reason"); state[key]='missing'; continue
+        if '#' not in k and kind!='Elsewhere' and any(t[0]==key[0] for t in told):
+            out.append(f"{rid}: {where} gives no start, and another step of the page does. One reason for the whole page cannot cover it: record for this step ('{unit_key(*key)}') whether that other step is the same deadline on the same route"); state[key]='missing'; continue
+        if kind=='Step':
+            n=label.split(' ')[1] if ' ' in label else ''; target=(key[0], None if n=='0' else int(n) if n.isdigit() else -1)
+            if target not in told: out.append(f"{rid}: 'start_unstated' for {k} points to step {n or '?'}, which does not give the start for this rule"); state[key]='missing'; continue
+            state[key]='step'
+        elif kind=='Named':
+            q=re.search(r'["\u201c]([^"\u201d]{4,})["\u201d]', str(why))
+            if not q or not in_line(q.group(1),key) or any(norm(q.group(1)) in l for l in page_lines(key[0]).get(('all',None),[])) and False:
+                out.append(f"{rid}: 'start_unstated' for {k} says the line names what sets the time off. Quote those words, and they must be in the line"); state[key]='missing'; continue
+            state[key]='named'
+        elif kind=='Elsewhere':
+            if not any(t[0]!=key[0] for t in told): out.append(f"{rid}: 'start_unstated' says another guide gives the start, and no other page of this rule does"); state[key]='missing'; continue
+            state[key]='elsewhere'
+        else: state[key]=kind.lower()
+    for name,d in (('start_said',said),('start_unstated',quiet)):
+        for k in d:
+            pg,_,step=k.partition('#')
+            if pg not in pages: out.append(f"{rid}: '{name}' names {pg}, which does not use this rule"); continue
+            keys=[x for x in own if x[0]==pg and (not step or unit_key(*x)==k)]
+            if step and not keys: out.append(f"{rid}: '{name}' names {k}, and the rule gives no limit there")
+            elif keys and all(own[x] for x in keys): out.append(f"{rid}: '{name}' says {k} gives no start in the limit's own words, but it does")
+    return state,out,found
 def start_findings(rid, r):
-    """A limit counted from the wrong event, a start that the register has not got, and a page that gives a number
-    with no start when nothing records that it does."""
-    out=[]; stated={}
+    """A limit counted from the wrong event, a start that the register has not got, and a step that gives a number with no
+    start when nothing records where the reader gets it."""
+    out=[]
     if r.get('kind')!='time limit' or not r.get('used'): return out
     none=str(r.get('starts') or 'n/a').startswith('n/a')
     for x in runs(r):
         if x not in RUNS: out.append(f"{rid}: runs_from '{x}' is not one of {sorted(RUNS)}")
     if none and r.get('runs_from'): out.append(f"{rid}: 'starts' says there is no start, and runs_from gives one")
     if not none and not r.get('runs_from'): out.append(f"{rid}: say in 'runs_from' what starts this time limit ({', '.join(sorted(RUNS))})")
-    for u in r['used']:
-        stated.setdefault(u['page'],False)
-        for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
-            p=norm(phrase)
-            for m in MENTION.finditer(p):
-                if m.group(0).startswith('$'): continue
-                c=page_start(p,m)
-                if not c: continue
-                stated[u['page']]=True; want=runs(r,u)
-                if none: out.append(f"{rid}: {u['page']} counts '{m.group(0)}' from something ({c}), and the register records no start")
-                elif want and not any(c in FITS.get(w,{w}) for w in want):
-                    out.append(f"{rid}: the wrong start on {u['page']}: '{p[max(0,m.start()-25):m.end()+60].strip()}' counts from {c} ({RUNS.get(c,c)}), and the law counts from {' or '.join(want)}")
-    # Start words that sit beside the limit and not inside it: the next sentence of the same line, or the page's shared text.
-    for pg,words in (r.get('start_said') or {}).items():
-        if pg not in stated: out.append(f"{rid}: 'start_said' names {pg}, which does not use this rule"); continue
-        if stated[pg]: out.append(f"{rid}: 'start_said' is for a page whose words for the limit give no start, and {pg} gives one"); continue
-        w=norm(words); here=False
-        for u in r['used']:
-            if u['page']!=pg: continue
-            pl=page_lines(pg); mine=pl.get((u.get('place',r.get('place')),None),[])
-            lim=[norm(x) for x in u.get('says',[])+u.get('card',[]) if MENTION.search(norm(x))]
-            if any(w in l and any(x in l for x in lim) for l in mine) or any(w in l for l in pl.get(('all',None),[])): here=True
-        if not here: out.append(f"{rid}: 'start_said' for {pg} gives words that are not in a line with this limit, nor in the page's shared text: {words}"); continue
-        c=said_class(w); want=runs(r)
-        if none: out.append(f"{rid}: 'start_said' gives a start on {pg}, and the register records no start")
-        elif c!='event' and want and not any(c in FITS.get(x,{x}) for x in want):
-            out.append(f"{rid}: the wrong start on {pg}: '{words}' counts from {c} ({RUNS.get(c,c)}), and the law counts from {' or '.join(want)}")
-        stated[pg]=True
-    quiet=r.get('start_unstated') or {}
-    for pg,why in quiet.items():
-        label=str(why).split(':')[0]
-        if label not in QUIET or len(str(why))<len(label)+12: out.append(f"{rid}: 'start_unstated' for {pg} must begin with one of {sorted(QUIET)}, a colon and the reason")
-        if label=='Elsewhere' and not any(v for k,v in stated.items() if k!=pg): out.append(f"{rid}: 'start_unstated' says another guide gives the start, and no other page of this rule does")
-    for pg,said in stated.items():
-        if none: continue
-        if not said and not quiet.get(pg): out.append(f"{rid}: {pg} gives this limit as a number with no start. Put the start on the page, or record in 'start_unstated' that the page does not give it, and why")
-        if said and pg in quiet: out.append(f"{rid}: 'start_unstated' says {pg} gives no start, but it does")
-    for pg in quiet:
-        if pg not in stated: out.append(f"{rid}: 'start_unstated' names {pg}, which does not use this rule")
-    return out
+    state,problems,found=start_states(rid,r)
+    for u,p,m,c in found:
+        want=runs(r,u)
+        if none: out.append(f"{rid}: {u['page']} counts '{m.group(0)}' from something ({c}), and the register records no start")
+        elif want and not any(c in FITS.get(w,{w}) for w in want):
+            out.append(f"{rid}: the wrong start on {u['page']}: '{p[max(0,m.start()-25):m.end()+60].strip()}' counts from {c} ({RUNS.get(c,c)}), and the law counts from {' or '.join(want)}")
+    return out+problems
 
 MARKED = ['place','kind','what','who','force','period','starts','moves','if_late','review','law','section','exceptions','note','other_law','open','left_out']
 MARKED_IF_SET = ['runs_from','start_unstated','start_said','instead_of']
@@ -292,7 +329,7 @@ def instead_findings(rid, r, rules):
     return out
 
 _watch=None
-READ = {'official','copy','republished','not_read'}
+READ = {'official','copy','republished','guidance','not_read'}
 SKIPS = {'sat','sun','holiday','office_closed'}
 def counting_findings(reg):
     """How each place counts a period. A place whose law was not read records no rule: a blank is never filled by guessing."""
@@ -310,7 +347,7 @@ def counting_findings(reg):
         else:
             if not e.get('words') or not e.get('section'): out.append(f"counting {where}: say in 'section' and 'words' what was read")
             if where in c.get('places',{}):
-                if e.get('first_day') not in ('excluded','included'): out.append(f"counting {where}: first_day must be 'excluded' or 'included'")
+                if e.get('first_day') not in ('excluded','included') and not (e['read']=='guidance' and e.get('first_day') is None and e.get('open')): out.append(f"counting {where}: first_day must be 'excluded' or 'included'. Guidance that leaves it open must carry the question in 'open'")
                 if e.get('last_day') not in ('moves','stays'): out.append(f"counting {where}: last_day must be 'moves' or 'stays'")
             if set(e.get('skips',[]))-SKIPS or set(e.get('filing_skips',[]))-SKIPS: out.append(f"counting {where}: skips can only hold {sorted(SKIPS)}")
     return out
@@ -587,11 +624,15 @@ def main():
     print(f"Verification suspended, because a law changed after the rule was read: {len(f['changed'])} rules")
     for rid,why in f['changed'].items(): print(f"  SUSPENDED {rid}: "+', '.join(f"{laws[k]['title']} has a version from {since}" for k,since in why)+f". The rule was read on {rules[rid].get('checked')}. Read it again, or record in currency.json that the change does not touch it")
     tl=[r for r in rules.values() if r.get('kind')=='time limit' and r.get('used') and not str(r.get('starts') or 'n/a').startswith('n/a')]
-    why={}
-    for r in tl:
-        for v in (r.get('start_unstated') or {}).values(): why[str(v).split(':')[0]]=why.get(str(v).split(':')[0],0)+1
-    beside=sum(len(r.get('start_said') or {}) for r in tl)
-    print(f"What starts the clock: recorded for {sum(1 for r in tl if r.get('runs_from'))} of {len(tl)} time limits. On {beside} guide pages the start is beside the limit, in the same line or the page's shared text. On {sum(why.values())} it is not said in the limit's own line: "+', '.join(f"{k} {v}" for k,v in sorted(why.items()))+'.')
+    tally={}
+    for rid,r in rules.items():
+        if r in tl:
+            for v in start_states(rid,r)[0].values(): tally[v]=tally.get(v,0)+1
+    told=tally.get('own',0)+tally.get('beside',0); units=sum(tally.values())
+    print(f"What starts the clock: recorded for {sum(1 for r in tl if r.get('runs_from'))} of {len(tl)} time limits. They are given to readers in {units} places (a page and a step). "
+          f"The start is told there in {told}: {tally.get('own',0)} in the limit's own words, {tally.get('beside',0)} beside it. "
+          f"Pointed to: {tally.get('step',0)} by another step of the page, {tally.get('named',0)} by the words that name what sets the time off, {tally.get('elsewhere',0)} by another guide. "
+          f"Not told: {tally.get('assumed',0)} assumed safe, {tally.get('unresolved',0)} unresolved, {tally.get('missing',0)} missing.")
     cnt=reg.get('counting',{}); kinds={}
     for e in cnt.get('places',{}).values(): kinds[e.get('read')]=kinds.get(e.get('read'),0)+1
     print('How each place counts days: '+', '.join(f"{k} {v}" for k,v in sorted(kinds.items()))+f" of {len(cnt.get('places',{}))} places. Not read: "+(', '.join(k for k,e in cnt.get('places',{}).items() if e.get('read')=='not_read') or 'none')+'.')

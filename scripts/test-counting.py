@@ -26,9 +26,11 @@ def skipped(day, skips, holidays, closed):
             or ('holiday' in skips and day in holidays) or ('office_closed' in skips and day in closed))
 def last_day(event, n, rule, holidays=(), closed=(), filing=False):
     """The last day of n days counted from an event. None when the law was not read."""
-    if rule.get('read')=='not_read': return None
-    end=event+dt.timedelta(days=n if rule['first_day']=='excluded' else n-1)
+    if rule.get('read')=='not_read' or not rule.get('first_day'): return None       # not read, or the guidance leaves day 1 open
     skips=set(rule.get('skips',[]))|(set(rule.get('filing_skips',[])) if filing else set())
+    if n<=rule.get('short_days',0):       # a short period: the days the rule skips are not counted at all
+        return nth_working_day(event if rule['first_day']=='excluded' else event-ONE, n, lambda d: skipped(d,skips,set(holidays),set(closed)))
+    end=event+dt.timedelta(days=n if rule['first_day']=='excluded' else n-1)
     while rule['last_day']=='moves' and skipped(end,skips,set(holidays),set(closed)): end+=ONE
     return end
 def nth_working_day(event, n, not_counted):
@@ -78,6 +80,21 @@ same("Tasmania, the same 21 days when the step is filing at an office closed on 
      last_day(D(2026,11,21),21,tas,closed={D(2026,12,12)},filing=True), D(2026,12,14))
 same("Tasmania, 21 days that end on Sunday 13 December 2026: Monday 14 December",
      last_day(D(2026,11,22),21,tas), D(2026,12,14))
+# 5a. Tasmania: in a time of 6 days or less, a Sunday or holiday is not counted at all (s 29(6))
+same("Tasmania, 5 days from Thursday 10 December 2026: Sunday is not counted, so the last day is Wednesday 16 December, not Tuesday",
+     last_day(D(2026,12,10),5,tas), D(2026,12,16))
+same("Tasmania, 2 days from Saturday 12 December 2026: Sunday is not counted, so the last day is Tuesday 15 December, not Monday",
+     last_day(D(2026,12,12),2,tas), D(2026,12,15))
+same("Tasmania, 2 days from Friday 11 December 2026: Saturday is counted and Sunday is not, so the last day is Monday 14 December",
+     last_day(D(2026,12,11),2,tas), D(2026,12,14))
+same("Tasmania, 7 days is not a short period: from Thursday 10 December 2026 the last day is Thursday 17 December",
+     last_day(D(2026,12,10),7,tas), D(2026,12,17))
+# 5b. Victoria, from OVIC's extract of s 44
+vic=PLACE['vic']
+same("Victoria, notice given Friday 4 December 2026, 28 days: day 28 is New Year's Day, a public holiday on a Friday, so the last day is Monday 4 January 2027",
+     last_day(D(2026,12,4),28,vic,holidays={D(2027,1,1)}), D(2027,1,4))
+same("Victoria, notice given Monday 7 December 2026, 28 days: the last day is Monday 4 January 2027 and does not move",
+     last_day(D(2026,12,7),28,vic,holidays={D(2027,1,1)}), D(2027,1,4))
 # 6. A rule of court that displaces the interpretation Act
 ucpr=OTHER['nsw-ucpr-2005']
 if ucpr.get('read')!='not_read' and '5 days or less' in ucpr.get('words',''):
@@ -107,12 +124,14 @@ same("The same decision in Queensland: the external review time counts from the 
 same("Federal, 30 days from the day notice was given: Monday 4 January 2027. Counted from the decision it would be 31 December, 4 days too early",
      (last_day(start_day('cth-foi-internal-30',days),30,cth), last_day(D(2026,12,1),30,cth)), (D(2027,1,4),D(2026,12,31)))
 # 10. Nothing is worked out where the law was not read
-for pl in sorted(k for k,e in PLACE.items() if e.get('read')=='not_read'):
-    same(f"{pl.upper()}: the counting law was not read, so no last day is worked out", last_day(D(2026,12,4),30,PLACE[pl]), None)
+for pl in sorted(k for k,e in PLACE.items() if e.get('read')=='not_read' or not e.get('first_day')):
+    same(f"{pl.upper()}: the Act was not read, or the guidance leaves day 1 open, so no last day is worked out", last_day(D(2026,12,4),30,PLACE[pl]), None)
 
 print("\nNot built, and why:")
 for k,e in OTHER.items():
     if e.get('read')=='not_read': print(f"  {e['applies']}: {e['open']}")
+for k,e in PLACE.items():
+    if e.get('open'): print(f"  {k.upper()}: {e['open']}")
 done=sum(results)
 print(f"\n{done} of {len(results)} dates came out as worked out by hand.")
 sys.exit(0 if done==len(results) else 1)

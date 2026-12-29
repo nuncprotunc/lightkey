@@ -164,7 +164,7 @@ TESTS=[
  ("An exception put back as a bare sentence", add_exception('nt-no-internal-review','Some older complaints are different.'), "each exception needs 'what', and either"),
  ("The page drops the 4 pm", page_loses('pathways/going-to-a-tribunal/index.html','nt','by 4 pm on the day'), "does not say"),
  ("A mark borrowed from another rule", setf('wa-bond-appeal-7','compared',dict(on='2026-12-28',mark='0123456789ab')), "changed after they were last compared"),
- ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision after 15 working days? Go to step 4'), "does not say"),
+ ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision 15 working days after you asked? Go to step 4'), "does not say"),
  # What GPT's third review of 28 December 2026 slipped past the check: the words stayed, and the reader got the opposite, or nothing.
  ("“Do not” put in front of a recorded instruction", html(CHAL,'Give everyone in the review a copy','Do not Give everyone in the review a copy'), "qld-rti-qcat-20: this rule, or the line on the page that it relies on, changed"),
  ("A sentence added after a recorded instruction that takes it back", html(TRIB,'Give copies to VCAT and everyone directly affected straight away.','Give copies to VCAT and everyone directly affected straight away. This is no longer needed.'), "vic-vcat-appeal-copies: this rule, or the line on the page that it relies on, changed"),
@@ -200,7 +200,7 @@ def read_again(change,rid):
         change(rules,reg); rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid],reg))
     return f
 KNOWN_GAPS=[
- ("A start read wrongly in the Act, on a page that does not say what starts the time", read_again(lambda rules,reg: rules['wa-foi-internal-30'].update(starts='From the day of the decision.',runs_from='decision'),'wa-foi-internal-30')),
+ ("A start read wrongly in the Act, on a page that does not say what starts the time", read_again(lambda rules,reg: rules['wa-foi-internal-decide-15'].update(starts='From the day of the decision.',runs_from='decision'),'wa-foi-internal-decide-15')),
  ("A trigger changed, and marked as compared by someone who did not look", read_again(setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."),'qld-oic-12-months')),
  ("A question answered wrongly, and marked as compared", read_again(lambda rules,reg: rules['nsw-guardianship-appeal-28']['asked'].update(holds=dict(law='No.',page='An appeal or review doesn’t usually put the decision on hold')),'nsw-guardianship-appeal-28')),
  ("A repealed rule that the page and the register both still give", read_again(setf('nsw-ccd-warrant','section','a clause that has been repealed'),'nsw-ccd-warrant')),

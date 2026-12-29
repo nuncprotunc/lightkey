@@ -130,8 +130,8 @@ caught('12. What starts the clock is changed in the register, and the old mark s
 caught('12b. The same for the words about the start', new_fact('starts','From the decision.'), 'changed after they were last compared')
 caught('12c. The same for who may allow more time', new_fact('moves','No.'), 'changed after they were last compared')
 # 14. A new deadline appearing on a page without a corresponding register entry
-caught('14. A new time limit appears on a page, with no rule', lambda rules,reg: on_page(FOI,"Ask the agency within 30 days","Ask the agency within 30 days. Send your reasons within 5 days"), 'no rule holds this limit')
-caught('14b. The same for a limit in hours', lambda rules,reg: on_page(FOI,"Ask the agency within 30 days","Ask the agency within 30 days. Reply within 48 hours"), 'no rule holds this limit')
+caught('14. A new time limit appears on a page, with no rule', lambda rules,reg: on_page(FOI,"Ask the agency in writing within 30 days","Ask the agency in writing within 30 days. Send your reasons within 5 days"), 'no rule holds this limit')
+caught('14b. The same for a limit in hours', lambda rules,reg: on_page(FOI,"Ask the agency in writing within 30 days","Ask the agency in writing within 30 days. Reply within 48 hours"), 'no rule holds this limit')
 def new_page(rules,reg): reg['not_covered'].pop('legal/index.html')
 caught('14c. A page that gives limits is in neither list, so nothing reads it', new_page, 'gives a time or money limit and is not checked')
 
@@ -198,8 +198,29 @@ def elsewhere_lost(rules,reg): reword(rules,'wa-foi-internal-30','Ask within 30 
 caught("WA's internal review line loses its start again, while Making an FOI Request still says the other guide gives it", elsewhere_lost, "no other page of this rule does")
 def two_days(rules,reg): reword(rules,'tas-tascat-termination-2','the limit is 2 days after the decision is made','the limit is 2 days after you are told the decision')
 caught("Tasmania's 2-day appeal limit is counted from being told, on the page and in the register's record of the page", two_days, "the wrong start on")
-def guessed(rules,reg): reg['counting']['places']['vic'].update(first_day='excluded',last_day='moves',skips=['sat','sun','holiday'])
-caught("Victoria's counting rule is filled in from the other states, though its law was not read", guessed, "the law was not read, and the entry still gives a counting rule")
+# ---- One step cannot borrow a start from another step (South Australia, found by an outside review on 29 December 2026)
+SA4=[('Ombudsman SA within 30 days after you are given notice of the internal review decision','Ombudsman SA within 30 days'),
+     ('Or go straight to SACAT within 30 days after you are given notice of the decision','Or go straight to SACAT within 30 days')]
+def sa_step4(rules,reg):
+    for old,new in SA4: reword(rules,'sa-foi-external-30',old,new)
+caught("South Australia, step 4 loses both starts again while step 7 still gives a start for the same rule on a different route", sa_step4, "gives this limit as a number with no start")
+def sa_whole_page(rules,reg):
+    sa_step4(rules,reg); rules['sa-foi-external-30']['start_unstated'][FOI]='Assumed: step 7 gives a start for this rule.'; remark(rules)
+caught("The same, and someone records one reason for the whole page", sa_whole_page, "One reason for the whole page cannot cover it")
+def sa_wrong_pointer(rules,reg):
+    sa_step4(rules,reg); rules['sa-foi-external-30']['start_unstated'][FOI+'#4']='Step 3: the same deadline on the same route.'; remark(rules)
+caught("The same, and step 4 is pointed to a step that gives no start for this rule", sa_wrong_pointer, "which does not give the start for this rule")
+def named_not_there(rules,reg): rules['wa-guardianship-refer-7']['start_unstated'][TRIB]='Named: "If the tribunal says no". The line names what sets the time off.'; remark(rules)
+caught("A reason says the line names what sets the time off, and quotes words that are not in the line", named_not_there, "they must be in the line")
+def summary_loses_step(rules,reg): reword(rules,'nt-foi-internal-30','Ask within 30 days after you are given notice of the decision','Ask within 30 days')
+caught("A step that the summary points to loses its start", summary_loses_step, "which does not give the start for this rule")
+def fed_alt_gone(rules,reg): on_page(FOI,' If the decision gave you access to some documents, you may have longer: until 15 days after the access was given, or was meant to be given.',''); remark(rules)
+caught("The federal 15-day alternative is taken off the page while the register still records it as said there", fed_alt_gone, "does not say")
+
+def guessed(rules,reg): reg['counting']['others']['tas-rti-2009'].update(words='A working day is any day that is not a Saturday or a Sunday.')
+caught("Tasmania's working day is filled in from the other states, though no definition was read", guessed, "the law was not read, and the entry still gives a counting rule")
+def act_guessed(rules,reg): reg['counting']['places']['act'].pop('open')
+caught("The ACT's open question about day 1 is deleted while the first day is still blank", act_guessed, "must carry the question in 'open'")
 def no_table(rules,reg): del reg['counting']
 caught("The record of how each place counts days is deleted", no_table, "has no 'counting'")
 fine("Every line that says 'after you are given notice of the decision' is reworded to 'after you are notified of the decision'",
@@ -217,8 +238,8 @@ caught("A start recorded wrongly for a limit whose page now says the start (this
 def unsaid_wrong(rules,reg):
     rules['cth-foi-internal-decide-30']['runs_from']='decision'; remark(rules)
 gap('A start recorded wrongly for a limit whose page gives only the number', unsaid_wrong)
-def false_reason(rules,reg): rules['cth-foi-internal-decide-30']['start_unstated'][FOI]='Context: the line names the day the time starts.'; remark(rules)
-gap("A 'Context' reason that is not true: the check reads the label, and only a person can judge the reason", false_reason)
+def false_reason(rules,reg): rules['cth-foi-internal-decide-30']['start_unstated'][FOI]='Assumed: nobody could be late because of this.'; remark(rules)
+gap("An 'Assumed' reason that is not true: the check counts the step as not told to the reader, and only a person can say the start belongs on the page", false_reason)
 def both_gone(rid):
     def f(rules,reg):
         for u in rules[rid]['used']:
