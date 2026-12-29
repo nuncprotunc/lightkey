@@ -993,14 +993,14 @@
      ]
     }
    ],
-   "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page.",
+   "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page. From 30 December 2026 the page says a referral is generally needed, not that VCAT hears only what a regulator sends, and that an interim order can be sought from VCAT directly before referral. Health Records Act 2001 (Vic) ss 54, 73 and 74 were read for this. For the Privacy and Data Protection Act 2014 (Vic), s 72 (VCAT may make interim orders before hearing) and s 75 (complaints referred by the Minister) were seen in the Act’s table of provisions only; GPT’s audit of 30 December 2026 read both current Acts.",
    "evidence": {
     "moves": "OVIC, 'Privacy complaints at OVIC: guide for respondents', read in a browser on 20 December 2026."
    },
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "5a6552848262"
+    "mark": "8cff207c2597"
    }
   },
   "vic-ovic-notice": {
@@ -11503,7 +11503,7 @@
    "who": "you (the person who complained)",
    "force": "must",
    "period": "60 days",
-   "starts": "After you receive the Commissioner's notice under s 63(1). If it proposes no further action, you may require referral (s 63(3)). If it proposes to investigate, you either object and require referral, or agree (s 63(4)). The Commissioner must comply with a notice requiring referral (s 63(5)).",
+   "starts": "After you receive the Commissioner's notice under s 63(1). If it proposes no further action, you may require referral (s 63(3)). If it proposes to investigate, you either object and require referral, or agree (s 63(4)). The Commissioner must comply with a notice requiring referral (s 63(5)). The page gives the two outcomes separately.",
    "moves": "Silent: the sections read give no power to extend this time.",
    "if_late": "Dismissal is mandatory here, unlike under ss 51 and 57. If you give no notice, the Commissioner must dismiss the complaint (s 63(6)). It must also dismiss it if you object to an investigation without requiring referral (s 63(7)). After a dismissal you can take no further action under the Act (s 63(9)).",
    "review": null,
@@ -11517,9 +11517,9 @@
      "topic": "privacy",
      "says": [
       "Conciliation failed: 60 days",
-      "Write back in that time, even if you agree to an investigation",
-      "If you object to an investigation, ask for VCAT as well",
-      "If you object without asking for VCAT, or do not write back, the Commissioner must dismiss your complaint",
+      "If the Commissioner plans no further action, ask for VCAT in writing in that time",
+      "If the Commissioner plans to investigate, write back in that time: agree, or object and ask for VCAT",
+      "If you do not write back, or you object without asking for VCAT, the Commissioner must dismiss your complaint",
       "The day after you receive the notice is day 1"
      ]
     }
@@ -11534,7 +11534,7 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "7334cea3c056"
+    "mark": "0da20206a423"
    }
   },
   "vic-hcc-vcat-ruling-60": {
@@ -11627,7 +11627,7 @@
    },
    "compared": {
     "on": "2026-12-30",
-    "mark": "abac0a6ee07d"
+    "mark": "1e4a2caae479"
    }
   }
  },
