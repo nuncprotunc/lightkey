@@ -4503,20 +4503,20 @@
    "who": "you",
    "force": "should",
    "period": "6 years",
-   "starts": "From the order, as Legal Aid NSW puts it.",
+   "starts": "From the date of the order, as Legal Aid NSW puts it. No section was found that sets the 6 years or says what it runs from, so the statutory basis is unresolved.",
    "moves": null,
    "if_late": null,
    "review": "n/a: a step in a case, not a decision",
    "law": "nsw-cat-act-2013",
    "section": "78",
    "basis": "regulator",
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 9,
      "says": [
-      "Legal Aid NSW says you have 6 years to register it"
+      "Legal Aid NSW says you have 6 years from the date of the order to register it"
      ]
     }
    ],
@@ -4530,12 +4530,9 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "ccb65e7d4df3"
+    "mark": "6b77447489ce"
    },
-   "runs_from": "decision",
-   "start_unstated": {
-    "pathways/someone-owes-you-money/index.html": "Unresolved: Legal Aid NSW gives the 6 years, and the page says so. No section was found that sets the time or says what it runs from."
-   }
+   "runs_from": "decision"
   },
   "qld-debt-limitation": {
    "place": "qld",
@@ -4795,31 +4792,29 @@
    "who": "you",
    "force": "can",
    "period": "6 years",
-   "starts": "From the money order.",
+   "starts": "Leave is needed if it is more than 6 years since the money order was made (r 799(2)(a)). Without leave, enforcement can start within 6 years after the day the money order was made (r 799(1)).",
    "moves": "Yes: with the court's leave.",
    "if_late": "You need the court's leave to start enforcement.",
    "review": "n/a: a step in a case, not a decision",
    "law": "qld-ucpr-1999",
    "section": "799",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 9,
      "says": [
-      "After 6 years you need the court's permission"
+      "If more than 6 years have passed since the money order was made, you need the court’s permission"
      ]
     }
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "503093468f29"
+    "mark": "a78ecc821467"
    },
    "runs_from": "decision",
-   "start_unstated": {
-    "pathways/someone-owes-you-money/index.html": "Assumed: counted from the judgment or order that the step is about (r 799)."
-   }
+   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 13 September 2024, and an outside reviewer confirmed them the same day."
   },
   "wa-home-building-range": {
    "place": "wa",
@@ -5024,32 +5019,30 @@
    "who": "you",
    "force": "must",
    "period": "12 years, with permission after 6 years",
-   "starts": "From the judgment.",
+   "starts": "Since the judgment took effect. No enforcement order can be made if 12 years have elapsed since then (s 12). Leave is needed if 6 years have elapsed since then (s 13(1)(a)).",
    "moves": "After 6 years, only with the court's leave (s 13(1)(a)). Nothing read extends the 12 years.",
    "if_late": "The judgment can no longer be enforced under the Act (s 12).",
    "review": "n/a: a step in a case, not a decision",
    "law": "wa-cjea-2004",
    "section": "12, 13(1)(a)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 9,
      "says": [
-      "You have 12 years to enforce a judgment",
-      "After 6 years you need the court's permission"
+      "Once 12 years have passed since the judgment took effect, you cannot enforce it",
+      "Once 6 years have passed, you need the court’s permission"
      ]
     }
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "96c2d568b5f8"
+    "mark": "8c57c6cb316d"
    },
    "runs_from": "decision",
-   "start_unstated": {
-    "pathways/someone-owes-you-money/index.html": "Assumed: counted from the judgment or order that the step is about (ss 12, 13(1)(a))."
-   }
+   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 1 July 2022, and an outside reviewer confirmed them the same day."
   },
   "sa-debt-limitation": {
    "place": "sa",
@@ -5427,31 +5420,29 @@
    "who": "you",
    "force": "can",
    "period": "6 years",
-   "starts": "From the judgment.",
+   "starts": "From the judgment: the rule speaks of a judgment that is more than 6 years old (r 121).",
    "moves": "Yes: with the court's leave.",
    "if_late": "You need the court's leave to enforce it.",
    "review": "n/a: a step in a case, not a decision",
    "law": "tas-mc-rules-1998",
    "section": "121",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 9,
      "says": [
-      "After 6 years you need the court's permission"
+      "If more than 6 years have passed since the judgment, you need the court’s permission"
      ]
     }
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "e7691cf4e92d"
+    "mark": "8201902b8501"
    },
    "runs_from": "decision",
-   "start_unstated": {
-    "pathways/someone-owes-you-money/index.html": "Assumed: counted from the judgment or order that the step is about (r 121)."
-   }
+   "note": "The words on what the time runs from were read again on 29 December 2026 in a copy dated 12 March 2014, and an outside reviewer confirmed them the same day."
   },
   "act-debt-limitation": {
    "place": "act",
@@ -5670,8 +5661,8 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "b39a08a00bdd"
+    "on": "2026-12-29",
+    "mark": "b61105bae8d6"
    }
   },
   "act-enforce-leave": {
@@ -5681,31 +5672,28 @@
    "who": "you",
    "force": "can",
    "period": "6 years",
-   "starts": "From the order.",
+   "starts": "From when the order was made (r 2012(1)(a)). An outside reviewer confirmed the words in republication 71, in force from 2 July 2025. The current republication could not be opened on 29 December 2026.",
    "moves": "Yes: with the court's leave.",
    "if_late": "You need the court's leave to start enforcement.",
    "review": "n/a: a step in a case, not a decision",
    "law": "act-cpr-2006",
    "section": "2012(1)(a)",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 9,
      "says": [
-      "After 6 years you need the court's permission"
+      "If more than 6 years have passed since the order was made, you need the court’s permission"
      ]
     }
    ],
    "compared": {
     "on": "2026-12-29",
-    "mark": "ecfbb0bfaf1c"
+    "mark": "87ce1f549374"
    },
-   "runs_from": "decision",
-   "start_unstated": {
-    "pathways/someone-owes-you-money/index.html": "Assumed: counted from the judgment or order that the step is about (r 2012(1)(a))."
-   }
+   "runs_from": "decision"
   },
   "nt-debt-limitation": {
    "place": "nt",
@@ -5912,7 +5900,7 @@
      "step": 3,
      "says": [
       "Ask the agency in writing within 30 days after you are given notice of the decision",
-      "If the decision gave you access to some documents, you may have longer: until 15 days after the access was given, or was meant to be given"
+      "For some decisions that give access to documents, you have until 15 days after the access was given, or the agency said it was given, if that is later"
      ]
     },
     {
@@ -5934,7 +5922,7 @@
      "place": "all",
      "page": "pathways/challenging-an-foi-decision/index.html",
      "says": [
-      "If the decision gave you access to some documents, you may have longer than 30 days"
+      "For some decisions that give access to documents, you may have longer than 30 days"
      ]
     }
    ],
@@ -5943,7 +5931,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "d64fae4877b0"
+    "mark": "10eab68ac8d3"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -5978,7 +5966,7 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-29",
-    "mark": "c52f9326d3ef"
+    "mark": "53d0cdcc3379"
    },
    "runs_from": "request",
    "start_unstated": {
@@ -12625,7 +12613,7 @@
    "act": {
     "law": "Legislation Act 2001 (ACT)",
     "section": "151, 151A",
-    "first_day": null,
+    "first_day": "excluded",
     "last_day": "moves",
     "skips": [
      "sat",
@@ -12634,9 +12622,9 @@
     ],
     "read": "guidance",
     "on": "2026-12-29",
-    "version": "The ACT Parliamentary Counsel's Office guide Reading Legislation, version 2022-1, page 30. The Act's own words were not read: the register and AustLII both refused.",
-    "words": "The guide says a period beginning from or after a day, act or event does not include that day, and one beginning at, on or with it does. A last day that is not a working day moves to the next working day (s 151A). A working day is usually a day that is not a Saturday, a Sunday or a public holiday. Section 151 covers only periods of at least 1 day.",
-    "open": "The guide also says that for something to be done within a period after a stated day, act or event, the period includes the stated day. Does that make the day of the event day 1, or only let the thing be done on that day? Until s 151 is read, no last day is worked out for the ACT."
+    "version": "The ACT Parliamentary Counsel's Office guide Reading Legislation, version 2022-1, page 30, read here. An outside reviewer reports reading the Act itself in republication 126, in force from 23 February 2026, pages 132 to 134. Republication 127, in force from 23 November 2026, has not been read by anyone working on this register: the ACT register and AustLII both refused.",
+    "words": "The guide says a period beginning from or after a day, act or event does not include that day, and one beginning at, on or with it does. A last day that is not a working day moves to the next working day (s 151A). A working day is usually a day that is not a Saturday, a Sunday or a public holiday. Section 151 covers only periods of at least 1 day. The guide also says a thing to be done within a period after an event may be done on the day of the event. The reviewer reports that s 151(3) says the same, and that this does not make the day of the event day 1.",
+    "open": "Did republication 127 change s 151 or s 151A? Until it is read, the ACT rule rests on the guide and on a reading of the earlier republication."
    }
   },
   "others": {
@@ -12680,8 +12668,8 @@
     "applies": "Tasmania's 2-day appeal to the Supreme Court about consent to a termination of pregnancy (TASCAT Act s 137(3))",
     "read": "not_read",
     "on": "2026-12-29",
-    "version": "The Supreme Court Rules 2000 (Tas) have not been read.",
-    "open": "Do the Supreme Court Rules count the 2 days in their own way, or does s 29(6) of the Acts Interpretation Act 1931 apply, so that a Sunday or holiday is not counted?"
+    "version": "The Supreme Court Rules 2000 (Tas) were not read here. An outside reviewer reports rr 50 and 51: a period shorter than 6 days leaves out Saturdays, Sundays and court holidays, and a period that ends on one of those days moves to the next day that is not one.",
+    "open": "Section 137(3) of the TASCAT Act sets the 2 days 'despite subsection (1)', and subsection (1) is what brings in the court's rules. Do the court's rules on counting still apply to the 2 days, does s 29(6) of the Acts Interpretation Act 1931 apply, or neither? Until that is settled, no last day is worked out for this appeal, and the page gives only the Act's words."
    }
   }
  }

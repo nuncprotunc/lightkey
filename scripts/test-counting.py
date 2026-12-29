@@ -80,12 +80,13 @@ same("Tasmania, the same 21 days when the step is filing at an office closed on 
      last_day(D(2026,11,21),21,tas,closed={D(2026,12,12)},filing=True), D(2026,12,14))
 same("Tasmania, 21 days that end on Sunday 13 December 2026: Monday 14 December",
      last_day(D(2026,11,22),21,tas), D(2026,12,14))
-# 5a. Tasmania: in a time of 6 days or less, a Sunday or holiday is not counted at all (s 29(6))
-same("Tasmania, 5 days from Thursday 10 December 2026: Sunday is not counted, so the last day is Wednesday 16 December, not Tuesday",
+# 5a. Tasmania: in a time of 6 days or less, a Sunday or holiday is not counted at all (s 29(6)). These test the interpretation Act
+# alone. They do not work out the 2-day appeal in TASCAT Act s 137(3): whether the court's rules or s 29(6) govern it is not settled.
+same("Tasmania, under the interpretation Act alone, 5 days from Thursday 10 December 2026: Sunday is not counted, so the last day is Wednesday 16 December, not Tuesday",
      last_day(D(2026,12,10),5,tas), D(2026,12,16))
-same("Tasmania, 2 days from Saturday 12 December 2026: Sunday is not counted, so the last day is Tuesday 15 December, not Monday",
+same("Tasmania, under the interpretation Act alone, 2 days from Saturday 12 December 2026: Sunday is not counted, so the last day is Tuesday 15 December, not Monday",
      last_day(D(2026,12,12),2,tas), D(2026,12,15))
-same("Tasmania, 2 days from Friday 11 December 2026: Saturday is counted and Sunday is not, so the last day is Monday 14 December",
+same("Tasmania, under the interpretation Act alone, 2 days from Friday 11 December 2026: Saturday is counted and Sunday is not, so the last day is Monday 14 December",
      last_day(D(2026,12,11),2,tas), D(2026,12,14))
 same("Tasmania, 7 days is not a short period: from Thursday 10 December 2026 the last day is Thursday 17 December",
      last_day(D(2026,12,10),7,tas), D(2026,12,17))
@@ -95,6 +96,9 @@ same("Victoria, notice given Friday 4 December 2026, 28 days: day 28 is New Year
      last_day(D(2026,12,4),28,vic,holidays={D(2027,1,1)}), D(2027,1,4))
 same("Victoria, notice given Monday 7 December 2026, 28 days: the last day is Monday 4 January 2027 and does not move",
      last_day(D(2026,12,7),28,vic,holidays={D(2027,1,1)}), D(2027,1,4))
+# 5c. The ACT, from the drafting office's guide and a reviewer's reading of an earlier republication, not from the current Act
+same("ACT, by the guide: notice given Friday 4 December 2026, 28 days: day 28 is New Year's Day, so the last day is Monday 4 January 2027",
+     last_day(D(2026,12,4),28,PLACE['act'],holidays={D(2027,1,1)}), D(2027,1,4))
 # 6. A rule of court that displaces the interpretation Act
 ucpr=OTHER['nsw-ucpr-2005']
 if ucpr.get('read')!='not_read' and '5 days or less' in ucpr.get('words',''):

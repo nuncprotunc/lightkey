@@ -214,13 +214,13 @@ def named_not_there(rules,reg): rules['wa-guardianship-refer-7']['start_unstated
 caught("A reason says the line names what sets the time off, and quotes words that are not in the line", named_not_there, "they must be in the line")
 def summary_loses_step(rules,reg): reword(rules,'nt-foi-internal-30','Ask within 30 days after you are given notice of the decision','Ask within 30 days')
 caught("A step that the summary points to loses its start", summary_loses_step, "which does not give the start for this rule")
-def fed_alt_gone(rules,reg): on_page(FOI,' If the decision gave you access to some documents, you may have longer: until 15 days after the access was given, or was meant to be given.',''); remark(rules)
+def fed_alt_gone(rules,reg): on_page(FOI,' For some decisions that give access to documents, you have until 15 days after the access was given, or the agency said it was given, if that is later.',''); remark(rules)
 caught("The federal 15-day alternative is taken off the page while the register still records it as said there", fed_alt_gone, "does not say")
 
 def guessed(rules,reg): reg['counting']['others']['tas-rti-2009'].update(words='A working day is any day that is not a Saturday or a Sunday.')
 caught("Tasmania's working day is filled in from the other states, though no definition was read", guessed, "the law was not read, and the entry still gives a counting rule")
-def act_guessed(rules,reg): reg['counting']['places']['act'].pop('open')
-caught("The ACT's open question about day 1 is deleted while the first day is still blank", act_guessed, "must carry the question in 'open'")
+def act_guessed(rules,reg): e=reg['counting']['places']['act']; e['first_day']=None; e.pop('open')
+caught("A place recorded from guidance has its first day left blank with no open question", act_guessed, "must carry the question in 'open'")
 def no_table(rules,reg): del reg['counting']
 caught("The record of how each place counts days is deleted", no_table, "has no 'counting'")
 fine("Every line that says 'after you are given notice of the decision' is reworded to 'after you are notified of the decision'",
