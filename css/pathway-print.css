@@ -587,7 +587,7 @@
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-cth:checked) { --lk-k-wide: 1.319; --lk-k-narrow: 1.411; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-cth:checked) body { page: lk-rv-cth; }
 @page lk-rv-cth { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Federal government"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) { --lk-k-wide: 1.319; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */
+:root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) { --lk-k-wide: 1.307; --lk-k-narrow: 1.391; } /* two sheets landscape, two sheets portrait, prints portrait */
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-vic:checked) body { page: lk-rv-vic; }
 @page lk-rv-vic { size: portrait; @top-left { content: "LightKey · Challenging an FOI Decision · Victoria"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.rv.jx:not(.pc):not(.mo)):has(#jx-nsw:checked) { --lk-k-wide: 1.347; --lk-k-narrow: 1.403; } /* two sheets landscape, two sheets portrait, prints portrait */

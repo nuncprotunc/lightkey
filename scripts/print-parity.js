@@ -14,6 +14,8 @@
    agency's conditions for adding time. All nine sheets had also lost the time limits for a review.
    A second review the same day found that it added all the kinds of case together. A third got an
    instruction past every check by hiding it, so it reads the screen as well.
+   With --pdf, a sheet that has no PDF fails, and so does a PDF that gives a time or money limit the sheet does not
+   (or the other way round): a PDF built before the page changed still says the old thing.
    It needs Playwright, like build-print.js. GitHub runs it on every pull request, on the page and its print
    form. The finished PDFs are made from the same form, and are read with --pdf before a release. */
 'use strict';
@@ -22,7 +24,7 @@ let chromium;
 try { ({ chromium } = require('playwright')); } catch (e) {                  // installed for the whole computer
   ({ chromium } = require(path.join(require('child_process').execSync('npm root -g').toString().trim(), 'playwright')));
 }
-const root = path.join(__dirname, '..');
+const root = process.env.LK_ROOT || path.join(__dirname, '..');     // LK_ROOT: a copy to test against (scripts/test-print-parity.js)
 const origin = 'https://lightkey.org';          // served from this folder, nothing is fetched
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json' };
 const STATES = ['vic', 'nsw', 'qld', 'wa', 'sa', 'tas', 'act', 'nt'], ALL = ['cth', ...STATES];
@@ -48,7 +50,13 @@ const visible = () => {
   return out.join('');
 };
 (async () => {
-  const rules = JSON.parse(fs.readFileSync(path.join(root, 'rules.json'), 'utf8')).rules;
+  let rules;
+  try { rules = JSON.parse(fs.readFileSync(path.join(root, 'rules.json'), 'utf8')).rules; if (!rules || !Object.keys(rules).length) throw new Error('it holds no rules'); }
+  catch (e) { console.log(`rules.json cannot be read: ${e.message}\nNothing was checked.`); process.exit(1); }
+  if (process.argv.includes('--pdf')) try { require('child_process').execFileSync('pdftotext', ['-v'], { stdio: 'ignore' }); }
+    catch (e) { console.log('pdftotext is not installed, so no PDF can be read.\nNothing was checked.'); process.exit(1); }
+  const limitsIn = t => new Set((t.replace(/\u00ad/g, '').match(/\$\d[\d,]*(?:\.\d+)?|\b\d+\s+(?:business\s+|working\s+|calendar\s+)?(?:days?|weeks?|months?|years?)\b/gi) || []).map(x => x.replace(/\s+/g, ' ').replace(/,$/, '').toLowerCase()));
+  const odd = [];
   const args = process.argv.slice(2), pdf = args.includes('--pdf'), want = args.find(a => !a.startsWith('--')) || '';
   const squash = t => norm(t).replace(/[\s\u2010-\u2015-]/g, '');     // a PDF breaks lines and words where it likes
   const browser = await chromium.launch();
@@ -78,7 +86,16 @@ const visible = () => {
     for (const c of choices) {
       const views = await look(p, c); sheets++;
       const file = path.join(root, 'print', guide, `${c.place}${c.topic ? '-' + c.topic : ''}.pdf`);
-      if (pdf && fs.existsSync(file)) { files.add(file); views['NOT IN THE PDF'] = squash(require('child_process').execFileSync('pdftotext', ['-raw', file, '-'], { maxBuffer: 1 << 26 }).toString()); }
+      if (pdf) {
+        if (!fs.existsSync(file)) odd.push(`NO PDF | ${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''} | ${path.relative(root, file)} is missing, so nobody checked it`);
+        else {
+          files.add(file); const raw = require('child_process').execFileSync('pdftotext', ['-raw', file, '-'], { maxBuffer: 1 << 26 }).toString();
+          views['NOT IN THE PDF'] = squash(raw);
+          await p.emulateMedia({ media: 'print' }); const sheet = limitsIn(await p.evaluate(visible)), paper = limitsIn(raw);
+          for (const x of paper) if (!sheet.has(x)) odd.push(`ONLY IN THE PDF | ${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''} | the PDF gives ${x}, and the page's print form does not. Rebuild the PDF`);
+          for (const x of sheet) if (!paper.has(x)) odd.push(`MISSING FROM THE PDF | ${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''} | the page's print form gives ${x}, and the PDF does not. Rebuild the PDF`);
+        }
+      }
       for (const [id, r] of Object.entries(rules)) for (const u of r.used || []) {
         const at = u.place || r.place;
         // Words for everyone must be on every place's sheet. With no step they are notes on past versions,
@@ -94,7 +111,7 @@ const visible = () => {
     }
     await p.close();
   }
-  const lost = [...seen].filter(([, ok]) => !ok).map(([k]) => k);
+  const lost = [...seen].filter(([, ok]) => !ok).map(([k]) => k).concat(odd);
   // It hides one line on purpose, with a style that no other check reads, to show that it would notice
   const p = await ctx.newPage(), line = "you can't ask qcat to reopen the same decision", qld = { pick: ['#st-qld', '#c-guardianship'] };
   await p.goto(`${origin}/pathways/going-to-a-tribunal/`);

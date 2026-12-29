@@ -25,18 +25,25 @@ What the check ties together, and what it cannot:
   - words that the page hides are not on the page: the hidden attribute, display:none in the tag, or
     aria-hidden, which hides them only from someone using a screen reader.
     print-parity.js opens the page in a browser and does the same for words hidden in any other way;
-  - what starts the clock. A rule with 'runs_from' says whether the law counts from being told ('notice'), from the
-    decision itself, or from its publication. The page may leave the start out. It may not count a limit from the
-    decision when the law counts it from notice, or the other way round. Every appeal, review or complaint on the
-    pages in 'runs_from_on' must have it;
+  - what starts the clock. Every time limit says in 'runs_from' what the law counts from: the decision being made, the date
+    on the notice, notice being given, notice being received, the reasons, and so on. The check reads the words after each
+    number on the page and fails if they count from a different event. 'Given' and 'received' do not stand in for each
+    other. A page that gives only the number must be named in 'start_unstated', so a number alone never passes unnoticed;
+  - a limit that replaces another for some people ('instead_of': 30 days for someone objecting, not 60) stands beside every
+    statement of the main limit, so a summary cannot drop it;
+  - words about more time do not turn a choice into a certainty, or offer time the register says there is none of;
+  - a limit inside a rule's words is one that rule records: 'OAIC review: 90 days' cannot hide as a note on the 60-day rule;
+  - every page that gives a limit is in 'covers', or in 'not_covered' with its reason. A limit in hours needs a rule too;
+  - a law that changed after a rule was read: the law watch's record is read, and the rules that cite that law are listed as
+    SUSPENDED and stop counting as verified (see law_changes). If that record cannot be read, the check fails;
   - every step a reader takes (an appeal, a review, a reply) has an answer to each question that reviews keep
     asking ('questions'): does it close another option, does it pause the decision, what comes after filing
     and so on. Each answer is on the page in the words it names, or says why it is not. A question nobody
     has answered yet says so in 'open'. It cannot sit in a note;
   - a remark such as 'often 28 days' is kind 'remark', force 'indicative'. It is not a rule, it carries no
     law, and it is never a deadline.
-  It cannot tell whether who, must or can, starts, moves, if_late or review are right. 'runs_from' ties one part
-  of 'starts' to the page, not to the law. The mark shows only that they have not changed since someone last
+  It cannot tell whether who, must or can, starts, moves, if_late or review are right. 'runs_from' ties the start
+  to the page, not to the law: a start read wrongly in the Act, on a page that agrees with the register, passes. The mark shows only that they have not changed since someone last
   compared them with the page.
   Whether they are right rests on a person reading the section, and on the 'checked' date. REVIEW.md has
   the questions to ask.
@@ -53,19 +60,24 @@ MENTION = re.compile(r"\$\d[\d,]*|\b\d+\s+(?:business |working |calendar )?(?:da
 NEED = ['who','force','period','starts','moves','if_late','review','law','section','basis','checked']
 PLACES = {'cth','vic','nsw','qld','wa','sa','tas','act','nt','all'}
 STATUS_FIELDS = ['starts','moves','if_late','review','section']
-def status(r, f):
+CHANGED={}      # rule -> the laws that changed after it was read; filled by main() and by check()
+def status(r, f, rid=None):
     """How firmly one field of a rule is established. Five states:
     verified          read in the law itself (an Act, rules, a registered code, a proclamation or a published decision)
     provision_silent  the provision read gives no answer; whether another law does is recorded in 'other_law'
     guidance_only     rests on a regulator's page or a secondary source
     unresolved        blank, with its question in 'open'
-    not_applicable    the field has no meaning for this rule ('n/a: why')"""
+    not_applicable    the field has no meaning for this rule ('n/a: why')
+    law_changed       it was verified or rested on guidance, and a law the rule cites has changed since it was read.
+                      Nothing is verified again until someone reads the new version (see law_changes)"""
     v = r.get(f)
     if v in (None, ''): return 'unresolved'
     if str(v).startswith('n/a'): return 'not_applicable'
     if str(v).startswith('Silent:'): return 'provision_silent'
+    if rid in CHANGED: return 'law_changed'
     return 'verified' if (r.get('field_basis') or {}).get(f, r.get('basis')) == 'act' else 'guidance_only'
 KINDS = {'time limit','money limit','fee','gate','no step','remark'}
+SOON = re.compile(r"\bwithin \d+ (?:hours?|minutes?)\b", re.I)     # a limit in hours: also needs a rule
 LINE = {'p','li','div','dt','dd','h1','h2','h3','h4','h5','h6','summary','details','td','th','tr','table','ul','ol','dl','section','article','aside','header','footer','main','nav','figure','figcaption','blockquote','label','legend','fieldset'}   # where one line of a page ends and the next begins
 FORCES = {'must','should','can','n/a','indicative'}
 BASES = {'act','regulator','secondary'}
@@ -91,19 +103,77 @@ def limits(v):
     if isinstance(v,list): return {x for w in v for x in limits(w)}
     return {one(m.group(0)) for m in KNOWN.finditer(SPELT.sub(lambda m:WORDS[m[1].lower()],v))} if isinstance(v,str) else set()
 
-RUNS = {'notice','decision','published','either','other'}   # what starts a time limit. 'either': the law gives two starts. 'other': the note in 'starts' says what
-BY_DECISION = re.compile(r"\s*(?:of|after|from)(?:\s+[\w']+){0,6}?\s+(?:decision|determination|order|outcome|result|refusal)\b", re.I)
-BEING_TOLD = re.compile(r"\b(?:notice|notif\w+|told|given|get|getting|receiv\w+|sent)\b", re.I)
-def wrong_start(runs, phrase):
-    """The first limit in a phrase that the page counts from the wrong event: 'within 60 days of the decision' when the
-    law counts from notice of it. Reads the words after the number, as far as the next comma or full stop."""
-    p=norm(phrase)
-    for m in MENTION.finditer(p):
-        after=re.split(r'[.,;:(]',p[m.end():])[0]; told=bool(BEING_TOLD.search(after))
-        if runs=='notice' and BY_DECISION.match(after) and not told: return f"'{m.group(0)}{after}' counts from the decision, and the law counts from notice of it"
-        if runs in ('decision','published') and told: return f"'{m.group(0)}{after}' counts from being told, and the law does not"
+# What starts a time limit, in the law's own terms. A rule can name more than one.
+RUNS = {'decision':'the day the decision or order is made', 'dated':'the date written on the notice', 'given':'when notice is given, or the person is told',
+        'received':'when the person receives it', 'notice':'being told or informed, where the law says neither given nor received', 'reasons':'when the reasons are given or received',
+        'published':'when it is published', 'request':'when an application, request, complaint or filing is made or received', 'aware':'when the person finds out',
+        'event':'something else, which the rule names in starts'}
+# What a line on a page can say starts it. The first that fits wins, so the more exact events come first.
+SAYS_START = [
+ ('dated',    r"\bdate on\b|\bdated\b|\bdate of (?:[\w']+ ){0,3}(?:notice|letter)\b"),
+ ('published',r"\bpublish\w*"),
+ ('reasons',  r"\breasons\b|\bthat statement\b"),
+ ('aware',    r"\bfind(?:ing)? out\b|\bfound out\b|\baware\b"),
+ ('given',    r"\bserved?\b|\bserving\b"),
+ ('request',  r"\b(?:applications?|requests?|complaints?|claims?)\b[^,.]*\b(?:made|received|valid|accepted|lodged|filed|gets?|arrives?)\b|\b(?:gets?|getting|receiv\w+)\b[^,.]*\b(?:application|request|complaint|claim)\b"
+              r"|\b(?:appl(?:y|ied)|filing|filed|lodg\w+|asked)\b|\b(?:is|being) accepted\b|\b(?:day|date) of (?:the|your) (?:request|application|complaint)\b"),
+ ('received', r"\b(?:receiv\w+|receipt|gets?|getting|got|have both)\b"),
+ ('given',    r"\b(?:given|gives?|giving|told|tells?|notif\w+|sent|sends?)\b"),
+ ('notice',   r"\bnotice\b"),
+ ('decision', r"\b(?:decision|decides?|decided|determination|orders?|outcome|result|refusal|judgment)\b"),
+]
+# Which words a page may use for each start. 'given' and 'received' are different days when a letter is posted, so neither
+# stands in for the other. A notice named without a verb ('from that notice') fits both. Reasons can be given or received.
+FITS = {'given':{'given','notice'}, 'received':{'received','notice'}, 'notice':{'given','received','notice'}, 'reasons':{'reasons','given','received'}}
+AFTER = re.compile(r"\s*(?:of\b|(?:(?:to|for)\s+(?:[\w']+\s+){1,6}?)?(?:after|from|since|once|when)\b|starts? (?:when|from|on|after)\b)(.*)", re.I)
+BEFORE = re.compile(r"\b(?:once|after|when)\b\s+([^,]{6,}),[^,]*$", re.I)
+def page_start(phrase, m):
+    """What the words round one limit say starts it: one of SAYS_START, 'event' for anything else, or None when they
+    do not say. Reads from the number to the end of its clause, and a clause in front such as 'Once you have permission,'."""
+    after=re.split(r"[.;:(?!]|, (?:or|and|but|not|if)\b", phrase[m.end():])[0]
+    said=AFTER.match(after)
+    if not said:
+        said=BEFORE.search(re.split(r"[.;:(?!]", phrase[:m.start()])[-1])
+        if not said: return None
+    for name,rx in SAYS_START:
+        if re.search(rx, said.group(1), re.I): return name
+    return 'event'
+def runs(r, u=None):
+    v=(u or {}).get('runs_from') or r.get('runs_from') or []
+    return [v] if isinstance(v,str) else list(v)
+def start_findings(rid, r):
+    """A limit counted from the wrong event, a start that the register has not got, and a page that gives a number
+    with no start when nothing records that it does."""
+    out=[]; stated={}
+    if r.get('kind')!='time limit' or not r.get('used'): return out
+    none=str(r.get('starts') or 'n/a').startswith('n/a')
+    for x in runs(r):
+        if x not in RUNS: out.append(f"{rid}: runs_from '{x}' is not one of {sorted(RUNS)}")
+    if none and r.get('runs_from'): out.append(f"{rid}: 'starts' says there is no start, and runs_from gives one")
+    if not none and not r.get('runs_from'): out.append(f"{rid}: say in 'runs_from' what starts this time limit ({', '.join(sorted(RUNS))})")
+    for u in r['used']:
+        stated.setdefault(u['page'],False)
+        for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
+            p=norm(phrase)
+            for m in MENTION.finditer(p):
+                if m.group(0).startswith('$'): continue
+                c=page_start(p,m)
+                if not c: continue
+                stated[u['page']]=True; want=runs(r,u)
+                if none: out.append(f"{rid}: {u['page']} counts '{m.group(0)}' from something ({c}), and the register records no start")
+                elif want and not any(c in FITS.get(w,{w}) for w in want):
+                    out.append(f"{rid}: the wrong start on {u['page']}: '{p[max(0,m.start()-25):m.end()+60].strip()}' counts from {c} ({RUNS.get(c,c)}), and the law counts from {' or '.join(want)}")
+    quiet=r.get('start_unstated') or {}
+    for pg,said in stated.items():
+        if none: continue
+        if not said and not quiet.get(pg): out.append(f"{rid}: {pg} gives this limit as a number with no start. Put the start on the page, or record in 'start_unstated' that the page does not give it, and why")
+        if said and pg in quiet: out.append(f"{rid}: 'start_unstated' says {pg} gives no start, but it does")
+    for pg in quiet:
+        if pg not in stated: out.append(f"{rid}: 'start_unstated' names {pg}, which does not use this rule")
+    return out
 
 MARKED = ['place','kind','what','who','force','period','starts','moves','if_late','review','law','section','exceptions','note','other_law','open','left_out']
+MARKED_IF_SET = ['runs_from','start_unstated','instead_of']
 def around(r):
     """The whole of every line on a page that holds words this rule relies on. The words can stay as they are
     while the line around them turns into its opposite."""
@@ -118,6 +188,7 @@ def around(r):
 def mark(r, reg):
     """A short fingerprint of everything a rule says about the law, its answers, and the lines it relies on."""
     x={f:r.get(f) for f in MARKED}; x['used']=r.get('used'); x['lines']=around(r)
+    x.update({f:r[f] for f in MARKED_IF_SET if r.get(f) is not None})
     x['step_type']=r.get('step_type'); x['answers']={q:answer(r,q,reg) for q in asks(r,reg)}
     return hashlib.sha256(json.dumps(x,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:12]
 
@@ -144,6 +215,79 @@ def kept_back(rid, rules):
         for other in rules:
             if other!=rid and re.search(r'(?<![\w-])'+re.escape(other)+r'(?![\w-])',t): named|=limits(rules[other].get('period'))
         out|=limits(t)-shown-named
+    return out
+
+def whole(m, text):
+    """A limit as it stands on the page, with the cents of an amount: $96.30, not $96."""
+    return re.match(r"\$\d[\d,]*(?:\.\d+)?", text[m.start():]).group(0).rstrip(',') if m.group(0).startswith('$') else m.group(0)
+def known(r):
+    """Every limit a rule records: its period, and those in its background."""
+    return frozenset(limits([r.get('period')]+[r.get(f) for f in BACKGROUND]+list(r.get('left_out') or {})))
+
+MORE_TIME = re.compile(r"more time|extra time|\bextend\w*|\blate\b|\blonger\b", re.I)
+SURE = re.compile(r"\b(?:will|must|always|automatically|has to|have to)\b[^.;]*?\b(?:allow|give|get|accept|extend|have)\w*\b[^.;]*?(?:more time|extra time|\blate\b|\blonger\b|extension)|\byou (?:get|have) (?:more|extra) time\b", re.I)
+ALLOWS = re.compile(r"\b(?:can|may)\b(?! only)(?:\s+\w+){0,2}?\s+(?:allow|give|accept|extend)\w*\b[^.;]*?(?:more time|extra time|\blate\b|\blonger\b)", re.I)
+def more_time_findings(rid, r):
+    """A choice written as a certainty, or more time offered where the law gives none."""
+    out=[]; moves=str(r.get('moves') or '')
+    for u in r.get('used') or []:
+        for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
+            if not MORE_TIME.search(phrase): continue
+            if SURE.search(phrase) and not moves.startswith('Automatic'):
+                out.append(f"{rid}: {u['page']} makes more time sound certain ('{norm(phrase)[:90]}'), and the register does not say it is automatic: {moves[:70] or 'nothing recorded'}")
+            if ALLOWS.search(phrase) and re.match(r"No\b", moves):
+                out.append(f"{rid}: {u['page']} offers more time ('{norm(phrase)[:90]}'), and the register says there is none: {moves[:70]}")
+    return out
+
+def instead_findings(rid, r, rules):
+    """A limit that replaces another one for some people (someone objecting to a release has 30 days, not 60) must stand
+    beside every statement of the main limit: in the same line of the page or one of the next two. A summary that gives
+    only the main limit sends those people away with the wrong number. A use can say why it stands 'alone'."""
+    out=[]; main=rules.get(r.get('instead_of'))
+    if not r.get('instead_of'): return out
+    if not main: return [f"{rid}: instead_of names '{r['instead_of']}', which is not in the register"]
+    mine={}
+    for u in r.get('used') or []:
+        for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
+            if limits(phrase) & limits(r.get('period')): mine.setdefault((u['page'],u.get('place',r['place'])),[]).append(norm(phrase))
+    for u in main.get('used') or []:
+        at=(u['page'],u.get('place',main['place'])); lines=page_lines(u['page']).get((at[1],None),[])
+        for phrase in u.get('says',[])+u.get('card',[]):
+            if not limits(phrase) & limits(main.get('period')): continue
+            for i,l in enumerate(lines):
+                if norm(phrase) not in l: continue
+                near=' | '.join(lines[i:i+3])
+                if not any(x in near for x in mine.get(at,[])) and not (u.get('alone') or {}).get(rid):
+                    out.append(f"{rid}: {u['page']} ({at[1]}) gives {main.get('period')} ('{norm(phrase)[:70]}') without the {r.get('period')} that some people have instead. Put it in the same line, or say why in that use's 'alone'")
+    return out
+
+_watch=None
+def law_changes(reg, status=None, conf=None):
+    """Rules whose law has a newer version than the one that was read: {rule: [(law, since)]}. The law watch reads the
+    registers every day and writes law-status.json. A rule is suspect once any law it cites has a version that began
+    after its 'checked' day, until someone reads the rule again or records in currency.json ('reviews') that the new
+    version does not touch its page. Only rules that cite that law are touched."""
+    global _watch
+    if _watch is None:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('law_watch',ROOT/'scripts'/'law-watch.py'); _watch=importlib.util.module_from_spec(spec); spec.loader.exec_module(_watch)
+    if status is None: status=json.loads((ROOT/'law-status.json').read_text(encoding='utf-8'))
+    if conf is None: conf=json.loads((ROOT/'currency.json').read_text(encoding='utf-8'))
+    laws=reg['laws']; out={}
+    short={k:re.sub(r"\s*\((?:Cth|Vic|NSW|Qld|WA|SA|Tas|ACT|NT)\)$",'',l['title']) for k,l in laws.items()}
+    reviewed={(x['page'],x['law'],x['since']) for x in conf.get('reviews',[])}
+    for rid,r in reg['rules'].items():
+        if r.get('kind')=='remark' or not r.get('law') or r['law'] not in laws: continue
+        sec=str(r.get('section') or '')      # two places can have an Act of the same name, so a bare title counts only for the rule's own place
+        cites={r['law']}|{k for k,t in short.items() if t in sec and (laws[k]['title'] in sec or k.split('-')[0]==r.get('place'))}
+        for k in sorted(cites):
+            key=_watch.law_key(laws[k]['url'])[0]; key=(conf.get('aliases') or {}).get(key,key)
+            rec=(status.get('laws') or {}).get(key) or {}
+            since=rec.get('since')
+            if not since or since<=str(r.get('checked') or ''): continue
+            pages={u['page'] for u in r.get('used') or []}
+            if pages and all((pg,key,since) in reviewed for pg in pages): continue
+            out.setdefault(rid,[]).append((k,since))
     return out
 
 class Page(HTMLParser):
@@ -188,11 +332,17 @@ def page(path):
 def page_lines(path):
     page(path); return _lines[path]
 
-def check(reg, today=None):
+def check(reg, today=None, status=None, conf=None):
     """Returns the findings. 'bad' is the list that fails the check."""
     today = today or datetime.date.today()
     rules, laws = reg['rules'], reg['laws']
     bad=[]; gaps={}; key={}; notact=[]; due=[]; said={}; offpage=[]
+    for need in ('covers','questions','questions_for'):
+        if need not in reg: return dict(bad=[f"rules.json has no '{need}'. Nothing was checked"],gaps={},key={},notact=[],due=[],loose=[],todo=[],offpage=[],changed={})
+    try: changed=law_changes(reg,status,conf)
+    except Exception as e:      # a watch that cannot be read must not look like a watch that found nothing
+        changed={}; bad.append(f"cannot tell whether a law has changed since the rules were read: {type(e).__name__}: {str(e)[:120]}")
+    CHANGED.clear(); CHANGED.update(changed)
     for rid,r in rules.items():
         if r.get('place') not in PLACES: bad.append(f"{rid}: place '{r.get('place')}' is not a place")
         if r.get('kind') not in KINDS: bad.append(f"{rid}: kind '{r.get('kind')}' is not one of {sorted(KINDS)}")
@@ -220,13 +370,9 @@ def check(reg, today=None):
                     bad.append(f"{rid}: no page says '{e['page']}', the words that carry this exception: {e['what'][:90]}")
         if r.get('kind')=='time limit' and any(u['page'] in reg.get('asked_on',[]) for u in r.get('used',[])) and r.get('step_type') not in reg['questions_for']:
             bad.append(f"{rid}: say in 'step_type' what kind of step this is ({', '.join(reg['questions_for'])}). It decides which questions it must answer")
-        if r.get('kind')=='time limit' and r.get('step_type')=='challenge' and any(u['page'] in reg.get('runs_from_on',[]) for u in r.get('used',[])) and not r.get('runs_from'):
-            bad.append(f"{rid}: say in 'runs_from' what starts this time limit ({', '.join(sorted(RUNS))})")
-        if r.get('runs_from') and r['runs_from'] not in RUNS: bad.append(f"{rid}: runs_from '{r['runs_from']}' is not one of {sorted(RUNS)}")
-        for u in r.get('used',[]):               # the right number of days, counted from the wrong day
-            for phrase in u['says']+u.get('card',[])+u.get('part',[]):
-                wrong=wrong_start(u.get('runs_from',r.get('runs_from')),phrase)
-                if wrong: bad.append(f"{rid}: the wrong start on {u['page']}: {wrong}")
+        bad+=start_findings(rid,r)             # the right number of days, counted from the wrong day
+        bad+=more_time_findings(rid,r)         # a choice written as a certainty
+        bad+=instead_findings(rid,r,rules)     # a shorter limit for some people, missing where the main one is given
         for q in asks(r,reg):                    # the questions reviews keep asking: each one is answered, or says that it is not
             a=answer(r,q,reg); what=reg['questions'][q]
             if not isinstance(a,dict) or bool(a.get('law'))==bool(a.get('open')) or bool(a.get('page'))==bool(a.get('left_out')):
@@ -257,17 +403,17 @@ def check(reg, today=None):
             else:
                 text=pg.get((place,u.get('topic')),''); where=place
             for phrase in u['says']:
-                said.setdefault((u['page'],place),[]).append(norm(phrase))
+                said.setdefault((u['page'],place),[]).append((norm(phrase),known(r)))
                 if norm(phrase) not in text:
                     bad.append(f"{rid}: {u['page']} ({where}) does not say: {phrase}")
                 elif 'step' in u and u.get('topic') and norm(phrase) not in pg.get((place,u['topic']),''):
                     bad.append(f"{rid}: {u['page']} ({where}) does not say it under '{u['topic']}': {phrase}")
             for phrase in u.get('card',[]):
-                said.setdefault((u['page'],place),[]).append(norm(phrase))
+                said.setdefault((u['page'],place),[]).append((norm(phrase),known(r)))
                 if norm(phrase) not in pg.get((place,('outside',0)),''):
                     bad.append(f"{rid}: {u['page']} ({place}, outside the steps) does not say: {phrase}")
             for phrase in u.get('part',[]):      # a mention without the whole period: it must stay, and it counts as covered
-                said.setdefault((u['page'],place),[]).append(norm(phrase))
+                said.setdefault((u['page'],place),[]).append((norm(phrase),known(r)))
                 if norm(phrase) not in pg.get((place,None),''):
                     bad.append(f"{rid}: {u['page']} ({place}) does not say: {phrase}")
             if not u['says']+u.get('card',[]): continue
@@ -309,21 +455,39 @@ def check(reg, today=None):
     for path in reg['covers']:
         for (place,topic),text in sorted(page(path).items(), key=lambda kv:(kv[0][0],str(kv[0][1] or ''))):
             if topic is not None: continue
-            held=[m.span() for p in set(said.get((path,place),[])) if p for m in re.finditer(re.escape(p),text)]
-            miss=[f"{m.group(0)} ('…{text[max(0,m.start()-40):m.end()+25]}…')" for m in MENTION.finditer(text)
-                  if not any(a<=m.start() and m.end()<=b for a,b in held)]
+            held=[(m.span(),lim) for p,lim in set(said.get((path,place),[])) if p for m in re.finditer(re.escape(p),text)]
+            inside=lambda m: [lim for (a,b),lim in held if a<=m.start() and m.end()<=b]
+            miss=[f"{m.group(0)} ('…{text[max(0,m.start()-40):m.end()+25]}…')" for m in list(MENTION.finditer(text))+list(SOON.finditer(text)) if not inside(m)]
+            # the words are a rule's, but no rule holding them records this limit: 'OAIC review: 90 days' kept as a note on the 60-day rule
+            stray=[f"{m.group(0)} ('…{text[max(0,m.start()-40):m.end()+25]}…')" for m in MENTION.finditer(text)
+                   if inside(m) and not any(one(whole(m,text)) in lim for lim in inside(m))]
+            if stray: bad.append(f"a limit inside a rule's words that the rule does not record: {path} ({place}): {'; '.join(stray)}")
             if miss: loose.append(f"{path} ({place}): {'; '.join(miss)}")
     for path in reg.get('not_yet',[]):
         n=sum(len({m.group(0) for m in MENTION.finditer(t)}) for (p,tp),t in page(path).items() if tp is None)
         todo.append(f"{path}: {n} time and money limits, none in the register yet")
     for l in loose: bad.append(f"no rule holds this limit: {l}")
-    return dict(bad=bad,gaps=gaps,key=key,notact=notact,due=due,loose=loose,todo=todo,offpage=offpage)
+    outside=reg.get('not_covered') or {}
+    for f in sorted(ROOT.rglob('*.html')):
+        rel=f.relative_to(ROOT).as_posix()
+        if rel.startswith(('.','node_modules/','print/')) or '/.' in rel or rel in reg['covers']: continue
+        has=any(MENTION.search(t) for (pl,tp),t in page(rel).items() if tp is None)
+        if has and not outside.get(rel): bad.append(f"{rel} gives a time or money limit and is not checked. Add it to 'covers', or say in 'not_covered' why it holds no rule of ours")
+        if not has and rel in outside: bad.append(f"'not_covered' names {rel}, which gives no limit now")
+    for rel in outside:
+        if rel in reg['covers']: bad.append(f"{rel} is in both 'covers' and 'not_covered'")
+    return dict(bad=bad,gaps=gaps,key=key,notact=notact,due=due,loose=loose,todo=todo,offpage=offpage,changed=changed)
 
 def main():
     args=sys.argv[1:]
     if args[:1]==['--dump']:
         print(page(args[1]).get((args[2], args[3] if len(args)>3 else None),'(nothing)')); return 0
-    path=ROOT/'rules.json'; reg=json.loads(path.read_text(encoding='utf-8'))
+    path=ROOT/'rules.json'
+    try:
+        reg=json.loads(path.read_text(encoding='utf-8'))
+        if not isinstance(reg,dict) or not isinstance(reg.get('rules'),dict) or not reg['rules'] or not isinstance(reg.get('laws'),dict): raise ValueError("it has no 'rules' or no 'laws'")
+    except (OSError,ValueError) as e:
+        print(f"FAIL rules.json cannot be read: {type(e).__name__}: {str(e)[:160]}\nNothing was checked."); return 1
     if args[:1]==['--compared']:
         if not args[1:]: print('Name each rule you have read against its page.'); return 1
         for rid in args[1:]:
@@ -339,7 +503,10 @@ def main():
             r['compared']=dict(on=datetime.date.today().isoformat(),mark=mark(r,reg))
         path.write_text(json.dumps(reg,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
         print(f"\nMarked as compared today: {len(args)-1}. If a page does not say what its law says, fix the page before you commit."); return 0
-    f=check(reg); rules, laws = reg['rules'], reg['laws']; show='--gaps' in args
+    try: f=check(reg)
+    except (OSError,KeyError,TypeError,AttributeError) as e:      # a page that is gone, or a rule too broken to read
+        print(f"FAIL the check could not finish: {type(e).__name__}: {str(e)[:200]}\nNothing was checked."); return 1
+    rules, laws = reg['rules'], reg['laws']; show='--gaps' in args
     remarks=[k for k,r in rules.items() if r.get('kind')=='remark']
     print(f"{len(rules)-len(remarks)} rules, {len(laws)} laws, {len(remarks)} remark{'' if len(remarks)==1 else 's'} (not rules, never deadlines).")
     print(f"Pages against the register: {'all match' if not f['bad'] else str(len(f['bad']))+' PROBLEMS'}")
@@ -359,10 +526,18 @@ def main():
     print(f"Rules resting on a regulator's page or a secondary source: {len(f['notact'])}")
     if show: print('  '+', '.join(f['notact']))
     tally={}
-    for r in rules.values():
+    for rid,r in rules.items():
         if r.get('kind')=='remark': continue
-        for x in STATUS_FIELDS: tally[status(r,x)]=tally.get(status(r,x),0)+1
-    print('Field status ('+', '.join(STATUS_FIELDS)+'): '+', '.join(f"{k} {tally.get(k,0)}" for k in ('verified','provision_silent','guidance_only','unresolved','not_applicable')))
+        for x in STATUS_FIELDS: tally[status(r,x,rid)]=tally.get(status(r,x,rid),0)+1
+    print('Field status ('+', '.join(STATUS_FIELDS)+'): '+', '.join(f"{k} {tally.get(k,0)}" for k in ('verified','provision_silent','guidance_only','unresolved','not_applicable','law_changed')))
+    print(f"Verification suspended, because a law changed after the rule was read: {len(f['changed'])} rules")
+    for rid,why in f['changed'].items(): print(f"  SUSPENDED {rid}: "+', '.join(f"{laws[k]['title']} has a version from {since}" for k,since in why)+f". The rule was read on {rules[rid].get('checked')}. Read it again, or record in currency.json that the change does not touch it")
+    tl=[r for r in rules.values() if r.get('kind')=='time limit' and r.get('used') and not str(r.get('starts') or 'n/a').startswith('n/a')]
+    quiet=sum(len(r.get('start_unstated') or {}) for r in tl); nowhere=sum(1 for r in tl if set(r.get('start_unstated') or {})>={u['page'] for u in r['used']})
+    print(f"What starts the clock: recorded for {sum(1 for r in tl if r.get('runs_from'))} of {len(tl)} time limits. On {quiet} guide pages a limit is a number with no start, each recorded. {nowhere} time limits have their start on no page.")
+    if show:
+        for rid,r in rules.items():
+            for pg,why in (r.get('start_unstated') or {}).items(): print(f"    {rid} / {pg.split('/')[1]}: {why}")
     if show:
         print('  provision_silent means the provision read gives no answer. The question about other laws:')
         for rid,r in rules.items():

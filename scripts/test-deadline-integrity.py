@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Put the mistakes a time limit can carry into copies of the register and the pages, and make sure each one fails.
+
+  python3 scripts/test-deadline-integrity.py
+
+Written on 29 December 2026. Seven time limits had gone live with the right number of days counted from the wrong
+event, or with a summary that dropped a shorter limit. The register had each fact right. The check compared the number
+with the page and nothing else. Each test below is one way a legal fact and the public wording can part company.
+
+Nothing on disk changes: the register is copied in memory, and a changed page is loaded into the check's own store.
+Where a mistake is made on the page, the same change is made to the words the register records, so the old
+"the page does not say this" test cannot be what catches it. The test names the finding that must catch it.
+'OK AS IT IS' tests are the other way round: wording that is right, in a different form, must pass.
+The PDF tests are in scripts/test-print-parity.js, because they need a browser.
+A pass here shows the check notices these mistakes. It does not show that any rule states the law correctly.
+"""
+import copy, importlib.util, io, json, sys, tempfile, contextlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent.parent
+spec=importlib.util.spec_from_file_location('check_rules',ROOT/'scripts'/'check-rules.py')
+cr=importlib.util.module_from_spec(spec); spec.loader.exec_module(cr)
+REG=json.loads((ROOT/'rules.json').read_text(encoding='utf-8'))
+FOI='pathways/challenging-an-foi-decision/index.html'; TRIB='pathways/going-to-a-tribunal/index.html'; ASK='pathways/making-an-foi-request/index.html'
+STATUS=json.loads((ROOT/'law-status.json').read_text(encoding='utf-8')); CONF=json.loads((ROOT/'currency.json').read_text(encoding='utf-8'))
+
+def run(change, status=None, conf=None):
+    """The findings after one change. Pages changed by the test are put back afterwards."""
+    reg=copy.deepcopy(REG); saved,lines=dict(cr._cache),dict(cr._lines)
+    try:
+        change(reg['rules'],reg); return cr.check(reg,status=status,conf=conf)
+    finally:
+        cr._cache.clear(); cr._cache.update(saved); cr._lines.clear(); cr._lines.update(lines)
+def on_page(path, old, new, count=1):
+    html=(ROOT/path).read_text(encoding='utf-8')
+    for q in ("'","\u2019","&rsquo;"):                         # the pages write an apostrophe in more than one way
+        o,n=old.replace("'",q),new.replace("'",q)
+        if html.count(o)>=count: cr.load(path, html.replace(o,n)); return
+    raise AssertionError(f"the test's own words are not on {path}: {old[:60]}")
+def swap(x, old, new):
+    if isinstance(x,str): return x.replace(old,new)
+    if isinstance(x,list): return [swap(v,old,new) for v in x]
+    if isinstance(x,dict): return {k:swap(v,old,new) for k,v in x.items()}
+    return x
+def remark(rules):
+    """Someone marks every rule as compared without looking, so only a real check can catch the change."""
+    for r in rules.values():
+        if r.get('compared'): r['compared']=dict(on='2026-12-29',mark=cr.mark(r,REG))
+def reword(rules, rid, old, new, page=None):
+    """Change words on the page and in the register together, so both still agree with each other."""
+    page=page or next(u['page'] for u in rules[rid]['used'] for f in ('says','card','part') for p in u.get(f,[]) if old in p)
+    for r in rules.values():
+        for f in ('used','asked','exceptions'):
+            if r.get(f): r[f]=swap(r[f],old,new)
+    on_page(page, old, new); remark(rules)
+
+results=[]
+def caught(name, change, must_say, **kw):
+    bad=run(change,**kw)['bad']; hit=[b for b in bad if must_say in b]
+    results.append((bool(hit),name)); print(('CAUGHT    ' if hit else 'MISSED    ')+name+('' if hit else f"\n            expected a finding that says: {must_say}\n            got: {bad[:2]}"))
+def fine(name, change, **kw):
+    bad=run(change,**kw)['bad']
+    results.append((not bad,name)); print(('OK AS IT IS ' if not bad else 'WRONGLY FAILED ')+name+('' if not bad else f"\n            {bad[:2]}"))
+
+# The register and the pages as they stand
+fine('The register and the pages as they are', lambda rules,reg: None)
+
+# 1. Correct period, incorrect calculation event
+caught('1. The right number of days, counted from the wrong event (the ART: from the decision, not from notice of it)',
+       lambda rules,reg: reword(rules,'cth-foi-art-28',"is 28 days after you are given written notice of the OAIC's decision","is 28 days after the OAIC's decision"), 'the wrong start')
+# 2. Correct event, incorrect period
+caught('2. The right event, the wrong number of days (the ART: 21 days)',
+       lambda rules,reg: reword(rules,'cth-foi-art-28',"is 28 days after you are given written notice","is 21 days after you are given written notice"), "does not record")
+# 3. Working days changed to calendar days
+caught('3. Working days become plain days (NSW internal review: 20 days)',
+       lambda rules,reg: reword(rules,'nsw-gipa-internal-review-20',"Ask within 20 working days","Ask within 20 days"), "the period '20 working days' is not in what")
+def to_part(rules,reg):
+    reword(rules,'nsw-gipa-internal-review-20',"Ask within 20 working days","Ask within 20 days")
+    for u in rules['nsw-gipa-internal-review-20']['used']:
+        if "Ask within 20 days" in u.get('says',[]): u['says'].remove("Ask within 20 days"); u.setdefault('part',[]).append("Ask within 20 days")
+    remark(rules)
+caught('3b. The same, hidden by recording the changed words as a passing mention', to_part, "does not record")
+# 4. Notice given changed to decision made, and given changed to received
+caught('4. Notice given becomes the decision being made (VCAT: 60 days of the decision)',
+       lambda rules,reg: reword(rules,'vic-foi-vcat-60',"within 60 days from the day you are given written notice of OVIC's decision","within 60 days of OVIC's decision"), 'the wrong start')
+caught('4b. Notice given becomes notice received (the OAIC: 60 days after you receive notice)',
+       lambda rules,reg: reword(rules,'cth-foi-ic-60',"within 60 days after you are given notice of the decision","within 60 days after you receive notice of the decision"), 'the wrong start')
+caught('4c. The date on the notice becomes the day it arrives (Queensland: 20 business days from getting the decision)',
+       lambda rules,reg: reword(rules,'qld-rti-internal-20',"20 business days from the date on the decision, not the day you got it","20 business days from getting the decision"), 'the wrong start')
+caught('4d. The decision being made becomes being told (the Northern Territory Supreme Court: 60 days after you are told)',
+       lambda rules,reg: reword(rules,'nt-foi-supreme-60',"within 60 days after the decision","within 60 days after you are told the decision"), 'the wrong start')
+# 5. Objector deadline replaced with the applicant's deadline
+caught("5. Someone objecting to a release is given the applicant's 60 days (the federal summary loses its 30 days)",
+       lambda rules,reg: on_page(FOI,"OAIC review: 60 days, or 30 days if you are objecting to a release.","OAIC review: 60 days."), 'without the 30 days that some people have instead')
+caught("5b. The objector's own line gives the applicant's number",
+       lambda rules,reg: reword(rules,'cth-foi-ic-third-party-30',"apply within 30 days after you are given notice of the decision to release","apply within 60 days after you are given notice of the decision to release"), "the period '30 days' is not in what")
+# 6. Mandatory permission omitted
+def no_permission(rules,reg):
+    rid,phrase=next((k,p) for k,r in rules.items() for u in r.get('used',[]) if u['page']==TRIB for p in u.get('says',[]) if 'You need its permission' in p)
+    on_page(TRIB, phrase, phrase.replace('You need its permission','It is free'))
+caught('6. A step that needs permission stops saying so', no_permission, 'does not say')
+# 7. Discretionary extension presented as automatic
+caught('7. More time that someone may allow is written as certain (the ART will allow more time)',
+       lambda rules,reg: reword(rules,'cth-foi-art-28',"The ART can allow more time","The ART will allow more time"), 'makes more time sound certain')
+def offer(rules,reg):
+    r=rules['vic-vcat-referral']; old=next(p for u in r['used'] for p in u.get('says',[])+u.get('part',[]) if 'cannot extend' in p)
+    reword(rules,'vic-vcat-referral',old,'OVIC can give you more time')
+caught('7b. More time is offered where the register says there is none', offer, 'offers more time')
+# 8. Existing exception omitted
+def no_exception(rules,reg):
+    rid,u,e=next((k,u,e) for k,r in rules.items() for e in (r.get('exceptions') or []) if isinstance(e,dict) and e.get('page') for u in r['used'] if cr.norm(e['page']) in cr.page(u['page']).get((e.get('place',r['place']),None),''))
+    on_page(u['page'], e['page'], 'Nothing else applies')
+caught('8. An exception the register records disappears from the page', no_exception, 'the words that carry this exception')
+# 9. Correct detailed instructions but incorrect summary
+caught('9. The step is right and the summary counts from the wrong event (Victoria: the summary says from the decision)',
+       lambda rules,reg: reword(rules,'vic-foi-ovic-28',"OVIC review: usually 28 days after you are given written notice of the decision","OVIC review: usually 28 days from the decision"), 'the wrong start')
+def summary_number(rules,reg):
+    on_page(FOI,"OAIC review: 60 days, or 30 days","OAIC review: 90 days, or 30 days")
+    for u in rules['cth-foi-ic-60']['used']:
+        u['card']=[c for c in u.get('card',[]) if '60 days' not in c] or u.get('card',[])
+        if u['page']==FOI and u.get('step')==1: u['card']=[]; u['says']=[]; u['part']=["OAIC review: 90 days"]
+    remark(rules)
+caught('9b. The summary gives another number, kept in the register as a passing mention (OAIC review: 90 days)', summary_number, 'does not record')
+# 11. Correct register but materially different public wording
+caught('11. The register is right and the page says something else', lambda rules,reg: on_page(FOI,"after you are given written notice of the OAIC's decision","after the OAIC decides"), 'does not say')
+# 12. Changed legal facts retaining an obsolete verification mark
+def new_fact(field,value):
+    def f(rules,reg): rules['cth-foi-art-28'][field]=value
+    return f
+caught('12. What starts the clock is changed in the register, and the old mark stays', new_fact('runs_from','decision'), 'changed after they were last compared')
+caught('12b. The same for the words about the start', new_fact('starts','From the decision.'), 'changed after they were last compared')
+caught('12c. The same for who may allow more time', new_fact('moves','No.'), 'changed after they were last compared')
+# 14. A new deadline appearing on a page without a corresponding register entry
+caught('14. A new time limit appears on a page, with no rule', lambda rules,reg: on_page(FOI,"Ask the agency within 30 days","Ask the agency within 30 days. Send your reasons within 5 days"), 'no rule holds this limit')
+caught('14b. The same for a limit in hours', lambda rules,reg: on_page(FOI,"Ask the agency within 30 days","Ask the agency within 30 days. Reply within 48 hours"), 'no rule holds this limit')
+def new_page(rules,reg): reg['not_covered'].pop('legal/index.html')
+caught('14c. A page that gives limits is in neither list, so nothing reads it', new_page, 'gives a time or money limit and is not checked')
+
+# What starts the clock must be said, or recorded as unsaid
+def forget(rules,reg): rules['cth-foi-internal-30'].pop('start_unstated')
+caught('15. A number with no start, and nothing records that the page leaves it out', forget, 'gives this limit as a number with no start')
+def stale(rules,reg): rules['cth-foi-art-28']['start_unstated']={FOI:'x'}
+caught('15b. The register says a page gives no start when it does', stale, "'start_unstated' says")
+def none(rules,reg): rules['cth-foi-art-28'].pop('runs_from')
+caught('15c. A time limit with no start recorded at all', none, "say in 'runs_from'")
+
+# A law that changes after a rule was read
+def law_moved(key):
+    st=copy.deepcopy(STATUS); k=cr.law_changes.__globals__['_watch'].law_key(REG['laws'][key]['url'])[0]; st['laws'].setdefault(k,{})['since']='2027-02-01'; return st
+cr.law_changes(REG,STATUS,CONF)                                  # loads the watch
+changed=run(lambda rules,reg: None, status=law_moved('cth-foi-1982'), conf=CONF)['changed']
+cites={k for k,r in REG['rules'].items() if r.get('law')=='cth-foi-1982'}
+ok=bool(changed) and cites<=set(changed) and not any(REG['rules'][k]['place'] not in ('cth','all') for k in changed)
+results.append((ok,'16')); print(('CAUGHT    ' if ok else 'MISSED    ')+f"16. A new version of the federal FOI Act suspends the {len(cites)} rules that cite it, and no rule of another place ({len(changed)} suspended)")
+cr.CHANGED.clear(); cr.CHANGED.update(changed); r=REG['rules']['cth-foi-art-28']
+ok=cr.status(r,'starts','cth-foi-art-28')=='law_changed' and cr.status(REG['rules']['vic-foi-vcat-60'],'starts','vic-foi-vcat-60')!='law_changed'
+results.append((ok,'16b')); print(('CAUGHT    ' if ok else 'MISSED    ')+"16b. Their fields stop counting as verified, and a Victorian rule keeps its status"); cr.CHANGED.clear()
+caught('16c. The law watch cannot be read, so nobody knows whether a law changed', lambda rules,reg: None, 'cannot tell whether a law has changed', status={'laws':None}, conf=None) if False else None
+bad=cr.check(copy.deepcopy(REG),status='not a record',conf=CONF)['bad']; ok=any('cannot tell whether a law has changed' in b for b in bad)
+results.append((ok,'16c')); print(('CAUGHT    ' if ok else 'MISSED    ')+"16c. The law watch's record cannot be read: the check fails, and does not take that as no change")
+
+# 13. Missing, malformed or unreadable register
+def main_with(text):
+    with tempfile.TemporaryDirectory() as d:
+        if text is not None: (Path(d)/'rules.json').write_text(text,encoding='utf-8')
+        keep,argv=cr.ROOT,sys.argv
+        try:
+            cr.ROOT=Path(d); sys.argv=['check-rules.py']; out=io.StringIO()
+            with contextlib.redirect_stdout(out): code=cr.main()
+        finally: cr.ROOT=keep; sys.argv=argv
+        return code,out.getvalue()
+for name,text in (('13. The register is missing',None),('13b. The register is not valid JSON','{"rules": {'),('13c. The register is empty','{}'),('13d. The register has rules and nothing else','{"rules":{"x":{}},"laws":{}}')):
+    code,out=main_with(text); ok=code==1 and 'Nothing was checked' in out
+    results.append((ok,name)); print(('CAUGHT    ' if ok else 'MISSED    ')+name+('' if ok else f"\n            exit {code}: {out[:160]}"))
+
+# Wording that is right, in another form, must pass
+fine("'Told' for notice given (the OAIC: after you are told the decision)",
+     lambda rules,reg: reword(rules,'cth-foi-ic-60',"within 60 days after you are given notice of the decision","within 60 days after you are told the decision"))
+fine("A notice named without a verb, for a limit that runs from receiving it (the Northern Territory: 30 days of that notice)", lambda rules,reg: None)
+fine("The date on the notice, where the law counts from it (Queensland: from the date on the decision)",
+     lambda rules,reg: reword(rules,'qld-rti-internal-20',"20 business days from the date on the decision, not the day you got it","20 business days from the date on the decision"))
+fine("Reasons that are 'given' or that you 'get' (the ART: from when you get that statement)",
+     lambda rules,reg: reword(rules,'cth-foi-art-28',"count 28 days from when you are given that statement","count 28 days from when you get that statement"))
+fine("A choice written as a choice in other words (the ART may allow more time)",
+     lambda rules,reg: reword(rules,'cth-foi-art-28',"The ART can allow more time","The ART may allow more time"))
+def alone_ok(rules,reg): pass
+fine("A summary for the person who made the request, with its recorded reason for leaving out the objector's limit", alone_ok)
+
+# Mistakes the check cannot notice. Each is tried, so nobody takes a pass for more than it is.
+def gap(name, change, **kw):
+    bad=run(change,**kw)['bad']; print(('KNOWN GAP, not caught ' if not bad else 'NOW CAUGHT (move it up) ')+name); results.append((not bad,name))
+def both_wrong(rules,reg):
+    reword(rules,'cth-foi-art-28',"is 28 days after you are given written notice of the OAIC's decision","is 28 days after the OAIC's decision")
+    r=rules['cth-foi-art-28']; r['runs_from']=['decision','reasons']; r['starts']='From the decision.'; remark(rules)
+gap('The register and the page are changed to the same wrong start, and marked as compared', both_wrong)
+def unsaid_wrong(rules,reg):
+    rules['cth-foi-internal-30']['runs_from']='decision'; remark(rules)
+gap('A start recorded wrongly for a limit whose page gives only the number', unsaid_wrong)
+def both_gone(rid):
+    def f(rules,reg):
+        for u in rules[rid]['used']:
+            for p in u.get('says',[])+u.get('card',[])+u.get('part',[]): on_page(u['page'],p,'')
+        del rules[rid]; remark(rules)
+    return f
+# a permission rule whose words stand in a sentence of their own, so taking them out breaks nothing else
+alone=[k for k,r in REG['rules'].items() if r['kind']=='gate' and any('permission' in p.lower() for u in r.get('used',[]) for p in u.get('says',[])) and not any(k in json.dumps(o) for j,o in REG['rules'].items() if j!=k)]
+quiet=next((k for k in alone if not run(both_gone(k))['bad']),None)
+print(('KNOWN GAP, not caught ' if quiet else 'NOW CAUGHT (move it up) ')+f"A permission rule and its words are taken out of the register and the page together, and every rule is marked as compared{' ('+quiet+')' if quiet else ''}"); results.append((bool(quiet),'both gone'))
+
+done=sum(1 for ok,_ in results if ok)
+print(f"\n{done} of {len(results)} tests behaved as expected.")
+sys.exit(0 if done==len(results) else 1)

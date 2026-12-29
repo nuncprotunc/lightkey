@@ -39,6 +39,21 @@ The third review found nine mistakes. Four of them were conditions that we had r
 
 Read the whole rule, too: "2 days" was in the rule, and so was "whichever is the later".
 
+## 2a. What starts the clock
+
+On 29 December 2026 seven time limits were found live with the right number of days and the wrong start. The register had each start right, as a note. The check compared the number with the page and never the start.
+
+So every time limit now says in `runs_from` what starts it, in the law's own terms: the decision being made, the date written on the notice, notice being given, notice being received, the reasons, and so on. `check-rules.py` reads what each line on a page counts from and fails if it is a different event. Do this when a time limit is added or changed:
+
+- **Read the verb in the section.** "Given", "received", "notified", "informed", "the date of the notice" and "the decision" are different days. Write the one the law uses. If it uses a word that is neither given nor received ("informed"), write `notice`.
+- **Check every place the limit is stated**: the step, the summary in step 1, the cards, the other guide that names the next step, and the printed sheets. A summary is where the federal 30 days for someone objecting went missing.
+- **A shorter limit for some people goes beside the main one** every time. Record it with `instead_of`.
+- **A number with no start is recorded, not waved through.** If a page says only "Ask within 30 days", `start_unstated` must say so. Adding the start is new wording, so it needs approval.
+- **Never mark a rule as compared to make the check pass.** The mark only says nothing changed since someone looked. On 28 December it was made while six lines were wrong.
+- **If the law watch says a law changed**, the rules that cite it stop counting as verified. Read the section again, or record in `currency.json` that the change does not touch the page.
+
+`python3 scripts/test-deadline-integrity.py` makes each of these mistakes on purpose. Add a test for any new kind.
+
 ## 3. The reader
 
 Read the page as each of these people. Choose one place and one kind of case, and see only what they would see.

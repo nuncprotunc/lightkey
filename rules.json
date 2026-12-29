@@ -7,7 +7,7 @@
   "force": "must, should or can. indicative is for a remark only: never read it as a deadline",
   "period": "How long, or none",
   "starts": "What starts the clock",
-  "runs_from": "Optional, and required for every appeal, review or complaint on the pages in 'runs_from_on'. What starts the clock, in one word: notice (being told, given or sent the decision), decision (the day it is made, or the date written on it), published, either (the law gives two starts) or other. check-rules.py fails if the page counts the limit from the wrong one. The page may leave the start out. A single 'used' entry can carry its own, where the law gives two starts.",
+  "runs_from": "On every time limit that has a start. What starts the clock, as the law puts it: decision (the day the decision or order is made), dated (the date written on the notice), given (notice is given, or the person is told), received (the person receives it), notice (told or informed, where the law says neither given nor received), reasons, published, request (an application, request, complaint or filing is made or received), aware (the person finds out) or event (something else, named in starts). A list when the law gives more than one. check-rules.py reads what each line on a page counts from and fails if it is a different event. 'given' and 'received' do not stand in for each other.",
   "moves": "Whether the time can be extended, and by whom",
   "if_late": "What happens if the time is missed",
   "review": "Whether the decision can be reviewed, and where",
@@ -28,7 +28,10 @@
   "asked": "The rule's own answers to the questions in 'questions'. An answer has 'law' (what the law says, or that nothing was found and where someone looked) or 'open' (not established). It also has 'page' (the words on the page that carry it) or 'left_out' (why the page does not say it). A question with no answer here takes the one for its place in 'place_answers'.",
   "answers_from": "Which set in 'place_answers' the rule uses: 'tribunal' or 'foi'.",
   "compared": "'on' is the day someone last read the rule and its page together. 'mark' is a fingerprint of the rule and the words it relies on. If either changes, the check fails until they are read together again (check-rules.py --compared RULE-ID). The first marks, set on 28 December 2026, use each rule's 'checked' date. A mark shows that nothing has changed since. It does not show that the rule is right.",
-  "print": "Optional, in 'used'. Words: why the printed sheet leaves this out. true: these words are for everyone and must be on every sheet of the guide, although no step is named. Without either, scripts/print-parity.js fails when the words are not on the sheet for their place."
+  "print": "Optional, in 'used'. Words: why the printed sheet leaves this out. true: these words are for everyone and must be on every sheet of the guide, although no step is named. Without either, scripts/print-parity.js fails when the words are not on the sheet for their place.",
+  "start_unstated": "Page -> why. Required for every page that gives this limit as a number with no start. It records that the page does not say when the time begins, so a number alone can never pass unnoticed. The check fails if the page does give a start, or gives none with nothing recorded here.",
+  "instead_of": "Optional. The rule whose limit this one replaces for some people (someone objecting to a release has 30 days, not 60). Wherever a page gives the main limit, this one must be in the same line or one of the next two, unless that use of the main rule says why in 'alone' (rule -> why).",
+  "not_covered": "At the top of the file. Page -> why, for each page that gives a time or money limit and holds no rule of ours. A page with a limit must be in 'covers' or here."
  },
  "reread_after_days": 183,
  "covers": [
@@ -37,7 +40,8 @@
   "pathways/someone-owes-you-money/index.html",
   "pathways/challenging-an-foi-decision/index.html",
   "pathways/going-to-a-tribunal/index.html",
-  "pathways/making-an-foi-request/index.html"
+  "pathways/making-an-foi-request/index.html",
+  "glossary/index.html"
  ],
  "not_yet": [],
  "laws": {
@@ -789,9 +793,10 @@
     }
    ],
    "compared": {
-    "on": "2026-12-20",
-    "mark": "3f0b485fd44c"
-   }
+    "on": "2026-12-29",
+    "mark": "5f284fee0f81"
+   },
+   "runs_from": "aware"
   },
   "cth-art-review": {
    "place": "cth",
@@ -825,9 +830,13 @@
     "moves": "ART Act s 19, read in the Act."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "e05e1e898670"
-   }
+    "on": "2026-12-29",
+    "mark": "b1e12ec9f295"
+   },
+   "runs_from": [
+    "given",
+    "reasons"
+   ]
   },
   "cth-tort-limit": {
    "place": "cth",
@@ -858,9 +867,13 @@
     "6 years": "The outer end of a court’s power to allow a late case. The page gives the time a person should work to."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "86d8719e26b3"
-   }
+    "on": "2026-12-29",
+    "mark": "68d1b264bd26"
+   },
+   "runs_from": [
+    "aware",
+    "event"
+   ]
   },
   "vic-ovic-wait": {
    "place": "vic",
@@ -928,9 +941,10 @@
    ],
    "note": "Read in the Act. The 45 days is a ground on which OVIC may decline, not a bar.",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "171988239173"
-   }
+    "on": "2026-12-29",
+    "mark": "665728171c71"
+   },
+   "runs_from": "aware"
   },
   "vic-vcat-referral": {
    "place": "vic",
@@ -1000,9 +1014,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "60428a835679"
-   }
+    "on": "2026-12-29",
+    "mark": "c47fec7c474d"
+   },
+   "runs_from": "received"
   },
   "vic-ovic-notice": {
    "place": "vic",
@@ -1078,9 +1093,10 @@
     "review": "The three decisions were read on AustLII on 21 December 2026. CCM is an Appeal Panel decision; EN and EJE are first-instance decisions. The Crown Solicitor's Office newsletter of June 2023 calls the first proposition settled."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "7c7a6196cd1c"
-   }
+    "on": "2026-12-29",
+    "mark": "261c189f685d"
+   },
+   "runs_from": "aware"
   },
   "nsw-review-60-days": {
    "place": "nsw",
@@ -1126,8 +1142,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "ecb0dc422df7"
+    "on": "2026-12-29",
+    "mark": "2e8ebbde12fd"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "Number only here. Making a Privacy Complaint gives the start."
    }
   },
   "nsw-ncat-28-days": {
@@ -1159,7 +1179,7 @@
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "says": [
-      "apply to NCAT within 28 days of the result",
+      "apply to NCAT within 28 days of being told the result",
       "No result after 60 days? You can apply without waiting"
      ],
      "topic": "privacy"
@@ -1172,6 +1192,14 @@
       "Apply within 28 days of being told the internal review result",
       "If there was no result after 60 days, you have 28 days from the end of the 60 days, or from the result if that comes later"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "one line now counts the 28 days to go to NCAT from being told the internal review result"
+     ]
     }
    ],
    "note": "Rule 24 read in the rules as in force. Section 41 states no test for an extension: the factors come from case law, not read. The IPC fact sheet warns that NCAT may refuse a late application.",
@@ -1180,9 +1208,13 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "b854d58983b5"
-   }
+    "on": "2026-12-29",
+    "mark": "f5a9b3294929"
+   },
+   "runs_from": [
+    "given",
+    "event"
+   ]
   },
   "nsw-ncat-cap": {
    "place": "nsw",
@@ -1256,8 +1288,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-20",
-    "mark": "4dc9b4014128"
+    "on": "2026-12-29",
+    "mark": "949a8ea391b0"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-a-privacy-complaint/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-agency-12-months": {
@@ -1292,9 +1328,10 @@
     "review": "If the agency will not agree to a longer period, can that be challenged, and can the OIC still take the complaint? Section 166(3)(a) needs a complaint first made under s 166A."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "7635f988d9ed"
-   }
+    "on": "2026-12-29",
+    "mark": "d3f63088485d"
+   },
+   "runs_from": "aware"
   },
   "qld-oic-12-months": {
    "place": "qld",
@@ -1324,8 +1361,12 @@
     "review": "The Act as read gives no review of a decision to decline (s 168). Is judicial review the only route?"
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "739a842f84d5"
+    "on": "2026-12-29",
+    "mark": "55107ef3051b"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/making-a-privacy-complaint/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-oic-no-wait": {
@@ -1353,9 +1394,10 @@
     }
    ],
    "compared": {
-    "on": "2026-12-20",
-    "mark": "1b387462126b"
-   }
+    "on": "2026-12-29",
+    "mark": "c0c13afc1544"
+   },
+   "note": "The 45 business days are the agency's time to answer: qld-agency-45."
   },
   "qld-qcat-referral": {
    "place": "qld",
@@ -1404,9 +1446,10 @@
    "note": "Once asked in time, the OIC must refer the complaint to QCAT within 20 business days (s 176(1)).",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "09843b077a36"
-   }
+    "on": "2026-12-29",
+    "mark": "1db3cd2fa205"
+   },
+   "runs_from": "dated"
   },
   "qld-qcat-cap": {
    "place": "qld",
@@ -1521,9 +1564,10 @@
     "90 days": "It binds the OIC, not the reader."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "b8d412ae1d14"
-   }
+    "on": "2026-12-29",
+    "mark": "0843d3484784"
+   },
+   "runs_from": "aware"
   },
   "wa-oic-cap": {
    "place": "wa",
@@ -1604,9 +1648,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "e873db5155cf"
-   }
+    "on": "2026-12-29",
+    "mark": "2237b2849e4e"
+   },
+   "runs_from": "notice"
   },
   "sa-no-limit": {
    "place": "sa",
@@ -1714,9 +1759,10 @@
    ],
    "note": "Section 18(5) read again in a browser. The Ombudsman’s own page says six months from an alleged breach. The Act says from when the complainant first became aware of the matter. The page follows the Act.",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "7c65c4d25662"
-   }
+    "on": "2026-12-29",
+    "mark": "e6ef4d004fc7"
+   },
+   "runs_from": "aware"
   },
   "tas-no-tribunal": {
    "place": "tas",
@@ -1816,9 +1862,10 @@
     "review": "Can a decision not to deal with a complaint (s 39, notified under s 41) be reviewed? Not found in the sections read."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "42127fac23ea"
-   }
+    "on": "2026-12-29",
+    "mark": "8f35bfdc0403"
+   },
+   "runs_from": "aware"
   },
   "act-court-notice": {
    "place": "act",
@@ -1900,9 +1947,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "77a64c4826a6"
-   }
+    "on": "2026-12-29",
+    "mark": "4761053c94be"
+   },
+   "runs_from": "given"
   },
   "act-court-cap": {
    "place": "act",
@@ -1995,9 +2043,10 @@
     }
    ],
    "compared": {
-    "on": "2026-12-20",
-    "mark": "fa3ad2e96a85"
-   }
+    "on": "2026-12-29",
+    "mark": "ee6a6eeb9b2e"
+   },
+   "runs_from": "aware"
   },
   "nt-ntcat-referral": {
    "place": "nt",
@@ -2007,7 +2056,7 @@
    "force": "can",
    "period": "28 days",
    "starts": "When you have both the Commissioner's notice and the mediator's certificate. After a dismissal: from that notice.",
-   "runs_from": "other",
+   "runs_from": "received",
    "moves": "Silent: section 112A gives no power to extend.",
    "if_late": null,
    "review": "The Commissioner must refer the complaint if the application is made (s 112A(5)). A decision of the Commissioner or of NTCAT can be appealed to the Supreme Court on a question of law only, within 60 days (s 129). An appealable decision is a decision of the Commissioner under the Act, or a decision of the Tribunal in the jurisdiction given by s 113A(1) (s 129(4)). See nt-foi-supreme-60.",
@@ -2089,8 +2138,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "6e76d9a7bc1a"
+    "on": "2026-12-29",
+    "mark": "5829d2198f06"
    }
   },
   "nt-ntcat-cap": {
@@ -2195,13 +2244,25 @@
       "The first ban lasts 21 days",
       "You can ask to extend it if you are still at risk"
      ]
+    },
+    {
+     "page": "glossary/index.html",
+     "place": "all",
+     "says": [
+      "stops your credit report being shared for 21 days"
+     ]
     }
    ],
    "note": "Read in the Act. The request and the ban are free (s 20K(6)). The page does not yet say to ask before the ban ends.",
    "checked": "2026-12-20",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "7bbdf653f122"
+    "on": "2026-12-29",
+    "mark": "a5f4f605d035"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/after-a-data-breach/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "glossary/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "cth-credit-ban-notice": {
@@ -2234,8 +2295,12 @@
    },
    "note": "The notice must give the end date, your right to extend and what is needed to support the fraud allegation (s 17(7)).",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "4090268f17ae"
+    "on": "2026-12-29",
+    "mark": "cdf5beee8882"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/after-a-data-breach/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-committee-25-days": {
@@ -2395,9 +2460,10 @@
     "moves": "Does the Ombudsman Act 1978 (Tas) or any other law let the Ombudsman take a late complaint about a refused correction? Not read. Until answered, treat the 20 working days as firm."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "f26843820b19"
-   }
+    "on": "2026-12-29",
+    "mark": "de00839d27d8"
+   },
+   "runs_from": "given"
   },
   "tas-agency-first": {
    "place": "tas",
@@ -2484,9 +2550,10 @@
     "review": "Can a delay past the 90 days be challenged? Not checked."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "65f74005b4fa"
-   }
+    "on": "2026-12-29",
+    "mark": "a0493ec56d47"
+   },
+   "runs_from": "request"
   },
   "qld-oic-refer-20-days": {
    "place": "qld",
@@ -2510,9 +2577,10 @@
     "if_late": "Not found in s 176."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "d2154ff2558a"
-   }
+    "on": "2026-12-29",
+    "mark": "51c5a0866392"
+   },
+   "runs_from": "request"
   },
   "wa-oic-decline-90-days": {
    "place": "wa",
@@ -2536,9 +2604,10 @@
     "if_late": "Not found in s 90."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "3787eb5a6700"
-   }
+    "on": "2026-12-29",
+    "mark": "b5c1f4e8374e"
+   },
+   "runs_from": "request"
   },
   "cth-credit-ban-pass-on": {
    "place": "cth",
@@ -2601,8 +2670,12 @@
    },
    "note": "The Act speaks of no substantive response within 90 days of a request (s 64). The page says 'a meaningful answer' so that an acknowledgement with nothing in it is not mistaken for a response.",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "2aed4a87f83a"
+    "on": "2026-12-29",
+    "mark": "b33e1a508829"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/making-a-privacy-complaint/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-ovic-decline-90-days": {
@@ -2627,9 +2700,10 @@
    },
    "note": "Not on the page yet.",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "bb18596aba03"
-   }
+    "on": "2026-12-29",
+    "mark": "da284a607fbb"
+   },
+   "runs_from": "request"
   },
   "vic-vcat-cap": {
    "place": "vic",
@@ -2701,9 +2775,10 @@
     "if_late": "Can a late notice be raised with the Privacy Commissioner, who must be kept informed of internal reviews (s 54)? Not read beyond s 54."
    },
    "compared": {
-    "on": "2026-12-20",
-    "mark": "d853b048c915"
-   }
+    "on": "2026-12-29",
+    "mark": "92acf9ce38bf"
+   },
+   "runs_from": "event"
   },
   "nsw-gipa-extension-15": {
    "place": "nsw",
@@ -2750,8 +2825,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-22",
-    "mark": "8afe04ed527e"
+    "on": "2026-12-29",
+    "mark": "864467e5df06"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-gipa-internal-review-20": {
@@ -2765,7 +2844,7 @@
    "force": "can",
    "period": "20 working days",
    "starts": "From when notice of the decision is given to you, or from a deemed refusal (s 83(1)). A posted notice is given when it is posted (s 126(2)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: the agency can agree to accept a late application (s 83(2)).",
    "if_late": "Out of time unless the agency agrees to accept it (s 83(2)).",
    "review": "n/a: this is a review step",
@@ -2811,8 +2890,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-22",
-    "mark": "8d790d17ed74"
+    "on": "2026-12-29",
+    "mark": "58effc05415b"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-gipa-ic-apply-40": {
@@ -2826,7 +2909,7 @@
    "force": "can",
    "period": "40 working days",
    "starts": "From when notice of the decision is given to you (s 90). A posted notice is given when it is posted (s 126(2)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Silent: s 90 gives no power to accept a late application.",
    "if_late": "Silent: s 90 does not say what happens to a late application.",
    "other_law": {
@@ -2869,8 +2952,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-22",
-    "mark": "07cdd233ed0c"
+    "on": "2026-12-29",
+    "mark": "6f853dbc3fde"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-gipa-ic-review-40": {
@@ -2902,9 +2989,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-22",
-    "mark": "cee032ac07b9"
-   }
+    "on": "2026-12-29",
+    "mark": "9fddc143b889"
+   },
+   "runs_from": "received"
   },
   "nsw-gipa-ncat-40": {
    "place": "nsw",
@@ -2917,7 +3005,7 @@
    "force": "can",
    "period": "40 working days, or 20 working days after the Information Commissioner's review",
    "starts": "40 working days from when notice of the decision is given to you (s 101(1)). If the Information Commissioner reviews the decision: up to 20 working days after you are told the review is complete, if that ends later (s 101(1), (2)). A posted notice is given when it is posted (s 126(2)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: NCAT may extend the time for a reasonable excuse, even after it has run out. The application to extend must be in writing unless NCAT dispenses with that (s 101(4) to (6)).",
    "if_late": "Out of time unless NCAT extends it (s 101(4)).",
    "review": "n/a: this is the review step",
@@ -2944,8 +3032,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-22",
-    "mark": "926388b7c003"
+    "on": "2026-12-29",
+    "mark": "75a1b2d07fe4"
    }
   },
   "qld-qcat-remote-10": {
@@ -2979,8 +3067,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-22",
-    "mark": "e0f7ad3b2ffb"
+    "on": "2026-12-29",
+    "mark": "08fee3c3f3ce"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "cth-own-information-ask": {
@@ -3052,8 +3144,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "3a57883d831e"
+    "on": "2026-12-29",
+    "mark": "5ea70867e64e"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "cth-own-information-free": {
@@ -3421,8 +3517,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "46e39a98c6b7"
+    "on": "2026-12-29",
+    "mark": "aa1e40abce25"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-own-information-foi": {
@@ -3650,8 +3750,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "735ab73c376b"
+    "on": "2026-12-29",
+    "mark": "a797eaa3ef3d"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "cth-charges-notice-30-days": {
@@ -3714,8 +3818,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "c7e21b9e7392"
+    "on": "2026-12-29",
+    "mark": "1db1976b442a"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-own-information-ask": {
@@ -3782,8 +3890,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "8e852dcb14dd"
+    "on": "2026-12-29",
+    "mark": "77a7a3641be8"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-own-information-30-days": {
@@ -3821,8 +3933,12 @@
    "checked": "2026-12-24",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "6ff4fd120ec0"
+    "on": "2026-12-29",
+    "mark": "dee9dfeee7fa"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-own-information-free": {
@@ -3895,8 +4011,12 @@
    ],
    "note": "An admission has to be written and signed; a part payment also restarts the time for a debt (ss 24(3), 25(1)). Neither has to come before the 6 years end.",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "99b7151fd77c"
+    "on": "2026-12-29",
+    "mark": "06621a2b0905"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-vcat-small-claim-time": {
@@ -4063,8 +4183,12 @@
     "moves": "Whether the court can allow a late notice of defence: the rule was not read."
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "308140229876"
+    "on": "2026-12-29",
+    "mark": "d66db57f3fed"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-vcat-order-email": {
@@ -4130,8 +4254,12 @@
    ],
    "note": "A written admission or a part payment counts only if it comes before the period ends (s 54(1)).",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "fb9c57a6ae42"
+    "on": "2026-12-29",
+    "mark": "ad32f3ab88c5"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-ncat-consumer-time": {
@@ -4177,9 +4305,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "6303ee92d54d"
-   }
+    "on": "2026-12-29",
+    "mark": "4fa99cc0f16f"
+   },
+   "runs_from": "event"
   },
   "nsw-ncat-consumer-cap": {
    "place": "nsw",
@@ -4304,7 +4433,15 @@
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 8,
      "says": [
-      "The other side has 28 days to respond after they get the claim"
+      "The other side has 28 days to respond after they are given the claim"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "the other side's 28 days to respond now count from when they are given the claim"
      ]
     }
    ],
@@ -4312,9 +4449,10 @@
     "moves": "Whether the court can allow a late defence: the rule was not read."
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "670ab016302b"
-   }
+    "on": "2026-12-29",
+    "mark": "b080024f885e"
+   },
+   "runs_from": "given"
   },
   "nsw-ncat-30000": {
    "place": "nsw",
@@ -4341,8 +4479,8 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "53c7d6043b9a"
+    "on": "2026-12-29",
+    "mark": "07acd65691f0"
    }
   },
   "nsw-ncat-order-register": {
@@ -4378,8 +4516,12 @@
     "12 years": "The time to sue on a judgment in general. The page gives the time to register an NCAT order."
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "4afebbd2c1bf"
+    "on": "2026-12-29",
+    "mark": "ef673aa4d5ad"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-debt-limitation": {
@@ -4414,8 +4556,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-27",
-    "mark": "0d4dc2cd0658"
+    "on": "2026-12-29",
+    "mark": "04825a71d32e"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-qcat-minor-civil-cap": {
@@ -4545,8 +4691,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-27",
-    "mark": "998e6be6ff46"
+    "on": "2026-12-29",
+    "mark": "99da157b0c7c"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-qcat-response-28": {
@@ -4583,8 +4733,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "5873acb07054"
+    "on": "2026-12-29",
+    "mark": "6a7b741b375b"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "Number only here. Going to a Tribunal gives the start."
    }
   },
   "qld-qcat-mediation-1500": {
@@ -4641,8 +4795,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "54caa44acc87"
+    "on": "2026-12-29",
+    "mark": "cf445240e23a"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-home-building-range": {
@@ -4708,8 +4866,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-27",
-    "mark": "025c8748d22f"
+    "on": "2026-12-29",
+    "mark": "8ac53171140e"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-demand-14": {
@@ -4798,10 +4960,10 @@
     }
    ],
    "changes_on": "2027-07-01",
-   "note": "As replaced by SL 2026/114, from 1 July 2026.",
+   "note": "As replaced by SL 2026/114, from 1 July 2026. The lower fee scale is for a claim of $10,000 or less.",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "466fd50b21e6"
+    "on": "2026-12-29",
+    "mark": "36a2ebcec453"
    }
   },
   "wa-response-14-21": {
@@ -4829,8 +4991,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-27",
-    "mark": "2e7fd3cbc77e"
+    "on": "2026-12-29",
+    "mark": "833211ccfe05"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-enforce-12-6": {
@@ -4859,8 +5025,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "5566ca51a872"
+    "on": "2026-12-29",
+    "mark": "bd567e59ac5d"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-debt-limitation": {
@@ -4895,8 +5065,12 @@
    ],
    "note": "The page does not say that a part payment restarts the time here: no source read says it does.",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "b965b657b15c"
+    "on": "2026-12-29",
+    "mark": "6df51b38c816"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-notice-21": {
@@ -5055,8 +5229,12 @@
     "moves": "Whether the court can allow a late defence: not read."
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "39b522ae3abd"
+    "on": "2026-12-29",
+    "mark": "659377f8af9d"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "tas-building-20000": {
@@ -5122,8 +5300,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-27",
-    "mark": "27f34d764de4"
+    "on": "2026-12-29",
+    "mark": "86bb93197eec"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "tas-magistrates-caps": {
@@ -5212,8 +5394,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-27",
-    "mark": "45bfd2da4693"
+    "on": "2026-12-29",
+    "mark": "b607deea32de"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "tas-enforce-leave": {
@@ -5241,8 +5427,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "13414fe01828"
+    "on": "2026-12-29",
+    "mark": "be734e5ce3aa"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-debt-limitation": {
@@ -5289,8 +5479,12 @@
     "moves": "Whether a court or tribunal can extend this: not read."
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "c6f05df969d1"
+    "on": "2026-12-29",
+    "mark": "400f2945813e"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-conciliation-5000": {
@@ -5424,8 +5618,13 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "1229203ee204"
+    "on": "2026-12-29",
+    "mark": "70e78ecc3b37"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-enforce-7": {
@@ -5482,8 +5681,12 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "3044dcd09f82"
+    "on": "2026-12-29",
+    "mark": "0dae07fe3726"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nt-debt-limitation": {
@@ -5520,8 +5723,12 @@
    ],
    "note": "'Court' includes a tribunal (Interpretation Act 1978 s 17). No NTCAT decision applying the 3 years was found.",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "e5e40055d830"
+    "on": "2026-12-29",
+    "mark": "1fdbf3919da9"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/someone-owes-you-money/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nt-demand-28-14": {
@@ -5666,7 +5873,7 @@
    "force": "must",
    "period": "30 days",
    "starts": "The day after the decision is notified to you (s 54B(1)(a)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: the agency can allow longer, even after the time has ended (s 54B(1), (2)).",
    "if_late": "Out of time unless the agency allows longer.",
    "review": "n/a: this is a review step",
@@ -5710,7 +5917,11 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "b0ce0566bdce"
+    "mark": "50af594ed920"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "cth-foi-internal-decide-30": {
@@ -5739,8 +5950,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "202024eb14a9"
+    "on": "2026-12-29",
+    "mark": "70ccb1c257fc"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "cth-foi-ic-60": {
@@ -5751,7 +5966,7 @@
    "force": "must",
    "period": "60 days",
    "starts": "The day after notice of the decision is given (s 54S(1)). If the decision was internally reviewed, the day after notice of the review decision (ss 54C(4), 54L(2)(b)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: the Information Commissioner can extend it if that is reasonable in all the circumstances, even after it has ended (s 54T).",
    "if_late": "Ask for an extension under s 54T.",
    "review": "n/a: this is a review step",
@@ -5780,21 +5995,27 @@
      "says": [
       "OAIC review within 60 days"
      ],
-     "step": 8
+     "step": 8,
+     "alone": {
+      "cth-foi-ic-third-party-30": "This guide is for the person who made the request, and this step only names what comes next. Someone objecting to a release uses Challenging an FOI Decision, which gives their limit beside this one."
+     }
     }
    ],
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "86b6ad86ba8d"
+    "mark": "66109cd77789"
    },
    "exceptions": [
     {
      "what": "If the agency does not decide the internal review in time, notice is taken to have been given on the last day it had (s 54D(2)(b)).",
      "left_out": "No notice arrives, so a reader who follows the page counts from the first notice. That ends sooner, so it makes nobody late. On the list for the next release."
     }
-   ]
+   ],
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "Number only here. Challenging an FOI Decision gives the start."
+   }
   },
   "cth-foi-ic-third-party-30": {
    "place": "cth",
@@ -5804,7 +6025,7 @@
    "force": "must",
    "period": "30 days",
    "starts": "The day after notice of the decision to release is given to the third party (s 54S(2)(b)). If the decision was internally reviewed, the day after notice of the review decision (s 54S(2)(a)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: as for other applications (s 54T).",
    "if_late": "Ask for an extension under s 54T.",
    "review": "n/a: this is a review step",
@@ -5838,8 +6059,9 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "348d4943c257"
-   }
+    "mark": "b600bdceb7d0"
+   },
+   "instead_of": "cth-foi-ic-60"
   },
   "cth-foi-ic-average": {
    "place": "cth",
@@ -5880,7 +6102,10 @@
    "force": "must",
    "period": "28 days",
    "starts": "From being given written notice of the decision, or the statement of reasons if there is one (Rules s 5(3), (4)).",
-   "runs_from": "notice",
+   "runs_from": [
+    "given",
+    "reasons"
+   ],
    "moves": "Yes: the ART can extend it if that is reasonable in all the circumstances, even after it has ended (ART Act s 19).",
    "if_late": "Apply to the ART for an extension.",
    "review": "n/a: this is a review step",
@@ -5925,7 +6150,7 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "603dc2e21719"
+    "mark": "e4b2bf000777"
    },
    "exceptions": [
     {
@@ -5942,27 +6167,27 @@
    "force": "must",
    "period": "28 days",
    "starts": "The day after written notice of the decision is given (s 49B(1)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Only if the delay came from something the agency or Minister did or did not do (s 49B(3)).",
    "if_late": "Out of time unless OVIC accepts it. VCAT cannot review that choice (OVIC guideline 1.4).",
    "review": "n/a: this is a review step",
    "law": "vic-foi-1982",
    "section": "49B(1), (3)",
    "basis": "regulator",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 1,
      "says": [
-      "OVIC review: usually 28 days from receiving the decision"
+      "OVIC review: usually 28 days after you are given written notice of the decision"
      ]
     },
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 4,
      "says": [
-      "Apply to OVIC in writing within 28 days of receiving the decision"
+      "Apply to OVIC in writing within 28 days after the day you are given written notice of the decision"
      ]
     },
     {
@@ -5979,14 +6204,25 @@
      "part": [
       "OVIC can accept a late application only if the agency or minister caused the delay"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "the 28 days to go to OVIC now count from the day you are given written notice of the decision"
+     ]
     }
    ],
-   "note": "As OVIC's FOI Guidelines quote the section. A longer time applies to some health information: vic-foi-ovic-health-70. OVIC's public page on reviews does not mention it (sc-0009).",
+   "note": "As OVIC's FOI Guidelines quote the section. A longer time applies to some health information: vic-foi-ovic-health-70. OVIC's public page on reviews does not mention it (sc-0009). On 29 December 2026 the words of s 49B(1) were read again as OVIC's guideline on the section quotes them: 'within 28 days after the day on which notice in writing of the decision is given to the person'. The same guideline sums this up as '28 days of receiving the decision'. The page follows the section.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "6d173a81d34d"
+    "on": "2026-12-29",
+    "mark": "111f7519a119"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "Number only here. Challenging an FOI Decision gives the start."
    }
   },
   "vic-foi-ovic-decide-30": {
@@ -6020,8 +6256,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "fc2394689d24"
+    "on": "2026-12-29",
+    "mark": "5693cef15d17"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-foi-vcat-60": {
@@ -6032,7 +6272,7 @@
    "force": "must",
    "period": "60 days",
    "starts": "From the day written notice of OVIC's decision is given (s 52(5)). The same for someone who objects to OVIC's decision (s 52(6)) and for a decision of OVIC under s 49G (s 52(7)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": null,
    "if_late": null,
    "review": "n/a: this is a review step",
@@ -6064,7 +6304,7 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "31b7f5b526c4"
+    "mark": "c0d9c743f480"
    }
   },
   "vic-foi-vcat-override": {
@@ -6199,7 +6439,7 @@
    "force": "must",
    "period": "20 business days",
    "starts": "The date of the written notice of the decision, not the day you got it.",
-   "runs_from": "decision",
+   "runs_from": "dated",
    "moves": "Yes: the agency or Minister can allow longer, before or after the time ends.",
    "if_late": "Out of time unless the agency allows longer.",
    "review": "n/a: this is a review step",
@@ -6241,8 +6481,8 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "074e5c9c8b75"
+    "on": "2026-12-29",
+    "mark": "0b81491da6f3"
    }
   },
   "qld-rti-internal-decide-20": {
@@ -6272,8 +6512,12 @@
    "note": "'If an internal review is not decided in time, the original decision stands and you can go to the OIC' rests on s 83(2).",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "2111c327cfb1"
+    "on": "2026-12-29",
+    "mark": "588d4778d79b"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-rti-external-20": {
@@ -6284,7 +6528,7 @@
    "force": "must",
    "period": "20 business days",
    "starts": "The date of the written notice of the decision.",
-   "runs_from": "decision",
+   "runs_from": "dated",
    "moves": "Yes: the Information Commissioner can allow longer.",
    "if_late": "Out of time unless the Commissioner allows longer.",
    "review": "n/a: this is a review step",
@@ -6311,8 +6555,11 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "573d6fe302eb"
+    "on": "2026-12-29",
+    "mark": "3cc52548e5d2"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "Number only here. Making an FOI Request gives the start."
    }
   },
   "qld-rti-qcat-20": {
@@ -6366,8 +6613,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "eeb55abad234"
+    "on": "2026-12-29",
+    "mark": "decc9eab2417"
    }
   },
   "wa-foi-internal-30": {
@@ -6378,7 +6625,7 @@
    "force": "must",
    "period": "30 days",
    "starts": "From being given written notice of the decision.",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: the principal officer can allow a late application from the person who asked for the documents (s 40(3)).",
    "if_late": "Out of time unless the agency allows it.",
    "review": "n/a: this is a review step",
@@ -6421,8 +6668,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "fe68a02b4a05"
+    "on": "2026-12-29",
+    "mark": "ab110d0dd0ce"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-foi-internal-decide-15": {
@@ -6451,8 +6702,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "97b35251aa7c"
+    "on": "2026-12-29",
+    "mark": "fe777250dbf7"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-foi-commissioner-60-30": {
@@ -6463,7 +6718,7 @@
    "force": "must",
    "period": "60 days, or 30 days for a third party",
    "starts": "From being given written notice of the decision (s 66(2), (3)). If the decision was internally reviewed, notice of the review decision.",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: the Commissioner can allow a late complaint (s 66(4)).",
    "if_late": "Out of time unless the Commissioner allows it.",
    "review": "Yes: the Supreme Court, on a question of law only.",
@@ -6508,7 +6763,10 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "6762c07f3123"
+    "mark": "67c1bcbe3d1a"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "Number only here. Challenging an FOI Decision gives the start."
    }
   },
   "sa-foi-deemed-30": {
@@ -6547,8 +6805,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "fa6fe544c318"
+    "on": "2026-12-29",
+    "mark": "20ebdfab4450"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-foi-internal-30": {
@@ -6559,7 +6821,7 @@
    "force": "must",
    "period": "30 days",
    "starts": "The day after notice of the decision is given.",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Yes: the principal officer can allow longer.",
    "if_late": "Out of time unless the agency allows longer.",
    "review": "n/a: this is a review step",
@@ -6601,8 +6863,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "e30ae253685a"
+    "on": "2026-12-29",
+    "mark": "c6935b365fcb"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-foi-internal-decide-14": {
@@ -6634,8 +6900,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "6d793c00c383"
+    "on": "2026-12-29",
+    "mark": "c8bfed0fb0eb"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-foi-external-30": {
@@ -6646,7 +6916,7 @@
    "force": "must",
    "period": "30 days",
    "starts": "From notice of the internal review decision, or of the Ombudsman’s decision for SACAT. Where there was no internal review, 30 days after the date of the decision for the Ombudsman (s 39(3)(b)). For SACAT, someone who was not given notice counts from the decision (s 40(3)).",
-   "runs_from": "either",
+   "runs_from": "given",
    "moves": "Yes: the Ombudsman can extend it (s 39(4)). For SACAT, section 40 gives no power, but SACAT's own Act and rules do (SACAT Act s 66), and SACAT's information sheet of 1 September 2023 says it may allow a late application.",
    "if_late": "Ask the Ombudsman for more time.",
    "review": "n/a: this is a review step",
@@ -6706,7 +6976,10 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "d8da7ae28808"
+    "mark": "456f51c3b8d9"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "Number only here. Challenging an FOI Decision gives the start."
    }
   },
   "sa-foi-ombudsman-aim": {
@@ -6747,7 +7020,7 @@
    "force": "must",
    "period": "20 working days",
    "starts": "The day after notice of the decision is given.",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Silent: s 43 gives no power to accept a late application.",
    "if_late": "Silent: s 43 does not say what happens to a late application.",
    "review": "n/a: this is a review step",
@@ -6775,7 +7048,10 @@
      "says": [
       "Internal review within 20 working days"
      ],
-     "step": 8
+     "step": 8,
+     "alone": {
+      "tas-rti-internal-objector-10": "This guide is for the person who made the request, and this step only names what comes next. Someone objecting to a release uses Challenging an FOI Decision, which gives their limit beside this one."
+     }
     },
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -6794,8 +7070,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "716d08b6b90c"
+    "on": "2026-12-29",
+    "mark": "58995e1496e9"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "tas-rti-internal-not-available": {
@@ -6914,7 +7194,7 @@
    "force": "can",
    "period": "15 working days",
    "starts": "From when you applied for the internal review.",
-   "runs_from": "other",
+   "runs_from": "request",
    "moves": "n/a: this is when you may go to the Ombudsman, not a deadline",
    "if_late": "The 20 working days to apply to the Ombudsman run from then (s 44(2)). See tas-rti-ombudsman-20.",
    "review": "n/a: this is a review step",
@@ -6942,8 +7222,11 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "8c3537b3d598"
+    "on": "2026-12-29",
+    "mark": "a73e822df0c4"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "tas-rti-ombudsman-20": {
@@ -6954,14 +7237,17 @@
    "force": "must",
    "period": "20 working days",
    "starts": "From being told the internal review result, or from when 15 working days pass without one (s 44(1)(b), (2)). Where internal review is not available, from getting notice of the decision (s 45(3)).",
-   "runs_from": "either",
+   "runs_from": [
+    "notice",
+    "event"
+   ],
    "moves": "Silent: ss 44 and 45 give no power to accept a late application.",
    "if_late": "Silent: ss 44 and 45 do not say what happens to a late application.",
    "review": "No tribunal step after the Ombudsman.",
    "law": "tas-rti-2009",
    "section": "44(1)(b), (2); 45(3)",
    "basis": "act",
-   "checked": "2026-12-26",
+   "checked": "2026-12-29",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -6994,7 +7280,7 @@
      ]
     }
    ],
-   "note": "In Tasmania a missed internal review does not count as a decision, so nothing arrives to tell you the 20 working days have started. Everywhere else in this guide with internal review, a missed one counts as a decision: FOI Act 1982 (Cth) s 54D(2), GIPA Act 2009 (NSW) s 86(5), RTI Act 2009 (Qld) s 83(2), FOI Act 1992 (WA) s 43(2), FOI Act 1991 (SA) s 29(5), Information Act 2002 (NT) s 40(2). Section 44(2) says 'an event', so a late decision may start a new 20 working days. The guide does not rely on that.",
+   "note": "In Tasmania a missed internal review does not count as a decision, so nothing arrives to tell you the 20 working days have started. Everywhere else in this guide with internal review, a missed one counts as a decision: FOI Act 1982 (Cth) s 54D(2), GIPA Act 2009 (NSW) s 86(5), RTI Act 2009 (Qld) s 83(2), FOI Act 1992 (WA) s 43(2), FOI Act 1991 (SA) s 29(5), Information Act 2002 (NT) s 40(2). Section 44(2) says 'an event', so a late decision may start a new 20 working days. The guide does not rely on that. On 29 December 2026 s 44(1)(b) and (2) were read again in the authorised version dated 12 October 2026: the 20 working days run from when the person 'has been informed of the result of the review', or from when '15 working days have elapsed since the application was made'. 'Informed' is neither given nor received, so runs_from is 'notice'.",
    "other_law": {
     "moves": "Whether the Ombudsman Act 1978 (Tas) allows a late application: not read.",
     "if_late": "The same question."
@@ -7005,8 +7291,11 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "6ec5a62d4e23"
+    "on": "2026-12-29",
+    "mark": "4d788e104a39"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "Number only here. Challenging an FOI Decision gives the start."
    }
   },
   "act-foi-ombudsman-20": {
@@ -7017,7 +7306,10 @@
    "force": "must",
    "period": "20 working days",
    "starts": "For most decisions, the day after the decision is published in the disclosure log. For your own personal information, the day after you are given the decision. For a deemed refusal, the day after it is taken to have been made.",
-   "runs_from": "either",
+   "runs_from": [
+    "published",
+    "given"
+   ],
    "moves": "Yes: the Ombudsman can allow longer, even after the time has ended (s 74(1)(b); Legislation Act s 151C).",
    "if_late": "Ask the Ombudsman to allow longer.",
    "review": "n/a: this is a review step",
@@ -7068,8 +7360,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "c66ef2235126"
+    "on": "2026-12-29",
+    "mark": "e58af9708ca8"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-foi-ombudsman-decide-30": {
@@ -7102,8 +7398,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "69607eb7f84a"
+    "on": "2026-12-29",
+    "mark": "8ce5366c4118"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-foi-acat-20": {
@@ -7157,8 +7457,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-26",
-    "mark": "51edb6d118bf"
+    "on": "2026-12-29",
+    "mark": "ac77b2e298d3"
    }
   },
   "nt-foi-internal-30": {
@@ -7169,7 +7469,7 @@
    "force": "should",
    "period": "30 days",
    "starts": "From being told of the decision.",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "In effect: the organisation may refuse a late application, but does not have to (s 39(2)).",
    "if_late": "If it refuses, the first decision is taken to be confirmed (s 39(2)).",
    "review": "Yes: a complaint to the Information Commissioner.",
@@ -7203,8 +7503,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "8a5fbf6b5ad2"
+    "on": "2026-12-29",
+    "mark": "47656c42f2b0"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nt-foi-internal-decide-30": {
@@ -7236,8 +7540,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "0089f06db0e2"
+    "on": "2026-12-29",
+    "mark": "7909411da9cb"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nt-foi-complaint-90": {
@@ -7248,7 +7556,7 @@
    "force": "should",
    "period": "90 days",
    "starts": "From being notified of the internal review decision (ss 41(b), 106(3)(a)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "In effect: the Commissioner may reject a late complaint, but does not have to (s 106(3)(a)).",
    "if_late": "The Commissioner may reject it.",
    "review": "If mediation does not settle it: NTCAT (nt-ntcat-referral).",
@@ -7276,7 +7584,10 @@
      "says": [
       "then a complaint to the Information Commissioner within 90 days"
      ],
-     "step": 8
+     "step": 8,
+     "alone": {
+      "nt-foi-third-party-30": "This guide is for the person who made the request, and this step only names what comes next. Someone objecting to a release uses Challenging an FOI Decision, which gives their limit beside this one."
+     }
     },
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -7291,7 +7602,10 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-29",
-    "mark": "ee635dd51c3d"
+    "mark": "f5ce84e81999"
+   },
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "Number only here. Challenging an FOI Decision gives the start."
    }
   },
   "nt-foi-supreme-60": {
@@ -7349,8 +7663,11 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "053c94eb3c09"
+    "on": "2026-12-29",
+    "mark": "ae6ee3858477"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "Number only here. Going to a Tribunal gives the start."
    }
   },
   "all-review-often-28": {
@@ -7414,8 +7731,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-07",
-    "mark": "f9f65e059a76"
+    "on": "2026-12-29",
+    "mark": "0da72117d54c"
+   },
+   "runs_from": "received",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-vcat-reasons-14": {
@@ -7446,9 +7767,10 @@
    "note": "VCAT's own pages do not agree with each other: see the source conflict sc-0003 in sources.json. GPT's second review of 28 December 2026 read section 117(2) and schedule 1 in the version of 28 July 2026: clause 76 covers renting and clause 11 some credit cases. It found no current provision for small claims, and section 172(2) records that clause 4J was repealed. Justice Connect's Homeless Law guide gives the same rule for renting. The page now gives the one instruction that is safe in every case: ask at the hearing, before the decision. It does not say that a later request is impossible: one of VCAT's own pages gives until the end of the hearing day, and a person still inside that day should ask.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "be5c77defcae"
-   }
+    "on": "2026-12-29",
+    "mark": "3e12f0f12bce"
+   },
+   "runs_from": "reasons"
   },
   "vic-vcat-appeal-28": {
    "place": "vic",
@@ -7484,9 +7806,13 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "bea654975c42"
-   }
+    "on": "2026-12-29",
+    "mark": "7f0266a646a8"
+   },
+   "runs_from": [
+    "decision",
+    "reasons"
+   ]
   },
   "vic-vcat-reopen-14": {
    "place": "vic",
@@ -7537,9 +7863,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-27",
-    "mark": "89ed7cc94880"
-   }
+    "on": "2026-12-29",
+    "mark": "7e51f5dad54d"
+   },
+   "runs_from": "aware"
   },
   "vic-vcat-rehearing-28": {
    "place": "vic",
@@ -7597,9 +7924,13 @@
     }
    },
    "compared": {
-    "on": "2026-12-27",
-    "mark": "197f4f4e5c55"
-   }
+    "on": "2026-12-29",
+    "mark": "bbff3a833fb2"
+   },
+   "runs_from": [
+    "decision",
+    "reasons"
+   ]
   },
   "nsw-consumer-direction-28": {
    "place": "nsw",
@@ -7629,9 +7960,10 @@
    "note": "Applying puts the direction on hold until NCAT decides (cl 10(3)).",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "1ff124e832e0"
-   }
+    "on": "2026-12-29",
+    "mark": "3ac3bd39ac45"
+   },
+   "runs_from": "given"
   },
   "nsw-ncat-reasons-28": {
    "place": "nsw",
@@ -7666,9 +7998,10 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "8410621c1d18"
-   }
+    "on": "2026-12-29",
+    "mark": "2cf158408f2b"
+   },
+   "runs_from": "given"
   },
   "nsw-ncat-enforce-100000": {
    "place": "nsw",
@@ -7729,8 +8062,15 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-20",
-    "mark": "90e9e895c721"
+    "on": "2026-12-29",
+    "mark": "6cd768a66beb"
+   },
+   "runs_from": [
+    "given",
+    "reasons"
+   ],
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-qcat-reconsider-28": {
@@ -7760,8 +8100,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "c62b73a66b53"
+    "on": "2026-12-29",
+    "mark": "7261f7edcd69"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-qcat-reasons-14": {
@@ -7794,9 +8138,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "27cc1a91a92f"
-   }
+    "on": "2026-12-29",
+    "mark": "37c462bee72f"
+   },
+   "runs_from": "decision"
   },
   "qld-qcat-appeal-28": {
    "place": "qld",
@@ -7828,8 +8173,15 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "d897f4fd5ed5"
+    "on": "2026-12-29",
+    "mark": "eb8be32459dd"
+   },
+   "runs_from": [
+    "given",
+    "reasons"
+   ],
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-bond-appeal-7": {
@@ -7891,9 +8243,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "3b82060fdc30"
-   }
+    "on": "2026-12-29",
+    "mark": "dbb5882ade58"
+   },
+   "runs_from": "given"
   },
   "wa-magistrates-75000": {
    "place": "wa",
@@ -7968,9 +8321,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "b794e0be78ed"
-   }
+    "on": "2026-12-29",
+    "mark": "ac3e4244c20b"
+   },
+   "runs_from": "decision"
   },
   "wa-sat-appeal-28-21": {
    "place": "wa",
@@ -8001,9 +8355,14 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "57dc67ad8516"
-   }
+    "on": "2026-12-29",
+    "mark": "5357aca7fe7f"
+   },
+   "runs_from": [
+    "decision",
+    "reasons",
+    "event"
+   ]
   },
   "sa-sacat-review-1-month": {
    "place": "sa",
@@ -8043,9 +8402,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "31a52aabb687"
-   }
+    "on": "2026-12-29",
+    "mark": "d81b64df1e10"
+   },
+   "runs_from": "decision"
   },
   "sa-sacat-termination-2": {
    "place": "sa",
@@ -8085,9 +8445,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "11702980e62b"
-   }
+    "on": "2026-12-29",
+    "mark": "8330b02fd1d2"
+   },
+   "runs_from": "decision"
   },
   "sa-sacat-appeal-1-month": {
    "place": "sa",
@@ -8120,9 +8481,10 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "acae3bda8893"
-   }
+    "on": "2026-12-29",
+    "mark": "b1109a440422"
+   },
+   "runs_from": "decision"
   },
   "sa-guardianship-appeal-14": {
    "place": "sa",
@@ -8150,7 +8512,7 @@
      ]
     }
    ],
-   "note": "Found on 28 December 2026. Alpha 0.2 gave only the general limit (sa-sacat-appeal-1-month). Permission and an internal review first are still needed (SACAT Act s 71(2), (2a)). A decision on an application for consent to a termination of pregnancy cannot be appealed under s 71 (s 64(i)). The page says 'this way', because the section does not close every other road to the court.",
+   "note": "Found on 28 December 2026. Alpha 0.2 gave only the general limit (sa-sacat-appeal-1-month). Permission and an internal review first are still needed (SACAT Act s 71(2), (2a)). A decision on an application for consent to a termination of pregnancy cannot be appealed under s 71 (s 64(i)). The page says 'this way', because the section does not close every other road to the court. The general limit it replaces is 1 month (sa-sacat-appeal-1-month).",
    "exceptions": [
     {
      "what": "A decision about consent to a termination of pregnancy cannot be appealed under section 71 (s 64(i)).",
@@ -8166,8 +8528,15 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "2dc8f2e0215b"
+    "on": "2026-12-29",
+    "mark": "1c4226e54f2e"
+   },
+   "runs_from": [
+    "decision",
+    "reasons"
+   ],
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "tas-magistrates-50000": {
@@ -8226,9 +8595,10 @@
    "note": "TASCAT then has 28 days to give them (s 86A(4)(b)).",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "88e4eb0fd89c"
-   }
+    "on": "2026-12-29",
+    "mark": "08bb6985e649"
+   },
+   "runs_from": "received"
   },
   "tas-tascat-guardianship-reasons-30": {
    "place": "tas",
@@ -8261,9 +8631,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "a8a2def94ae3"
-   }
+    "on": "2026-12-29",
+    "mark": "3ead70ee7c06"
+   },
+   "runs_from": "decision"
   },
   "tas-tascat-appeal-30": {
    "place": "tas",
@@ -8298,9 +8669,13 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "835d16652459"
-   }
+    "on": "2026-12-29",
+    "mark": "c4938b52b29b"
+   },
+   "runs_from": [
+    "decision",
+    "reasons"
+   ]
   },
   "tas-tascat-termination-2": {
    "place": "tas",
@@ -8338,8 +8713,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-27",
-    "mark": "c38c0a7fe4f5"
+    "on": "2026-12-29",
+    "mark": "e2e92de93099"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-acat-25000": {
@@ -8409,8 +8788,12 @@
    "note": "Read when the guide was last checked (1 to 7 December 2026). Not read again on 27 December 2026.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-07",
-    "mark": "751372400800"
+    "on": "2026-12-29",
+    "mark": "a5ef6d6c8b9a"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-acat-reasons-14": {
@@ -8444,9 +8827,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "5be58dd518f4"
-   }
+    "on": "2026-12-29",
+    "mark": "bc231d2d3ea3"
+   },
+   "runs_from": "decision"
   },
   "act-acat-appeal-28": {
    "place": "act",
@@ -8479,9 +8863,10 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "d7a249f403a6"
-   }
+    "on": "2026-12-29",
+    "mark": "0c9839faf26a"
+   },
+   "runs_from": "decision"
   },
   "nt-ada-referral-21": {
    "place": "nt",
@@ -8513,9 +8898,10 @@
    "note": "For complaints from 27 July 2026. Earlier complaints still being dealt with follow the earlier process (s 128). GPT's audit of 28 December 2026 found the change in the amending Act, No. 27 of 2025, Part 3.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-03",
-    "mark": "6150e561db47"
-   }
+    "on": "2026-12-29",
+    "mark": "890ba77349d8"
+   },
+   "runs_from": "received"
   },
   "nt-ntcat-decide-28": {
    "place": "nt",
@@ -8548,9 +8934,13 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "18de6582091f"
-   }
+    "on": "2026-12-29",
+    "mark": "73b19ee7cb36"
+   },
+   "runs_from": [
+    "event",
+    "received"
+   ]
   },
   "nt-ntcat-review-28": {
    "place": "nt",
@@ -8583,9 +8973,10 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "3881ee58657e"
-   }
+    "on": "2026-12-29",
+    "mark": "98a5bd95a3aa"
+   },
+   "runs_from": "decision"
   },
   "cth-foi-decide-30": {
    "place": "cth",
@@ -8616,8 +9007,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "6bfc7d2a44b4"
+    "on": "2026-12-29",
+    "mark": "508155342046"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-foi-fee": {
@@ -8686,8 +9081,12 @@
    "note": "As OVIC's FOI Guidelines on section 21 put it, read again on 28 December 2026. Alpha 0.2.4 said 'up to 30 more', as if the agreed time could only be added once.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "815568599bc3"
+    "on": "2026-12-29",
+    "mark": "221c222c8a3c"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-gipa-fee": {
@@ -8755,8 +9154,12 @@
    "note": "A working day leaves out weekends, public holidays and the Christmas closedown the Premier declares (Schedule 4).",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-27",
-    "mark": "257ffae4fa60"
+    "on": "2026-12-29",
+    "mark": "925296b3468a"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-rti-fee": {
@@ -8827,9 +9230,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "840462587d2d"
-   }
+    "on": "2026-12-29",
+    "mark": "d9371bffe220"
+   },
+   "runs_from": "request"
   },
   "wa-foi-fee": {
    "place": "wa",
@@ -8894,8 +9298,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "d0c0e5c60cc9"
+    "on": "2026-12-29",
+    "mark": "4b2e458b8d57"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-foi-fee": {
@@ -8968,9 +9376,10 @@
    "note": "The agency can still give access after a deemed refusal (s 19(2a)). GPT's audit of 28 December 2026 found that the earlier draft made a letter sound like enough.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "42ba7d11d96f"
-   }
+    "on": "2026-12-29",
+    "mark": "aeda924ecf7c"
+   },
+   "runs_from": "request"
   },
   "tas-rti-fee": {
    "place": "tas",
@@ -9039,9 +9448,10 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "fd98f8b86c61"
-   }
+    "on": "2026-12-29",
+    "mark": "ba2b6fdfe0cc"
+   },
+   "runs_from": "request"
   },
   "nt-foi-fee": {
    "place": "nt",
@@ -9109,8 +9519,12 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "a9fb138e9e08"
+    "on": "2026-12-29",
+    "mark": "c905fcc45f43"
+   },
+   "runs_from": "request",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-foi-decide-30": {
@@ -9144,9 +9558,10 @@
    "note": "ACT Ombudsman's guide. GPT's audit of 28 December 2026 found it in section 40, version of 16 December 2025.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-08",
-    "mark": "bb901352b7d8"
-   }
+    "on": "2026-12-29",
+    "mark": "078249f53e10"
+   },
+   "runs_from": "request"
   },
   "nsw-guardianship-appeal-28": {
    "place": "nsw",
@@ -9204,9 +9619,13 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "c1fb48a49f85"
-   }
+    "on": "2026-12-29",
+    "mark": "138c2b6ef5b7"
+   },
+   "runs_from": [
+    "reasons",
+    "decision"
+   ]
   },
   "nsw-straight-to-court": {
    "place": "nsw",
@@ -9266,8 +9685,12 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "59193bd9d364"
+    "on": "2026-12-29",
+    "mark": "f48fab4ee5f6"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-guardianship-review-28": {
@@ -9312,9 +9735,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "ece9bd601ac5"
-   }
+    "on": "2026-12-29",
+    "mark": "39c925e8d7ca"
+   },
+   "runs_from": "decision"
   },
   "wa-guardianship-appeal-28": {
    "place": "wa",
@@ -9351,9 +9775,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "2a77d98a38e6"
-   }
+    "on": "2026-12-29",
+    "mark": "2b8d0445b348"
+   },
+   "runs_from": "decision"
   },
   "wa-abortion-appeal-2": {
    "place": "wa",
@@ -9393,9 +9818,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "01cdddfd89a4"
-   }
+    "on": "2026-12-29",
+    "mark": "105b84b9df7a"
+   },
+   "runs_from": "reasons"
   },
   "sa-guardianship-review": {
    "place": "sa",
@@ -9463,9 +9889,13 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "0e42a43b48af"
-   }
+    "on": "2026-12-29",
+    "mark": "28ddaab60513"
+   },
+   "runs_from": [
+    "decision",
+    "reasons"
+   ]
   },
   "sa-renting-review": {
    "place": "sa",
@@ -9561,9 +9991,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "546405a390f5"
-   }
+    "on": "2026-12-29",
+    "mark": "9c0f46a5b459"
+   },
+   "runs_from": "given"
   },
   "tas-rti-internal-objector-10": {
    "place": "tas",
@@ -9573,7 +10004,7 @@
    "force": "must",
    "period": "10 working days",
    "starts": "From getting the notice of the decision to release (s 43(2), (3)).",
-   "runs_from": "notice",
+   "runs_from": "received",
    "moves": "Silent: s 43 gives no power to accept a late application.",
    "if_late": "Silent: s 43 does not say. The authority can release the information once 10 working days have passed (ss 36(5), 37(5)).",
    "review": "n/a: this is a review step",
@@ -9611,8 +10042,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "f1de63a7623d"
+    "on": "2026-12-29",
+    "mark": "61597f7a89ec"
+   },
+   "instead_of": "tas-rti-internal-20",
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nt-no-internal-review": {
@@ -9703,9 +10138,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "bba80971312b"
-   }
+    "on": "2026-12-29",
+    "mark": "ceb0ec70d037"
+   },
+   "runs_from": "decision"
   },
   "all-appeal-no-stay": {
    "place": "all",
@@ -9780,9 +10216,10 @@
    "note": "The other side must then be given the papers: vic-vcat-appeal-serve-14. Neither review had the 7 days until 28 December 2026.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "ce552e90f9e7"
-   }
+    "on": "2026-12-29",
+    "mark": "59960908a647"
+   },
+   "runs_from": "request"
   },
   "vic-foi-ovic-health-70": {
    "place": "vic",
@@ -9792,7 +10229,7 @@
    "force": "can",
    "period": "70 days",
    "starts": "The day after written notice of the decision is given (s 49B(2)).",
-   "runs_from": "notice",
+   "runs_from": "given",
    "moves": "Only if the delay came from something the agency or Minister did or did not do (s 49B(3)).",
    "if_late": "Out of time unless OVIC accepts it.",
    "review": "n/a: this is the review step",
@@ -9835,8 +10272,12 @@
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "e662f0ffdb36"
+    "on": "2026-12-29",
+    "mark": "cbe6fcac5173"
+   },
+   "start_unstated": {
+    "pathways/challenging-an-foi-decision/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve.",
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-foi-reply-21": {
@@ -9880,8 +10321,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "39113e356883"
+    "on": "2026-12-29",
+    "mark": "cdf5bf940624"
+   },
+   "runs_from": "dated",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-ccd-permission": {
@@ -9992,9 +10437,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "00689fa076b7"
-   }
+    "on": "2026-12-29",
+    "mark": "5c856f1ce219"
+   },
+   "runs_from": "decision"
   },
   "nsw-gipa-deposit-20": {
    "place": "nsw",
@@ -10042,8 +10488,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "6b746546a3cf"
+    "on": "2026-12-29",
+    "mark": "259d8729ebf4"
+   },
+   "runs_from": "notice",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-qcat-minor-civil-permission": {
@@ -10118,9 +10568,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "e10b5cd64a34"
-   }
+    "on": "2026-12-29",
+    "mark": "3a34c02e3691"
+   },
+   "runs_from": "event"
   },
   "qld-qcat-reopen-28": {
    "place": "qld",
@@ -10161,9 +10612,13 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "da151a6a7c2a"
-   }
+    "on": "2026-12-29",
+    "mark": "1f807286cf06"
+   },
+   "runs_from": [
+    "given",
+    "reasons"
+   ]
   },
   "qld-rti-charges-20": {
    "place": "qld",
@@ -10208,8 +10663,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "7f2dd73d5457"
+    "on": "2026-12-29",
+    "mark": "48669df3701f"
+   },
+   "runs_from": "dated",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "qld-rti-narrow-10": {
@@ -10254,8 +10713,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "1d389b1d286f"
+    "on": "2026-12-29",
+    "mark": "30d371cb001f"
+   },
+   "runs_from": "dated",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-guardianship-refer-7": {
@@ -10296,8 +10759,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "d83b8742b43a"
+    "on": "2026-12-29",
+    "mark": "4b476bc80c5d"
+   },
+   "runs_from": "decision",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "wa-sat-absent-7": {
@@ -10345,9 +10812,13 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "87b7a783e9d7"
-   }
+    "on": "2026-12-29",
+    "mark": "2b9cfc08cea1"
+   },
+   "runs_from": [
+    "decision",
+    "reasons"
+   ]
   },
   "wa-sat-extend": {
    "place": "wa",
@@ -10419,8 +10890,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "efd4a2e08a2f"
+    "on": "2026-12-29",
+    "mark": "f8d3e02f928e"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "sa-sacat-absent-7": {
@@ -10464,9 +10939,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "a3d262b1b7ec"
-   }
+    "on": "2026-12-29",
+    "mark": "1ba92553f6a3"
+   },
+   "runs_from": "decision"
   },
   "sa-foi-deposit": {
    "place": "sa",
@@ -10587,9 +11063,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "31e64dfd3b14"
-   }
+    "on": "2026-12-29",
+    "mark": "20f96a04c9ee"
+   },
+   "runs_from": "decision"
   },
   "tas-rti-narrow-10": {
    "place": "tas",
@@ -10634,9 +11111,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "1ee43ba15d5f"
-   }
+    "on": "2026-12-29",
+    "mark": "e573c8763eec"
+   },
+   "runs_from": "request"
   },
   "act-supreme-court-28": {
    "place": "act",
@@ -10683,9 +11161,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "76c18d105103"
-   }
+    "on": "2026-12-29",
+    "mark": "8577e6b50d7a"
+   },
+   "runs_from": "decision"
   },
   "act-acat-extend": {
    "place": "act",
@@ -10799,8 +11278,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "3ef832a5d244"
+    "on": "2026-12-29",
+    "mark": "07cbd0e11f63"
+   },
+   "runs_from": "given",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "act-foi-clarify-6-weeks": {
@@ -10844,8 +11327,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "52eb904c2b9c"
+    "on": "2026-12-29",
+    "mark": "9bb3c45b44b3"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nt-ntcat-reopen-28": {
@@ -10890,9 +11377,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "45fe9052de12"
-   }
+    "on": "2026-12-29",
+    "mark": "416583ab6661"
+   },
+   "runs_from": "decision"
   },
   "nt-ntcat-default-28": {
    "place": "nt",
@@ -10936,9 +11424,10 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "349d2296f476"
-   }
+    "on": "2026-12-29",
+    "mark": "06307c3c8a38"
+   },
+   "runs_from": "decision"
   },
   "nt-ntcat-extend": {
    "place": "nt",
@@ -10978,7 +11467,7 @@
    "force": "must",
    "period": "30 days",
    "starts": "From getting the notice of the decision (s 30(5), (6)).",
-   "runs_from": "notice",
+   "runs_from": "received",
    "moves": "Silent: section 30 gives no power to extend it.",
    "if_late": "The organisation can give access once the 30 days have passed (s 30(5)).",
    "review": "n/a: this is a review step",
@@ -11016,8 +11505,9 @@
    },
    "compared": {
     "on": "2026-12-29",
-    "mark": "f68492aabea7"
-   }
+    "mark": "88346f93cdb0"
+   },
+   "instead_of": "nt-foi-complaint-90"
   },
   "nt-foi-estimate-30": {
    "place": "nt",
@@ -11063,8 +11553,12 @@
     }
    },
    "compared": {
-    "on": "2026-12-28",
-    "mark": "fc41e0a7f032"
+    "on": "2026-12-29",
+    "mark": "cd0121be173e"
+   },
+   "runs_from": "received",
+   "start_unstated": {
+    "pathways/making-an-foi-request/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "vic-foi-ask-again": {
@@ -11383,8 +11877,12 @@
    "note": "The register held the 14 days with the reason that the court gives the date when you file. GPT's third review of 28 December 2026 said that a person needs it on the page, because a late copy can move the hearing.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "6718fe3f006b"
+    "on": "2026-12-29",
+    "mark": "ba574221fb09"
+   },
+   "runs_from": "event",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html": "No page gives the start. The register has it. Left as it was on 29 December 2026: adding it is new wording for Jay to approve."
    }
   },
   "nsw-guardianship-appeal-hold": {
@@ -11545,9 +12043,6 @@
  "asked_on": [
   "pathways/going-to-a-tribunal/index.html",
   "pathways/making-an-foi-request/index.html",
-  "pathways/challenging-an-foi-decision/index.html"
- ],
- "runs_from_on": [
   "pathways/challenging-an-foi-decision/index.html"
  ],
  "place_answers": {
@@ -11929,5 +12424,10 @@
     }
    }
   }
+ },
+ "not_covered": {
+  "corrections/index.html": "A record of past mistakes. It quotes old, wrong limits on purpose, beside the right ones.",
+  "legal/index.html": "The site's own periods: how long a cookie lasts and how soon a complaint is answered. None is a rule in this register.",
+  "position/index.html": "A published paper, kept as published. Its 30 days is the federal time to decide a request, discussed as policy."
  }
 }

@@ -50,6 +50,8 @@ jobs:
         run: python3 scripts/check-rules.py
       - name: The rules check fails on every kind of mistake
         run: python3 scripts/test-check-rules.py
+      - name: A time limit counted from the wrong event, a summary that drops a limit and an unreadable register all fail
+        run: python3 scripts/test-deadline-integrity.py
       - name: Source lists match the sources register
         run: python3 scripts/sources.py
       - name: The link watch classifies every kind of result correctly
@@ -76,5 +78,9 @@ jobs:
         run: node scripts/check-depth.js --list
       - name: The law-watch light is never green when nobody can confirm it
         run: node scripts/test-law-light.js
-      - name: Every printed choice carries the words the register relies on
-        run: node scripts/print-parity.js
+      - name: Install the tool that reads the finished PDFs
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Every printed choice, and every finished PDF, carries the words and the limits the register relies on
+        run: node scripts/print-parity.js --pdf
+      - name: That check fails on a stale PDF, a missing PDF and an unreadable register
+        run: node scripts/test-print-parity.js
