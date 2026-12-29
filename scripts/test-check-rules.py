@@ -95,6 +95,15 @@ def left_out(rid,limit,why):
     def f(rules,reg): rules[rid].setdefault('left_out',{})[limit]=why
     return f
 
+def counted_from(rid,now,then):
+    """The page and the register both count a limit from the wrong event, and someone marks them as compared."""
+    def f(rules,reg):
+        code=(ROOT/CHAL).read_text(encoding='utf-8'); shown=now.replace("'",'’'); assert shown in code,(rid,now)
+        cr.load(CHAL,code.replace(shown,then.replace("'",'’')))
+        for u in rules[rid]['used']: u['says']=[p.replace(now,then) for p in u['says']]
+        rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid],reg))
+    return f
+
 TRIB,CHAL='pathways/going-to-a-tribunal/index.html','pathways/challenging-an-foi-decision/index.html'
 MISSED='<span class="trb-after__k">Missed the hearing?</span> If you did not attend and had a reasonable excuse, you can ask QCAT'
 TESTS=[
@@ -170,6 +179,16 @@ TESTS=[
  ("The page stops saying that you can stand firm", page_loses('pathways/making-an-foi-request/index.html','qld','You don’t have to narrow it, but you do have to reply'), "the words that answer 'stand_firm'"),
  ("A new time limit that nobody has sorted", setf('tas-tascat-appeal-30','step_type',None), "what kind of step this is"),
  ("An answer changed after the page was last compared with it", answers('tribunal','nt','day_ends',dict(law='At 3 pm.',page='by 4 pm on the day 28 days after the decision')), "changed after they were last compared"),
+ # What GPT's review of 29 December 2026 found: the right number of days, counted from the wrong day. The register had the
+ # right start for all six, the page did not, and the check passed. Each old wording is put back here, marked as compared.
+ ("The OAIC's 60 days counted from the decision", counted_from('cth-foi-ic-60','within 60 days after you are given notice of the decision','within 60 days of the decision'), "cth-foi-ic-60: the wrong start"),
+ ("Western Australia's 60 days counted from the decision", counted_from('wa-foi-commissioner-60-30','within 60 days after you are given written notice of the decision','within 60 days of the internal review decision'), "wa-foi-commissioner-60-30: the wrong start"),
+ ("The Northern Territory's 90 days counted from the decision", counted_from('nt-foi-complaint-90','within 90 days after you are notified of the internal review outcome','within 90 days of the internal review decision'), "nt-foi-complaint-90: the wrong start"),
+ ("VCAT's 60 days counted from the decision", counted_from('vic-foi-vcat-60',"within 60 days from the day you are given written notice of OVIC's decision","within 60 days of OVIC's decision"), "vic-foi-vcat-60: the wrong start"),
+ ("SACAT's 30 days counted from the decision", counted_from('sa-foi-external-30',"within 30 days after you are given notice of Ombudsman SA's decision","within 30 days of Ombudsman SA's decision"), "sa-foi-external-30: the wrong start"),
+ ("The ART's 28 days counted from the decision", counted_from('cth-foi-art-28',"is 28 days after you are given written notice of the OAIC's decision","is 28 days after the OAIC's decision"), "cth-foi-art-28: the wrong start"),
+ ("The other way round: Queensland's 20 days counted from being told", counted_from('qld-rti-qcat-20','within 20 business days after the date of the decision','within 20 business days after you get the decision'), "qld-rti-qcat-20: the wrong start"),
+ ("Nobody says what starts a time limit", setf('wa-foi-internal-30','runs_from',None), "say in 'runs_from' what starts this time limit"),
 ]
 
 # Mistakes the check is known NOT to catch. If it ever starts catching one, move it up into TESTS.
@@ -181,6 +200,7 @@ def read_again(change,rid):
         change(rules,reg); rules[rid]['compared']=dict(on='2026-12-28',mark=cr.mark(rules[rid],reg))
     return f
 KNOWN_GAPS=[
+ ("A start read wrongly in the Act, on a page that does not say what starts the time", read_again(lambda rules,reg: rules['wa-foi-internal-30'].update(starts='From the day of the decision.',runs_from='decision'),'wa-foi-internal-30')),
  ("A trigger changed, and marked as compared by someone who did not look", read_again(setf('qld-oic-12-months','starts',"From the agency's answer, or from when its time to answer ran out, whichever came later."),'qld-oic-12-months')),
  ("A question answered wrongly, and marked as compared", read_again(lambda rules,reg: rules['nsw-guardianship-appeal-28']['asked'].update(holds=dict(law='No.',page='An appeal or review doesn’t usually put the decision on hold')),'nsw-guardianship-appeal-28')),
  ("A repealed rule that the page and the register both still give", read_again(setf('nsw-ccd-warrant','section','a clause that has been repealed'),'nsw-ccd-warrant')),
