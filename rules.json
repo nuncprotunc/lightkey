@@ -595,9 +595,9 @@
   "vic-health-records-2001": {
    "title": "Health Records Act 2001 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/health-records-act-2001",
-   "version_read": null,
-   "read_on": "2026-12-27",
-   "how": "Not read: the register blocks automated reading. The rule rests on VCAT's health records page.",
+   "version_read": "Authorised Version No. 050, incorporating amendments as at 1 May 2026",
+   "read_on": "2026-12-30",
+   "how": "Sections 51, 56, 57, 63, 64 and 65 read on 30 December 2026 in the copy of authorised version 050 that the Health Complaints Commissioner publishes (hcc.vic.gov.au). The official register confirms that version 050 is in force from 1 May 2026, but it refuses automated reading of its own PDF, so that file was not read. GPT's audit of 30 December 2026 read the official PDF and gives the same sections, people and periods. The rest of the Act was not read.",
    "kind": "Act"
   },
   "wa-gaa-1990": {
@@ -7332,42 +7332,6 @@
     "mark": "cf2580f3d6ab"
    }
   },
-  "vic-hcc-vcat-60": {
-   "place": "vic",
-   "kind": "time limit",
-   "what": "Asking the Health Complaints Commissioner to send a complaint to VCAT",
-   "who": "you",
-   "force": "can",
-   "period": "60 days",
-   "starts": "From getting the Commissioner's notice.",
-   "moves": null,
-   "if_late": null,
-   "review": null,
-   "law": "vic-health-records-2001",
-   "section": "63(3), (4), 65(1) (not read)",
-   "basis": "regulator",
-   "checked": "2026-12-07",
-   "used": [
-    {
-     "page": "pathways/going-to-a-tribunal/index.html",
-     "topic": "privacy",
-     "says": [
-      "It can send a complaint to VCAT too, with the same 60 days"
-     ]
-    }
-   ],
-   "note": "Rests on VCAT's health records page, read when the guide was last checked (1 to 7 December 2026). GPT's audit of 28 December 2026 found it in sections 63 and 65, version of 1 May 2026: a written request, counted from the notice.",
-   "open": {
-    "moves": "Whether the 60 days can be extended: the Act was not read.",
-    "if_late": "What happens to a late request: the Act was not read.",
-    "review": "Whether a refusal to refer can be reviewed: the Act was not read."
-   },
-   "step_type": "other",
-   "compared": {
-    "on": "2026-12-07",
-    "mark": "f9f65e059a76"
-   }
-  },
   "vic-vcat-reasons-14": {
    "place": "vic",
    "kind": "time limit",
@@ -11452,6 +11416,213 @@
    "compared": {
     "on": "2026-12-28",
     "mark": "4dd3d3a41986"
+   }
+  },
+  "vic-hcc-vcat-declined-60": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Asking the Health Complaints Commissioner to send to VCAT a complaint it declined to entertain",
+   "who": "you (the person who complained)",
+   "force": "can",
+   "period": "60 days",
+   "starts": "After you receive the Commissioner's notice declining to entertain the complaint (s 51(5)). The request is a written notice to the Commissioner, who must comply (s 51(6)).",
+   "moves": "Silent: the sections read give no power to extend this time.",
+   "if_late": null,
+   "review": null,
+   "law": "vic-health-records-2001",
+   "section": "51(5), (6)",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "privacy",
+     "says": [
+      "The Commissioner will not take your complaint, or will take it no further: 60 days",
+      "Count from the day you receive it"
+     ]
+    }
+   ],
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule.",
+   "other_law": {
+    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+   },
+   "open": {
+    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
+    "if_late": "What happens to a late notice: the sections read do not say."
+   },
+   "step_type": "other",
+   "compared": {
+    "on": "2026-12-29",
+    "mark": "999ec33fd343"
+   }
+  },
+  "vic-hcc-vcat-no-further-60": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Asking the Health Complaints Commissioner to send a complaint to VCAT after its decision on what to do with an accepted complaint",
+   "who": "you (the person who complained)",
+   "force": "can",
+   "period": "60 days",
+   "starts": "After you receive the Commissioner's written notice of its decision under s 56(1) (ss 56(4), 57(1)). The notice must say you can require referral (s 56(5)). The Commissioner must comply (s 57(2)).",
+   "moves": "Silent: the sections read give no power to extend this time.",
+   "if_late": "If you give no notice, the Commissioner may dismiss the complaint, and you can then take no further action under the Act (s 57(3), (5)).",
+   "review": null,
+   "law": "vic-health-records-2001",
+   "section": "56(1), (4), (5); 57(1)-(5)",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "privacy",
+     "says": [
+      "The Commissioner will not take your complaint, or will take it no further: 60 days",
+      "Count from the day you receive it"
+     ]
+    }
+   ],
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Section 57(1) is worded to follow any s 56(4) notice. Its heading points to the case where conciliation or a ruling is inappropriate (s 56(1)(c)). The page states only that case.",
+   "other_law": {
+    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+   },
+   "open": {
+    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
+   },
+   "step_type": "other",
+   "compared": {
+    "on": "2026-12-29",
+    "mark": "ff26b2c04e21"
+   }
+  },
+  "vic-hcc-vcat-conciliation-60": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Answering the Health Complaints Commissioner's notice after conciliation fails: require referral to VCAT, or agree or object to an investigation",
+   "who": "you (the person who complained)",
+   "force": "must",
+   "period": "60 days",
+   "starts": "After you receive the Commissioner's notice under s 63(1). If it proposes no further action, you may require referral (s 63(3)). If it proposes to investigate, you either object and require referral, or agree (s 63(4)). The Commissioner must comply with a notice requiring referral (s 63(5)).",
+   "moves": "Silent: the sections read give no power to extend this time.",
+   "if_late": "If you give no notice, the Commissioner must dismiss the complaint (s 63(6)). It must also dismiss it if you object to an investigation without requiring referral (s 63(7)). After a dismissal you can take no further action under the Act (s 63(9)).",
+   "review": null,
+   "law": "vic-health-records-2001",
+   "section": "63(1)-(9)",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "privacy",
+     "says": [
+      "Conciliation failed: 60 days",
+      "Write back in that time, even if you agree to an investigation",
+      "If you object to one, say you want VCAT",
+      "If you do not write back, the Commissioner must dismiss your complaint"
+     ]
+    }
+   ],
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule.",
+   "other_law": {
+    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+   },
+   "open": {
+    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
+   },
+   "step_type": "other",
+   "compared": {
+    "on": "2026-12-29",
+    "mark": "2b740b4c5b7b"
+   }
+  },
+  "vic-hcc-vcat-ruling-60": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Requiring the Health Complaints Commissioner to send a complaint to VCAT after a ruling",
+   "who": "you or the other side (the complainant or the respondent)",
+   "force": "can",
+   "period": "60 days",
+   "starts": "After receiving notice of the ruling under s 64(2) (s 65(1)). The Commissioner must serve that notice within 14 days after the ruling (s 64(2)), and must comply with a notice requiring referral (s 65(3)).",
+   "moves": "Silent: the sections read give no power to extend this time.",
+   "if_late": null,
+   "review": null,
+   "law": "vic-health-records-2001",
+   "section": "64(2); 65(1), (3)",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "privacy",
+     "says": [
+      "The Commissioner made a ruling: 60 days. The other side can ask too"
+     ]
+    }
+   ],
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule.",
+   "other_law": {
+    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+   },
+   "open": {
+    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
+    "if_late": "What happens to a late notice: the sections read do not say."
+   },
+   "step_type": "other",
+   "left_out": {
+    "14 days": "The Commissioner's time to serve notice of its ruling (s 64(2)), not a deadline for the reader. The reader's 60 days run from receiving that notice."
+   },
+   "compared": {
+    "on": "2026-12-29",
+    "mark": "91e8c740e8d8"
+   }
+  },
+  "vic-hcc-vcat-failure-30": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Requiring the Health Complaints Commissioner to send a complaint to VCAT when the other side has not complied with a ruling, or has not reported on it",
+   "who": "you (the person who complained). The respondent has no such right",
+   "force": "can",
+   "period": "30 days",
+   "starts": "After you receive the Commissioner's notice under s 64(8): what the respondent's report said, or that no report was provided (s 65(2)). The respondent must report within 7 days after the time for the action ends (s 64(7)); the Commissioner must tell you within 7 days after that (s 64(8)).",
+   "moves": "Silent: the sections read give no power to extend this time.",
+   "if_late": null,
+   "review": null,
+   "law": "vic-health-records-2001",
+   "section": "64(7), (8); 65(2), (3)",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "topic": "privacy",
+     "says": [
+      "30 days after you receive the Commissioner’s notice about its report, or that there was none",
+      "Only the person who complained can ask"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [
+      "One time limit is 30 days, not 60"
+     ]
+    }
+   ],
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. GPT's audit of 30 December 2026 found this limit missing from the page and its PDF.",
+   "other_law": {
+    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+   },
+   "open": {
+    "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
+    "if_late": "What happens to a late notice: the sections read do not say."
+   },
+   "step_type": "other",
+   "left_out": {
+    "7 days": "The respondent's time to report and the Commissioner's time to tell the complainant (s 64(7), (8)), not deadlines for the reader. The reader's 30 days run from receiving the Commissioner's notice."
+   },
+   "compared": {
+    "on": "2026-12-29",
+    "mark": "cef3689edcbc"
    }
   }
  },
