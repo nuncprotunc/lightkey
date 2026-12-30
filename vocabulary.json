@@ -674,6 +674,46 @@
    "also": [
     "withdrawing"
    ]
+  },
+  "set aside": {
+   "class": "B",
+   "entry": "g-set-aside"
+  },
+  "warrant of possession": {
+   "class": "B",
+   "entry": "g-warrant"
+  },
+  "limitation order": {
+   "class": "B",
+   "entry": "g-limitation-order"
+  },
+  "tenancy database": {
+   "class": "B",
+   "entry": "g-tenancy-database"
+  },
+  "damages": {
+   "class": "B",
+   "entry": "g-damages"
+  },
+  "attorney": {
+   "class": "B",
+   "entry": "g-attorney"
+  },
+  "Presidential member": {
+   "class": "B",
+   "entry": "g-member"
+  },
+  "stay": {
+   "class": "B",
+   "entry": "g-stay"
+  },
+  "internal review": {
+   "class": "B",
+   "entry": "g-internal-review"
+  },
+  "default decision": {
+   "class": "B",
+   "entry": "g-default-decision"
   }
  },
  "senses": {

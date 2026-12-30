@@ -1551,3 +1551,10 @@ a[href^="tel:"], .lk-nb { white-space: nowrap; }
 
 /* Paper is white in the dark theme too: Chrome colours the page margins from the colour scheme */
 @media print { html:root { color-scheme: light; } html, body { background: #fff !important; } }
+
+/* When the glossary last changed, and what changed (30 December 2026) */
+.gloss__updated { margin: 16px 0 0; font-size: 17px; }
+.gloss-changes { margin-top: 4px; font-size: 17px; }
+.gloss-changes > summary { cursor: pointer; padding: 10px 0; min-height: 44px; box-sizing: border-box; font-weight: 600; }
+.gloss-changes ul { margin: 4px 0 0; padding-left: 1.2em; }
+.gloss-changes li + li { margin-top: 10px; }
