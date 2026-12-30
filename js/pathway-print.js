@@ -1,8 +1,14 @@
 /* LightKey: printing a pathway.
    The print layout and its scale live in /css/pathway-print.css; nothing is
    measured while printing. This script:
-   - prints in the light colours, whatever the screen theme: the dark theme is
-     turned off from the moment printing starts until it ends;
+   - leaves the screen alone while a page prints. Paper is light because the
+     stylesheets say so (the dark theme is kept to the screen in style.css, and
+     pathway-print.css puts the light colours back), so the page behind the
+     print dialog keeps the theme the reader chose. Only Safari, and every
+     browser on iPhone and iPad, still has the dark theme turned off from the
+     moment printing starts until it ends: an iPhone has printed dark grounds
+     under print-coloured text, and it captures the page in ways a stylesheet
+     cannot control;
    - writes the page's lightkey.org address, with the chosen state, into the
      printed header;
    - makes any [data-lk-print] button print the page. In Safari (Mac, iPhone
@@ -21,9 +27,12 @@
   var webkit = /AppleWebKit/.test(ua) && !/(Chrome|Chromium|Edg|OPR|SamsungBrowser)\//.test(ua);
   if (webkit) root.classList.add('lk-webkit');
 
-  // Paper is always light. The theme comes back when printing ends.
+  // Paper is always light. Everywhere but WebKit the stylesheets see to that and the screen is
+  // not touched (until 30 December 2026 the theme was switched off here in every browser, so the
+  // page behind the print dialog turned light). In WebKit the theme comes back when printing ends.
   var darkWas = false;
   function light() {
+    if (!webkit) return;
     if (root.getAttribute('data-theme') === 'dark') { darkWas = true; root.removeAttribute('data-theme'); }
   }
   function back() {

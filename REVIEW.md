@@ -95,6 +95,8 @@ Search the change for "only", "always", "never", "can't", "must", "no", "every" 
 
 Read every reason in `left_out`, and every exception, as if someone else had written it. "It is rare" is not a reason if that person could lose a right. If a note to the reviewer holds something the reader needs, it belongs on the page.
 
+**Then read the glossary.** For every line that changed, look up its legal words there. Does each meaning still fit how the page now uses the word? Does a new phrase have no entry? The word check finds new single words only. After the 28 December 2026 release, "internal review" was still explained as asking an agency about an FOI request, although the tribunal guide used it for tribunals reviewing their own decisions. "Limitation order" and "warrant of possession" had no entry at all.
+
 ## 6. The checks
 
 - Think of three mistakes the check was not built for, and try them. Put them in its test file, caught or not. A check tried only on old mistakes shows only that those cannot come back.

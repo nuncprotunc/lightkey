@@ -881,6 +881,15 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   .values-band p { padding-bottom: 26px; }
 }
 
+/* How we keep pathways current: a short key to the law-watch light, three across on a wide screen */
+.lw-key.home-current__key { margin: 30px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 calc(var(--gutter) * 2); }
+.lw-key.home-current__key > li + li { margin-top: 0; }
+.home-current__note { margin-top: 28px; color: var(--text-soft); }
+@media (max-width: 760px) {
+  .lw-key.home-current__key { grid-template-columns: minmax(0, 1fr); }
+  .lw-key.home-current__key > li + li { margin-top: 16px; }
+}
+
 /* Founder */
 .founder { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 56px; margin-top: 30px; }
 .portrait {
@@ -1035,7 +1044,8 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
 .lk-print-btn:hover { background: var(--line); border-color: var(--line); color: var(--bg); }
 
 @media print {
-  .site-nav, .menu-button, .skip-link, #cg-banner { display: none !important; }
+  /* The header's two buttons do nothing on paper, and the Dark one printed as pressed */
+  .site-nav, .menu-button, .skip-link, #cg-banner, .site-header__tools { display: none !important; }
   .site-footer { margin-top: 32px; background: none; color: #000; --text: #000; --text-soft: #333; }
   a { text-decoration-thickness: 1px; }
 }
@@ -1524,7 +1534,8 @@ a[href^="tel:"], .lk-nb { white-space: nowrap; }
 /* Law watch (scripts/law-watch.py): a light beside the checked date. Green sits still. Amber and
    red pulse twice when the page opens, then stop, and never move for people who ask for less motion. */
 :root { --lw-ok: #2E7D32; --lw-amber: #A35A00; --lw-red: #B3261E; }
-:root[data-theme="dark"] { --lw-ok: #7BD389; --lw-amber: #F0B44C; --lw-red: #FF8A80; }
+/* Screen only, like the rest of the dark theme: on paper the light keeps its daytime colour */
+@media screen { :root[data-theme="dark"] { --lw-ok: #7BD389; --lw-amber: #F0B44C; --lw-red: #FF8A80; } }
 .law-watch__s { color: var(--text); }
 .law-watch__dot { display: inline-block; width: 10px; height: 10px; margin: 0 7px 0 4px; border-radius: 50%; background: var(--lw-ok); }
 :is(.law-watch--changed, .law-watch--due, .law-watch--unconfirmed, .law-watch--yearly) .law-watch__dot { background: var(--lw-amber); }
@@ -1551,3 +1562,10 @@ a[href^="tel:"], .lk-nb { white-space: nowrap; }
 
 /* Paper is white in the dark theme too: Chrome colours the page margins from the colour scheme */
 @media print { html:root { color-scheme: light; } html, body { background: #fff !important; } }
+
+/* When the glossary last changed, and what changed (30 December 2026) */
+.gloss__updated { margin: 16px 0 0; font-size: 17px; }
+.gloss-changes { margin-top: 4px; font-size: 17px; }
+.gloss-changes > summary { cursor: pointer; padding: 10px 0; min-height: 44px; box-sizing: border-box; font-weight: 600; }
+.gloss-changes ul { margin: 4px 0 0; padding-left: 1.2em; }
+.gloss-changes li + li { margin-top: 10px; }

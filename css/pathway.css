@@ -313,5 +313,6 @@
 .lk-changes ul { margin: 0; padding-left: 22px; }
 .lk-changes li + li { margin-top: 8px; }
 .lk-changes__more { margin: 12px 0 0; }
+.lk-changes__between { margin: 0; }
 .lk-version .lk-end { margin: 40px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
 

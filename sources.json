@@ -6285,7 +6285,13 @@
    "pages": [
     "pathways/making-a-privacy-complaint/index.html"
    ],
-   "rules": [],
+   "rules": [
+    "vic-hcc-vcat-declined-60",
+    "vic-hcc-vcat-no-further-60",
+    "vic-hcc-vcat-conciliation-60",
+    "vic-hcc-vcat-ruling-60",
+    "vic-hcc-vcat-failure-30"
+   ],
    "role": "apply",
    "risk": "high",
    "role_set_by": "keywords",
@@ -12963,6 +12969,45 @@
    },
    "published": null,
    "evidence_only": "sc-0008: it counts the six months from the breach."
+  },
+  "lk-0380": {
+   "title": "Health Records Act 2001 (Vic)",
+   "publisher": "Victorian Legislation",
+   "jurisdiction": "vic",
+   "authority": "legislation",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/health-records-act-2001",
+   "urls": [
+    {
+     "url": "https://www.legislation.vic.gov.au/in-force/acts/health-records-act-2001",
+     "from": "2026-12-30",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [
+    "vic-hcc-vcat-declined-60",
+    "vic-hcc-vcat-no-further-60",
+    "vic-hcc-vcat-conciliation-60",
+    "vic-hcc-vcat-ruling-60",
+    "vic-hcc-vcat-failure-30"
+   ],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "read on 30 December 2026, correcting the Victorian health records route",
+   "cohort": null,
+   "first_observed": "2026-12-30",
+   "title_read": "2026-12-30",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
   }
  },
  "conflicts": {

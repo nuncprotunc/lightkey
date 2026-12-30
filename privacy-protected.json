@@ -1,0 +1,31 @@
+{
+ "about": "Pages that must never load analytics and must tell the browser not to pass their address on. A page is protected because it is listed here, not because of a mark it carries: the checks read this list first and then look at each page. To protect a new page, add it here with the reason and the words the privacy notice uses for it, give its <html> the mark, run python3 scripts/csp.py and say so in the privacy notice. A page leaves this list only by being moved to \"removed\" with a date and a reason. scripts/check-privacy-facts.py, scripts/csp.py and scripts/check-protected-pages.js all read this file.",
+ "mark": "data-lk-no-analytics",
+ "pages": {
+  "404.html": {
+   "why": "A wrong or old address can hold something private.",
+   "notice": "page-not-found page"
+  },
+  "pathways/going-to-a-tribunal/index.html": {
+   "why": "A reader can open the guide on a kind of case, such as a privacy complaint or guardianship. Reading about one can say something about them.",
+   "notice": "Google Analytics is switched off on the tribunal pathway"
+  },
+  "privacy/index.html": {
+   "why": "Reading about privacy rights can say something about the reader.",
+   "notice": "Privacy Rights hub"
+  },
+  "pathways/after-a-data-breach/index.html": {
+   "why": "Reading about a data breach can say something about the reader.",
+   "notice": "After a Data Breach"
+  },
+  "pathways/making-a-privacy-complaint/index.html": {
+   "why": "Reading about a privacy complaint can say something about the reader.",
+   "notice": "Making a Privacy Complaint"
+  },
+  "pathways/someone-owes-you-money/index.html": {
+   "why": "Reading about a debt can say something about the reader’s money.",
+   "notice": "Someone Owes You Money"
+  }
+ },
+ "removed": {}
+}
