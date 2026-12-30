@@ -60,24 +60,24 @@
    "title": "Privacy and Data Protection Act 2014 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/privacy-and-data-protection-act-2014",
    "version_read": "Version 034, authorised, effective 30 September 2026",
-   "read_on": "2026-12-20",
-   "how": "Sections 62 to 66, 71 and 77 read page by page in the authorised PDF on the official site, in a browser. Schedule 1 (Information Privacy Principle 6) was not read on 24 December 2026. The rule that names it rests on OVIC's guidance.",
+   "read_on": "2026-12-30",
+   "how": "Sections 62 to 66, 71 and 77 read page by page in the authorised PDF on the official site, in a browser. Schedule 1 (Information Privacy Principle 6) was not read on 24 December 2026. The rule that names it rests on OVIC's guidance. Section 14 read in the same authorised version on 30 December 2026. Schedule 1 IPP 6 was not read.",
    "kind": "Act"
   },
   "nsw-ppip-1998": {
    "title": "Privacy and Personal Information Protection Act 1998 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1998-133",
    "version_read": "Current version for 30 September 2026 to date",
-   "read_on": "2026-12-20",
-   "how": "Sections 53, 54 and 55 read in the whole-Act view on the official site, in a browser. Section 14 (access to your own information) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet. On 24 December 2026 Jay passed on a review by GPT that reports reading s 14 in a 2025 consolidation: access 'without excessive delay or expense'. Claude has not read the section: the register refused the page reader again that day.",
+   "read_on": "2026-12-30",
+   "how": "Sections 53, 54 and 55 read in the whole-Act view on the official site, in a browser. Section 14 (access to your own information) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet. On 24 December 2026 Jay passed on a review by GPT that reports reading s 14 in a 2025 consolidation: access 'without excessive delay or expense'. Claude has not read the section: the register refused the page reader again that day. On 30 December 2026 ss 14, 53, 55(1) to (4), 66 and 66B were read the same way (same version).",
    "kind": "Act"
   },
   "nsw-ncat-rules-2014": {
    "title": "Civil and Administrative Tribunal Rules 2014 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026",
    "version_read": "Current version for 27 May 2022 to date",
-   "read_on": "2026-12-20",
-   "how": "Rules 24 and 25 read in the rules as in force, in the whole view on the official site, in a browser.",
+   "read_on": "2026-12-30",
+   "how": "Rules 24 and 25 read in the rules as in force, in the whole view on the official site, in a browser. Rules 24 and 25 read again on the register on 30 December 2026 (same version).",
    "kind": "Rules"
   },
   "qld-ip-2009": {
@@ -172,8 +172,8 @@
    "title": "Civil and Administrative Tribunal Act 2013 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2013-002",
    "version_read": "Current version for 30 July 2026 to date",
-   "read_on": "2026-12-28",
-   "how": "Sections 32, 41, 80 and 81 and Schedule 3 clause 15 read in the whole-Act view on the official site, in a browser. On 27 December 2026, sections 41, 50, 62, 78 and 80 read in the version of 1 July 2024 kept in the Open Australian Legal Corpus. On 28 December 2026, schedule 4 clause 12 and schedule 6 clause 12 read in the official text of 1 July 2024. Schedule 3 clause 17 was repealed on 23 September 2025 by the Child Protection (Working with Children) and Other Legislation Amendment Act 2025 (NSW) No 56, sch 3.",
+   "read_on": "2026-12-30",
+   "how": "Sections 32, 41, 80 and 81 and Schedule 3 clause 15 read in the whole-Act view on the official site, in a browser. On 27 December 2026, sections 41, 50, 62, 78 and 80 read in the version of 1 July 2024 kept in the Open Australian Legal Corpus. On 28 December 2026, schedule 4 clause 12 and schedule 6 clause 12 read in the official text of 1 July 2024. Schedule 3 clause 17 was repealed on 23 September 2025 by the Child Protection (Working with Children) and Other Legislation Amendment Act 2025 (NSW) No 56, sch 3. On 30 December 2026 ss 41, 62(1) to (3) and 80 and schedule 6 clauses 12, 13 and 14 were read the same way (same version).",
    "kind": "Act"
   },
   "qld-qcat-act-2009": {
@@ -203,17 +203,17 @@
   "vic-vcat-act-1998": {
    "title": "Victorian Civil and Administrative Tribunal Act 1998 (Vic)",
    "url": null,
-   "version_read": null,
-   "read_on": "2026-12-20",
-   "how": "Section 148 read on AustLII, an unofficial consolidation, and checked against the Supreme Court of Victoria guide 'Appealing a VCAT decision'. Not read in the authorised version.",
+   "version_read": "Authorised Version No. 145, in force 28 July 2026",
+   "read_on": "2026-12-30",
+   "how": "Read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026: Division 5A (ss 93B to 93I), ss 116(2) to (4), 117, 118, 119, 120, 120A, 125 to 127, 148, 149; schedule 1 clause 11, Part 8 (clauses 29 to 29D), clauses 72(2) to 77, Part 16AA (clauses 66AA to 66AF), Parts 16A, 16B and 16D, clauses 67AA and 67. Before that, s 148 was read on AustLII.",
    "kind": "Act"
   },
   "nsw-gipa-2009": {
    "title": "Government Information (Public Access) Act 2009 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2009-052",
    "version_read": "Current version for 28 October 2026 to date",
-   "read_on": "2026-12-28",
-   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself. Section 8 (informal release) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet. On 24 December 2026 Jay passed on a review by GPT that reports reading s 8 in a 2025 consolidation: it authorises informal release, and an agency cannot be made to disclose information, or to consider an informal request, under it. Claude has not read the section: the register refused the page reader again that day. On 27 December 2026, sections 41, 57, 64, 67, 68, 69, 82 and 83 and the meaning of working day read in the version of 28 November 2023 kept in the Open Australian Legal Corpus. On 28 December 2026, sections 60, 68 and 70 read in the official text of 28 November 2023. The Information and Privacy Commission's fact sheet on calculating time gives the same 20 working days.",
+   "read_on": "2026-12-30",
+   "how": "Sections 57, 63, 83, 85, 86, 89, 90, 92A, 100, 101 and 126 and Schedule 4 clause 1 read in a text copy of the in-force version that Jay took from the NSW legislation register (accessed 21 December 2026 at 23:15) and passed on. Claude did not read the register itself. Section 8 (informal release) has not been read in the Act: on 24 December 2026 no browser was available and the register turns away automated readers. The rule that names it rests on the IPC's fact sheet. On 24 December 2026 Jay passed on a review by GPT that reports reading s 8 in a 2025 consolidation: it authorises informal release, and an agency cannot be made to disclose information, or to consider an informal request, under it. Claude has not read the section: the register refused the page reader again that day. On 27 December 2026, sections 41, 57, 64, 67, 68, 69, 82 and 83 and the meaning of working day read in the version of 28 November 2023 kept in the Open Australian Legal Corpus. On 28 December 2026, sections 60, 68 and 70 read in the official text of 28 November 2023. The Information and Privacy Commission's fact sheet on calculating time gives the same 20 working days. On 30 December 2026 ss 8, 41, 57, 60, 63, 64, 67, 68, 70, 83, 85, 86, 89, 90, 92A, 98, 100, 101 and 126 were read in the whole-Act view on the register itself, in a browser (same version).",
    "kind": "Act"
   },
   "cth-foi-1982": {
@@ -267,9 +267,9 @@
   "vic-magistrates-1989": {
    "title": "Magistrates' Court Act 1989 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/magistrates-court-act-1989",
-   "version_read": null,
-   "read_on": "2026-12-24",
-   "how": "Sections 100(1)(a) and 102(1) read on AustLII, an unofficial consolidation. The $100,000 was read on the court's own page, not in the Act.",
+   "version_read": "Authorised Version No. 240, in force 30 September 2026",
+   "read_on": "2026-12-30",
+   "how": "Section 3(1) (jurisdictional limit), s 100(1) to (4)(a) and s 101 read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026. Before that, ss 100(1)(a) and 102(1) were read on AustLII. The Magistrates' Court General Civil Procedure Rules r 5.02 has not been read.",
    "kind": "Act"
   },
   "nsw-limitation-1969": {
@@ -283,9 +283,9 @@
   "nsw-fair-trading-1987": {
    "title": "Fair Trading Act 1987 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1987-068",
-   "version_read": "As at 29 June 2026",
-   "read_on": "2026-12-27",
-   "how": "Sections 79D, 79E, 79L and 79S read in Jade's dated copy. The Fair Trading Regulation 2019 cl 13A (as at 26 June 2026) read the same way: it prescribes $100,000 for s 79S. On 27 December 2026, sections 79L and 79S and clause 10 of the consumer guarantee direction schedule read in the version of 20 August 2024 kept in the Open Australian Legal Corpus.",
+   "version_read": "Current version for 1 December 2026 to date",
+   "read_on": "2026-12-30",
+   "how": "Sections 79L and 79S read in the whole-Act view on the register itself, in a browser, on 30 December 2026. Fair Trading Regulation 2019 cl 13A read the same way (current version for 26 June 2026 to date). Before that, ss 79D, 79E, 79L and 79S were read in Jade's dated copy.",
    "kind": "Act"
   },
   "nsw-local-court-2007": {
@@ -516,8 +516,8 @@
    "title": "Freedom of Information Act 1982 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/freedom-information-act-1982",
    "version_read": "Authorised Version No. 115, incorporating amendments as at 1 September 2026",
-   "read_on": "2026-12-29",
-   "how": "Sections 49B, 50(4) and 52 read in the authorised PDF of Version 115 on 29 December 2026. Before that the PDF would not open, and they were read as OVIC's FOI Guidelines quote them. On 28 December 2026, OVIC's FOI Guidelines page on section 21 read again, which sets out subsections (2) to (4).",
+   "read_on": "2026-12-30",
+   "how": "Read page by page in the authorised PDF of Version 115 on the Victorian register, in a browser, on 29 and 30 December 2026: ss 13, 14(1), 17, 20, 21, 24, 24A, 25A(6), 39, 40, 41, 49A, 49B, 49C, 49I, 49J, 49K, 50(1)(b) to (g), (2), (3), (3H) to (5A), 52(1) to (9), 53(1), (2), (5) to (7).",
    "kind": "Act"
   },
   "sa-foi-1991": {
@@ -595,9 +595,9 @@
   "vic-gaa-2019": {
    "title": "Guardianship and Administration Act 2019 (Vic)",
    "url": "https://www.legislation.vic.gov.au/in-force/acts/guardianship-and-administration-act-2019",
-   "version_read": null,
-   "read_on": "2026-12-27",
-   "how": "Not read: the register blocks automated reading. The rehearing rule rests on VCAT's page and form.",
+   "version_read": "Authorised Version No. 010, in force 15 April 2026",
+   "read_on": "2026-12-30",
+   "how": "Sections 150, 151, 152, 153 and 154(a) read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026. Section 36 (urgent orders) was not read.",
    "kind": "Act"
   },
   "vic-health-records-2001": {
@@ -605,7 +605,7 @@
    "url": "https://www.legislation.vic.gov.au/in-force/acts/health-records-act-2001",
    "version_read": "Authorised Version No. 050, incorporating amendments as at 1 May 2026",
    "read_on": "2026-12-30",
-   "how": "Sections 51, 53, 54, 56, 57, 63 to 65 and 73 to 76 read on 30 December 2026 in the copy of authorised version 050 that the Health Complaints Commissioner publishes (hcc.vic.gov.au). The official register confirms that version 050 is in force from 1 May 2026, but it refuses automated reading of its own PDF, so that file was not read. GPT's audit of 30 December 2026 read the official PDF and gives the same sections, people and periods. The rest of the Act was not read.",
+   "how": "Sections 51, 53, 54, 56, 57, 63 to 65 and 73 to 76 read on 30 December 2026 in the copy of authorised version 050 that the Health Complaints Commissioner publishes (hcc.vic.gov.au). The official register confirms that version 050 is in force from 1 May 2026, but it refuses automated reading of its own PDF, so that file was not read. GPT's audit of 30 December 2026 read the official PDF and gives the same sections, people and periods. The rest of the Act was not read. On 30 December 2026 ss 51(3)(d) to (9), 52, 57, 58, 63(1) to (10), 64(1) to (8), 65(1) to (3) and 66(1) were read again in the register's own file of Version 050.",
    "kind": "Act"
   },
   "wa-gaa-1990": {
@@ -667,17 +667,17 @@
   "vic-sc-mcp-rules-2018": {
    "title": "Supreme Court (Miscellaneous Civil Proceedings) Rules 2018 (Vic)",
    "url": "https://classic.austlii.edu.au/au/legis/vic/consol_reg/sccpr2018521/s4.08.html",
-   "version_read": "Version of 1 September 2023",
-   "read_on": "2026-12-28",
-   "how": "Rules 4.07 and 4.08 read on AustLII on 28 December 2026. GPT's second review of 28 December 2026 read rules 4.04 and 4.08(9) in the version of 1 September 2023. The Supreme Court's own page 'Appeal a decision made by VCAT' sets out the same steps.",
+   "version_read": "Authorised Version No. 008, incorporating amendments as at 1 September 2023",
+   "read_on": "2026-12-30",
+   "how": "Rules 4.04, 4.05, 4.06, 4.07, 4.08(1) to (10) and 4.14 read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026. Before that, rr 4.07 and 4.08 were read on AustLII.",
    "kind": "rules"
   },
   "nsw-cat-regulation-2022": {
    "title": "Civil and Administrative Tribunal Regulation 2022 (NSW)",
    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2022-0481",
-   "version_read": "Not amended since it began on 26 August 2022, as the site showed in December 2025",
-   "read_on": "2026-12-28",
-   "how": "Clause 9 read in search extracts of the official site and in NCAT's own form, which names the clause. NCAT's page 'Set aside or vary decision' gives the same 7 days and says you can ask for more time.",
+   "version_read": "Current version for 26 August 2022 to date (accessed 30 December 2026)",
+   "read_on": "2026-12-30",
+   "how": "Clauses 9(1) to (9) and 10 read in the whole view on the register itself, in a browser, on 30 December 2026. Before that, clause 9 was read in search extracts.",
    "kind": "regulations"
   },
   "qld-gaa-2000": {
@@ -727,6 +727,14 @@
    "read_on": "2026-12-28",
    "how": "Read through a page reader in the official PDF on 28 December 2026.",
    "kind": "tribunal information sheet"
+  },
+  "vic-vcat-rules-2018": {
+   "title": "Victorian Civil and Administrative Tribunal Rules 2018 (Vic)",
+   "url": null,
+   "version_read": "Authorised Version No. 019, in force 1 February 2026",
+   "read_on": "2026-12-30",
+   "how": "Rules 4.24, 4.24A, 4.25, 4.26 to 4.29A, 4.31, 4.32(1) to (6) and 4.34 read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026.",
+   "kind": "Rules"
   }
  },
  "rules": {
@@ -1018,12 +1026,12 @@
    ],
    "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page. From 30 December 2026 the page says a referral is generally needed, not that VCAT hears only what a regulator sends, and that an interim order can be sought from VCAT directly before referral. Health Records Act 2001 (Vic) ss 54, 73 and 74 were read for this. For the Privacy and Data Protection Act 2014 (Vic), s 72 (VCAT may make interim orders before hearing) and s 75 (complaints referred by the Minister) were seen in the Act’s table of provisions only; GPT’s audit of 30 December 2026 read both current Acts.",
    "evidence": {
-    "moves": "OVIC, 'Privacy complaints at OVIC: guide for respondents', read in a browser on 20 December 2026."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
    },
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "8cff207c2597"
+    "mark": "fb0094e8236b"
    },
    "runs_from": "received"
   },
@@ -1220,8 +1228,8 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "f24623c0ee93"
+    "on": "2026-12-30",
+    "mark": "dc7b8f91fc4e"
    },
    "runs_from": [
     "given",
@@ -2278,29 +2286,28 @@
      "place": "all",
      "step": 4,
      "says": [
-      "The first ban lasts 21 days",
-      "You can ask to extend it if you are still at risk"
+      "The first ban starts when you ask for it",
+      "It ends 21 days after the day your request is made",
+      "If you are still at risk, ask to extend it before it ends",
+      "You can do this more than once"
      ]
     },
     {
      "page": "glossary/index.html",
      "place": "all",
      "says": [
-      "stops your credit report being shared for 21 days"
+      "It starts when you ask and ends 21 days after the day your request is made",
+      "To keep it going, ask to extend it before it ends"
      ]
     }
    ],
-   "note": "Read in the Act. The request and the ban are free (s 20K(6)). The page does not yet say to ask before the ban ends.",
+   "note": "Read in the Act. The request and the ban are free (s 20K(6)). From After a Data Breach Alpha 0.1.2 the page says when the ban starts and to ask to extend it before it ends; the glossary already did.",
    "checked": "2026-12-20",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "7bb96066d0ef"
+    "on": "2026-12-30",
+    "mark": "6e51cea9208b"
    },
-   "runs_from": "request",
-   "start_unstated": {
-    "pathways/after-a-data-breach/index.html": "Assumed: How long a ban lasts, from the day you ask for it (s 20K(3)). The next line says the credit reporting body must tell you before it ends.",
-    "glossary/index.html": "Assumed: How long a ban lasts, from the day you ask for it (s 20K(3)). The next line says the credit reporting body must tell you before it ends."
-   }
+   "runs_from": "request"
   },
   "cth-credit-ban-notice": {
    "place": "cth",
@@ -2869,19 +2876,20 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "0ad339880213"
+    "on": "2026-12-30",
+    "mark": "6916c3d0ed9e"
    },
    "runs_from": "request",
    "start_unstated": {
-    "pathways/making-an-foi-request/index.html": "Assumed: Time added to the agency's 20 working days. It is not counted from a day of its own."
-   }
+    "pathways/making-an-foi-request/index.html": "Added: time the agency can add to its 20 working days to decide (s 57(2)). It is not counted from a day of its own, and it is not a deadline on the applicant."
+   },
+   "adds_to": "nsw-gipa-decide-20"
   },
   "nsw-gipa-internal-review-20": {
    "place": "nsw",
    "law": "nsw-gipa-2009",
    "basis": "act",
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "kind": "time limit",
    "what": "Applying for internal review",
    "who": "you",
@@ -2938,12 +2946,12 @@
      ]
     }
    ],
-   "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release. For a deemed refusal the 20 working days run from the deemed refusal (s 83(1), read on 30 December 2026 in a copy dated 28 November 2023; the current NSW text could not be opened).",
+   "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release. For a deemed refusal the 20 working days run from the deemed refusal (s 83(1), read on 30 December 2026 in a copy dated 28 November 2023; the current NSW text could not be opened). Read on the NSW register itself on 30 December 2026 (current version for 28 October 2026 to date), in the browser: ss 83, 85, 86, 89, 90, 92A, 98, 100, 101, 126. It agrees with the page.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "7522f3aa4398"
+    "on": "2026-12-30",
+    "mark": "a0f1d9fd7280"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -2960,7 +2968,7 @@
    "place": "nsw",
    "law": "nsw-gipa-2009",
    "basis": "act",
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "kind": "time limit",
    "what": "Applying to the Information Commissioner for review",
    "who": "you",
@@ -3006,12 +3014,12 @@
      "step": 8
     }
    ],
-   "note": "An access applicant can go to the Commissioner without an internal review first (s 89(2)(a)). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release.",
+   "note": "An access applicant can go to the Commissioner without an internal review first (s 89(2)(a)). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release. Read on the NSW register itself on 30 December 2026 (current version for 28 October 2026 to date), in the browser: ss 83, 85, 86, 89, 90, 92A, 98, 100, 101, 126. It agrees with the page.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "4b86947518ec"
+    "on": "2026-12-30",
+    "mark": "937f67faf5bf"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -3429,8 +3437,8 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "vic-pdp-2014",
-   "section": "Not read in either Act. As OVIC cites it: Freedom of Information Act 1982 (Vic) ss 13 and 39; Privacy and Data Protection Act 2014 (Vic) s 14",
-   "basis": "regulator",
+   "section": "Privacy and Data Protection Act 2014 (Vic) s 14; Freedom of Information Act 1982 (Vic) ss 13, 39",
+   "basis": "act",
    "used": [
     {
      "page": "pathways/making-an-foi-request/index.html",
@@ -3440,11 +3448,11 @@
      ]
     }
    ],
-   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence is practice, not law. Since Alpha 0.2.4 it says 'such as a government school's student and staff records', which is as far as its two sources go: Department of Education pages about government schools (sources lk-0224 and lk-0225). Alpha 0.2.3 said 'school and staff records'.",
-   "checked": "2026-12-24",
+   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence is practice, not law. Since Alpha 0.2.4 it says 'such as a government school's student and staff records', which is as far as its two sources go: Department of Education pages about government schools (sources lk-0224 and lk-0225). Alpha 0.2.3 said 'school and staff records'. Read in the authorised versions on 30 December 2026: Privacy and Data Protection Act 2014 (Vic), Version 034, s 14(1), (2); Freedom of Information Act 1982 (Vic), Version 115, ss 13, 39. Schedule 1 IPP 6 itself was not read.",
+   "checked": "2026-12-30",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "cb7a61045131"
+    "on": "2026-12-30",
+    "mark": "769759d853bd"
    }
   },
   "nsw-informal-release": {
@@ -3459,8 +3467,8 @@
    "if_late": "n/a: no period",
    "review": "No: there is no right to a formal review of informal release (IPC fact sheet).",
    "law": "nsw-gipa-2009",
-   "section": "8 (not read by Claude; reported by GPT on 24 December 2026)",
-   "basis": "regulator",
+   "section": "8(1) to (5)",
+   "basis": "act",
    "used": [
     {
      "page": "pathways/making-an-foi-request/index.html",
@@ -3470,12 +3478,12 @@
      ]
     }
    ],
-   "note": "IPC, Fact sheet: Informal release of information (updated September 2020): 'The GIPA Act does not provide a time frame for dealing with informal requests for information.' 'The right to a formal review does not exist in relation to informal release.' 'Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.' Section 8 was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 8 authorises informal release and that an agency cannot be made to disclose information, or to consider an informal request, under it, read in a 2025 consolidation. That is a second reader's report, not a reading of the current version. Alpha 0.2.4 changed 'no time limit and can't be reviewed' to 'no set time limit and no formal review', which is what the fact sheet says.",
-   "checked": "2026-12-24",
+   "note": "IPC, Fact sheet: Informal release of information (updated September 2020): 'The GIPA Act does not provide a time frame for dealing with informal requests for information.' 'The right to a formal review does not exist in relation to informal release.' 'Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.' Section 8 was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 8 authorises informal release and that an agency cannot be made to disclose information, or to consider an informal request, under it, read in a 2025 consolidation. That is a second reader's report, not a reading of the current version. Alpha 0.2.4 changed 'no time limit and can't be reviewed' to 'no set time limit and no formal review', which is what the fact sheet says. Read on the NSW register on 30 December 2026 (current version for 28 October 2026 to date): s 8(1) to (5). An agency is authorised to release information on an informal request, cannot be required to disclose it that way, and cannot be required to consider the request.",
+   "checked": "2026-12-30",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "9d07a7b05cae"
+    "on": "2026-12-30",
+    "mark": "cf92035836ff"
    }
   },
   "nsw-own-information-privacy-act": {
@@ -3490,7 +3498,7 @@
    "if_late": "You can ask the agency for an internal review of its conduct, then go to NCAT (IPC fact sheet; see nsw-review-6-months and nsw-ncat-28-days).",
    "review": "Yes: internal review by the agency, then NCAT (IPC fact sheet).",
    "law": "nsw-ppip-1998",
-   "section": "14 (not read by Claude; reported by GPT on 24 December 2026)",
+   "section": "14, 66B; IPC fact sheets on access to personal information",
    "basis": "regulator",
    "used": [
     {
@@ -3508,12 +3516,12 @@
      "step": 3
     }
    ],
-   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet. Health records: the Health Records and Information Privacy Act 2002 (NSW). IPC, Fact sheet: Accessing your health information in NSW (updated June 2023), says asking under that Act 'may be free or there may be a charge' (read 28 December 2026). Section 73(1) of the Act lets an organisation charge for a copy, for a chance to inspect and for an amendment. Read in the version of 27 May 2024.",
-   "checked": "2026-12-24",
+   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet. Health records: the Health Records and Information Privacy Act 2002 (NSW). IPC, Fact sheet: Accessing your health information in NSW (updated June 2023), says asking under that Act 'may be free or there may be a charge' (read 28 December 2026). Section 73(1) of the Act lets an organisation charge for a copy, for a chance to inspect and for an amendment. Read in the version of 27 May 2024. Read on the NSW register on 30 December 2026 (current version for 30 September 2026 to date): ss 14, 66B. Section 14 says the agency must give access 'without excessive delay or expense'. It does not say free. The only fee section, s 66B, covers health information and prescribed matters. The page's 'free' rests on the Information and Privacy Commission's fact sheets, which say access under this Act is free of charge however long it takes. The page was left as it is.",
+   "checked": "2026-12-30",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "5fdaf94c1030"
+    "on": "2026-12-30",
+    "mark": "6d8a1b2f4570"
    }
   },
   "qld-single-right-of-access": {
@@ -4130,9 +4138,9 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "vic-magistrates-1989",
-   "section": "100(1)(a)",
-   "basis": "regulator",
-   "checked": "2026-12-24",
+   "section": "3(1), 100(1)(a)",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -4149,10 +4157,10 @@
      "topic": "money"
     }
    ],
-   "note": "The figure was read on the court's page, not in the Act.",
+   "note": "Read in the authorised version on 30 December 2026 (Magistrates' Court Act 1989 (Vic), Version 240, in force 30 September 2026): s 3(1) defines the jurisdictional limit in a civil proceeding as $100,000, and s 100(1)(a) gives jurisdiction where the amount claimed is within it. The court can hear any amount with the parties' written consent (s 100(1)(c)).",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "f2a06cfd2305"
+    "on": "2026-12-30",
+    "mark": "b25837c1fc99"
    }
   },
   "vic-vcat-private-loan": {
@@ -4367,8 +4375,8 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "b43c2c799508"
+    "on": "2026-12-30",
+    "mark": "9b1f2af7c5f5"
    },
    "runs_from": "event",
    "start_must": {
@@ -4393,15 +4401,17 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "nsw-fair-trading-1987",
-   "section": "79S; Fair Trading Regulation 2019 cl 13A",
+   "section": "79S(1), (6), (7); Fair Trading Regulation 2019 cl 13A",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
      "step": 7,
      "says": [
       "NCAT hears consumer claims up to $100,000",
+      "That limit does not apply to a claim about a new vehicle used substantially for private purposes",
+      "Ask NCAT if yours counts",
       "It must be against a business, not a private person"
      ]
     },
@@ -4410,18 +4420,44 @@
      "step": 2,
      "topic": "money",
      "says": [
-      "NCAT can hear consumer claims up to $100,000"
+      "NCAT can hear consumer claims up to $100,000",
+      "That limit does not apply to a claim about a new vehicle used substantially for private purposes",
+      "Ask NCAT if yours counts"
+     ]
+    },
+    {
+     "page": "pathways/someone-owes-you-money/index.html",
+     "place": "all",
+     "says": [
+      "the $100,000 limit on consumer claims at NCAT does not apply to a claim about a new vehicle used substantially for private purposes"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [
+      "the $100,000 limit on consumer claims does not apply to a claim about a new vehicle used substantially for private purposes"
      ]
     }
    ],
-   "note": "The Act says $40,000 or another prescribed amount. The regulation prescribes $100,000, so it can change without an Act.",
+   "note": "The Act says $40,000 or another prescribed amount (s 79S(7)). The regulation prescribes $100,000, so it can change without an Act. Read on the NSW register itself on 30 December 2026: Act, current version for 1 December 2026 to date; Regulation, current version for 26 June 2026 to date. The exception for new vehicles rests on two definitions in other Acts (Motor Vehicles Taxation Act 1988 s 3; Motor Dealers and Repairers Act 2013), which were not read. The page uses the Act's words and tells the reader to ask NCAT.",
    "left_out": {
     "$40,000": "The Act’s own figure, replaced by the regulation. Printing it would mislead."
    },
    "compared": {
-    "on": "2026-12-24",
-    "mark": "255490bdbbb5"
-   }
+    "on": "2026-12-30",
+    "mark": "7bf0ada0534f"
+   },
+   "exceptions": [
+    {
+     "what": "The limit does not apply to a consumer claim arising from the supply of a new motor vehicle that is used substantially for private purposes within the meaning of the Motor Vehicles Taxation Act 1988 (s 79S(6)(a)). 'New' means not second-hand within the meaning of the Motor Dealers and Repairers Act 2013 (s 79S(7)).",
+     "page": "That limit does not apply to a claim about a new vehicle used substantially for private purposes"
+    },
+    {
+     "what": "Nor to a claim relating to commission fees charged by agents licensed under the Property and Stock Agents Act 2002 (s 79S(6)(b)).",
+     "left_out": "A dispute over an agent's commission is outside what the two guides cover, and the line would lengthen every reader's card for a rare case."
+    }
+   ]
   },
   "nsw-local-court-caps": {
    "place": "nsw",
@@ -4449,8 +4485,8 @@
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "c1e6d1af1cea"
+    "on": "2026-12-30",
+    "mark": "c6a3f5246cfa"
    }
   },
   "nsw-money-fees": {
@@ -4480,8 +4516,8 @@
    ],
    "changes_on": "2027-07-01",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "a25d30dadf5d"
+    "on": "2026-12-30",
+    "mark": "ab51b14cdf90"
    }
   },
   "nsw-local-court-response": {
@@ -5778,15 +5814,22 @@
     }
    ],
    "compared": {
-    "on": "2026-12-29",
-    "mark": "69498bbfb32e"
+    "on": "2026-12-30",
+    "mark": "63de24f86206"
    },
    "runs_from": "decision",
    "start_must": {
     "pathways/someone-owes-you-money/index.html#9": [
      "order was made"
     ]
-   }
+   },
+   "reviewer": {
+    "who": "GPT, the outside reviewer",
+    "on": "2026-12-30",
+    "read": "Court Procedures Rules 2006 (ACT), republication 73 (RI), effective 1 August to 31 December 2026, reissued on 17 December 2026 for r 6250",
+    "says": "Rule 2012(1)(a) requires leave to start enforcement more than six years after the day the order was made. Other paragraphs of r 2012(1) can require leave earlier. Rules 2012(3) and (4)(e) require a supporting affidavit that gives the reasons for the delay."
+   },
+   "note": "The time runs from the day the order was made, not the day it was served. Leave can be needed earlier on other grounds in r 2012(1), which the page does not list. The reviewer's reading of republication 73 is recorded separately under 'reviewer'. A new republication is expected from January 2027: read r 2012 again then. On 30 December 2026 the ACT register blocked the browser used for this review, so Claude did not read it again."
   },
   "nt-debt-limitation": {
    "place": "nt",
@@ -5979,7 +6022,7 @@
    "law": "cth-foi-1982",
    "section": "53A(b), (c), (f); 54B(1), (2)",
    "basis": "act",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -5993,8 +6036,11 @@
      "step": 3,
      "says": [
       "Ask the agency in writing within 30 days after you are given notice of the decision",
-      "You have longer if the decision gave you only some of the documents, said it gave you all of them when it did not, or gave them to a qualified person, such as a doctor, instead of to you",
-      "Then you have until 15 days after the day the access was given, or the day the agency says it was given, if that is later"
+      "The agency can allow more time",
+      "You may have longer in three cases: the decision gave you only some of the documents, it said it gave you all of them when it did not, or it gave them to a qualified person, such as a doctor, instead of to you",
+      "In those cases, also work out the date 15 days after the day the access was given",
+      "If the agency says it gave access and did not, use the day it says it gave it",
+      "Your deadline is the later of two dates: that date, and the end of your 30 days or of any extra time the agency allowed"
      ]
     },
     {
@@ -6016,16 +6062,17 @@
      "place": "all",
      "page": "pathways/challenging-an-foi-decision/index.html",
      "says": [
-      "For some decisions that give access to documents, you may have longer than 30 days"
+      "For some decisions that give access to documents, you may have longer than 30 days",
+      "says which decisions carry the longer time, and that your deadline is then the later of two dates"
      ]
     }
    ],
-   "note": "A different end date can apply where access was given late or in the wrong form (s 54B(1)(b)). Read again on 29 December 2026 in a copy dated 21 February 2025, after an outside review pointed to s 54B(1)(b). The page had given only the 30 days of s 54B(1)(a).",
+   "note": "A different end date can apply where access was given late or in the wrong form (s 54B(1)(b)). Read again on 29 and 30 December 2026 in a copy dated 21 February 2025, after an outside review pointed to s 54B(1)(b); the reviewer read the current compilation. The page had given only the 30 days of s 54B(1)(a). From Alpha 0.1.5 it names the three kinds of decision first, gives both dates in full and says the deadline is the later one. The 15 days are never added to the 30. Worked dates in scripts/test-counting.py: notice on 1 September 2026 with access on 1, 16 and 22 September gives 1 October, 1 October and 7 October; an agency extension to 9 October stands over 7 October; a decision outside the three kinds keeps 1 October however late the access.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "f8767727475f"
+    "on": "2026-12-30",
+    "mark": "b1a369c4b75c"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -6035,12 +6082,14 @@
    "start_must": {
     "pathways/challenging-an-foi-decision/index.html#3": [
      "30 days after you are given notice of the decision",
-     "if that is later",
+     "You may have longer",
      "only some of the documents",
      "when it did not",
      "qualified person",
-     "after the day the access was given",
-     "the day the agency says it was given"
+     "15 days after the day the access was given",
+     "the day it says it gave it",
+     "the later of two dates",
+     "extra time the agency allowed"
     ]
    }
   },
@@ -6070,8 +6119,8 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "deb3a114e169"
+    "on": "2026-12-30",
+    "mark": "b995069a9896"
    },
    "runs_from": "request",
    "start_unstated": {
@@ -6297,8 +6346,8 @@
    "review": "n/a: this is a review step",
    "law": "vic-foi-1982",
    "section": "49B(1), (3)",
-   "basis": "regulator",
-   "checked": "2026-12-29",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -6338,12 +6387,12 @@
      ]
     }
    ],
-   "note": "As OVIC's FOI Guidelines quote the section. A longer time applies to some health information: vic-foi-ovic-health-70. OVIC's public page on reviews does not mention it (sc-0009). On 29 December 2026 the words of s 49B(1) were read again as OVIC's guideline on the section quotes them: 'within 28 days after the day on which notice in writing of the decision is given to the person'. The same guideline sums this up as '28 days of receiving the decision'. The page follows the section.",
+   "note": "As OVIC's FOI Guidelines quote the section. A longer time applies to some health information: vic-foi-ovic-health-70. OVIC's public page on reviews does not mention it (sc-0009). On 29 December 2026 the words of s 49B(1) were read again as OVIC's guideline on the section quotes them: 'within 28 days after the day on which notice in writing of the decision is given to the person'. The same guideline sums this up as '28 days of receiving the decision'. The page follows the section. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 49B(1), (3). The words are the ones OVIC's guideline quotes.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "1152a7c33524"
+    "on": "2026-12-30",
+    "mark": "7a42ccd15b3a"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start."
@@ -6361,9 +6410,9 @@
    "if_late": "You can apply to VCAT. If you do not, OVIC keeps working on it.",
    "review": "Yes: VCAT.",
    "law": "vic-foi-1982",
-   "section": "49J",
-   "basis": "regulator",
-   "checked": "2026-12-26",
+   "section": "49J(2) to (5)",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -6374,14 +6423,14 @@
      ]
     }
    ],
-   "note": "Read on OVIC's page about FOI reviews. The section was not read.",
+   "note": "Read on OVIC's page about FOI reviews. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 49J(2) to (5). The required period is 30 days after the Commissioner receives the application, or as extended by agreement in writing with the applicant, any number of times, and not after it has ended. At its end the Commissioner is taken to have refused, for the purposes of an application to VCAT.",
    "left_out": {
     "120 days": "The page says it as 120, without repeating the word days."
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "6d7c51d91092"
+    "on": "2026-12-30",
+    "mark": "752051661887"
    },
    "runs_from": "request",
    "start_unstated": {
@@ -6397,38 +6446,39 @@
    "period": "60 days",
    "starts": "From the day written notice of OVIC's decision is given (s 52(5)). The same for someone who objects to OVIC's decision (s 52(6)) and for a decision of OVIC under s 49G (s 52(7)).",
    "runs_from": "given",
-   "moves": null,
-   "if_late": null,
+   "moves": "Yes: VCAT may extend a time limit that an enabling enactment fixes for starting a proceeding, on application by any person or on its own initiative, even after the time has passed (VCAT Act 1998 s 126(1), (3)). Not if that would cause a party or potential party prejudice or detriment that costs or damages cannot remedy (s 126(4)).",
+   "if_late": "Out of time unless VCAT extends it. VCAT may refuse.",
    "review": "n/a: this is a review step",
    "law": "vic-foi-1982",
    "section": "52(5) to (7)",
    "basis": "act",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
      "step": 7,
      "says": [
-      "Apply to VCAT within 60 days from the day you are given written notice of OVIC's decision"
+      "Apply to VCAT within 60 days from the day you are given written notice of OVIC's decision",
+      "Late? You can ask VCAT for more time",
+      "VCAT can say no"
      ]
     }
    ],
-   "note": "Read in the authorised version (Version 115) on 29 December 2026. Until then it rested on OVIC's FOI Guidelines, which quote the same words.",
-   "open": {
-    "moves": "Whether VCAT can extend the 60 days (VCAT Act 1998 s 126): not read for this.",
-    "if_late": "What happens to a late application: not read."
-   },
+   "note": "Read in the authorised version (Version 115) on 29 December 2026. Until then it rested on OVIC's FOI Guidelines, which quote the same words. On 30 December 2026 the VCAT Act s 126 was read in the authorised version (Version 145) and the page gained the line on asking for more time.",
    "step_type": "challenge",
    "answers_from": "foi",
    "asked": {
     "whose": {
-     "open": "Whether VCAT can allow more time, and for whom.",
-     "left_out": "The register has the question open for this rule."
+     "law": "Any person can apply for more time, and VCAT can extend on its own initiative (VCAT Act s 126(1)).",
+     "page": "Late? You can ask VCAT for more time"
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "c0d9c743f480"
+    "on": "2026-12-30",
+    "mark": "916bba3598b5"
+   },
+   "evidence": {
+    "moves": "VCAT Act 1998 (Vic), authorised Version 145 (in force 28 July 2026), s 126, read on 30 December 2026. The 60 days in FOI Act s 52 is a time limit for commencing a proceeding, and s 52 has no words displacing s 126. Schedule 1 Part 8 (the FOI clauses, 29 to 29D) leaves s 126 in place; other Parts switch it off in terms (cl 4F small claims, cl 6, cl 65). The power rests on s 126 itself, not on that silence. VCAT's pages for other review jurisdictions say it may extend the time to apply and point to the form's extension question; VCAT's FOI page and OVIC's guideline on s 52 say nothing about lateness. A 2017 FOI Commissioner practice note reports an agency submitting that VCAT should extend the s 52(5) time under s 126 (decision not identified, not read). The test VCAT applies comes from case law (Hunter Valley Developments v Cohen), which was not read; VCAT says it does not lightly allow extensions."
    }
   },
   "vic-foi-vcat-override": {
@@ -6492,8 +6542,8 @@
     }
    ],
    "compared": {
-    "on": "2026-12-29",
-    "mark": "44909bf14c70"
+    "on": "2026-12-30",
+    "mark": "fc5b91c5f917"
    }
   },
   "vic-foi-vcat-deemed": {
@@ -6508,9 +6558,9 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "vic-foi-1982",
-   "section": "52, 53",
-   "basis": "regulator",
-   "checked": "2026-12-26",
+   "section": "50(1)(ea), 52, 53",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -6519,10 +6569,10 @@
      ]
     }
    ],
-   "note": "As OVIC's FOI Guidelines quote the section. To be read in the authorised version (Version 115).",
+   "note": "As OVIC's FOI Guidelines quote the section. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): ss 50(1)(ea), 52, 53(1), (5), (6). No subsection of s 52 sets a time for an application about a deemed refusal.",
    "compared": {
-    "on": "2026-12-26",
-    "mark": "b985da16d5ad"
+    "on": "2026-12-30",
+    "mark": "e89c71ca0105"
    }
   },
   "nsw-gipa-internal-review-fee": {
@@ -7876,9 +7926,9 @@
    "if_late": "You may not get written reasons, and asking late does not move the time to appeal.",
    "review": "n/a: a step in a case, not a decision",
    "law": "vic-vcat-act-1998",
-   "section": "117(2); schedule 1 clauses 11 and 76 (read by GPT, not by Claude)",
-   "basis": "regulator",
-   "checked": "2026-12-28",
+   "section": "117(2); schedule 1 clauses 11 and 76",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -7889,11 +7939,11 @@
      ]
     }
    ],
-   "note": "VCAT's own pages do not agree with each other: see the source conflict sc-0003 in sources.json. GPT's second review of 28 December 2026 read section 117(2) and schedule 1 in the version of 28 July 2026: clause 76 covers renting and clause 11 some credit cases. It found no current provision for small claims, and section 172(2) records that clause 4J was repealed. Justice Connect's Homeless Law guide gives the same rule for renting. The page now gives the one instruction that is safe in every case: ask at the hearing, before the decision. It does not say that a later request is impossible: one of VCAT's own pages gives until the end of the hearing day, and a person still inside that day should ask.",
+   "note": "VCAT's own pages do not agree with each other: see the source conflict sc-0003 in sources.json. GPT's second review of 28 December 2026 read section 117(2) and schedule 1 in the version of 28 July 2026: clause 76 covers renting and clause 11 some credit cases. It found no current provision for small claims, and section 172(2) records that clause 4J was repealed. Justice Connect's Homeless Law guide gives the same rule for renting. The page now gives the one instruction that is safe in every case: ask at the hearing, before the decision. It does not say that a later request is impossible: one of VCAT's own pages gives until the end of the hearing day, and a person still inside that day should ask. Read in the authorised version on 30 December 2026 (Victorian Civil and Administrative Tribunal Act 1998 (Vic), authorised Version 145, in force 28 July 2026): s 117(1) to (7), and schedule 1 clauses 11 and 76. Section 117(7) takes the section out of the dispute resolution stage for renting cases (Division 5A, ss 93B to 93I, read), which does not change what the page says about asking at a hearing.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "3e12f0f12bce"
+    "on": "2026-12-30",
+    "mark": "d99f978d13a2"
    },
    "runs_from": "reasons"
   },
@@ -7910,8 +7960,8 @@
    "review": "n/a: this is the review step",
    "law": "vic-vcat-act-1998",
    "section": "148(1) to (5); Supreme Court (Miscellaneous Civil Proceedings) Rules 2018 rr 4.04, 4.08(9)",
-   "basis": "secondary",
-   "checked": "2026-12-28",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -7924,15 +7974,15 @@
      ]
     }
    ],
-   "note": "Section 148 read on AustLII on 20 December 2026. GPT's second review of 28 December 2026 read it in the version of 28 July 2026. If the President or a Vice President constituted VCAT, the appeal goes to the Court of Appeal, whose rules set their own times. The court's own page says to file a notice of appeal within the 28 days. That one notice asks for permission, and it starts the appeal once permission is given (r 4.08(9)). So section 148(3), which gives 14 days to start an appeal after permission, is usually already met.",
+   "note": "Section 148 read on AustLII on 20 December 2026. GPT's second review of 28 December 2026 read it in the version of 28 July 2026. If the President or a Vice President constituted VCAT, the appeal goes to the Court of Appeal, whose rules set their own times. The court's own page says to file a notice of appeal within the 28 days. That one notice asks for permission, and it starts the appeal once permission is given (r 4.08(9)). So section 148(3), which gives 14 days to start an appeal after permission, is usually already met. Read in the authorised versions on 30 December 2026: Victorian Civil and Administrative Tribunal Act 1998 (Vic), authorised Version 145, in force 28 July 2026, s 148(1) to (6), (9); Supreme Court (Miscellaneous Civil Proceedings) Rules 2018 (Vic), Authorised Version No. 008 (amendments as at 1 September 2023), rr 4.04 to 4.08. The rule that an appeal does not pause the order is r 4.04(c); r 4.08(10) is the power to grant a stay.",
    "left_out": {
     "14 days": "Section 148(3): the time to start an appeal after permission. The notice filed at the start already does that (r 4.08(9)). Printing the 14 days made it look as if a second notice was always needed."
    },
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "7f0266a646a8"
+    "on": "2026-12-30",
+    "mark": "566809befd5a"
    },
    "runs_from": [
     "decision",
@@ -7946,32 +7996,38 @@
    "who": "you",
    "force": "can",
    "period": "14 days",
-   "starts": "From finding out about the order.",
-   "moves": null,
-   "if_late": "VCAT may not agree to reopen it.",
+   "starts": "After the applicant becomes aware of the order (VCAT Rules 2018 r 4.24(1)). The Act leaves the time limit to the rules (s 120(2)).",
+   "moves": "Yes, on the words: where the rules permit, VCAT may extend a time limit for doing an act in a proceeding, even after it has passed (VCAT Act s 126(2)(a), (3)), and the rules permit it for every enabling enactment (r 4.25). Not where the prejudice could not be remedied by costs or damages (s 126(4)). No decision was read on whether an application under s 120 is an act in a proceeding; Justice Connect's guide for practitioners treats the 14 days as extendable.",
+   "if_late": "Out of time unless VCAT extends it. VCAT may refuse, and may refuse to reopen in any case.",
    "review": "n/a: this is a review step",
    "law": "vic-vcat-act-1998",
-   "section": "120 (not read); VCAT Rules 2018 r 4.24(1)",
-   "basis": "regulator",
-   "checked": "2026-12-27",
+   "section": "120(1), (2), (4), (4A); VCAT Rules 2018 r 4.24(1)",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "ask VCAT to reopen the order within 14 days of finding out about it"
+      "ask VCAT to reopen the order within 14 days of finding out about it",
+      "Past the 14 days? You can ask VCAT for more time",
+      "VCAT can say no"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [
+      "Victoria, missed the hearing: if the 14 days have passed, you can ask VCAT for more time"
      ]
     }
    ],
-   "note": "VCAT's 'Reviews and rehearings' page and its 'Application to reopen an order' form, read on 27 December 2026. GPT's audit of 28 December 2026 found the 14 days in rule 4.24(1), version of 1 February 2026. Claude has not read the rule.",
-   "open": {
-    "moves": "Whether VCAT can take a late application (VCAT Act s 126): not read."
-   },
+   "note": "Read in the authorised versions on 30 December 2026: VCAT Act 1998 Version 145, ss 120, 126; VCAT Rules 2018 Version 019, rr 4.24, 4.25. Until then it rested on VCAT's 'Reviews and rehearings' page and its form (27 December 2026) and on GPT's reading of r 4.24(1). The application must say when and how the applicant became aware of the order and why they did not attend (r 4.24(3)). Only one application without leave (r 4.24(2)).",
    "step_type": "absent",
    "answers_from": "tribunal",
    "asked": {
     "holds": {
-     "open": "Whether asking to reopen pauses the order (VCAT Act s 120). The Act could not be opened.",
+     "law": "No: s 120 has no stay. An order takes effect at once unless VCAT or the Supreme Court stays it (VCAT Act ss 118, 149).",
      "page": "An appeal or review doesn’t usually put the decision on hold"
     },
     "next": {
@@ -7988,10 +8044,13 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "7e51f5dad54d"
+    "on": "2026-12-30",
+    "mark": "778d47324885"
    },
-   "runs_from": "aware"
+   "runs_from": "aware",
+   "start_unstated": {
+    "pathways/going-to-a-tribunal/index.html#0": "Step 7: \"within 14 days of finding out about it\". the same deadline on the same route. The note on what changed repeats the number, and step 7 gives the start."
+   }
   },
   "vic-vcat-rehearing-28": {
    "place": "vic",
@@ -8000,32 +8059,38 @@
    "who": "you",
    "force": "can",
    "period": "28 days",
-   "starts": "From the order, or from getting written reasons if you asked for them.",
+   "starts": "After the day VCAT makes the order (s 152(1)). If VCAT gave oral reasons and a party then asks for written reasons under VCAT Act s 117, the day the written reasons are given counts as the day the order was made (s 152(2)).",
    "moves": null,
    "if_late": null,
    "review": "n/a: this is a review step",
    "law": "vic-gaa-2019",
-   "section": "152 (not read)",
-   "basis": "regulator",
-   "checked": "2026-12-27",
+   "section": "150, 152, 153",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "Apply within 28 days after the order, or after written reasons are given if you asked for them"
+      "Apply within 28 days after the order, or after written reasons are given if you asked for them",
+      "An urgent order appointing a guardian or administrator cannot be reheard",
+      "Nor can an order made by VCAT’s President, or an order made at a rehearing"
      ]
     }
    ],
-   "note": "VCAT's 'Reviews and rehearings' page and form, and Victoria Legal Aid's 'Changing or cancelling an order', read on 27 December 2026. GPT's audit of 28 December 2026 found it in section 152, version of 15 April 2026, and says the written-reasons start depends on the conditions in the section.",
+   "note": "Read in the authorised version (Version 010, in force 15 April 2026) on 30 December 2026: ss 150 to 153. Until then it rested on VCAT's page and form, Victoria Legal Aid, and GPT's reading. The page had said 'Urgent and interim orders' cannot be reheard. Those were the tribunal page's words. The Act's exclusion is 'an urgent order appointing a guardian or an administrator' (s 150(1)), and from Alpha 0.2.4 the page uses the Act's words. Section 36, under which urgent orders are made, was not read; the Fitzroy Legal Service Law Handbook says an urgent order is made for a short fixed time and can be renewed once.",
    "open": {
-    "moves": "Whether VCAT can take a late application: the Act was not read.",
-    "if_late": "What happens to a late application: the Act was not read."
+    "moves": "Whether VCAT can take a late application: unresolved. Section 152(1) says 'must'. VCAT Act s 126(1) lets VCAT extend a time limit an enabling enactment fixes for the commencement of a proceeding, and the guardianship clauses of schedule 1 were seen by their headings only. No VCAT statement or decision on a late rehearing application was found. The page says nothing about lateness here.",
+    "if_late": "What happens to a late application: ss 150 to 153 do not say."
    },
    "exceptions": [
     {
-     "what": "An order made by VCAT’s President, among others, cannot be reheard (s 153, read by GPT). VCAT’s page on rehearings about aged care gives the same rule for those cases.",
-     "page": "Urgent and interim orders, and orders made by VCAT’s President, cannot be reheard"
+     "what": "An urgent order appointing a guardian or an administrator cannot be reheard (s 150(1)).",
+     "page": "An urgent order appointing a guardian or administrator cannot be reheard"
+    },
+    {
+     "what": "No rehearing where VCAT was constituted by the President, with or without others (s 153(a)), or of a rehearing (s 153(b)). Decisions on leave cannot be reheard either (s 153(c), (d)).",
+     "page": "Nor can an order made by VCAT’s President, or an order made at a rehearing"
     }
    ],
    "step_type": "challenge",
@@ -8044,13 +8109,13 @@
      "page": "Some end at 4 pm or 4.30 pm on the last day"
     },
     "whose": {
-     "open": "Everyone who can ask. VCAT’s page says some people need permission first.",
+     "law": "The Public Advocate and any party to the application (s 150(1)). A person entitled to notice who was not a party needs VCAT's leave (s 150(2)).",
      "page": "Some people need permission first"
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "bbff3a833fb2"
+    "on": "2026-12-30",
+    "mark": "f2b3c3859987"
    },
    "runs_from": [
     "decision",
@@ -8085,8 +8150,8 @@
    "note": "Applying puts the direction on hold until NCAT decides (cl 10(3)).",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "3ac3bd39ac45"
+    "on": "2026-12-30",
+    "mark": "23e67412712c"
    },
    "runs_from": "given"
   },
@@ -8225,12 +8290,12 @@
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "5654b52fec22"
+    "on": "2026-12-30",
+    "mark": "0642a0ebb12f"
    },
    "runs_from": "event",
    "start_unstated": {
-    "pathways/going-to-a-tribunal/index.html": "Assumed: The decision-maker's time after QCAT invites them to look again (s 23(2)). It is not a time the reader counts."
+    "pathways/going-to-a-tribunal/index.html": "Theirs: the decision-maker's 28 days after QCAT invites it to reconsider (s 23(2)). The reader does not count it and has nothing to do in it."
    }
   },
   "qld-qcat-reasons-14": {
@@ -8785,7 +8850,7 @@
      "step": 7,
      "says": [
       "In some guardianship and discrimination cases, you can also challenge the facts. For some of those, you need the court’s permission",
-      "Appeal within 30 days after the decision. The court can allow more time",
+      "For any other decision, appeal within 30 days after the decision. The court can allow more time",
       "If you ask in writing for reasons within those 30 days, you have 30 days after you get them"
      ],
      "card": [
@@ -8797,8 +8862,8 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "f6d06939ef07"
+    "on": "2026-12-30",
+    "mark": "2185c6209ac0"
    },
    "runs_from": [
     "decision",
@@ -8819,13 +8884,15 @@
    "law": "tas-tascat-2020",
    "section": "137(3)",
    "basis": "act",
-   "checked": "2026-12-27",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "step": 7,
      "says": [
-      "For a consent decision about a termination of pregnancy under the Guardianship and Administration Act, the limit is 2 days after the decision is made"
+      "One limit is much shorter",
+      "For a consent decision about a termination of pregnancy under the Guardianship and Administration Act, appeal within 2 days after the decision is made",
+      "Get legal help straight away"
      ]
     }
    ],
@@ -8841,10 +8908,11 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "44b2047130a1"
+    "on": "2026-12-30",
+    "mark": "d60babd16114"
    },
-   "runs_from": "decision"
+   "runs_from": "decision",
+   "note": "Section 137(3) read in a copy dated 1 September 2024. From Alpha 0.2.4 the 2-day line comes before the 30-day line and tells the reader to get legal help straight away. The page does not say the court can allow more time for it, or that asking for reasons restarts it: s 137(2)(b) and (4) are not shown to reach subsection (3). No last day is worked out. The outside reviewer reports that Supreme Court Rules 2000 r 50 and Acts Interpretation Act 1931 s 29 treat a Saturday in the period differently, and which governs is not settled; Claude has not read r 50."
   },
   "act-acat-25000": {
    "place": "act",
@@ -9191,9 +9259,9 @@
    "if_late": "The agency is taken to have refused, and you can go straight to VCAT.",
    "review": "Yes: VCAT.",
    "law": "vic-foi-1982",
-   "section": "21(1) to (4)",
-   "basis": "regulator",
-   "checked": "2026-12-28",
+   "section": "21(1) to (5)",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/making-an-foi-request/index.html",
@@ -9208,11 +9276,11 @@
      ]
     }
    ],
-   "note": "As OVIC's FOI Guidelines on section 21 put it, read again on 28 December 2026. Alpha 0.2.4 said 'up to 30 more', as if the agreed time could only be added once.",
+   "note": "As OVIC's FOI Guidelines on section 21 put it, read again on 28 December 2026. Alpha 0.2.4 said 'up to 30 more', as if the agreed time could only be added once. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 21(1) to (5). Subsection (5): the time cannot be extended once it has ended.",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "1f509ade5f38"
+    "on": "2026-12-30",
+    "mark": "0d176d6c9724"
    },
    "runs_from": "request",
    "start_said": {
@@ -9716,7 +9784,7 @@
    "law": "nsw-cat-act-2013",
    "section": "Schedule 6 cll 12 and 14; s 4 (ancillary and interlocutory decision)",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -9730,7 +9798,7 @@
      ]
     }
    ],
-   "note": "Read in the version of 1 July 2024. GPT's second review of 28 December 2026 read the same clauses in the version of 23 September 2025. No permission is needed on a question of law about a decision that is not interlocutory (cl 14(1)). An appeal to one body shuts out the other unless it is withdrawn, with approval, so that the other can be used (cl 12(3), (4)). A registrar's decision under clause 8(1) can go only to the Appeal Panel (cl 12(2)). The page says all of this.",
+   "note": "Read in the version of 1 July 2024. GPT's second review of 28 December 2026 read the same clauses in the version of 23 September 2025. No permission is needed on a question of law about a decision that is not interlocutory (cl 14(1)). An appeal to one body shuts out the other unless it is withdrawn, with approval, so that the other can be used (cl 12(3), (4)). A registrar's decision under clause 8(1) can go only to the Appeal Panel (cl 12(2)). The page says all of this. Read on the NSW register on 30 December 2026 (Civil and Administrative Tribunal Act 2013 (NSW), current version for 30 July 2026 to date): schedule 6 clauses 12, 13 and 14, including cl 14(2) and (5).",
    "exceptions": [
     {
      "what": "A registrar’s decision under schedule 6 clause 8(1) can go only to the Appeal Panel (cl 12(2)).",
@@ -9758,8 +9826,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "138c2b6ef5b7"
+    "on": "2026-12-30",
+    "mark": "f60800353d80"
    },
    "runs_from": [
     "reasons",
@@ -10380,8 +10448,8 @@
    "review": "n/a: this is the review step",
    "law": "vic-foi-1982",
    "section": "49B(2), (3); Health Records Act 2001 (Vic) s 36",
-   "basis": "regulator",
-   "checked": "2026-12-28",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -10413,12 +10481,12 @@
      ]
     }
    ],
-   "note": "As OVIC's FOI Guidelines quote the section. GPT's second review of 28 December 2026 read it in the Act (1 September 2026). The register held this only in a note, with the reason that a person who works to the usual limit (vic-foi-ovic-28) is not late. That was right for someone early and wrong for someone who finds the page on day 35.",
+   "note": "As OVIC's FOI Guidelines quote the section. GPT's second review of 28 December 2026 read it in the Act (1 September 2026). The register held this only in a note, with the reason that a person who works to the usual limit (vic-foi-ovic-28) is not late. That was right for someone early and wrong for someone who finds the page on day 35. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 49B(2), (3). Health Records Act 2001 (Vic) s 36 itself was not read.",
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "22b927f5531b"
+    "on": "2026-12-30",
+    "mark": "417fca58a8eb"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -10443,7 +10511,7 @@
    "law": "vic-foi-standards",
    "section": "5.1, 5.2; Freedom of Information Act 1982 (Vic) s 25A(6)",
    "basis": "regulator",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/making-an-foi-request/index.html",
@@ -10453,7 +10521,7 @@
      ]
     }
    ],
-   "note": "The Act itself says only that you must be given a reasonable opportunity to consult (s 25A(6)(b)).",
+   "note": "The Act itself says only that you must be given a reasonable opportunity to consult (s 25A(6)(b)). Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 25A(6). The agency must give written notice of its intention to refuse, name an officer to consult, give a reasonable opportunity to consult, and give information to help. The Act sets no form for the reply. The 21 days come from the Professional Standards, as OVIC's guideline sets them out.",
    "step_type": "reply",
    "asked": {
     "stand_firm": {
@@ -10470,8 +10538,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "08aaec57a7dc"
+    "on": "2026-12-30",
+    "mark": "9d7aa2e39f4c"
    },
    "runs_from": "dated",
    "start_unstated": {
@@ -11740,7 +11808,7 @@
    "law": "vic-foi-1982",
    "section": "24A; OVIC, FOI Guidelines, section 49B, paragraph 1.5",
    "basis": "regulator",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -11769,10 +11837,10 @@
      "print": true
     }
    ],
-   "note": "OVIC's guideline says a person whose application is too late may consider another request, to get fresh review rights. Section 24A lets an agency refuse some repeat requests. GPT's third review of 28 December 2026 read it: VCAT must already have confirmed the earlier refusal. Claude has not read section 24A.",
+   "note": "OVIC's guideline says a person whose application is too late may consider another request, to get fresh review rights. Section 24A lets an agency refuse some repeat requests. GPT's third review of 28 December 2026 read it: VCAT must already have confirmed the earlier refusal. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 24A(1). A repeat request can be refused only if the same person asked before for the same documents, VCAT confirmed the refusal on review, and there are no reasonable grounds for asking again.",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "e215292c8e22"
+    "on": "2026-12-30",
+    "mark": "dca950e72214"
    }
   },
   "nsw-gipa-repeat": {
@@ -11998,8 +12066,8 @@
    "review": "n/a",
    "law": "vic-sc-mcp-rules-2018",
    "section": "4.06(2)",
-   "basis": "secondary",
-   "checked": "2026-12-28",
+   "basis": "act",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -12009,10 +12077,10 @@
      ]
     }
    ],
-   "note": "As GPT's third review of 28 December 2026 read rule 4.06(2) in the version of 1 September 2023: give the notice to VCAT promptly and serve everyone directly affected. Claude could not open rule 4.06. Rule 4.08(9), which it did read, says that no further copy need be served “despite Rule 4.06”. The court can order something else. The page leaves that out: a person with such an order will follow it.",
+   "note": "As GPT's third review of 28 December 2026 read rule 4.06(2) in the version of 1 September 2023: give the notice to VCAT promptly and serve everyone directly affected.  Rule 4.08(9), which it did read, says that no further copy need be served “despite Rule 4.06”. The court can order something else. The page leaves that out: a person with such an order will follow it. Read by Claude in the authorised version on 30 December 2026 (Authorised Version No. 008): r 4.06(2). As soon as practicable after filing, a copy goes to the tribunal's registrar and the notice is served on all persons directly affected.",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "98c0edcd4f3c"
+    "on": "2026-12-30",
+    "mark": "f0333299a882"
    }
   },
   "vic-vcat-appeal-serve-14": {
@@ -12066,7 +12134,7 @@
    "law": "nsw-cat-act-2013",
    "section": "43; schedule 6 clause 14(5)",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -12076,10 +12144,10 @@
      ]
     }
    ],
-   "note": "Clause 14(5): an appeal to the Supreme Court operates to stay the decision, subject to any order the court makes in the meantime. Read by Claude in the official text of 1 July 2024 and by GPT's third review of 28 December 2026 in the version of 23 September 2025. The version of 30 July 2026 could not be opened, so the page says “usually”. This reverses the general rule (all-appeal-no-stay), which the draft had given without looking for an exception in this state.",
+   "note": "Clause 14(5): an appeal to the Supreme Court operates to stay the decision, subject to any order the court makes in the meantime. Read by Claude in the official text of 1 July 2024 and by GPT's third review of 28 December 2026 in the version of 23 September 2025. The version of 30 July 2026 could not be opened, so the page says “usually”. This reverses the general rule (all-appeal-no-stay), which the draft had given without looking for an exception in this state. Read on the NSW register on 30 December 2026 (Civil and Administrative Tribunal Act 2013 (NSW), current version for 30 July 2026 to date): schedule 6 clauses 12, 13 and 14, including cl 14(2) and (5).",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "e86c37fde4c9"
+    "on": "2026-12-30",
+    "mark": "80181cb92e97"
    }
   },
   "nsw-gipa-ncat-closes-ipc": {
@@ -12096,7 +12164,7 @@
    "law": "nsw-gipa-2009",
    "section": "98, 101(3)",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -12106,10 +12174,10 @@
      ]
     }
    ],
-   "note": "The Commissioner cannot review a decision that NCAT is reviewing or has reviewed (s 98). The Commission's fact sheet on review rights (June 2024) says the same. Found on 28 December 2026 by asking of every place what GPT's third review of 28 December 2026 asked of Queensland. South Australia’s line already said it. Internal review also closes once either of them has the decision (s 82(4), (5)): the guide puts internal review in the step before, so it does not repeat that.",
+   "note": "The Commissioner cannot review a decision that NCAT is reviewing or has reviewed (s 98). The Commission's fact sheet on review rights (June 2024) says the same. Found on 28 December 2026 by asking of every place what GPT's third review of 28 December 2026 asked of Queensland. South Australia’s line already said it. Internal review also closes once either of them has the decision (s 82(4), (5)): the guide puts internal review in the step before, so it does not repeat that. Read on the NSW register itself on 30 December 2026 (current version for 28 October 2026 to date), in the browser: ss 83, 85, 86, 89, 90, 92A, 98, 100, 101, 126. It agrees with the page.",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "67c56129d933"
+    "on": "2026-12-30",
+    "mark": "fe50a79328f8"
    }
   },
   "nsw-gipa-objector-internal-first": {
@@ -12192,15 +12260,15 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "topic": "privacy",
      "says": [
-      "The Commissioner will not take your complaint, or will take it no further: 60 days",
+      "The Commissioner will not take your complaint, or will take it no further: 60 days after you receive the notice",
       "The day after you receive the notice is day 1",
       "If you do not ask in that time, the Commissioner can dismiss your complaint"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
@@ -12208,8 +12276,9 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "22f84de00cde"
-   }
+    "mark": "ede68f0b3ab4"
+   },
+   "runs_from": "received"
   },
   "vic-hcc-vcat-no-further-60": {
    "place": "vic",
@@ -12231,15 +12300,15 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "topic": "privacy",
      "says": [
-      "The Commissioner will not take your complaint, or will take it no further: 60 days",
+      "The Commissioner will not take your complaint, or will take it no further: 60 days after you receive the notice",
       "The day after you receive the notice is day 1",
       "If you do not ask in that time, the Commissioner can dismiss your complaint"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Section 57(1) is worded to follow any s 56(4) notice. Its heading points to the case where conciliation or a ruling is inappropriate (s 56(1)(c)). The page states only that case. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Section 57(1) is worded to follow any s 56(4) notice. Its heading points to the case where conciliation or a ruling is inappropriate (s 56(1)(c)). The page states only that case. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
@@ -12247,8 +12316,9 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "71d661f85b8a"
-   }
+    "mark": "0a73e9a377a0"
+   },
+   "runs_from": "received"
   },
   "vic-hcc-vcat-conciliation-60": {
    "place": "vic",
@@ -12270,7 +12340,7 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "topic": "privacy",
      "says": [
-      "Conciliation failed: 60 days",
+      "Conciliation failed: 60 days after you receive the notice",
       "If the Commissioner plans no further action, ask for VCAT in writing in that time",
       "If the Commissioner plans to investigate, write back in that time: agree, or object and ask for VCAT",
       "If you do not write back, or you object without asking for VCAT, the Commissioner must dismiss your complaint",
@@ -12278,9 +12348,9 @@
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
@@ -12288,8 +12358,9 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "0da20206a423"
-   }
+    "mark": "49802d4fe124"
+   },
+   "runs_from": "received"
   },
   "vic-hcc-vcat-ruling-60": {
    "place": "vic",
@@ -12311,14 +12382,14 @@
      "page": "pathways/going-to-a-tribunal/index.html",
      "topic": "privacy",
      "says": [
-      "The Commissioner made a ruling: 60 days. The other side can ask too",
+      "The Commissioner made a ruling: 60 days after you receive notice of the ruling. The other side can ask too",
       "The day after you receive the notice is day 1"
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
@@ -12330,8 +12401,9 @@
    },
    "compared": {
     "on": "2026-12-30",
-    "mark": "d3bc8aba3736"
-   }
+    "mark": "4d570855f2a5"
+   },
+   "runs_from": "received"
   },
   "vic-hcc-vcat-failure-30": {
    "place": "vic",
@@ -12367,9 +12439,9 @@
      ]
     }
    ],
-   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. GPT's audit of 30 December 2026 found this limit missing from the page and its PDF. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends.",
+   "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. GPT's audit of 30 December 2026 found this limit missing from the page and its PDF. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: sections 51, 57, 63 and 65 give no power to extend, and the rest of the Act and the VCAT Act were not read for one."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Information Commissioner has no power to extend the matching period under its Act. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
@@ -12381,8 +12453,9 @@
    },
    "compared": {
     "on": "2026-12-30",
-    "mark": "1e4a2caae479"
-   }
+    "mark": "1e9766a2d9b0"
+   },
+   "runs_from": "received"
   }
  },
  "questions": {
@@ -12937,9 +13010,9 @@
      "sun",
      "holiday"
     ],
-    "read": "republished",
-    "on": "2026-12-29",
-    "version": "OVIC's extract of s 44 in its Professional Standards, on OVIC's website. An outside reviewer reports the same rules from authorised version 134, in force from 1 May 2026, pages 79 to 80. That file refuses automated reading, so it was not opened here.",
+    "read": "official",
+    "on": "2026-12-30",
+    "version": "Authorised Version No. 134, in force 1 May 2026: ss 42C, 43 and 44(1) to (6)(d) read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026. Before that it rested on OVIC's extract of s 44 and an outside reviewer's report.",
     "words": "A period that begins on, or is reckoned from, a day does not include that day. A period that ends on a day includes it. A time that ends on a holiday extends to the next day that is not a holiday. A holiday is a Saturday, a Sunday, or a public holiday appointed under the Public Holidays Act 1993 in the place."
    },
    "act": {
@@ -12954,9 +13027,22 @@
     ],
     "read": "guidance",
     "on": "2026-12-29",
-    "version": "The ACT Parliamentary Counsel's Office guide Reading Legislation, version 2022-1, page 30, read here. An outside reviewer reports reading the Act itself in republication 126, in force from 23 February 2026, pages 132 to 134. Republication 127, in force from 23 November 2026, has not been read by anyone working on this register: the ACT register and AustLII both refused.",
+    "version": "The ACT Parliamentary Counsel's Office guide Reading Legislation, version 2022-1, page 30, read by Claude. Claude has not read the Act in any republication: the ACT register refused the sandbox, and on 30 December 2026 it blocked the browser Jay was using overseas. The outside reviewer's reading of republication 127 is recorded separately under 'reviewer'.",
     "words": "The guide says a period beginning from or after a day, act or event does not include that day, and one beginning at, on or with it does. A last day that is not a working day moves to the next working day (s 151A). A working day is usually a day that is not a Saturday, a Sunday or a public holiday. Section 151 covers only periods of at least 1 day. The guide also says a thing to be done within a period after an event may be done on the day of the event. The reviewer reports that s 151(3) says the same, and that this does not make the day of the event day 1.",
-    "open": "Did republication 127 change s 151 or s 151A? Until it is read, the ACT rule rests on the guide and on a reading of the earlier republication."
+    "open": "Claude's own reading of s 151 and s 151A is still to be done, in any republication. Until then the ACT rule rests on the drafting office's guide and on the reviewer's reading of republication 127. Which acts count as done at an office, and how electronic lodgment is treated, are not inferred here.",
+    "reviewer": {
+     "who": "GPT, the outside reviewer",
+     "on": "2026-12-30",
+     "read": "Legislation Act 2001 (ACT), republication 127, effective 23 November 2026, on the ACT register",
+     "says": "Section 151, table items 1 and 2, separates a period that starts at, on or with a day from one that starts from or after it. Under s 151(3) a thing to be done within a period after a stated day can be done on that day, and that day is still not day 1. Under s 151A(1) to (4), for something done at a public entity's office the last day moves to the next day that office is open. Other acts use the weekend, local public holiday and bank holiday rules. A specific provision can displace these."
+    },
+    "modes": {
+     "office": "An act done at a public entity's office. The last day moves to the next day that office is open, whatever day of the week that is (s 151A, on the reviewer's reading).",
+     "ordinary": "Any other act. A last day on a Saturday, a Sunday or a public holiday moves to the next working day."
+    },
+    "filing_instead": [
+     "office_closed"
+    ]
    }
   },
   "others": {

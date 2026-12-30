@@ -162,6 +162,7 @@ TESTS=[
  ("An exception known only to the register", add_exception('nt-no-internal-review',dict(what='Decisions made before July 2020 can still be reviewed.')), "each exception needs 'what', and either"),
  ("An exception the page has stopped saying", page_loses('pathways/going-to-a-tribunal/index.html','nt','It can still review a decision about a discrimination complaint'), "the words that carry this exception"),
  ("An exception put back as a bare sentence", add_exception('nt-no-internal-review','Some older complaints are different.'), "each exception needs 'what', and either"),
+ ("An exception left on one guide and taken off the other guide that gives the same rule", page_loses('pathways/someone-owes-you-money/index.html','nsw','That limit does not apply to a claim about a new vehicle used substantially for private purposes'), "gives this rule without"),
  ("The page drops the 4 pm", page_loses('pathways/going-to-a-tribunal/index.html','nt','by 4 pm on the day'), "does not say"),
  ("A mark borrowed from another rule", setf('wa-bond-appeal-7','compared',dict(on='2026-12-28',mark='0123456789ab')), "changed after they were last compared"),
  ("The FOI guide loses a Tasmanian limit", page_loses('pathways/challenging-an-foi-decision/index.html','tas','No decision 15 working days after you asked? Go to step 4'), "does not say"),

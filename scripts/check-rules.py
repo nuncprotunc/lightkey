@@ -142,10 +142,13 @@ def page_start(phrase, m):
     return 'event'
 # A step that gives a limit with no start in the limit's own words has to say where the reader gets the start, under one of
 # these. Only the first three are something the reader is told. 'Assumed' is the reviewer's reasoning and is counted as not told.
+RULES_NOW = {}      # the register being checked, for a rule that points at another rule
 QUIET = {'Step':'another step of the same page gives the start for this same deadline on the same route (the check makes sure that step does)',
          'Named':'the line names what sets the time off, in the quoted words (the check finds them in the line)',
          'Elsewhere':'another guide gives the start, and this page only repeats the number (the check makes sure another page does)',
          'Assumed':'the page does not say. The reason records why a reader is unlikely to be late. This is not told to the reader',
+         'Added':"time added to another period, not a period counted from a day of its own. The rule names that period in 'adds_to', and it is someone else's time",
+         'Theirs':"someone else's time (a decision-maker, an agency, the other side), started by an event the reader does not count from. The rule records who and what starts it",
          'Unresolved':'the start could not be established from an authoritative source'}
 def said_class(words):
     for name,rx in SAYS_START:
@@ -227,6 +230,14 @@ def start_states(rid, r):
             named=[pg for pg,title in GUIDES.items() if title in str(why)]
             if not any(pg!=key[0] and any(t[0]==pg for t in told) for pg in named): out.append(f"{rid}: 'start_unstated' for {k} must name the guide that gives the start, and the guide it names does not give it for this rule (or no other page of this rule does)"); state[key]='missing'; continue
             state[key]='elsewhere'
+        elif kind in ('Added','Theirs'):       # not the reader's own deadline: the record has to show whose it is, so a reader's deadline cannot be filed here
+            if re.match(r"you\b", str(r.get('who') or ''), re.I):
+                out.append(f"{rid}: 'start_unstated' for {k} says this is not the reader's own time, but 'who' is the reader. A time the reader must keep needs its start on the page"); state[key]='missing'; continue
+            if kind=='Added' and r.get('adds_to') not in RULES_NOW:
+                out.append(f"{rid}: 'start_unstated' for {k} says this time is added to another period. Name that period's rule in 'adds_to'"); state[key]='missing'; continue
+            if kind=='Theirs' and not want:
+                out.append(f"{rid}: 'start_unstated' for {k} says this is someone else's time. Record in 'runs_from' what starts it"); state[key]='missing'; continue
+            state[key]=kind.lower()
         else: state[key]=kind.lower()
     mixed=set()
     for key,p,place in loose:
@@ -334,6 +345,8 @@ def more_time_findings(rid, r):
                 out.append(f"{rid}: {u['page']} makes more time sound certain ('{norm(phrase)[:90]}'), and the register does not say it is automatic: {moves[:70] or 'nothing recorded'}")
             if ALLOWS.search(phrase) and re.match(r"No\b", moves):
                 out.append(f"{rid}: {u['page']} offers more time ('{norm(phrase)[:90]}'), and the register says there is none: {moves[:70]}")
+            elif ALLOWS.search(phrase) and not re.match(r"(?:Yes|Automatic|Only)\b", moves):      # silent, unclear or blank is not a power to extend
+                out.append(f"{rid}: {u['page']} offers more time ('{norm(phrase)[:90]}'), and the register records no power to give it: {moves[:70] or 'nothing recorded'}")
     return out
 
 def instead_findings(rid, r, rules):
@@ -454,6 +467,7 @@ def page_lines(path):
 
 def check(reg, today=None, status=None, conf=None):
     """Returns the findings. 'bad' is the list that fails the check."""
+    RULES_NOW.clear(); RULES_NOW.update(reg.get('rules') or {})
     today = today or datetime.date.today()
     rules, laws = reg['rules'], reg['laws']
     bad=[]; gaps={}; key={}; notact=[]; due=[]; said={}; offpage=[]
@@ -489,6 +503,14 @@ def check(reg, today=None, status=None, conf=None):
                 at=e.get('place',r['place'])
                 if not any(norm(e['page']) in page(u['page']).get((at,None),'') for u in r.get('used',[])):
                     bad.append(f"{rid}: no page says '{e['page']}', the words that carry this exception: {e['what'][:90]}")
+                else:      # on one guide is not enough: every guide that gives the rule gives its exception, or says why not
+                    own=[]
+                    for u in r.get('used',[]):
+                        if u.get('place')=='all' and r['place']!='all': continue      # a note on what changed, not the rule's own line
+                        if u['page'] not in own: own.append(u['page'])
+                    for pg in own:
+                        if norm(e['page']) not in page(pg).get((at,None),'') and not (e.get('not_on') or {}).get(pg):
+                            bad.append(f"{rid}: {pg} gives this rule without '{e['page']}', the words that carry this exception. Put them there, or record in 'not_on' why that page leaves them out")
         if r.get('kind')=='time limit' and any(u['page'] in reg.get('asked_on',[]) for u in r.get('used',[])) and r.get('step_type') not in reg['questions_for']:
             bad.append(f"{rid}: say in 'step_type' what kind of step this is ({', '.join(reg['questions_for'])}). It decides which questions it must answer")
         bad+=start_findings(rid,r)             # the right number of days, counted from the wrong day
@@ -662,6 +684,7 @@ def main():
     print(f"What starts the clock: recorded for {sum(1 for r in tl if r.get('runs_from'))} of {len(tl)} time limits. They are given to readers in {units} places (a page and a step). "
           f"The start is told there in {told}: {tally.get('own',0)} in the limit's own words, {tally.get('beside',0)} beside it. "
           f"Pointed to: {tally.get('step',0)} by another step of the page, {tally.get('named',0)} by the words that name what sets the time off, {tally.get('elsewhere',0)} by another guide. "
+          f"Not the reader's own time: {tally.get('added',0)} added to another period, {tally.get('theirs',0)} someone else's. "
           f"Not told: {tally.get('assumed',0)} assumed safe, {tally.get('unresolved',0)} unresolved, {tally.get('missing',0)} missing.")
     cnt=reg.get('counting',{}); kinds={}
     for e in cnt.get('places',{}).values(): kinds[e.get('read')]=kinds.get(e.get('read'),0)+1

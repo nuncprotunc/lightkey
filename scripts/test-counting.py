@@ -24,9 +24,14 @@ D=dt.date; ONE=dt.timedelta(days=1)
 def skipped(day, skips, holidays, closed):
     return (('sat' in skips and day.weekday()==5) or ('sun' in skips and day.weekday()==6)
             or ('holiday' in skips and day in holidays) or ('office_closed' in skips and day in closed))
-def last_day(event, n, rule, holidays=(), closed=(), filing=False):
-    """The last day of n days counted from an event. None when the law was not read."""
+def last_day(event, n, rule, holidays=(), closed=(), filing=False, mode=None):
+    """The last day of n days counted from an event. None when the law was not read.
+    A place that counts an act done at an office differently from any other act (the ACT) records its 'modes'. For such a
+    place the caller has to name the mode, 'office' or 'ordinary', and give the calendar: nothing is assumed about either."""
     if rule.get('read')=='not_read' or not rule.get('first_day'): return None       # not read, or the guidance leaves day 1 open
+    if rule.get('modes'):
+        if mode not in rule['modes']: raise ValueError(f"say which kind of act this is: one of {sorted(rule['modes'])}")
+        filing = mode=='office'
     base=set(rule.get('skips',[])); holidays,closed=set(holidays),set(closed)
     # Which days move a last day. A filing may look only at whether the office is open (Queensland), or at that as well (Tasmania, federal).
     skips=set(rule['filing_instead']) if filing and rule.get('filing_instead') else base|(set(rule.get('filing_skips',[])) if filing else set())
@@ -107,8 +112,24 @@ same("Victoria, notice given Friday 4 December 2026, 28 days: day 28 is New Year
 same("Victoria, notice given Monday 7 December 2026, 28 days: the last day is Monday 4 January 2027 and does not move",
      last_day(D(2026,12,7),28,vic,holidays={D(2027,1,1)}), D(2027,1,4))
 # 5c. The ACT, from the drafting office's guide and a reviewer's reading of an earlier republication, not from the current Act
-same("ACT, by the guide: notice given Friday 4 December 2026, 28 days: day 28 is New Year's Day, so the last day is Monday 4 January 2027",
-     last_day(D(2026,12,4),28,PLACE['act'],holidays={D(2027,1,1)}), D(2027,1,4))
+act=PLACE['act']
+same("ACT, by the guide, an ordinary act: notice given Friday 4 December 2026, 28 days: day 28 is New Year's Day, so the last day is Monday 4 January 2027",
+     last_day(D(2026,12,4),28,act,holidays={D(2027,1,1)},mode='ordinary'), D(2027,1,4))
+# 5d. The ACT counts an act done at a public entity's office by whether that office is open, and any other act by weekends and public
+# holidays (s 151A, on the outside reviewer's reading of republication 127, which Claude has not read). The mode and the calendar are
+# always given. These offices and their closed days are made up for the test.
+def refuses(call):
+    try: call(); return False
+    except ValueError: return True
+same("ACT: no last day is worked out unless the kind of act is named", refuses(lambda: last_day(D(2026,12,1),3,act)), True)
+same("ACT, an act at an office closed from Friday 4 to Sunday 6 December 2026: 3 days after Tuesday 1 December ends on Monday 7 December",
+     last_day(D(2026,12,1),3,act,closed={D(2026,12,4),D(2026,12,5),D(2026,12,6)},mode='office'), D(2026,12,7))
+same("ACT, the same 3 days for an ordinary act somewhere else: Friday 4 December is a working day, so it stays Friday",
+     last_day(D(2026,12,1),3,act,closed={D(2026,12,4),D(2026,12,5),D(2026,12,6)},mode='ordinary'), D(2026,12,4))
+same("ACT, an act at an office that is open on Saturday: 4 days after Tuesday 1 December ends on Saturday 5 December",
+     last_day(D(2026,12,1),4,act,closed={D(2026,12,6)},mode='office'), D(2026,12,5))
+same("ACT, the same 4 days for an ordinary act: Saturday is not a working day, so the last day is Monday 7 December",
+     last_day(D(2026,12,1),4,act,mode='ordinary'), D(2026,12,7))
 # 6. A rule of court that displaces the interpretation Act
 ucpr=OTHER['nsw-ucpr-2005']
 if ucpr.get('read')!='not_read' and '5 days or less' in ucpr.get('words',''):
@@ -137,6 +158,29 @@ same("The same decision in Queensland: the external review time counts from the 
      start_day('qld-rti-external-20',days), D(2026,12,1))
 same("Federal, 30 days from the day notice was given: Monday 4 January 2027. Counted from the decision it would be 31 December, 4 days too early",
      (last_day(start_day('cth-foi-internal-30',days),30,cth), last_day(D(2026,12,1),30,cth)), (D(2027,1,4),D(2026,12,31)))
+# 9b. Federal internal review where the decision gave access late or in the wrong form (FOI Act 1982 (Cth) s 54B(1)(b)).
+# The deadline is the later of two dates. The 15 days are never added to the 30.
+QUALIFY={'53A(b)','53A(c)','53A(f)'}
+def internal_review_last_day(notified, kind=None, access=None, extended_to=None):
+    """kind is the paragraph of s 53A the decision falls under, or None. access is the day access was given or purported
+    to be given. extended_to is a later day the agency allowed (s 54B(1)(a), (2))."""
+    ordinary=last_day(notified,30,cth)
+    if extended_to and extended_to>ordinary: ordinary=extended_to
+    if kind in QUALIFY and access: return max(ordinary, last_day(access,15,cth))
+    return ordinary
+N=D(2026,9,1)
+same("Federal internal review, notice on Tuesday 1 September 2026, access to only some documents given the same day: Thursday 1 October",
+     internal_review_last_day(N,'53A(b)',D(2026,9,1)), D(2026,10,1))
+same("Federal internal review, the same notice, access given on 16 September: 15 days later is 1 October, the same day as the 30 days",
+     internal_review_last_day(N,'53A(b)',D(2026,9,16)), D(2026,10,1))
+same("Federal internal review, the same notice, access given on 22 September: Wednesday 7 October, not 1 October and not 45 days",
+     internal_review_last_day(N,'53A(c)',D(2026,9,22)), D(2026,10,7))
+same("Federal internal review, a decision outside the three kinds with access on 22 September: the 15 days do not apply, so 1 October",
+     internal_review_last_day(N,'53A(a)',D(2026,9,22)), D(2026,10,1))
+same("Federal internal review, access on 22 September and the agency allowed until 9 October: 9 October stands over 7 October",
+     internal_review_last_day(N,'53A(f)',D(2026,9,22),extended_to=D(2026,10,9)), D(2026,10,9))
+same("The page still says the deadline is the later of two dates, and names the three kinds of decision first",
+     all(w in ' '.join(next(u for u in RULES['cth-foi-internal-30']['used'] if u.get('step')==3)['says']) for w in ('You may have longer in three cases','the later of two dates','15 days after the day the access was given')), True)
 # 9a. A filing that arrives after a cut-off time, as the register records ACAT's rule
 cut=OTHER['cut_off']
 if '4.30 pm' in cut.get('words',''):

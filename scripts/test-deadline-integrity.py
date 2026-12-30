@@ -203,7 +203,7 @@ def bare_reason(rules,reg): rules['cth-foi-internal-decide-30']['start_unstated'
 caught("A page with no start is waved through with a reason that carries no label", bare_reason, "must begin with one of")
 def elsewhere_lost(rules,reg): reword(rules,'wa-foi-internal-30','Ask within 30 days after you are given written notice of the decision','Ask within 30 days')
 caught("WA's internal review line loses its start again, while Making an FOI Request still says the other guide gives it", elsewhere_lost, "no other page of this rule does")
-def two_days(rules,reg): reword(rules,'tas-tascat-termination-2','the limit is 2 days after the decision is made','the limit is 2 days after you are told the decision')
+def two_days(rules,reg): reword(rules,'tas-tascat-termination-2','appeal within 2 days after the decision is made','appeal within 2 days after you are told the decision')
 caught("Tasmania's 2-day appeal limit is counted from being told, on the page and in the register's record of the page", two_days, "the wrong start on")
 # ---- One step cannot borrow a start from another step (South Australia, found by an outside review on 29 December 2026)
 SA4=[('Ombudsman SA within 30 days after you are given notice of the internal review decision','Ombudsman SA within 30 days'),
@@ -221,7 +221,7 @@ def named_not_there(rules,reg): rules['wa-guardianship-refer-7']['start_unstated
 caught("A reason says the line names what sets the time off, and quotes words that are not in the line", named_not_there, "they must be in the line")
 def summary_loses_step(rules,reg): reword(rules,'nt-foi-internal-30','Ask within 30 days after you are given notice of the decision','Ask within 30 days')
 caught("A step that the summary points to loses its start", summary_loses_step, "which does not give the start for this rule")
-def fed_alt_gone(rules,reg): on_page(FOI,' Then you have until 15 days after the day the access was given, or the day the agency says it was given, if that is later.',''); remark(rules)
+def fed_alt_gone(rules,reg): on_page(FOI,' In those cases, also work out the date 15 days after the day the access was given.',''); remark(rules)
 caught("The federal 15-day alternative is taken off the page while the register still records it as said there", fed_alt_gone, "does not say")
 
 # ---- Each deadline and each route needs its own trigger. An outside audit of commit ae225a1 made nine changes the check accepted.
@@ -235,9 +235,34 @@ caught("A4. 'Elsewhere' names a guide that does not give the start for the rule"
 def you_can(rules,reg): rules['wa-guardianship-refer-7']['start_unstated'][TRIB]='Named: "You can ask for more time". The line names what sets the time off.'; remark(rules)
 caught("A5. 'You can' is offered as the words that name what sets the time off", you_can, "does not name an event")
 caught("A6. Queensland: QCAT accepting the application is replaced with filing it", lambda rules,reg: reword(rules,'qld-qcat-serve-90','no later than 90 days after QCAT accepts it','no later than 90 days after you file it'), "('start_must')")
-caught("A7. Federal: the later of the two times is reversed to the earlier", lambda rules,reg: reword(rules,'cth-foi-internal-30','if that is later','if that is earlier'), "('start_must')")
+caught("A7. Federal: the later of the two times is reversed to the earlier", lambda rules,reg: reword(rules,'cth-foi-internal-30','the later of two dates','the earlier of two dates'), "('start_must')")
 caught("A8. Federal: the 30-day trigger is removed while the 15-day alternative stays", lambda rules,reg: reword(rules,'cth-foi-internal-30','Ask the agency in writing within 30 days after you are given notice of the decision','Ask the agency in writing within 30 days'), "with no start, while another limit in the same step has one")
 caught("A9. WA: the judgment taking effect is replaced with the judgment being made", lambda rules,reg: reword(rules,'wa-enforce-12-6','since the judgment took effect','since the judgment was made'), "('start_must')")
+# ---- Round of 30 December 2026: the wording this round added or corrected cannot be quietly undone
+DATA='pathways/after-a-data-breach/index.html'
+caught("B1. Federal: 'You may have longer' goes back to 'You have longer', on the page and in the record of it",
+       lambda rules,reg: reword(rules,'cth-foi-internal-30','You may have longer in three cases','You have longer in three cases'), "('start_must')")
+caught("B2. Federal: the reader is told to add the 15 days to the 30",
+       lambda rules,reg: reword(rules,'cth-foi-internal-30','Your deadline is the later of two dates: that date, and the end of your 30 days or of any extra time the agency allowed','Your deadline is 15 days after the end of your 30 days'), "('start_must')")
+caught("B3. Federal: one of the three kinds of decision is dropped",
+       lambda rules,reg: reword(rules,'cth-foi-internal-30','it said it gave you all of them when it did not, or it gave them','or it gave them'), "('start_must')")
+caught("B4. Victoria, health records: a 60-day line loses 'after you receive the notice'",
+       lambda rules,reg: reword(rules,'vic-hcc-vcat-conciliation-60','Conciliation failed: 60 days after you receive the notice','Conciliation failed: 60 days'), "gives this limit as a number with no start")
+caught("B5. The credit ban is counted from being told, on the page and in the record of it",
+       lambda rules,reg: reword(rules,'cth-credit-ban-21-days','It ends 21 days after the day your request is made','It ends 21 days after you are told the ban has started',page=DATA), "the wrong start on")
+def late_line_gone(rules,reg): on_page(FOI,' Late? You can ask VCAT for more time. VCAT can say no.',''); remark(rules)
+caught("B6. Victoria, FOI: the line on asking VCAT for more time is taken off the page while the register records it", late_line_gone, "does not say")
+def interim_back(rules,reg): on_page(TRIB,'An urgent order appointing a guardian or administrator cannot be reheard.','Urgent and interim orders cannot be reheard.'); remark(rules)
+caught("B7. Victoria, guardianship: the Act's exception is swapped back for 'urgent and interim orders'", interim_back, "the words that carry this exception")
+def new_car_gone(rules,reg): on_page(MONEY,' That limit does not apply to a claim about a new vehicle used substantially for private purposes. Ask NCAT if yours counts.',''); remark(rules)
+caught("B8. NSW: the new-vehicle exception to the $100,000 limit is taken off the money guide", new_car_gone, "the words that carry this exception")
+def tas_court_time(rules,reg): reword(rules,'tas-tascat-termination-2','Get legal help straight away','The court can allow more time')
+caught("B9. Tasmania: the 2-day limit is given a promise that the court can allow more time, which the Act does not clearly give", tas_court_time, "records no power to give it")
+def mine_as_theirs(rules,reg):
+    r=rules['vic-vcat-reopen-14']; r['start_unstated'][TRIB+'#0']="Theirs: VCAT's own time. The reader does not count it."; remark(rules)
+caught("B10. A deadline the reader must keep is filed as someone else's time, so it needs no start", mine_as_theirs, "but 'who' is the reader")
+def added_to_nothing(rules,reg): rules['nsw-gipa-extension-15'].pop('adds_to'); remark(rules)
+caught("B11. Time said to be added to another period names no period", added_to_nothing, "Name that period's rule in 'adds_to'")
 def both_changed(rules,reg):
     q=rules['sa-foi-external-30']['start_unstated']; q[FOI+'#1']='Step 7: "after you are given notice of Ombudsman SA’s decision". The same deadline on the same route.'; remark(rules)
 
