@@ -263,6 +263,43 @@ def mine_as_theirs(rules,reg):
 caught("B10. A deadline the reader must keep is filed as someone else's time, so it needs no start", mine_as_theirs, "but 'who' is the reader")
 def added_to_nothing(rules,reg): rules['nsw-gipa-extension-15'].pop('adds_to'); remark(rules)
 caught("B11. Time said to be added to another period names no period", added_to_nothing, "Name that period's rule in 'adds_to'")
+
+# C. More time, in words the check used to miss (31 December 2026). Before then it knew a few set phrases, such as
+# "can allow more time". An outside review, and then our own probe, found that "can grant an extension", "you can
+# apply out of time" and 24 other wordings passed, and so did a sentence put on a page that the register did not
+# record. Each wording below goes on the page and into the register together, under a rule that records no power.
+T2='tas-tascat-termination-2'; HELP='Get legal help straight away'
+OFFERS=['The court can grant an extension','You can ask the court for an extension','You can ask the court for more time','The court may give you extra days',
+ 'The court might accept a late appeal','A late appeal can still be accepted','You can apply out of time','The court has power to extend the time',
+ 'The court is able to extend time','The court could let you appeal late','The deadline can be extended','Extensions are available',
+ 'You may still be able to appeal after the 2 days','The court can agree to a later date','Ask for an extension if you need one',
+ "If you miss it, you can still appeal with the court's permission",'The time limit is flexible','The court can waive the time limit',
+ 'The court can give you a further period','Missing the 2 days is not fatal','The court can hear it even if you are past the 2 days']
+for i,words in enumerate(OFFERS,1):
+    caught(f"C{i}. More time offered where the register records no power: '{words}'", lambda rules,reg,w=words: reword(rules,T2,HELP,w), 'offers more time')
+for i,words in enumerate(['The court will give you an extension','You will get an extension','An extension is automatic','The court must accept a late appeal'],1):
+    caught(f"C{len(OFFERS)+i}. More time made to sound certain: '{words}'", lambda rules,reg,w=words: reword(rules,T2,HELP,w), 'makes more time sound certain')
+def page_only(extra, old=HELP, page=TRIB):
+    def f(rules,reg): on_page(page, old, old+'. '+extra); remark(rules)
+    return f
+caught("C26. A sentence about more time is put on the page and the register is not told", page_only('The court can grant an extension'), 'in words no rule records')
+caught("C27. The same, in words that another place's rule records (Victoria's 'The court can allow more time', put in Tasmania's line)", page_only('The court can allow more time'), 'in words no rule records')
+def in_a_link(rules,reg): on_page(TRIB, HELP, HELP+'. <a href="https://example.org/">The court can give you more time</a>'); remark(rules)
+caught("C28. The promise is put inside a link, where the name of an outside page would go", in_a_link, 'in words no rule records')
+def power_lost(rules,reg): rules['vic-vcat-extend']['moves']='No. The Act gives none.'; remark(rules)
+caught("C29. A rule that general advice rests on stops recording a power (the advice to ask a tribunal for more time)", power_lost, 'offers more time')
+def thin_excuse(rules,reg):
+    next(u for u in rules['act-acat-25000']['used'] if 'not_time' in u)['not_time']='n/a'; remark(rules)
+caught("C30. Words are waved through as 'not about time' with no reason given", thin_excuse, "must say in a sentence why")
+def excuse_an_offer(rules,reg):
+    reword(rules,T2,HELP,'The court can grant an extension')
+    for u in rules[T2]['used']:
+        if any('grant an extension' in p for p in u.get('says',[])+u.get('part',[])): u['not_time']='These words are about something other than a time limit, honestly.'
+caught("C31. A real offer of more time is marked 'not about time' to get it through", excuse_an_offer, 'changed after they were last compared', status=None)
+fine("A warning is not an offer (the 2-day line says a late appeal may not be accepted)", lambda rules,reg: reword(rules,T2,HELP,'A late appeal may not be accepted'))
+fine("Nor is saying plainly that there is no more time", lambda rules,reg: reword(rules,T2,HELP,'The court cannot give you more time'))
+fine("A power written in other words, where the register records one (the ART may grant an extension)",
+     lambda rules,reg: reword(rules,'cth-foi-art-28',"The ART can allow more time","The ART may grant an extension"))
 def both_changed(rules,reg):
     q=rules['sa-foi-external-30']['start_unstated']; q[FOI+'#1']='Step 7: "after you are given notice of Ombudsman SA’s decision". The same deadline on the same route.'; remark(rules)
 

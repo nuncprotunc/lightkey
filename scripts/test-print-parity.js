@@ -13,8 +13,11 @@ const root = path.join(__dirname, '..'), guide = 'challenging-an-foi-decision';
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lk-parity-'));
 for (const f of fs.readdirSync(root)) if (!['.git', 'node_modules', 'print'].includes(f)) fs.cpSync(path.join(root, f), path.join(tmp, f), { recursive: true });
 fs.cpSync(path.join(root, 'print', guide), path.join(tmp, 'print', guide), { recursive: true });
+const breach = 'after-a-data-breach';
+fs.cpSync(path.join(root, 'print', breach), path.join(tmp, 'print', breach), { recursive: true });
 const at = (...p) => path.join(tmp, ...p), pdf = n => at('print', guide, n + '.pdf'), page = at('pathways', guide, 'index.html'), reg = at('rules.json');
-const run = () => { const r = spawnSync('node', [path.join(root, 'scripts', 'print-parity.js'), guide, '--pdf'], { env: { ...process.env, LK_ROOT: tmp }, encoding: 'utf8' }); return { code: r.status, out: (r.stdout || '') + (r.stderr || '') }; };
+let which = guide;
+const run = () => { const r = spawnSync('node', [path.join(root, 'scripts', 'print-parity.js'), which, '--pdf'], { env: { ...process.env, LK_ROOT: tmp }, encoding: 'utf8' }); return { code: r.status, out: (r.stdout || '') + (r.stderr || '') }; };
 const keep = f => { const b = fs.readFileSync(f); return () => fs.writeFileSync(f, b); };
 let done = 0, all = 0;
 const test = (name, change, want) => {
@@ -31,6 +34,17 @@ test('The page was corrected after the PDF was built (the page says 21 days, the
   fs.writeFileSync(page, h.replace(old, now)); fs.writeFileSync(reg, j.replace(old, now)); return () => { u1(); u2(); };
 }, ['MISSING FROM THE PDF', 'NOT IN THE PDF']);
 test('A sheet has no PDF', () => { const u = keep(pdf('vic')); fs.rmSync(pdf('vic')); return u; }, ['NO PDF']);
+test('A sentence about more time is added to the page after the PDF was built (it has no number in it)', () => {
+  const u = keep(page), old = 'VCAT can say no.', h = fs.readFileSync(page, 'utf8');
+  if (!h.includes(old)) throw new Error("the test's own words are not on the page");
+  fs.writeFileSync(page, h.replace(old, old + ' The time limit is flexible.')); return u;
+}, ['MORE TIME, MISSING FROM THE PDF']);
+test('A PDF that no choice on the page makes sits in the folder (nobody would read it)', () => { fs.copyFileSync(pdf('qld'), pdf('spare')); return () => fs.rmSync(pdf('spare')); }, ['PDF NOBODY CHECKED']);
+which = breach;
+test('After a Data Breach and its one PDF as they are', () => () => {}, null);
+test('After a Data Breach has no PDF', () => { const f = at('print', breach, 'all.pdf'), u = keep(f); fs.rmSync(f); return u; }, ['NO PDF']);
+test('After a Data Breach has another guide\'s PDF under its name', () => { const f = at('print', breach, 'all.pdf'), u = keep(f); fs.copyFileSync(pdf('qld'), f); return u; }, ['ONLY IN THE PDF', 'NOT IN THE PDF']);
+which = guide;
 test('The register cannot be read', () => { const u = keep(reg); fs.writeFileSync(reg, '{"rules": {'); return u; }, ['rules.json cannot be read']);
 test('The register is missing', () => { const u = keep(reg); fs.rmSync(reg); return u; }, ['rules.json cannot be read']);
 fs.rmSync(tmp, { recursive: true, force: true });

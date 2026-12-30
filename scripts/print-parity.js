@@ -15,7 +15,10 @@
    A second review the same day found that it added all the kinds of case together. A third got an
    instruction past every check by hiding it, so it reads the screen as well.
    With --pdf, a sheet that has no PDF fails, and so does a PDF that gives a time or money limit the sheet does not
-   (or the other way round): a PDF built before the page changed still says the old thing.
+   (or the other way round): a PDF built before the page changed still says the old thing. The same goes for words
+   about more time (late, longer, extend, extension, out of time), which carry no number. A PDF in print/ that no
+   choice on a page makes also fails, so every finished PDF is read. That is 92 on 31 December 2026: 91 choices and
+   the one sheet of After a Data Breach.
    It needs Playwright, like build-print.js. GitHub runs it on every pull request, on the page and its print
    form. The finished PDFs are made from the same form, and are read with --pdf before a release. */
 'use strict';
@@ -38,7 +41,13 @@ const GUIDES = {
   'challenging-an-foi-decision': ALL.map(j => ({ place: j, pick: [`#jx-${j}`] })),
   'making-a-privacy-complaint': ALL.map(j => ({ place: j, pick: [`#jx-${j}`] })),
   'someone-owes-you-money': STATES.map(j => ({ place: j, pick: [`#jx-${j}`] })),
+  // One sheet for everyone: the guide has no choice to make, and its PDF is print/after-a-data-breach/all.pdf.
+  'after-a-data-breach': [{ place: 'all', file: 'all', any: true, pick: [] }],
 };
+// Words about getting more time. A sentence about more time has no number in it, so the comparison of limits cannot
+// see it change. Each place one of these words stands on the sheet must stand in the PDF with the same words around
+// it, and the other way round.
+const MORE_TIME = /more time|extra time|extend\w*|extension\w*|\blate\b|\blonger\b|out of time|further (?:time|period)|flexib\w*|not fatal|leeway/g;
 const norm = s => s.replace(/\u00ad/g, '').replace(/[\u2019\u2018]/g, "'").replace(/[\s\u00a0]+/g, ' ').replace(/ ([.,;:?!)])/g, '$1').trim().toLowerCase();
 const visible = () => {
   const out = [], walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -85,13 +94,32 @@ const visible = () => {
     await p.goto(`${origin}/pathways/${guide}/`);
     for (const c of choices) {
       const views = await look(p, c); sheets++;
-      const file = path.join(root, 'print', guide, `${c.place}${c.topic ? '-' + c.topic : ''}.pdf`);
+      const file = path.join(root, 'print', guide, `${c.file || c.place + (c.topic ? '-' + c.topic : '')}.pdf`);
       if (pdf) {
         if (!fs.existsSync(file)) odd.push(`NO PDF | ${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''} | ${path.relative(root, file)} is missing, so nobody checked it`);
         else {
           files.add(file); const raw = require('child_process').execFileSync('pdftotext', ['-raw', file, '-'], { maxBuffer: 1 << 26 }).toString();
           views['NOT IN THE PDF'] = squash(raw);
-          await p.emulateMedia({ media: 'print' }); const sheet = limitsIn(await p.evaluate(visible)), paper = limitsIn(raw);
+          await p.emulateMedia({ media: 'print' }); const printed = await p.evaluate(visible), sheet = limitsIn(printed), paper = limitsIn(raw);
+          const near = t => {        // each mention with the words around it, kept inside its own sentence
+            const n = norm(t);
+            return [...n.matchAll(MORE_TIME)].map(m => {
+              let a = Math.max(0, m.index - 30), b = Math.min(n.length, m.index + m[0].length + 30);
+              const before = n.slice(a, m.index), cut = Math.max(before.lastIndexOf('. '), before.lastIndexOf('? '), before.lastIndexOf('! '));
+              if (cut >= 0) a += cut + 2;
+              const end = n.slice(m.index + m[0].length, b).search(/[.?!](?: |$)/);
+              if (end >= 0) b = m.index + m[0].length + end + 1;
+              // A number ends the window too: a step's number is drawn one way on the page and another in the PDF,
+              // and the limits themselves are compared above
+              const lead = [...n.slice(a, m.index).matchAll(/\d+\S*\s/g)].pop(), tail = n.slice(m.index + m[0].length, b).search(/\s\d/);
+              if (lead) a += lead.index + lead[0].length;
+              if (tail >= 0) b = m.index + m[0].length + tail;
+              return n.slice(a, b);
+            });
+          };
+          const onSheet = squash(printed), onPaper = squash(raw), label = `${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''}`;
+          for (const w of new Set(near(printed))) if (!onPaper.includes(squash(w))) odd.push(`MORE TIME, MISSING FROM THE PDF | ${label} | the page's print form says "...${w}...", and the PDF does not. Rebuild the PDF`);
+          for (const w of new Set(near(raw))) if (!onSheet.includes(squash(w))) odd.push(`MORE TIME, ONLY IN THE PDF | ${label} | the PDF says "...${w}...", and the page's print form does not. Rebuild the PDF`);
           for (const x of paper) if (!sheet.has(x)) odd.push(`ONLY IN THE PDF | ${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''} | the PDF gives ${x}, and the page's print form does not. Rebuild the PDF`);
           for (const x of sheet) if (!paper.has(x)) odd.push(`MISSING FROM THE PDF | ${guide} | ${c.place}${c.topic ? ' ' + c.topic : ''} | the page's print form gives ${x}, and the PDF does not. Rebuild the PDF`);
         }
@@ -101,7 +129,7 @@ const visible = () => {
         // Words for everyone must be on every place's sheet. With no step they are notes on past versions,
         // which do not print, unless 'print' is true
         const everyone = at === 'all' && (u.step || u.print === true);
-        if (u.page !== `pathways/${guide}/index.html` || (at !== c.place && at !== 'all')) continue;
+        if (u.page !== `pathways/${guide}/index.html` || (!c.any && at !== c.place && at !== 'all')) continue;
         if (c.topic && u.topic !== c.topic && (u.topic || NO_TRIBUNAL.includes(`${c.place} ${c.topic}`))) continue;
         for (const s of [...(u.says || []), ...(u.card || []), ...(u.part || [])]) for (const [view, text] of Object.entries(views)) {
           if (view !== 'NOT ON THE SCREEN' && (typeof u.print === 'string' || (at === 'all' && !everyone))) continue;
@@ -110,6 +138,14 @@ const visible = () => {
       }
     }
     await p.close();
+  }
+  if (pdf) {      // every PDF in print/ must have been read: a file no choice makes is a file nobody checked
+    const dir = path.join(root, 'print');
+    const walk = d => !fs.existsSync(d) ? [] : fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : /\.pdf$/i.test(e.name) ? [path.join(d, e.name)] : []);
+    for (const f of walk(dir)) {
+      if (want && !path.relative(dir, f).split(path.sep)[0].includes(want)) continue;
+      if (!files.has(f)) odd.push(`PDF NOBODY CHECKED | ${path.relative(root, f)} | no choice on a page makes this file, so the comparison never read it. Add its guide to the check, or take the file out`);
+    }
   }
   const lost = [...seen].filter(([, ok]) => !ok).map(([k]) => k).concat(odd);
   // It hides one line on purpose, with a style that no other check reads, to show that it would notice

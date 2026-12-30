@@ -281,7 +281,7 @@ def start_findings(rid, r):
     return out+problems
 
 MARKED = ['place','kind','what','who','force','period','starts','moves','if_late','review','law','section','exceptions','note','other_law','open','left_out']
-MARKED_IF_SET = ['runs_from','start_unstated','start_said','start_must','instead_of']
+MARKED_IF_SET = ['runs_from','start_unstated','start_said','start_must','instead_of','backed_by']
 def around(r):
     """The whole of every line on a page that holds words this rule relies on. The words can stay as they are
     while the line around them turns into its opposite."""
@@ -332,21 +332,108 @@ def known(r):
     """Every limit a rule records: its period, and those in its background."""
     return frozenset(limits([r.get('period')]+[r.get(f) for f in BACKGROUND]+list(r.get('left_out') or {})))
 
-MORE_TIME = re.compile(r"more time|extra time|\bextend\w*|\blate\b|\blonger\b", re.I)
-SURE = re.compile(r"\b(?:will|must|always|automatically|has to|have to)\b[^.;]*?\b(?:allow|give|get|accept|extend|have)\w*\b[^.;]*?(?:more time|extra time|\blate\b|\blonger\b|extension)|\byou (?:get|have) (?:more|extra) time\b", re.I)
-ALLOWS = re.compile(r"\b(?:can|may)\b(?! only)(?:\s+\w+){0,2}?\s+(?:allow|give|accept|extend)\w*\b[^.;]*?(?:more time|extra time|\blate\b|\blonger\b)", re.I)
+# ---- More time ---------------------------------------------------------------------------------------------
+# Until 31 December 2026 this looked for a few set phrases ("can allow more time"). "Can grant an extension",
+# "you can apply out of time" and "ask for an extension" all passed, and so did a sentence added to a page
+# that the register did not record. Now any sentence that touches the subject is read, and the check fails
+# unless the register backs it: fail closed, not fail open.
+MORE_TIME = re.compile(r"""(?ix)
+   \b(?:more|extra|additional|further)\s+(?:\d+\s+)?(?:time|days?|weeks?|months?|period)\b
+ | \bextend\w*\b | \bextensions?\b
+ | \blate\b | (?<!no\s)\blonger\b | \blater\s+(?:date|day|deadline)\b
+ | \bout\s+of\s+time\b
+ | \b(?:after|past|beyond|outside)\s+(?:the\s+|that\s+|your\s+)?(?:deadline|time\s+limit|cut-?off|due\s+date)\b
+ | \b(?:past|beyond|outside)\s+(?:the\s+|that\s+|your\s+)?\d+\s+(?:business\s+|working\s+)?(?:days?|weeks?|months?|years?)\b
+ | \bmiss(?:ed|es|ing)?\s+(?:it|(?:the|that|your|a)\s+(?:deadline|time\s+limit|cut-?off|date|\d+\s+\w+))\b
+ | \bstill\s+(?:\w+\s+){0,3}?(?:apply|appeal|ask|lodge|file|complain|claim|object|accept\w*|hear|take|be\s+able)\b
+ | \bwaiv\w+\b[^.;]{0,40}\b(?:time|deadline|period)\b | \b(?:time\s+limit|deadline)\b[^.;]{0,30}\bwaiv\w+
+ | \bflexib\w+\b | \bnot\s+fatal\b | \bgrace\b | \bleeway\b
+""")
+# How the register's answer on more time must begin for a page to be allowed to offer any. Anything else, and
+# silence, is no recorded power.
+POWER = re.compile(r"(?:Yes|Automatic|Only|Discretion|Rarely|On limited grounds|In effect|In guardianship cases|After 6 years|A pause)\b")
+UNSURE = re.compile(r"(?:Probably|Not settled)\b")        # the register is not sure: the page may only hedge
+HEDGED = re.compile(r"\bask\s+(?:\w+\s+){0,4}?(?:if|whether)\b|\bmay\s+be\s+able\b|\bmight\b|\bcheck\s+(?:if|whether)\b", re.I)
+ASKS = re.compile(r"\b(?:ask|apply|request)\b[^.?]*\b(?:more\s+time|extra\s+time|extensions?|longer|anyway|late)\b", re.I)
+SURE = re.compile(r"""(?ix)
+   \b(?:will|must|always|automatically|has\s+to|have\s+to|is\s+sure\s+to|are\s+sure\s+to)\b[^.;?]*?\b(?:allow|give|get|accept|extend|have|grant|agree|let)\w*\b[^.;?]*?(?:more\s+time|extra\s+time|\blate\b|\blonger\b|extensions?|out\s+of\s+time|further\s+(?:time|period))
+ | \byou\s+(?:get|have|will\s+get|will\s+have)\s+(?:more|extra|an?\s+extension)\b
+ | \b(?:extensions?|more\s+time|extra\s+time)\s+(?:is|are)\s+(?:automatic|guaranteed|certain)\b
+ | \bautomatic(?:ally)?\b[^.;?]*?(?:extensions?|extend\w*|more\s+time|extra\s+time|\blonger\b)
+""")
+NOT_ABLE = re.compile(r"""(?ix)\b(?:cannot|can['\u2019]t|can\s+not|may\s+not|might\s+not|could\s+not|couldn['\u2019]t|will\s+not|won['\u2019]t
+   |does\s+not\s+have\s+to|do\s+not\s+have\s+to|is\s+not\s+able\s+to|are\s+not\s+able\s+to|(?:has|have|gives?)\s+no\s+power|no\s+power)\b""")
+ADVERSE = re.compile(r"""(?ix)\b(?:can|may|might|could|will)\s+(?:\w+\s+){0,2}?(?:lose|end|refuse|reject|decline|dismiss|say\s+no
+   |be\s+(?:refused|rejected|dismissed|lost|struck\s+out|too\s+late))\b""")
+ABLE = re.compile(r"\b(?:can|may|might|could|will|able to|power to|allowed to|entitled to|free to)\b", re.I)
+DENY = re.compile(r"""(?ix)\b(?:no\s+(?:more|extra|further|extension|way)\b|never\b|final\b|firm\b|strict\w*\b|too\s+late\b
+   |not\s+(?:be\s+)?(?:extended|allowed|accepted|given|moved)\b|does\s+not\s+(?:stop|extend|move|change|say)\b)""")
+UNSAID = re.compile(r"\b(?:does|do|did)\s+not\s+say\b.*", re.I)      # 'the Act does not say that a late one can be accepted' offers nothing
+def sentences(text):
+    return [x.strip() for x in re.split(r"(?<=[.?!])\s+(?=[A-Z\u201c\"(])", text) if x.strip()]
+def denies(sentence):
+    """Does this sentence say there is no more time, or warn what lateness costs, and offer nothing?
+    'May accept a late one, but does not have to' offers. 'May not be accepted' and 'you can lose the right' do not."""
+    rest=ADVERSE.sub(' ',NOT_ABLE.sub(' ',UNSAID.sub(' ',sentence)))
+    return bool(DENY.search(sentence) or NOT_ABLE.search(sentence) or ADVERSE.search(sentence)) and not ABLE.search(rest) and not ASKS.search(rest)
+def only_asks(sentence):
+    """A question that offers nothing: 'Late?', 'Missed a time limit?', 'Need longer?'. 'Why not ask for more time?' offers."""
+    return sentence.rstrip().endswith('?') and not ABLE.search(sentence) and not ASKS.search(sentence)
 def more_time_findings(rid, r):
-    """A choice written as a certainty, or more time offered where the law gives none."""
+    """More time made to sound certain, or spoken of where the register records no power to give it."""
     out=[]; moves=str(r.get('moves') or '')
+    if r.get('kind')=='remark' and 'backed_by' in r:
+        # A remark has no law of its own. Its words about more time rest on the rules it names: every one of them must record a power.
+        back=r['backed_by'] if isinstance(r['backed_by'],list) else []
+        lost=[b for b in back if b not in RULES_NOW]; weak=[b for b in back if b in RULES_NOW and not POWER.match(str(RULES_NOW[b].get('moves') or ''))]
+        if not back or lost: out.append(f"{rid}: 'backed_by' must list the rules that carry the power these words rest on" + (f", and these are not rules: {', '.join(lost)}" if lost else ''))
+        moves='Yes: as recorded by '+', '.join(back) if back and not lost and not weak else (f"No power is recorded by {', '.join(weak)}, which this remark rests on" if weak else '')
     for u in r.get('used') or []:
+        if 'not_time' in u:          # these words use 'still' or 'longer' about something that is not a time limit
+            if not isinstance(u['not_time'],str) or len(u['not_time'])<20: out.append(f"{rid}: 'not_time' on {u['page']} must say in a sentence why these words are not about a time limit")
+            continue
         for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
-            if not MORE_TIME.search(phrase): continue
-            if SURE.search(phrase) and not moves.startswith('Automatic'):
-                out.append(f"{rid}: {u['page']} makes more time sound certain ('{norm(phrase)[:90]}'), and the register does not say it is automatic: {moves[:70] or 'nothing recorded'}")
-            if ALLOWS.search(phrase) and re.match(r"No\b", moves):
-                out.append(f"{rid}: {u['page']} offers more time ('{norm(phrase)[:90]}'), and the register says there is none: {moves[:70]}")
-            elif ALLOWS.search(phrase) and not re.match(r"(?:Yes|Automatic|Only)\b", moves):      # silent, unclear or blank is not a power to extend
-                out.append(f"{rid}: {u['page']} offers more time ('{norm(phrase)[:90]}'), and the register records no power to give it: {moves[:70] or 'nothing recorded'}")
+            for s in sentences(norm(phrase)):
+                if not MORE_TIME.search(s) or only_asks(s): continue
+                if UNSURE.match(moves) and HEDGED.search(s) and not SURE.search(s): continue
+                if POWER.match(moves):
+                    if SURE.search(s) and not moves.startswith('Automatic'):
+                        out.append(f"{rid}: {u['page']} makes more time sound certain ('{s[:90]}'), and the register does not say it is automatic: {moves[:70]}")
+                elif not denies(s):
+                    if SURE.search(s): out.append(f"{rid}: {u['page']} makes more time sound certain ('{s[:90]}'), and the register does not say it is automatic: {moves[:70] or 'nothing recorded'}")
+                    out.append(f"{rid}: {u['page']} offers more time ('{s[:90]}'), and the register " + (f"says there is none: {moves[:70]}" if re.match(r"No\b",moves) else f"records no power to give it: {moves[:70] or 'nothing recorded'}")
+                               + ". If the law gives one, the rule's answer on more time must begin with Yes, Only, Discretion, Rarely or Automatic")
+    return out
+SWEPT = re.compile(r"pathways/[^/]+/index\.html$")
+def unrecorded_more_time(rules):
+    """Every sentence on a guide that touches more time must stand inside words some rule records for that page.
+    A sentence nobody recorded is a promise nobody checked: it has no number in it, so no other check sees it."""
+    out=[]; rec={}; pages=set()
+    for rid,r in rules.items():
+        for u in r.get('used') or []:
+            pages.add(u['page'])
+            for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):      # recorded for one place, and for one step if it names one
+                rec.setdefault((u['page'],u.get('place',r.get('place'))),set()).add((norm(phrase),u.get('step')))
+    for pg in sorted(p for p in pages if SWEPT.search(p)):
+        seen=set()
+        for (place,kind),lines in sorted(page_lines(pg).items(), key=lambda kv:(kv[0][0],str(kv[0][1]))):
+            if kind is not None: continue
+            for line,links in zip(lines, page_lines(pg).get((place,'links'),[]) or [[]]*len(lines)):
+                # Words recorded for Victoria do not cover the same words in Tasmania's line, nor step 7's words the same words in step 2
+                held=[(i,i+len(p)) for p,step in rec.get((pg,place),()) if step is None or line in page(pg).get((place,('step',step)),'')
+                      for i in [m.start() for m in re.finditer(re.escape(p),line)]]
+                # link text counts as a label only when it states nothing itself: 'Read more about late applications', not 'VCAT can give you more time'
+                labels=[(i,i+len(c)) for c in links if not ABLE.search(c) and not ASKS.search(c) for i in [m.start() for m in re.finditer(re.escape(c),line)]]
+                at=0
+                for s in sentences(line):
+                    i=line.find(s,at); at=i+len(s) if i>=0 else at
+                    if denies(s) or only_asks(s): continue          # a warning or a bare question promises nothing
+                    for m in MORE_TIME.finditer(s):
+                        a,b=i+m.start(),i+m.end()
+                        if any(x<=a and b<=y for x,y in labels): continue        # the name of an outside page, not our own words
+                        if i<0 or not any(x<=a and b<=y for x,y in held):
+                            if (pg,place,s) not in seen:
+                                seen.add((pg,place,s)); out.append(f"{pg} ({place}) speaks of more time in words no rule records: '{s[:110]}'. Record them under the rule that gives the power, with its law, or take them out")
     return out
 
 def instead_findings(rid, r, rules):
@@ -427,7 +514,7 @@ class Page(HTMLParser):
     """Collects the text shown for each place, and for each place and topic."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.stack=[]; self.text={}; self.lines={}; self.skip=0; self.nstep=0; self.line=0
+        self.stack=[]; self.text={}; self.lines={}; self.links={}; self.skip=0; self.nstep=0; self.line=0
     def handle_starttag(self,tag,attrs):
         if tag in VOID: return
         a=dict(attrs); step=None
@@ -447,7 +534,9 @@ class Page(HTMLParser):
         topics=[c for _,_,c,_,_ in self.stack if c]
         steps=[n for *_,n,_ in self.stack if n]
         where=('step',steps[-1]) if steps else ('outside',0)   # inside a numbered step, or outside them (the cards)
+        linked=any(t=='a' for t,*_ in self.stack)
         for p in set(places) or {'all'}:
+            if linked: self.links.setdefault((p,self.line),[]).append(data)
             here=self.lines.setdefault((p,None),[])
             if here and here[-1][0]==self.line: here[-1][1].append(data)
             else: here.append((self.line,[data]))
@@ -459,6 +548,8 @@ def load(path, html):
     p=Page(); p.feed(html)
     _cache[path]={k:norm(' '.join(v)) for k,v in p.text.items()}
     _lines[path]={k:[norm(' '.join(t)) for _,t in v] for k,v in p.lines.items()}
+    # the words of each line that are the text of a link, under (place,'links'), in step with the lines above
+    _lines[path].update({(k[0],'links'):[[norm(c) for c in p.links.get((k[0],n),[]) if norm(c)] for n,_ in v] for k,v in p.lines.items()})
 def page(path):
     if path not in _cache: load(path,(ROOT/path).read_text(encoding='utf-8'))
     return _cache[path]
@@ -474,6 +565,7 @@ def check(reg, today=None, status=None, conf=None):
     for need in ('covers','questions','questions_for'):
         if need not in reg: return dict(bad=[f"rules.json has no '{need}'. Nothing was checked"],gaps={},key={},notact=[],due=[],loose=[],todo=[],offpage=[],changed={})
     bad+=counting_findings(reg)
+    bad+=unrecorded_more_time(rules)
     try: changed=law_changes(reg,status,conf)
     except Exception as e:      # a watch that cannot be read must not look like a watch that found nothing
         changed={}; bad.append(f"cannot tell whether a law has changed since the rules were read: {type(e).__name__}: {str(e)[:120]}")

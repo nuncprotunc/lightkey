@@ -809,11 +809,18 @@
      "card": [
       "12 months from finding out"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "You can still ask"
+     ]
     }
    ],
    "compared": {
-    "on": "2026-12-29",
-    "mark": "5f284fee0f81"
+    "on": "2026-12-30",
+    "mark": "3094021b3fdd"
    },
    "runs_from": "aware"
   },
@@ -961,12 +968,19 @@
      "says": [
       "The 45 days start when you find out"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "You can still ask"
+     ]
     }
    ],
    "note": "Read in the Act. The 45 days is a ground on which OVIC may decline, not a bar.",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "665728171c71"
+    "on": "2026-12-30",
+    "mark": "76a39037efcc"
    },
    "runs_from": "aware"
   },
@@ -1110,6 +1124,13 @@
      "says": [
       "ask for the internal review within the 6 months"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "The agency can allow longer"
+     ]
     }
    ],
    "note": "Read in the Act. The application must be in writing, addressed to the agency, give an address in Australia for notices and be lodged within 6 months of first becoming aware (s 53(3)). The IPC fact sheet says an Australian postal or email address will do, which is what step 2 says. Judicial review of a refusal in the Supreme Court is reported as a possible route in a Crown Solicitor's Office guide. The address given for that guide no longer loads, so it was not read: a research question, not on the page.",
@@ -1117,8 +1138,8 @@
     "review": "The three decisions were read on AustLII on 21 December 2026. CCM is an Appeal Panel decision; EN and EJE are first-instance decisions. The Crown Solicitor's Office newsletter of June 2023 calls the first proposition settled."
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "e5bb66d4d851"
+    "on": "2026-12-30",
+    "mark": "d9462e7721b7"
    },
    "runs_from": "aware",
    "start_unstated": {
@@ -1359,14 +1380,21 @@
      "card": [
       "12 months from finding out, to complain to the agency"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "The agency can agree to more time"
+     ]
     }
    ],
    "open": {
     "review": "If the agency will not agree to a longer period, can that be challenged, and can the OIC still take the complaint? Section 166(3)(a) needs a complaint first made under s 166A."
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "d3f63088485d"
+    "on": "2026-12-30",
+    "mark": "c29cc57460bf"
    },
    "runs_from": "aware"
   },
@@ -1430,11 +1458,20 @@
      "says": [
       "You don't have to wait out the 45 business days"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 4,
+     "says": [],
+     "part": [
+      "The OIC may decide the agency needs more time first"
+     ],
+     "not_time": "The more time here is the agency's time to answer the complaint, which the OIC can decide it needs. It is not a time limit on the reader."
     }
    ],
    "compared": {
-    "on": "2026-12-29",
-    "mark": "c0c13afc1544"
+    "on": "2026-12-30",
+    "mark": "3d10352a1075"
    },
    "note": "The 45 business days are the agency's time to answer: qld-agency-45."
   },
@@ -1596,6 +1633,13 @@
      "says": [
       "treat 12 months as the limit"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "You can still ask"
+     ]
     }
    ],
    "note": "The OIC must give written notice of a decision to decline within 90 days after the complaint is made (s 90(4)). Some privacy principles apply only to information collected on or after the commencement day (s 223(2)); that is a question of scope, not of lateness.",
@@ -1603,8 +1647,8 @@
     "90 days": "It binds the OIC, not the reader."
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "26783879b5f4"
+    "on": "2026-12-30",
+    "mark": "3e4648de589a"
    },
    "runs_from": "aware",
    "start_unstated": {
@@ -1797,12 +1841,27 @@
      "says": [
       "Late on the 6 months"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "The Ombudsman can allow longer"
+     ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "step": 3,
+     "says": [],
+     "part": [
+      "The Ombudsman can allow longer"
+     ]
     }
    ],
    "note": "Section 18(5) read again in a browser. The Ombudsman’s own page says six months from an alleged breach. The Act says from when the complainant first became aware of the matter. The page follows the Act.",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "5b3379dff8f4"
+    "on": "2026-12-30",
+    "mark": "be83bff0bd08"
    },
    "runs_from": "aware",
    "start_unstated": {
@@ -1901,14 +1960,21 @@
      "card": [
       "12 months from finding out"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "You can still ask"
+     ]
     }
    ],
    "open": {
     "review": "Can a decision not to deal with a complaint (s 39, notified under s 41) be reviewed? Not found in the sections read."
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "8f35bfdc0403"
+    "on": "2026-12-30",
+    "mark": "24eaaa26499f"
    },
    "runs_from": "aware"
   },
@@ -2085,11 +2151,18 @@
      "card": [
       "12 months from finding out"
      ]
+    },
+    {
+     "page": "pathways/making-a-privacy-complaint/index.html",
+     "says": [],
+     "part": [
+      "You can still ask"
+     ]
     }
    ],
    "compared": {
-    "on": "2026-12-29",
-    "mark": "ee6a6eeb9b2e"
+    "on": "2026-12-30",
+    "mark": "41d7244e79df"
    },
    "runs_from": "aware"
   },
@@ -2307,13 +2380,21 @@
       "It starts when you ask and ends 21 days after the day your request is made",
       "To keep it going, ask to extend it before it ends"
      ]
+    },
+    {
+     "page": "pathways/after-a-data-breach/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "step 4 now says a credit ban starts when you ask for it, when it ends, and to ask to extend it before it ends"
+     ]
     }
    ],
    "note": "Read in the Act. The request and the ban are free (s 20K(6)). From After a Data Breach Alpha 0.1.2 the page says when the ban starts and to ask to extend it before it ends; the glossary already did.",
    "checked": "2026-12-20",
    "compared": {
     "on": "2026-12-30",
-    "mark": "6e51cea9208b"
+    "mark": "eeecaaa46b2e"
    },
    "runs_from": "request"
   },
@@ -2875,6 +2956,22 @@
      "part": [
       "Required consultation and archived records can add up to 15 working days between them"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "You can also agree to give it more time"
+     ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [],
+     "part": [
+      "You can also agree to give the agency more time"
+     ]
     }
    ],
    "note": "Consultation counts only where the Act requires it (s 57(2)(a) and note). The agency must give notice of an extension within 5 working days of it (s 57(5)).",
@@ -2885,7 +2982,7 @@
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "6916c3d0ed9e"
+    "mark": "e9d4efa7eee1"
    },
    "runs_from": "request",
    "start_unstated": {
@@ -2952,6 +3049,14 @@
      "part": [
       "$40 fee, but none for a deemed refusal"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 2,
+     "says": [],
+     "part": [
+      "An agency may accept a late internal review, but does not have to"
+     ]
     }
    ],
    "note": "$40 fee, none after a deemed refusal for not deciding in time (s 85). A notice posted to the postal address the person gave for the matter is given when it is posted (s 126(2), read on 29 December 2026 in a copy dated 28 November 2023). The page says so in step 1 from this release. For a deemed refusal the 20 working days run from the deemed refusal (s 83(1), read on 30 December 2026 in a copy dated 28 November 2023; the current NSW text could not be opened). Read on the NSW register itself on 30 December 2026 (current version for 28 October 2026 to date), in the browser: ss 83, 85, 86, 89, 90, 92A, 98, 100, 101, 126. It agrees with the page.",
@@ -2959,7 +3064,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-30",
-    "mark": "a0f1d9fd7280"
+    "mark": "41f7668aa580"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -3876,6 +3981,21 @@
       "For a charges notice you have 30 days"
      ],
      "print": "Step 6 of the sheet gives the same 30 days."
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [],
+     "part": [
+      "The agency can allow longer"
+     ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "part": [
+      "The agency can allow longer"
+     ]
     }
    ],
    "note": "The reply must be in writing and do one of three things: agree to pay, contend that the charge is wrong or should be reduced or not imposed (with reasons), or withdraw the request (s 29(1)(f)). The notice itself must say that silence will be taken as withdrawal (s 29(1)(g)).",
@@ -3896,8 +4016,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "43e178b859cc"
+    "on": "2026-12-30",
+    "mark": "95df997ddf8f"
    },
    "runs_from": "given",
    "start_unstated": {
@@ -3925,14 +4045,15 @@
      "says": [
       "Without one, you can still ask for your own information",
       "The agency must give it to you, unless a law lets it refuse"
-     ]
+     ],
+     "not_time": "'Still' here means without the form of identity the line has just named. It is not about being late or having more time."
     }
    ],
    "note": "Queensland Privacy Principle 12.1: 'If an agency holds personal information about an individual, the agency must, on request by the individual, give the individual access to the information.' 12.2: it need not, to the extent it 'is required or authorised to refuse' under the Right to Information Act or another Queensland law that provides for access to documents. The principle sets no time limit, form, fee or refusal notice: the editor's note says there are no Queensland equivalents of the federal 12.3 to 12.10. What a person can do if an agency does not comply was not read for this page (the privacy complaint steps are in Making a Privacy Complaint). OIC, Administrative access, publication schemes and disclosure logs, describes the practice.",
    "checked": "2026-12-24",
    "compared": {
-    "on": "2026-12-24",
-    "mark": "8e6bd88a3085"
+    "on": "2026-12-30",
+    "mark": "9e5d50bdef9a"
    }
   },
   "tas-own-information-20-working-days": {
@@ -6467,6 +6588,14 @@
       "Late? You can ask VCAT for more time",
       "VCAT can say no"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "Victoria, step 7: if you are late, you can ask VCAT for more time"
+     ]
     }
    ],
    "note": "Read in the authorised version (Version 115) on 29 December 2026. Until then it rested on OVIC's FOI Guidelines, which quote the same words. On 30 December 2026 the VCAT Act s 126 was read in the authorised version (Version 145) and the page gained the line on asking for more time.",
@@ -6480,7 +6609,7 @@
    },
    "compared": {
     "on": "2026-12-30",
-    "mark": "916bba3598b5"
+    "mark": "03922ea27392"
    },
    "evidence": {
     "moves": "VCAT Act 1998 (Vic), authorised Version 145 (in force 28 July 2026), s 126, read on 30 December 2026. The 60 days in FOI Act s 52 is a time limit for commencing a proceeding, and s 52 has no words displacing s 126. Schedule 1 Part 8 (the FOI clauses, 29 to 29D) leaves s 126 in place; other Parts switch it off in terms (cl 4F small claims, cl 6, cl 65). The power rests on s 126 itself, not on that silence. VCAT's pages for other review jurisdictions say it may extend the time to apply and point to the form's extension question; VCAT's FOI page and OVIC's guideline on s 52 say nothing about lateness. A 2017 FOI Commissioner practice note reports an agency submitting that VCAT should extend the s 52(5) time under s 126 (decision not identified, not read). The test VCAT applies comes from case law (Hunter Valley Developments v Cohen), which was not read; VCAT says it does not lightly allow extensions."
@@ -6984,12 +7113,20 @@
      "part": [
       "If the agency properly extended the time, no decision within 30 days is not yet a refusal"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "South Australia: an agency can extend its deadline in two cases"
+     ]
     }
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "b0512b2c004c"
+    "on": "2026-12-30",
+    "mark": "db299ecbdb92"
    },
    "runs_from": "request",
    "start_unstated": {
@@ -7813,13 +7950,21 @@
      "part": [
       "A late internal review or a late complaint can be refused, but does not have to be"
      ]
+    },
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "step": 2,
+     "says": [],
+     "part": [
+      "Apply anyway and say why you are late"
+     ]
     }
    ],
    "step_type": "challenge",
    "answers_from": "foi",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "11e52e13142d"
+    "on": "2026-12-30",
+    "mark": "dfb5ec539b68"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -7977,6 +8122,14 @@
       "The same notice asks for permission and starts the appeal",
       "it goes to the Court of Appeal, which has its own rules"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [],
+     "part": [
+      "The court can allow more time"
+     ]
     }
    ],
    "note": "Section 148 read on AustLII on 20 December 2026. GPT's second review of 28 December 2026 read it in the version of 28 July 2026. If the President or a Vice President constituted VCAT, the appeal goes to the Court of Appeal, whose rules set their own times. The court's own page says to file a notice of appeal within the 28 days. That one notice asks for permission, and it starts the appeal once permission is given (r 4.08(9)). So section 148(3), which gives 14 days to start an appeal after permission, is usually already met. Read in the authorised versions on 30 December 2026: Victorian Civil and Administrative Tribunal Act 1998 (Vic), authorised Version 145, in force 28 July 2026, s 148(1) to (6), (9); Supreme Court (Miscellaneous Civil Proceedings) Rules 2018 (Vic), Authorised Version No. 008 (amendments as at 1 September 2023), rr 4.04 to 4.08. The rule that an appeal does not pause the order is r 4.04(c); r 4.08(10) is the power to grant a stay.",
@@ -7987,7 +8140,7 @@
    "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-30",
-    "mark": "566809befd5a"
+    "mark": "9699295cd37a"
    },
    "runs_from": [
     "decision",
@@ -8545,13 +8698,20 @@
       "the 28 days start when you get them",
       "start the appeal within 21 days"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "The court can extend the time to appeal"
+     ]
     }
    ],
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "a68e91d971a6"
+    "on": "2026-12-30",
+    "mark": "5c2332c3161d"
    },
    "runs_from": [
     "decision",
@@ -8673,14 +8833,21 @@
      "card": [
       "The Supreme Court can allow more time to appeal"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "The Supreme Court can allow more time to appeal"
+     ]
     }
    ],
    "note": "Another Act that deals with the case prevails over this one (s 4). See sa-guardianship-appeal-14 and sa-discrimination-appeal. The Mental Health Act 2009 (SA) and the Advance Care Directives Act 2013 (SA) have the same shorter limit as guardianship cases (versions of 1 January 2024 and 1 March 2024): the guide does not cover those cases, so it says some other Acts set different rules.",
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "b1109a440422"
+    "on": "2026-12-30",
+    "mark": "b9bb1ca3e373"
    },
    "runs_from": "decision"
   },
@@ -8861,6 +9028,13 @@
      "card": [
       "The Supreme Court can allow more time to appeal"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "The Supreme Court can allow more time to appeal"
+     ]
     }
    ],
    "note": "Most appeals are on a question of law. Some discrimination orders and some guardianship orders can be appealed on law or fact, and other guardianship decisions need permission on fact (s 136). Which is which turns on the section the order was made under, so the page points to the Act.",
@@ -8868,7 +9042,7 @@
    "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-30",
-    "mark": "2185c6209ac0"
+    "mark": "dc3eb8f4e881"
    },
    "runs_from": [
     "decision",
@@ -8943,7 +9117,8 @@
       "Civil disputes up to $25,000",
       "Claim over $25,000? ACAT can still hear it if you give up the amount over $25,000, or if the other parties agree in writing to the higher claim"
      ],
-     "print": "The sheet gives the $25,000 in step 1, for money cases."
+     "print": "The sheet gives the $25,000 in step 1, for money cases.",
+     "not_time": "'Still' here is about the money limit: ACAT can hear a bigger claim if the extra is given up or the parties agree. It is not about a time limit."
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -8952,11 +9127,20 @@
      "says": [
       "ACAT normally hears civil claims up to $25,000"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "ACAT can still hear it if you give up the amount over $25,000"
+     ],
+     "not_time": "'Still' here is about the money limit: ACAT can hear a bigger claim if the extra is given up or the parties agree. It is not about a time limit.",
+     "print": "The sheet gives the $25,000 in step 1, for money cases."
     }
    ],
    "compared": {
-    "on": "2026-12-24",
-    "mark": "147ba991027d"
+    "on": "2026-12-30",
+    "mark": "89439523a80d"
    }
   },
   "act-acat-papers-21": {
@@ -9055,14 +9239,22 @@
      "card": [
       "ideally while you are still inside the 28 days"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [],
+     "part": [
+      "Asking for reasons does not stop this clock, so ask for more time if you need it"
+     ]
     }
    ],
    "note": "ACAT's 'Appeal an ACAT decision' page, read on 27 and 28 December 2026: 28 days after the decision is made. The register used to give section 79 of the ACAT Act, which gives the right to appeal but not the time. A document that reaches ACAT by email, online or in person after 4.30 pm counts as lodged on the next day the registry is open (ACAT Procedures Rules 2024 r 14(2)).",
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "0c9839faf26a"
+    "on": "2026-12-30",
+    "mark": "98643a71e6e5"
    },
    "runs_from": "decision"
   },
@@ -9109,7 +9301,7 @@
    "force": "must",
    "period": "28 days",
    "starts": "When the hearing ends, or when NTCAT gets the last written submission it allowed.",
-   "moves": "NTCAT can ask its President for more time.",
+   "moves": "Yes: NTCAT can ask its President for more time. This is NTCAT's own time to decide, not the reader's.",
    "if_late": "n/a: the time binds NTCAT, not you",
    "review": "n/a: not a decision",
    "law": "nt-ntcat-act-2014",
@@ -9124,6 +9316,14 @@
       "Must decide within 28 days after the hearing ends",
       "the 28 days start when it gets the last one"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 6,
+     "says": [],
+     "part": [
+      "NTCAT can ask its President for more time"
+     ]
     }
    ],
    "note": "Section 105(2) says within 28 days after the hearing, in writing. A late decision is still valid (s 105(3)). That written submissions move the start is NTCAT's own reading, on its page 'When you can expect a decision' (read on 27 December 2026). The Act does not say so in section 105.",
@@ -9132,8 +9332,8 @@
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "02732ae0326f"
+    "on": "2026-12-30",
+    "mark": "2fb35b906cfb"
    },
    "runs_from": [
     "event",
@@ -9206,12 +9406,19 @@
      "card": [
       "Decision due 30 days"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "part": [
+      "Consultation, complex requests or your agreement can extend it"
+     ]
     }
    ],
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "07881014ae39"
+    "on": "2026-12-30",
+    "mark": "5803a1a9e634"
    },
    "runs_from": "request",
    "start_said": {
@@ -9279,13 +9486,20 @@
       "Decision due 30 days",
       "Consultation can add up to 15 days. You can also agree to extra time, up to 30 days at a time"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "part": [
+      "You can also agree to extra time, up to 30 days at a time"
+     ]
     }
    ],
    "note": "As OVIC's FOI Guidelines on section 21 put it, read again on 28 December 2026. Alpha 0.2.4 said 'up to 30 more', as if the agreed time could only be added once. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 21(1) to (5). Subsection (5): the time cannot be extended once it has ended.",
    "step_type": "other",
    "compared": {
     "on": "2026-12-30",
-    "mark": "0d176d6c9724"
+    "mark": "71faeb10cdc3"
    },
    "runs_from": "request",
    "start_said": {
@@ -9973,6 +10187,14 @@
       "Guardianship cases have their own rules, set out below",
       "After that review, or if 3 members made the first decision, you can ask the court for permission to appeal. Ask within 28 days of the decision. You can challenge the facts as well as the law. Go to a Supreme Court judge, or to the Court of Appeal if SAT’s President was one of the 3. If you get permission, the court sets the next deadline"
      ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 7,
+     "says": [],
+     "part": [
+      "You can ask for more time if you have a good reason"
+     ]
     }
    ],
    "note": "Apart from abortion decisions (wa-abortion-appeal-2), the Act gives an appeal only from a decision made by 3 members (ss 18A(3), 19). So a decision by one member goes to 3 members first. The grounds include an error of fact (s 21). The judge who gives permission sets the time to enter the appeal (s 23(a)), so the ordinary limit in wa-sat-appeal-28-21 does not fit here. The page says so.",
@@ -9985,8 +10207,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "2b8d0445b348"
+    "on": "2026-12-30",
+    "mark": "1aff458f2634"
    },
    "runs_from": "decision"
   },
@@ -10482,6 +10704,14 @@
      "part": [
       "you have 70 days, not 28, if you were refused some health information"
      ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "Victoria, step 8: there is more time to ask for a review if you were refused some health information"
+     ]
     }
    ],
    "note": "As OVIC's FOI Guidelines quote the section. GPT's second review of 28 December 2026 read it in the Act (1 September 2026). The register held this only in a note, with the reason that a person who works to the usual limit (vic-foi-ovic-28) is not late. That was right for someone early and wrong for someone who finds the page on day 35. Read in the authorised version on 30 December 2026 (Freedom of Information Act 1982 (Vic), Version 115, in force 1 September 2026): s 49B(2), (3). Health Records Act 2001 (Vic) s 36 itself was not read.",
@@ -10489,7 +10719,7 @@
    "answers_from": "foi",
    "compared": {
     "on": "2026-12-30",
-    "mark": "417fca58a8eb"
+    "mark": "cbd68e5187ee"
    },
    "start_unstated": {
     "pathways/making-an-foi-request/index.html": "Elsewhere: Challenging an FOI Decision gives the start.",
@@ -11056,7 +11286,7 @@
    "force": "can",
    "period": "none",
    "starts": "n/a",
-   "moves": "n/a",
+   "moves": "Yes: this entry is the power to give more time itself. Its section sets out the power and its limits.",
    "if_late": "n/a",
    "review": "n/a",
    "law": "wa-sat-act-2004",
@@ -11074,8 +11304,8 @@
    ],
    "note": "The register had recorded sections 78 and 84 as giving no power to extend. The power is in section 92, which neither section mentions. Found on 28 December 2026 by reading on past the section that set the limit.",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "8c9cc81b5a78"
+    "on": "2026-12-30",
+    "mark": "f52473652a26"
    }
   },
   "wa-foi-charges-30": {
@@ -11225,7 +11455,7 @@
    "force": "can",
    "period": "none",
    "starts": "n/a",
-   "moves": "n/a",
+   "moves": "Yes: this entry is the power to give more time itself. Its section sets out the power and its limits.",
    "if_late": "n/a",
    "review": "n/a",
    "law": "tas-tascat-2020",
@@ -11249,8 +11479,8 @@
     }
    ],
    "compared": {
-    "on": "2026-12-28",
-    "mark": "8b8e6a8e25eb"
+    "on": "2026-12-30",
+    "mark": "33c11219ca9b"
    }
   },
   "tas-tascat-absent-7": {
@@ -11402,7 +11632,7 @@
    "force": "can",
    "period": "56 days",
    "starts": "n/a",
-   "moves": "n/a",
+   "moves": "Yes: this entry is the power to give more time itself. Its section sets out the power and its limits.",
    "if_late": "n/a",
    "review": "n/a",
    "law": "act-acat-rules-2024",
@@ -11420,8 +11650,8 @@
    ],
    "note": "The 56 days is a ceiling on the extension, not a time limit on you. It ends at 4.30 pm (r 38(4)), and other laws can stop an extension (r 38(5)). Neither review had this until 28 December 2026: the card spoke only of appeals.",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "e1254ab14d2d"
+    "on": "2026-12-30",
+    "mark": "cc8441514a9e"
    }
   },
   "act-acat-absent": {
@@ -11665,7 +11895,7 @@
    "force": "can",
    "period": "none",
    "starts": "n/a",
-   "moves": "n/a",
+   "moves": "Yes: this entry is the power to give more time itself. Its section sets out the power and its limits.",
    "if_late": "n/a",
    "review": "n/a",
    "law": "nt-ntcat-act-2014",
@@ -11683,8 +11913,8 @@
    ],
    "note": "The three stricter ones are nt-ntcat-review-28, nt-ntcat-reopen-28 and nt-ntcat-default-28. The card used to speak only of the internal review, so a person late for anything else could think there was no way back.",
    "compared": {
-    "on": "2026-12-28",
-    "mark": "e178b754e6b4"
+    "on": "2026-12-30",
+    "mark": "cd6b96ecce04"
    }
   },
   "nt-foi-third-party-30": {
@@ -12459,6 +12689,233 @@
     "mark": "1e9766a2d9b0"
    },
    "runs_from": "received"
+  },
+  "vic-vcat-extend": {
+   "place": "vic",
+   "kind": "gate",
+   "what": "VCAT's power to give more time to start a case",
+   "who": "VCAT",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "Yes: VCAT may extend a time limit for starting a case, even after it has passed (s 126(1), (3)). Not if that would cause prejudice or detriment that costs or damages cannot remedy (s 126(4)). Not where schedule 1 turns the power off: small claims (cl 4F, see vic-vcat-small-claim-time), some child protection decisions (cl 6) and some planning limits (cl 65). The time to appeal is the court's to extend: see vic-vcat-appeal-28.",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "vic-vcat-act-1998",
+   "section": "126(1), (3), (4); sch 1 cll 4F, 6, 65",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "VCAT can extend the time to start a case, but not for small claims and some other case types. Only the court can extend the time to appeal"
+     ]
+    }
+   ],
+   "note": "Section 126 and schedule 1 were read in the authorised version on 30 December 2026. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "7c830c57cc16"
+   }
+  },
+  "nsw-ncat-extend": {
+   "place": "nsw",
+   "kind": "gate",
+   "what": "NCAT's power to give more time",
+   "who": "NCAT",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "Yes: NCAT may extend the time for doing anything under legislation it has jurisdiction over, on its own motion or on application, and an application can be made after the time has passed (s 41(1), (2)).",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "nsw-cat-act-2013",
+   "section": "41",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "NCAT can extend time limits, even after they have passed"
+     ]
+    }
+   ],
+   "note": "Section 41 read in a copy of the Act dated 1 July 2024, kept in the legislation library. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Section 41 was read in a copy dated 1 July 2024. The consolidation in force now has not been read, because the NSW register turns programs away. To be read in a browser and saved to the library.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "04eca8dd69ff"
+   }
+  },
+  "qld-qcat-extend": {
+   "place": "qld",
+   "kind": "gate",
+   "what": "QCAT's power to give more time",
+   "who": "QCAT",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "Yes: QCAT may extend a time limit for starting a proceeding, or one fixed by the Act, an enabling Act or the rules, even after it has passed (s 61(1), (2)). Not if that would cause prejudice or detriment to a party or potential party that costs or damages cannot remedy (s 61(3)).",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "qld-qcat-act-2009",
+   "section": "61",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "QCAT can extend a time limit, even after it has passed, but not if that would harm another party in a way that costs or damages cannot fix"
+     ]
+    }
+   ],
+   "note": "Section 61 read in a copy of the Act dated 19 September 2024, kept in the legislation library. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Section 61 was read in a copy dated 19 September 2024. The consolidation in force now has not been read, because the Queensland register turns programs away. To be read in a browser and saved to the library.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "1628991d9eba"
+   }
+  },
+  "sa-sacat-extend": {
+   "place": "sa",
+   "kind": "gate",
+   "what": "SACAT's power to give more time",
+   "who": "SACAT",
+   "force": "can",
+   "period": "none",
+   "starts": "n/a",
+   "moves": "Yes, through the rules: section 66 lets the rules allow SACAT to extend a time limit, even one set by another Act, and even after it has passed (s 66(1), (2)). Rule 7(a) of the SACAT Rules 2014 is recorded as giving that power.",
+   "if_late": "n/a",
+   "review": "n/a",
+   "law": "sa-sacat-2013",
+   "section": "66; SACAT Rules 2014 r 7",
+   "basis": "act",
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "SACAT can extend time limits, even after they have passed"
+     ]
+    }
+   ],
+   "note": "Section 66 read in the version of 1 June 2025, the current one, downloaded from the SA register on 30 December 2026. The same doubt about the rules is recorded on sa-sacat-termination-2. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Rule 7 was read only in the consolidated rules on SACAT's site, current to 8 November 2018. On 31 December 2026 the SA register's page for the rules listed no variation after the one gazetted on 8 November 2018, which suggests that consolidation is still current. Rule 7 has not been read in the gazettes themselves.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "91b504c6be2f"
+   }
+  },
+  "all-foi-late-applications": {
+   "place": "all",
+   "kind": "remark",
+   "what": "Summary lines saying that a late FOI review application can be accepted in most places",
+   "force": "indicative",
+   "period": "none",
+   "backed_by": [
+    "cth-foi-internal-30",
+    "vic-foi-ovic-28",
+    "nsw-gipa-internal-review-20",
+    "qld-rti-internal-20",
+    "wa-foi-internal-30",
+    "wa-foi-commissioner-60-30",
+    "nt-foi-internal-30",
+    "nt-foi-complaint-90"
+   ],
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/challenging-an-foi-decision/index.html",
+     "says": [],
+     "part": [
+      "Step 2: who can accept a late application, in most places, and what to do if you are too late for any review"
+     ]
+    }
+   ],
+   "note": "A pointer, not a rule of its own: it keeps the summary words on the page tied to the entries that carry each power. in most places, not all. Each place's own entry records who can accept a late application: cth-foi-internal-30, vic-foi-ovic-28, nsw-gipa-internal-review-20, qld-rti-internal-20, wa-foi-internal-30, wa-foi-commissioner-60-30, nt-foi-internal-30 and nt-foi-complaint-90. Tasmania's Act gives no such power: tas-rti-internal-20.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "04e521077ff5"
+   }
+  },
+  "all-tribunal-more-time": {
+   "place": "all",
+   "kind": "remark",
+   "what": "General advice to ask a tribunal for more time",
+   "force": "indicative",
+   "period": "none",
+   "backed_by": [
+    "vic-vcat-extend",
+    "nsw-ncat-extend",
+    "qld-qcat-extend",
+    "wa-sat-extend",
+    "sa-sacat-extend",
+    "tas-tascat-extend",
+    "act-acat-extend",
+    "nt-ntcat-extend"
+   ],
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "Ask for more time as soon as you can, and say why you are late"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "Missed a time limit: Tasmania, the ACT and the Northern Territory can give you more time than we said"
+     ]
+    }
+   ],
+   "note": "A pointer, not a rule of its own. The card for each place gives that tribunal's own power and its limits. each of the eight tribunals has a power to extend most time limits, with exceptions. Each has its own entry: vic-vcat-extend, nsw-ncat-extend, qld-qcat-extend, wa-sat-extend, sa-sacat-extend, tas-tascat-extend, act-acat-extend and nt-ntcat-extend.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "b6d256108764"
+   }
+  },
+  "all-foi-clock-pauses": {
+   "place": "all",
+   "kind": "remark",
+   "what": "Mid-process steps can pause or lengthen the agency's time to decide",
+   "force": "indicative",
+   "period": "none",
+   "backed_by": [
+    "cth-foi-decide-30",
+    "cth-charges-notice-30-days",
+    "nsw-gipa-extension-15",
+    "sa-foi-decide-30"
+   ],
+   "checked": "2026-12-30",
+   "used": [
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "step": 6,
+     "says": [],
+     "part": [
+      "They may pause or extend the clock"
+     ]
+    },
+    {
+     "page": "pathways/making-an-foi-request/index.html",
+     "says": [],
+     "part": [
+      "but they may pause or extend the clock"
+     ]
+    }
+   ],
+   "note": "A pointer, not a rule of its own. this is the agency's own time to decide, not the reader's. Consultation, charges and requests to narrow or clarify can pause or lengthen it under each place's Act: for example cth-foi-decide-30, cth-charges-notice-30-days, nsw-gipa-extension-15 and sa-foi-decide-30.",
+   "compared": {
+    "on": "2026-12-30",
+    "mark": "6c65cc1201e9"
+   }
   }
  },
  "questions": {
