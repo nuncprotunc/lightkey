@@ -881,6 +881,15 @@ a.index__item:hover h2, a.index__item:hover h3 { text-decoration: underline; tex
   .values-band p { padding-bottom: 26px; }
 }
 
+/* How we keep pathways current: a short key to the law-watch light, three across on a wide screen */
+.lw-key.home-current__key { margin: 30px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 calc(var(--gutter) * 2); }
+.lw-key.home-current__key > li + li { margin-top: 0; }
+.home-current__note { margin-top: 28px; color: var(--text-soft); }
+@media (max-width: 760px) {
+  .lw-key.home-current__key { grid-template-columns: minmax(0, 1fr); }
+  .lw-key.home-current__key > li + li { margin-top: 16px; }
+}
+
 /* Founder */
 .founder { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 56px; margin-top: 30px; }
 .portrait {
