@@ -125,7 +125,7 @@
    "url": "https://legislation.nt.gov.au/en/Legislation/INFORMATION-ACT-2002",
    "version_read": "As in force at 1 June 2026",
    "read_on": "2026-12-29",
-   "how": "Sections 104 to 115, 129 and 154 read in the official PDF. On 24 December 2026, sections 10, 14 to 16, 17(1), 18, 19, 65 to 67 and 70 and Information Privacy Principle 6 in Schedule 2 read in the official PDF (as in force at 1 June 2026). On 26 December 2026, sections 38 to 41, 103 and 106 read through the page reader in the official PDF. That copy did not show its date. On 28 December 2026, sections 113A, 129 and 154 read again in the official PDF, and regulation 5 of the Information Regulations 2003 as in force at 25 May 2024. Sections 30(5), (6), 41 and 106(3) read again on 28 December 2026. On 29 December 2026, sections 30, 41, 103 and 106 read in the official PDF as in force at 1 June 2026.",
+   "how": "Sections 104 to 115, 129 and 154 read in the official PDF. On 24 December 2026, sections 10, 14 to 16, 17(1), 18, 19, 65 to 67 and 70 and Information Privacy Principle 6 in Schedule 2 read in the official PDF (as in force at 1 June 2026). On 26 December 2026, sections 38 to 41, 103 and 106 read through the page reader in the official PDF. That copy did not show its date. On 28 December 2026, sections 113A, 129 and 154 read again in the official PDF, and regulation 5 of the Information Regulations 2003 as in force at 25 May 2024. Sections 30(5), (6), 41 and 106(3) read again on 28 December 2026. On 29 December 2026, sections 30, 41, 103 and 106 read in the official PDF as in force at 1 June 2026. Downloaded again from the register on 30 December 2026 (as in force at 1 June 2026); ss 19, 112A, 113A and 129 read again.",
    "kind": "Act"
   },
   "wa-sat-rules-2004": {
@@ -734,6 +734,14 @@
    "version_read": "Authorised Version No. 019, in force 1 February 2026",
    "read_on": "2026-12-30",
    "how": "Rules 4.24, 4.24A, 4.25, 4.26 to 4.29A, 4.31, 4.32(1) to (6) and 4.34 read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026.",
+   "kind": "Rules"
+  },
+  "vic-mc-gcpr-2020": {
+   "title": "Magistrates' Court General Civil Procedure Rules 2020 (Vic)",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/magistrates-court-general-civil-procedure-rules-2020/012",
+   "version_read": "Version No. 012, in force 19 October 2026, in AustLII's copy",
+   "read_on": "2026-12-30",
+   "how": "Rules 3.02, 8.01 and 8.02 and Form 5A read on 30 December 2026 in AustLII's copy (a stored copy and search extracts). The register's version table was read and shows Version 012 in force from 19 October 2026. The authorised PDF was not read: its host does not allow programs.",
    "kind": "Rules"
   }
  },
@@ -3448,11 +3456,11 @@
      ]
     }
    ],
-   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence is practice, not law. Since Alpha 0.2.4 it says 'such as a government school's student and staff records', which is as far as its two sources go: Department of Education pages about government schools (sources lk-0224 and lk-0225). Alpha 0.2.3 said 'school and staff records'. Read in the authorised versions on 30 December 2026: Privacy and Data Protection Act 2014 (Vic), Version 034, s 14(1), (2); Freedom of Information Act 1982 (Vic), Version 115, ss 13, 39. Schedule 1 IPP 6 itself was not read.",
+   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence is practice, not law. Since Alpha 0.2.4 it says 'such as a government school's student and staff records', which is as far as its two sources go: Department of Education pages about government schools (sources lk-0224 and lk-0225). Alpha 0.2.3 said 'school and staff records'. Read in the authorised versions on 30 December 2026: Privacy and Data Protection Act 2014 (Vic), Version 034, s 14(1), (2); Freedom of Information Act 1982 (Vic), Version 115, ss 13, 39. IPP 6 was read on 30 December 2026 through OVIC's guideline 'IPP 6 – Access and Correction' (version 2019.B, amended 30 June 2026), not in the Act: IPP 6 only applies where the FOI Act does not, and where it applies an organisation must respond as soon as practicable and within the time IPP 6.8 sets, counted from receiving the request. Schedule 1 itself is still unread in the authorised version.",
    "checked": "2026-12-30",
    "compared": {
     "on": "2026-12-30",
-    "mark": "769759d853bd"
+    "mark": "e44b496aca86"
    }
   },
   "nsw-informal-release": {
@@ -4232,13 +4240,13 @@
    "force": "must",
    "period": "21 days",
    "starts": "From when the claim is served.",
-   "moves": null,
+   "moves": "Yes: the Court may extend any time the Rules fix, before or after it expires (r 3.02(1), (2)), and time may be extended by consent without an order unless the Court orders otherwise (r 3.02(3)). A defendant may also give notice of defence at any time after service, except that leave is needed once the plaintiff has obtained an order under Part 1 of Order 21 or the notice has been struck out (r 8.02).",
    "if_late": "You can apply for an order against them.",
    "review": "n/a: a step in a case, not a decision",
    "law": "vic-magistrates-1989",
-   "section": "Magistrates' Court General Civil Procedure Rules r 5.02(1), as Form 5A states it",
+   "section": "Magistrates' Court General Civil Procedure Rules 2020 (Vic) rr 8.01(a), 8.02, 3.02; Form 5A",
    "basis": "regulator",
-   "checked": "2026-12-24",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -4248,13 +4256,10 @@
      ]
     }
    ],
-   "note": "Read on the prescribed form, not in the rules.",
-   "open": {
-    "moves": "Whether the court can allow a late notice of defence: the rule was not read."
-   },
+   "note": "Read on 30 December 2026 in AustLII's copy of the Rules, which its notes page gives as Version No. 012: rr 3.02, 8.01 and 8.02, and the 21 days in Form 5A. Rule 8.01(a) puts it as 'not less than 21 days after service' for a complaint served in Victoria. The authorised PDF on the Victorian register (Version 012, in force 19 October 2026) was not read: the register's file host does not allow programs. Until this reading the entry rested on the court's page.",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "d4c8e9234ac1"
+    "on": "2026-12-30",
+    "mark": "4efc51b40bad"
    },
    "runs_from": "given",
    "start_unstated": {
@@ -5803,7 +5808,7 @@
    "law": "act-cpr-2006",
    "section": "2012(1)(a)",
    "basis": "act",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -5815,7 +5820,7 @@
    ],
    "compared": {
     "on": "2026-12-30",
-    "mark": "63de24f86206"
+    "mark": "b82d761dac2e"
    },
    "runs_from": "decision",
    "start_must": {
@@ -5829,7 +5834,7 @@
     "read": "Court Procedures Rules 2006 (ACT), republication 73 (RI), effective 1 August to 31 December 2026, reissued on 17 December 2026 for r 6250",
     "says": "Rule 2012(1)(a) requires leave to start enforcement more than six years after the day the order was made. Other paragraphs of r 2012(1) can require leave earlier. Rules 2012(3) and (4)(e) require a supporting affidavit that gives the reasons for the delay."
    },
-   "note": "The time runs from the day the order was made, not the day it was served. Leave can be needed earlier on other grounds in r 2012(1), which the page does not list. The reviewer's reading of republication 73 is recorded separately under 'reviewer'. A new republication is expected from January 2027: read r 2012 again then. On 30 December 2026 the ACT register blocked the browser used for this review, so Claude did not read it again."
+   "note": "The time runs from the day the order was made, not the day it was served. Leave can be needed earlier on other grounds in r 2012(1), which the page does not list. The reviewer's reading of republication 73 is recorded separately under 'reviewer'. A new republication is expected from January 2027: read r 2012 again then. On 30 December 2026 the ACT register blocked the browser used for this review, so Claude did not read it again. On 30 December 2026 Claude read r 2012 in AustLII's stored copy, which shows no version date: leave is needed 'if the proceeding would be started more than 6 years after the day the order is made' (r 2012(1)(a)); the application needs a supporting affidavit (r 2012(3)) giving the reasons for the delay (r 2012(4)(e)), sworn shortly before filing (r 2012(5)). It matches the reviewer's reading."
   },
   "nt-debt-limitation": {
    "place": "nt",
@@ -7836,7 +7841,7 @@
    "law": "nt-info-2002",
    "section": "113A, 129",
    "basis": "act",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/challenging-an-foi-decision/index.html",
@@ -7855,10 +7860,10 @@
     }
    ],
    "open": {
-    "moves": "Whether the Supreme Court can extend the 60 days: not recorded when s 129 was read.",
-    "if_late": "What happens to a late appeal: not recorded when s 129 was read."
+    "moves": "Section 129 gives no power to extend the 60 days, and s 129(3) says s 141 of the NTCAT Act does not apply to these decisions. Whether the Supreme Court Rules let the Court extend: not read. Treat the 60 days as firm.",
+    "if_late": "Section 129 does not say what happens to a late appeal."
    },
-   "note": "It covers a decision of the Commissioner and a decision of NTCAT on a complaint sent to it (s 129(4)). Section 141 of the NTCAT Act does not apply (s 129(3)), so no permission is needed.",
+   "note": "It covers a decision of the Commissioner and a decision of NTCAT on a complaint sent to it (s 129(4)). Section 141 of the NTCAT Act does not apply (s 129(3)), so no permission is needed. Section 129(1) to (4) read again on 30 December 2026 in the register's PDF (as in force at 1 June 2026): the appeal 'must be made within 60 days after the appealable decision is made' (s 129(1A)).",
    "step_type": "challenge",
    "answers_from": "tribunal",
    "asked": {
@@ -7876,8 +7881,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
-    "mark": "19b1327f1070"
+    "on": "2026-12-30",
+    "mark": "52a6d8cacce2"
    },
    "start_must": {
     "pathways/challenging-an-foi-decision/index.html#7": [
@@ -9699,12 +9704,12 @@
    "period": "30 days",
    "starts": "After receiving the application (s 19).",
    "moves": "Yes, in some cases.",
-   "if_late": null,
+   "if_late": "If the applicant is not notified within 30 days after making the application, the organisation is taken to have refused access (s 19(3)). The applicant can then use the review steps.",
    "review": "Yes: internal review.",
    "law": "nt-info-2002",
    "section": "19",
    "basis": "act",
-   "checked": "2026-12-24",
+   "checked": "2026-12-30",
    "used": [
     {
      "page": "pathways/making-an-foi-request/index.html",
@@ -9718,18 +9723,16 @@
      ]
     }
    ],
-   "open": {
-    "if_late": "What follows if there is no decision in time: not recorded when section 19 was read."
-   },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-29",
-    "mark": "d5e91d7fa0cc"
+    "on": "2026-12-30",
+    "mark": "75facb4f33ee"
    },
    "runs_from": "request",
    "start_said": {
     "pathways/making-an-foi-request/index.html": "The time limit usually starts when the agency receives a valid request"
-   }
+   },
+   "note": "Section 19(1) to (4) read again on 30 December 2026 in the register's PDF (as in force at 1 June 2026)."
   },
   "act-foi-decide-30": {
    "place": "act",
@@ -13027,9 +13030,9 @@
     ],
     "read": "guidance",
     "on": "2026-12-29",
-    "version": "The ACT Parliamentary Counsel's Office guide Reading Legislation, version 2022-1, page 30, read by Claude. Claude has not read the Act in any republication: the ACT register refused the sandbox, and on 30 December 2026 it blocked the browser Jay was using overseas. The outside reviewer's reading of republication 127 is recorded separately under 'reviewer'.",
+    "version": "The ACT Parliamentary Counsel's Office guide Reading Legislation, version 2022-1, page 30. On 30 December 2026 Claude also read AustLII's copy of the Legislation Act 2001 (ACT), which shows no version date: s 151(1) and the opening of (2), s 151A(1) to (4) in full and s 151C. The rows of the table in s 151(2) were not seen. The ACT register itself blocks programs and blocked the browser Jay was using overseas. The outside reviewer's reading of republication 127 is recorded separately under 'reviewer'.",
     "words": "The guide says a period beginning from or after a day, act or event does not include that day, and one beginning at, on or with it does. A last day that is not a working day moves to the next working day (s 151A). A working day is usually a day that is not a Saturday, a Sunday or a public holiday. Section 151 covers only periods of at least 1 day. The guide also says a thing to be done within a period after an event may be done on the day of the event. The reviewer reports that s 151(3) says the same, and that this does not make the day of the event day 1.",
-    "open": "Claude's own reading of s 151 and s 151A is still to be done, in any republication. Until then the ACT rule rests on the drafting office's guide and on the reviewer's reading of republication 127. Which acts count as done at an office, and how electronic lodgment is treated, are not inferred here.",
+    "open": "The rows of the table in s 151(2) are still to be read by Claude, and the whole section in a dated republication. Section 151A is a determinative provision only for Acts and instruments made after 1 January 2006 and for provisions it is applied to (s 151A(3), (4)): for an older law it can be displaced. Which acts count as done at an office, and how electronic lodgment is treated, are not inferred here.",
     "reviewer": {
      "who": "GPT, the outside reviewer",
      "on": "2026-12-30",
@@ -13042,7 +13045,8 @@
     },
     "filing_instead": [
      "office_closed"
-    ]
+    ],
+    "also": "Section 151C: where a court or other entity has power to extend a time, a person may apply and the time may be extended even though it has ended. It applies to laws made after 1 January 2006 and to provisions it is applied to. It creates no power where none exists."
    }
   },
   "others": {
