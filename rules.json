@@ -12981,12 +12981,13 @@
     "filing_skips": [
      "office_closed"
     ],
-    "read": "copy",
-    "on": "2026-12-29",
-    "version": "Copy dated 24 October 2022, held here. The register's page for the Act lists 26 October 2022 as its latest authorised version, so this is very likely the current text.",
+    "read": "official",
+    "on": "2026-12-30",
+    "version": "The register's in-force text, read on 30 December 2026 and kept in the legislation library. The page prints no version date. It says the same as the copy dated 24 October 2022 that was read before.",
     "words": "The day of the act or event is left out. A last day on a Sunday, a statutory holiday or a public holiday moves to the next day that is none of those. Saturday is not on that list. For filing or registering a document, a last day when the office is not open moves to the next day it is open. For a time of 6 days or less, excluded days are not counted at all (s 29(6)). The rule for a closed office applies to the last day only: a day the office is closed in the middle of a short period is still counted.",
     "trap": "A Tasmanian period counted in days that ends on a Saturday does not move under s 29(3). It moves only if the step is filing or registering a document at an office that is closed that day (s 29(4)), or if the law that sets the period has its own rule.",
-    "short_days": 6
+    "short_days": 6,
+    "also": "Supreme Court Rules 2000 (Tas), read in the register's in-force text on 30 December 2026: rule 47 leaves out the first day; rule 50 leaves Saturdays, Sundays and Court holidays out of a short period; rule 51 moves a last day that falls on one of those; rule 52 lets the Court lengthen or shorten a period that the rules or an order fix. Not settled by the words read: whether rules 50 and 52 reach a period that an Act fixes, such as the short appeal time in tas-tascat-termination-2. The guide counts that time the strict way and says to get legal help straight away, which is safe on either reading."
    },
    "nt": {
     "law": "Interpretation Act 1978 (NT)",
