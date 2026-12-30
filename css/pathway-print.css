@@ -48,8 +48,10 @@
 :root, :root body { background: #FFFFFF !important; }
 /* Paper is always light. style.css keeps the dark theme to the screen, but an
    iPhone has printed it anyway (dark grounds under print-coloured text), so these
-   put the light colours back whenever this sheet applies. js/pathway-print.js
-   also turns the dark theme off while the page prints. */
+   put the light colours back whenever this sheet applies. The screen is left
+   alone while the page prints, so the page behind the print dialog keeps its
+   theme. Only in Safari, and on iPhone and iPad, does js/pathway-print.js still
+   turn the dark theme off for as long as the page prints. */
 :root[data-theme="dark"][data-theme] {
   color-scheme: light;
   --stone: #8B7355; --stone-dark: #5C4D3A;

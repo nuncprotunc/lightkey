@@ -101,3 +101,5 @@ jobs:
         run: node scripts/test-law-light.js
       - name: Every printed choice carries the words the register relies on
         run: node scripts/print-parity.js
+      - name: Printing leaves the screen's theme alone, and paper is the same from either theme
+        run: node scripts/check-print-theme.js
