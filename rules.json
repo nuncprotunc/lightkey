@@ -466,18 +466,18 @@
   },
   "nt-limitation-1981": {
    "title": "Limitation Act 1981 (NT)",
-   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11897",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11951",
    "version_read": "As in force at 11 August 2025",
    "read_on": "2026-12-24",
-   "how": "Sections 4(1), 12(1)(a), 15(1), 41 and 44 read, section 12 twice. 'Court' includes a tribunal (Interpretation Act 1978 (NT) s 17, reprint REPI005).",
+   "how": "Sections 4(1), 12(1)(a), 15(1), 41 and 44 read, section 12 twice. 'Court' includes a tribunal (Interpretation Act 1978 (NT) s 17, reprint REPI005). On 30 December 2026 the two addresses recorded for the Limitation Act 1981 and the Small Claims Act 2016 were found to be swapped: each opened the other Act. They are now the right way round. The versions recorded were already right, and no page carried either address.",
    "kind": "Act"
   },
   "nt-small-claims-2016": {
    "title": "Small Claims Act 2016 (NT)",
-   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11951",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11897",
    "version_read": "As in force at 1 May 2016",
    "read_on": "2026-12-24",
-   "how": "Sections 5, 6 and 7 read twice.",
+   "how": "Sections 5, 6 and 7 read twice. On 30 December 2026 the two addresses recorded for the Limitation Act 1981 and the Small Claims Act 2016 were found to be swapped: each opened the other Act. They are now the right way round. The versions recorded were already right, and no page carried either address.",
    "kind": "Act"
   },
   "nt-local-court-2015": {
