@@ -257,7 +257,7 @@ caught("B7. Victoria, guardianship: the Act's exception is swapped back for 'urg
 def new_car_gone(rules,reg): on_page(MONEY,' That limit does not apply to a claim about a new vehicle used substantially for private purposes. Ask NCAT if yours counts.',''); remark(rules)
 caught("B8. NSW: the new-vehicle exception to the $100,000 limit is taken off the money guide", new_car_gone, "the words that carry this exception")
 def tas_court_time(rules,reg): reword(rules,'tas-tascat-termination-2','Get legal help straight away','The court can allow more time')
-caught("B9. Tasmania: the 2-day limit is given a promise that the court can allow more time, which the Act does not clearly give", tas_court_time, "records no power to give it")
+caught("B9. Tasmania: the 2-day limit is given a promise that the court can allow more time, which the Act does not clearly give", tas_court_time, "the register says there is none")
 def mine_as_theirs(rules,reg):
     r=rules['vic-vcat-reopen-14']; r['start_unstated'][TRIB+'#0']="Theirs: VCAT's own time. The reader does not count it."; remark(rules)
 caught("B10. A deadline the reader must keep is filed as someone else's time, so it needs no start", mine_as_theirs, "but 'who' is the reader")
@@ -279,6 +279,24 @@ for i,words in enumerate(OFFERS,1):
     caught(f"C{i}. More time offered where the register records no power: '{words}'", lambda rules,reg,w=words: reword(rules,T2,HELP,w), 'offers more time')
 for i,words in enumerate(['The court will give you an extension','You will get an extension','An extension is automatic','The court must accept a late appeal'],1):
     caught(f"C{len(OFFERS)+i}. More time made to sound certain: '{words}'", lambda rules,reg,w=words: reword(rules,T2,HELP,w), 'makes more time sound certain')
+# Certainty under a power the register records as a discretion (31 December 2026). The three wordings a reviewer
+# put on the page and into the register together all passed: the sure word sat in front of 'extend' and nothing
+# after the verb said 'more time'. Each wording below is made the same way, under a rule whose answer begins 'Yes'.
+NCAT_CAN='NCAT can extend time limits'; QCAT_CAN='QCAT can extend a time limit'; ART_CAN='The ART can allow more time'
+CERTAIN=[('nsw-ncat-extend',NCAT_CAN,'NCAT will extend time limits'),('nsw-ncat-extend',NCAT_CAN,'NCAT must extend time limits'),
+ ('cth-foi-art-28',ART_CAN,'The ART will extend the deadline'),('nsw-ncat-extend',NCAT_CAN,'NCAT shall extend time limits'),
+ ('nsw-ncat-extend',NCAT_CAN,'NCAT extends time limits'),('nsw-ncat-extend',NCAT_CAN,'NCAT always extends time limits'),
+ ('nsw-ncat-extend',NCAT_CAN,'NCAT is required to extend time limits'),('nsw-ncat-extend',NCAT_CAN,'Time limits will be extended'),
+ ('qld-qcat-extend',QCAT_CAN,'QCAT must extend a time limit'),('qld-qcat-extend',QCAT_CAN,'QCAT has to extend a time limit'),
+ ('qld-qcat-extend',QCAT_CAN,'QCAT will waive a time limit'),('cth-foi-art-28',ART_CAN,'The ART gives more time'),
+ ('cth-foi-art-28',ART_CAN,'The ART is bound to allow more time'),('cth-foi-art-28',ART_CAN,'You are entitled to more time'),
+ ('cth-foi-art-28',ART_CAN,'You have a right to more time'),('cth-foi-art-28',ART_CAN,'The ART will still accept it late')]
+for i,(rid,old,words) in enumerate(CERTAIN,1):
+    caught(f"D{i}. A discretion turned into a certainty, on the page and in the register together: '{words}'", lambda rules,reg,r=rid,o=old,w=words: reword(rules,r,o,w), 'makes more time sound certain')
+for rid,old,words in [('nsw-ncat-extend',NCAT_CAN,'NCAT may extend time limits'),('nsw-ncat-extend',NCAT_CAN,'NCAT has the power to extend time limits'),
+ ('qld-qcat-extend',QCAT_CAN,'QCAT is able to extend a time limit'),('cth-foi-art-28',ART_CAN,'The ART will decide whether to allow more time'),
+ ('cth-foi-art-28',ART_CAN,'You must ask the ART for more time. The ART can allow more time')]:
+    fine(f"A discretion kept as a discretion, in other words: '{words}'", lambda rules,reg,r=rid,o=old,w=words: reword(rules,r,o,w))
 def page_only(extra, old=HELP, page=TRIB):
     def f(rules,reg): on_page(page, old, old+'. '+extra); remark(rules)
     return f

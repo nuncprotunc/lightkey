@@ -355,12 +355,40 @@ POWER = re.compile(r"(?:Yes|Automatic|Only|Discretion|Rarely|On limited grounds|
 UNSURE = re.compile(r"(?:Probably|Not settled)\b")        # the register is not sure: the page may only hedge
 HEDGED = re.compile(r"\bask\s+(?:\w+\s+){0,4}?(?:if|whether)\b|\bmay\s+be\s+able\b|\bmight\b|\bcheck\s+(?:if|whether)\b", re.I)
 ASKS = re.compile(r"\b(?:ask|apply|request)\b[^.?]*\b(?:more\s+time|extra\s+time|extensions?|longer|anyway|late)\b", re.I)
-SURE = re.compile(r"""(?ix)
-   \b(?:will|must|always|automatically|has\s+to|have\s+to|is\s+sure\s+to|are\s+sure\s+to)\b[^.;?]*?\b(?:allow|give|get|accept|extend|have|grant|agree|let)\w*\b[^.;?]*?(?:more\s+time|extra\s+time|\blate\b|\blonger\b|extensions?|out\s+of\s+time|further\s+(?:time|period))
- | \byou\s+(?:get|have|will\s+get|will\s+have)\s+(?:more|extra|an?\s+extension)\b
- | \b(?:extensions?|more\s+time|extra\s+time)\s+(?:is|are)\s+(?:automatic|guaranteed|certain)\b
+# Certainty. Until 31 December 2026 a sure-sounding verb had to be followed by words such as 'more time' or
+# 'extension'. 'NCAT will extend time limits', 'NCAT must extend time limits' and 'The ART will extend the deadline'
+# carry the idea in the verb and name only the limit, so all three passed under a power the register records as
+# a discretion. Now 'extend' and 'waive' need no such words after them, the sure words are wider (shall, is
+# required to, is bound to, always), a plain statement of practice counts ('NCAT extends time limits'), and so
+# does a right ('you are entitled to an extension'). What the reader must do is left alone: 'you must give a
+# reason for being late' promises nothing.
+_OWN = r"(?:extend\w*|waiv\w+)"                                    # these verbs are about more time by themselves
+_ANY = r"(?:allow|give|grant|accept|agree|let|hear|take|approve|permit)\w*"
+_OBJ = r"(?:more\s+time|extra\s+time|more\s+days|extra\s+days|\blate\b|\blonger\b|extensions?|out\s+of\s+time|further\s+(?:time|period)|a\s+later\s+(?:date|day)|anyway|after\s+the\s+(?:deadline|time\s+limit))"
+_MODAL = r"(?:will|shall|must|always|automatically|(?:has|have|had)\s+to|(?:is|are)\s+(?:required|bound|obliged|sure|certain|going)\s+to|needs?\s+to|never\s+refuses?\s+to)"
+_FILL = r"(?:(?:also|then|still|now|just|simply|usually|normally|generally|always|automatically|be|have|been)\s+){0,3}"
+SURE = re.compile(rf"""(?ix)
+   (?P<told>\b{_MODAL}\s+{_FILL}{_OWN}\b)                                  # will extend, must be extended, shall waive
+ | (?P<told2>\b{_MODAL}\s+{_FILL}{_ANY}\b[^.;?]{{0,60}}?{_OBJ})            # will give you more time, must accept a late appeal
+ | (?P<flat>\b(?:extends|waives)\b)                                        # NCAT extends time limits
+ | (?P<flat2>\b(?:gives|allows|accepts|grants|lets|hears|takes|approves|permits)\b[^.;?]{{0,40}}?{_OBJ})
+ | \b(?:is|are|gets?)\s+(?:always\s+|automatically\s+)(?:extended|allowed|accepted|granted|waived)\b
+ | \byou\s+(?:get|have|will\s+get|will\s+have|are\s+entitled\s+to|have\s+a\s+right\s+to|are\s+guaranteed)\s+(?:more|extra|an?\s+extension|a\s+longer)\b
+ | \b(?:extensions?|more\s+time|extra\s+time)\s+(?:is|are)\s+(?:automatic|guaranteed|certain|a\s+right|always\s+(?:given|allowed|granted))\b
  | \bautomatic(?:ally)?\b[^.;?]*?(?:extensions?|extend\w*|more\s+time|extra\s+time|\blonger\b)
+ | \b(?:entitled|a\s+right)\s+to\s+(?:more\s+time|extra\s+time|an?\s+extension|a\s+later|apply\s+late|appeal\s+late)\b
 """)
+_READER = re.compile(r"\b(?:you|i|we|they)(?:\s+\w+)?\s*$", re.I)                    # 'you must ...', 'you will also ...'
+_IF = re.compile(r"\b(?:if|when|whether|unless|until|once|where|while|that|which|who)\b[^,;:]*$", re.I)   # 'if VCAT extends the time, ...'
+def sure(sentence):
+    """Does this sentence make more time sound certain? The promise must be the decision-maker's: a duty of the
+    reader's ('you must ask for an extension') and a condition ('if the tribunal extends the time') are not one."""
+    for m in SURE.finditer(sentence):
+        before=sentence[:m.start()]
+        if (m.group('told') or m.group('told2')) and _READER.search(before): continue
+        if (m.group('flat') or m.group('flat2')) and (_IF.search(before) or _READER.search(before)): continue
+        return True
+    return False
 NOT_ABLE = re.compile(r"""(?ix)\b(?:cannot|can['\u2019]t|can\s+not|may\s+not|might\s+not|could\s+not|couldn['\u2019]t|will\s+not|won['\u2019]t
    |does\s+not\s+have\s+to|do\s+not\s+have\s+to|is\s+not\s+able\s+to|are\s+not\s+able\s+to|(?:has|have|gives?)\s+no\s+power|no\s+power)\b""")
 ADVERSE = re.compile(r"""(?ix)\b(?:can|may|might|could|will)\s+(?:\w+\s+){0,2}?(?:lose|end|refuse|reject|decline|dismiss|say\s+no
@@ -395,12 +423,12 @@ def more_time_findings(rid, r):
         for phrase in u.get('says',[])+u.get('card',[])+u.get('part',[]):
             for s in sentences(norm(phrase)):
                 if not MORE_TIME.search(s) or only_asks(s): continue
-                if UNSURE.match(moves) and HEDGED.search(s) and not SURE.search(s): continue
+                if UNSURE.match(moves) and HEDGED.search(s) and not sure(s): continue
                 if POWER.match(moves):
-                    if SURE.search(s) and not moves.startswith('Automatic'):
+                    if sure(s) and not moves.startswith('Automatic'):
                         out.append(f"{rid}: {u['page']} makes more time sound certain ('{s[:90]}'), and the register does not say it is automatic: {moves[:70]}")
                 elif not denies(s):
-                    if SURE.search(s): out.append(f"{rid}: {u['page']} makes more time sound certain ('{s[:90]}'), and the register does not say it is automatic: {moves[:70] or 'nothing recorded'}")
+                    if sure(s): out.append(f"{rid}: {u['page']} makes more time sound certain ('{s[:90]}'), and the register does not say it is automatic: {moves[:70] or 'nothing recorded'}")
                     out.append(f"{rid}: {u['page']} offers more time ('{s[:90]}'), and the register " + (f"says there is none: {moves[:70]}" if re.match(r"No\b",moves) else f"records no power to give it: {moves[:70] or 'nothing recorded'}")
                                + ". If the law gives one, the rule's answer on more time must begin with Yes, Only, Discretion, Rarely or Automatic")
     return out

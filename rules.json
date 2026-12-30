@@ -9009,13 +9009,13 @@
    "force": "must",
    "period": "30 days",
    "starts": "From the day the decision is made. If you ask in writing for reasons in that time, from getting them.",
-   "moves": "Yes: the court can waive the limit if that is just and reasonable, even after it has passed (s 137(4)).",
+   "moves": "Yes: the court can dispense with the 30 days if that is just and reasonable, even after they have passed (s 137(4), read as reaching subsection (2): see the note).",
    "if_late": "Ask the court to allow it.",
    "review": "n/a: this is the review step",
    "law": "tas-tascat-2020",
-   "section": "136, 137(2), (4)",
+   "section": "136, 137(1), (2), (4)",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -9026,23 +9026,31 @@
       "If you ask in writing for reasons within those 30 days, you have 30 days after you get them"
      ],
      "card": [
-      "The Supreme Court can allow more time to appeal"
+      "For the 30-day limit to appeal, the Supreme Court can allow more time"
      ]
     },
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "says": [],
      "part": [
-      "The Supreme Court can allow more time to appeal"
+      "For the 30-day limit to appeal, the Supreme Court can allow more time"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "Tasmania, missed a time limit: the card said the Supreme Court can allow more time to appeal"
      ]
     }
    ],
-   "note": "Most appeals are on a question of law. Some discrimination orders and some guardianship orders can be appealed on law or fact, and other guardianship decisions need permission on fact (s 136). Which is which turns on the section the order was made under, so the page points to the Act.",
+   "note": "Most appeals are on a question of law. Some discrimination orders and some guardianship orders can be appealed on law or fact, and other guardianship decisions need permission on fact (s 136). Which is which turns on the section the order was made under, so the page points to the Act. Section 137 was read on 31 December 2026 in the register's current text (authorised version dated 26 November 2026). Subsection (4) begins 'Despite subsection (1)' and lets the court dispense with 'the period referred to in that subsection'. Subsection (1) names no period: it says the rules of court govern the appeal. The 30 days are in subsection (2). The only requirement in the section that an appeal be instituted within a period is in subsections (2) and (3), so (4) is read here as reaching the 30 days in (2). TASCAT's page 'What happens after the hearing' reads it the same way for the 30 days and says the extension is not automatic. No decision of the Supreme Court on s 137(4) was read. The card now names the 30-day limit, so the sentence cannot be taken to cover the shorter limit in subsection (3) (tas-tascat-termination-2).",
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "dc3eb8f4e881"
+    "on": "2026-12-31",
+    "mark": "9059a096c9ac"
    },
    "runs_from": [
     "decision",
@@ -9057,13 +9065,13 @@
    "force": "must",
    "period": "2 days",
    "starts": "After the making of the decision.",
-   "moves": "Section 137(4) lets the court waive the period in subsection (1). Whether that reaches the 2 days is not clear from the words.",
+   "moves": "No power found for the 2 days. Section 137(4) lets the court dispense with 'the period referred to in' subsection (1), which names no period. Read as meaning subsection (2), it reaches the limit there (tas-tascat-appeal-30) and not the 2 days in subsection (3). Subsection (3) itself begins 'Despite subsection (1)', which puts the 2 days ahead of the rules of court.",
    "if_late": null,
    "review": "n/a: this is the review step",
    "law": "tas-tascat-2020",
-   "section": "137(3)",
+   "section": "137(1), (3), (4)",
    "basis": "act",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -9072,11 +9080,21 @@
       "One limit is much shorter",
       "For a consent decision about a termination of pregnancy under the Guardianship and Administration Act, appeal within 2 days after the decision is made",
       "Get legal help straight away"
+     ],
+     "card": [
+      "For the 2-day limit, do not count on it: treat that limit as firm"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "says": [],
+     "part": [
+      "For the 2-day limit, do not count on it: treat that limit as firm"
      ]
     }
    ],
    "open": {
-    "if_late": "Whether the court can still take a late one: not settled by the words read. Treat the 2 days as firm."
+    "if_late": "Whether the court can still take a late one: not settled. The words of s 137(4) do not reach the 2 days, and no decision was read. Treat the 2 days as firm."
    },
    "step_type": "challenge",
    "answers_from": "tribunal",
@@ -9087,11 +9105,11 @@
     }
    },
    "compared": {
-    "on": "2026-12-30",
-    "mark": "d60babd16114"
+    "on": "2026-12-31",
+    "mark": "098a23ce1e4d"
    },
    "runs_from": "decision",
-   "note": "Section 137(3) read in a copy dated 1 September 2024. From Alpha 0.2.4 the 2-day line comes before the 30-day line and tells the reader to get legal help straight away. The page does not say the court can allow more time for it, or that asking for reasons restarts it: s 137(2)(b) and (4) are not shown to reach subsection (3). No last day is worked out. The outside reviewer reports that Supreme Court Rules 2000 r 50 and Acts Interpretation Act 1931 s 29 treat a Saturday in the period differently, and which governs is not settled; Claude has not read r 50."
+   "note": "Section 137 read on 31 December 2026 in the register's current text (authorised version dated 26 November 2026): subsections (1) to (4) are as the copy of 1 September 2024 had them. From Alpha 0.2.4 the 2-day line comes before the line for tas-tascat-appeal-30 and tells the reader to get legal help straight away, and the 'Missed a time limit?' card says not to count on more time for it. The page does not say the court can allow more time for it, or that asking for reasons restarts it: s 137(2)(b) and (4) are not shown to reach subsection (3). Whether the Supreme Court Rules 2000 could be used to enlarge the 2 days was not settled: subsection (3) applies 'despite subsection (1)', the provision that brings the rules in. No decision on the point was read. No last day is worked out. The outside reviewer reports that Supreme Court Rules 2000 r 50 and Acts Interpretation Act 1931 s 29 treat a Saturday in the period differently, and which governs is not settled; Claude has not read r 50."
   },
   "act-acat-25000": {
    "place": "act",
@@ -11479,8 +11497,8 @@
     }
    ],
    "compared": {
-    "on": "2026-12-30",
-    "mark": "33c11219ca9b"
+    "on": "2026-12-31",
+    "mark": "c9d5d7d1b7c6"
    }
   },
   "tas-tascat-absent-7": {
@@ -12778,6 +12796,12 @@
    "compared": {
     "on": "2026-12-30",
     "mark": "1628991d9eba"
+   },
+   "reviewer": {
+    "who": "GPT, the outside reviewer",
+    "on": "2026-12-31",
+    "read": "Queensland Civil and Administrative Tribunal Act 2009 (Qld), the current text on the Queensland legislation register, as the reviewer reported it. The reprint date was not given.",
+    "says": "Section 61 substantially supports the page's wording. This is the reviewer's reading. Claude's own reading is still of the copy dated 19 September 2024: the Queensland register turns programs away."
    }
   },
   "sa-sacat-extend": {
