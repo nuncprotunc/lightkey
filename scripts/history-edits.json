@@ -3,5 +3,10 @@
   "page": "pathways/challenging-an-foi-decision/index.html",
   "date": "28 December 2026",
   "reason": "The link text in this entry was reworded from 'See the 39 corrections' to 'See what we corrected' on 29 December 2026, as the same link was on Going to a Tribunal. What the entry says changed in Alpha 0.1.4 is untouched. The Alpha 0.1.5 notes record the rewording."
+ },
+ {
+  "page": "corrections/index.html",
+  "date": "28 December 2026",
+  "reason": "One line in this entry was itself wrong: 'Tasmania: it said TASCAT has no general power to give you more time. It does, even after a time limit has passed.' On 31 December 2026 a dated correction was added after that line, pointing to the new entry for that day. The original words are untouched."
  }
 ]

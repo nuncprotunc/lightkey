@@ -150,14 +150,29 @@ caught('15b. The register says a page gives no start when it does', stale, "'sta
 def none(rules,reg): rules['cth-foi-art-28'].pop('runs_from')
 caught('15c. A time limit with no start recorded at all', none, "say in 'runs_from'")
 
-# A law that changes after a rule was read
-def law_moved(key):
-    st=copy.deepcopy(STATUS); k=cr.law_changes.__globals__['_watch'].law_key(REG['laws'][key]['url'])[0]; st['laws'].setdefault(k,{})['since']='2027-02-01'; return st
+# A law that changes after a rule was read. Each case starts from a quiet watch: a copy of the real record with every
+# change the watch has found taken out, so that only the change the case makes can decide its result. On 31 December 2026
+# the real watch found a new version of the Magistrates' Court Act 1989 (Vic) and suspended the two Victorian rules that
+# cite it. Case 16 read the real record, so it counted those two as rules the federal change had wrongly reached and
+# failed, though the check had done the right thing. The made-up version day is one no rule can have been read after.
+LATER='9999-12-31'
+def law_moved(*keys):
+    st=copy.deepcopy(STATUS)
+    for rec in st['laws'].values(): rec.pop('since',None)
+    for key in keys: st['laws'].setdefault(cr.law_changes.__globals__['_watch'].law_key(REG['laws'][key]['url'])[0],{})['since']=LATER
+    return st
 cr.law_changes(REG,STATUS,CONF)                                  # loads the watch
 changed=run(lambda rules,reg: None, status=law_moved('cth-foi-1982'), conf=CONF)['changed']
 cites={k for k,r in REG['rules'].items() if r.get('law')=='cth-foi-1982'}
 ok=bool(changed) and cites<=set(changed) and not any(REG['rules'][k]['place'] not in ('cth','all') for k in changed)
 results.append((ok,'16')); print(('CAUGHT    ' if ok else 'MISSED    ')+f"16. A new version of the federal FOI Act suspends the {len(cites)} rules that cite it, and no rule of another place ({len(changed)} suspended)")
+quiet=run(lambda rules,reg: None, status=law_moved(), conf=CONF)['changed']
+ok=not quiet
+results.append((ok,'16d')); print(('OK AS IT IS ' if ok else 'WRONGLY FLAGGED ')+f"16d. With no change recorded for any law, no rule is suspended ({len(quiet)} suspended)")
+both=run(lambda rules,reg: None, status=law_moved('cth-foi-1982','vic-magistrates-1989'), conf=CONF)['changed']
+vic={k for k,r in REG['rules'].items() if r.get('law')=='vic-magistrates-1989'}
+ok=bool(vic) and set(both)==set(changed)|vic
+results.append((ok,'16e')); print(('CAUGHT    ' if ok else 'MISSED    ')+f"16e. A Victorian Act changes on the same day: its {len(vic)} rules are suspended as well, and the federal count stays the same ({len(both)} suspended)")
 cr.CHANGED.clear(); cr.CHANGED.update(changed); r=REG['rules']['cth-foi-art-28']
 ok=cr.status(r,'starts','cth-foi-art-28')=='law_changed' and cr.status(REG['rules']['vic-foi-vcat-60'],'starts','vic-foi-vcat-60')!='law_changed'
 results.append((ok,'16b')); print(('CAUGHT    ' if ok else 'MISSED    ')+"16b. Their fields stop counting as verified, and a Victorian rule keeps its status"); cr.CHANGED.clear()
