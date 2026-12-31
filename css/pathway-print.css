@@ -496,16 +496,16 @@
 :root:has(main.trb):has(#st-sa:checked):has(#c-privacy:checked) { --lk-k-wide: 1.23; --lk-k-narrow: 1.23; --lk-k-rows: 1.23; } /* one sheet landscape, one sheet portrait, one sheet landscape in Safari */
 :root:has(main.trb):has(#st-sa:checked):has(#c-privacy:checked) body { page: lk-trb-sa-privacy; }
 @page lk-trb-sa-privacy { size: landscape; @top-left { content: "LightKey · Going to a Tribunal · with notes for a privacy complaint"; } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-general:checked) { --lk-k-wide: 1.403; --lk-k-narrow: 1.227; --lk-k-rows: 1.082; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-general:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.166; --lk-k-rows: 1.319; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-general:checked) body { page: lk-trb-tas-general; }
 @page lk-trb-tas-general { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, general pathway"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-tas:checked):has(#c-renting:checked) { --lk-k-wide: 1.23; --lk-k-narrow: 1.23; --lk-k-rows: 1.23; } /* one sheet landscape, one sheet portrait, one sheet landscape in Safari */
 :root:has(main.trb):has(#st-tas:checked):has(#c-renting:checked) body { page: lk-trb-tas-renting; }
 @page lk-trb-tas-renting { size: landscape; @top-left { content: "LightKey · Going to a Tribunal · with notes for renting"; } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-money:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.134; --lk-k-rows: 1.319; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-money:checked) { --lk-k-wide: 1.267; --lk-k-narrow: 1.086; --lk-k-rows: 1.231; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-money:checked) body { page: lk-trb-tas-money; }
 @page lk-trb-tas-money { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, with notes for money or goods"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
-:root:has(main.trb):has(#st-tas:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.203; --lk-k-rows: 1.082; } /* three sheets landscape, two sheets portrait, two sheets landscape in Safari, prints portrait */
+:root:has(main.trb):has(#st-tas:checked):has(#c-guardianship:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.166; --lk-k-rows: 1.319; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */
 :root:has(main.trb):has(#st-tas:checked):has(#c-guardianship:checked) body { page: lk-trb-tas-guardianship; }
 @page lk-trb-tas-guardianship { size: portrait; @top-left { content: "LightKey · Going to a Tribunal · Tasmania, with notes for adult guardianship"; } @bottom-right { content: "Page " counter(page) " of " counter(pages); } }
 :root:has(main.trb):has(#st-tas:checked):has(#c-government:checked) { --lk-k-wide: 1.287; --lk-k-narrow: 1.102; --lk-k-rows: 1.319; } /* three sheets landscape, two sheets portrait, three sheets landscape in Safari, prints portrait */

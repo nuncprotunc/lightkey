@@ -9049,7 +9049,7 @@
    "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-31",
-    "mark": "aa0e343b6449"
+    "mark": "0ea821eea831"
    },
    "runs_from": [
     "decision",
@@ -9105,7 +9105,7 @@
    },
    "compared": {
     "on": "2026-12-31",
-    "mark": "80c40b310941"
+    "mark": "642afb092a9e"
    },
    "runs_from": "decision",
    "note": "Section 137 read on 31 December 2026 in the register's current text (authorised version dated 26 November 2026): subsections (1) to (4) are as the copy of 1 September 2024 had them. From Alpha 0.2.4 the 2-day line comes before the line for tas-tascat-appeal-30 and tells the reader to get legal help straight away, and the 'Missed a time limit?' card says not to count on more time for it. The page does not say the court can allow more time for it, or that asking for reasons restarts it: s 137(2)(b) and (4) are not shown to reach subsection (3). Whether the Supreme Court Rules 2000 could be used to enlarge the 2 days was not settled: subsection (3) applies 'despite subsection (1)', the provision that brings the rules in. No decision on the point was read. No last day is worked out. The outside reviewer reports that Supreme Court Rules 2000 r 50 and Acts Interpretation Act 1931 s 29 treat a Saturday in the period differently, and which governs is not settled; Claude has not read r 50. Read on 31 December 2026 in the Supreme Court Rules 2000 (Tas) held in the legislation library: r 52(1) lets the Court extend a period 'allowed or limited by these rules or by any order of the Court or a judge', and r 706 sets the Rules' own period for appeals from tribunals. The 2 days is set by the Act, so on its words r 52 does not reach it. No decision on the point was read."
@@ -9393,7 +9393,7 @@
    "step_type": "challenge",
    "answers_from": "tribunal",
    "compared": {
-    "on": "2026-12-29",
+    "on": "2026-12-31",
     "mark": "98a5bd95a3aa"
    },
    "runs_from": "decision"
@@ -10590,7 +10590,7 @@
     }
    },
    "compared": {
-    "on": "2026-12-29",
+    "on": "2026-12-31",
     "mark": "6f866ec50a64"
    },
    "runs_from": "decision",
@@ -11472,7 +11472,7 @@
    "force": "can",
    "period": "none",
    "starts": "n/a",
-   "moves": "Yes for a step in a case that has started: this entry is that power. No for the time to start a case: rule 11 does not reach it.",
+   "moves": "Yes for a step in a case that has started: this entry is that power. For the time to start a case TASCAT has no general power: rule 11 does not reach it. A relevant Act can give its own power.",
    "if_late": "n/a",
    "review": "n/a",
    "law": "tas-tascat-2020",
@@ -11486,7 +11486,7 @@
      "part": [
       "Do not count on more time",
       "TASCAT’s rules let it extend a time limit for a step in a case that has already started, even after the limit has passed, unless the law for your case rules that out",
-      "They do not cover the time to start a case",
+      "TASCAT has no general power to give you more time to start a case",
       "Some laws give their own power to extend that time",
       "For a step in a case under way, say why you are late"
      ]
@@ -11497,15 +11497,16 @@
      "says": [],
      "part": [
       "Tasmania, missed a time limit: the card said TASCAT can extend any time limit, and that its website may still say it can’t",
-      "TASCAT’s rules let it extend the time for a step in a case that has already started"
+      "TASCAT’s rules let it extend the time for a step in a case that has already started",
+      "TASCAT has no general power to give more time to start one"
      ]
     }
    ],
-   "note": "Corrected on 31 December 2026, in Alpha 0.2.5. From 28 December 2026 (Alpha 0.2.1 onwards) the card said TASCAT can extend any time limit, that its website may still say it can't, and that the law changed on 20 November 2026. That was wrong for the time to start a case, and TASCAT's page ('no general power to extend time for the lodgement of proceedings', text dated 15 July 2026) was right. Read on 31 December 2026: rule 11 in the Rules' current authorised version (21 November 2022): 'The Tribunal may extend or abridge the time in which an action, in relation to any proceedings, may be taken, or must be taken, under these rules, the Act or a relevant Act.' Section 115 before and after 20 November 2026: both versions only let the rules provide for extensions, and both name two things, time for 'doing anything in connection with any proceedings' and time for 'the commencement of proceedings'. The 2026 substitution (Act No. 26 of 2026 s 9) reworded the section and did not change rule 11. Walker v Mondelez Australia Pty Ltd [2026] TASSC 6: the Supreme Court upheld TASCAT's use of rule 11 for a short time limit on a step in a case (a costs objection) and said rule 11 does not engage the commencement of proceedings. Arkley [2026] TASCAT 45: an appeal filed weeks after the time in s 74A(1)(c)(ii) had ended was dismissed as incompetent, with no power to extend. KLT [2026] TASCAT 140: an application lodged just outside its time was dismissed for the same reason, though the member thought an extension might otherwise have been fair. QX v Mondelez [2025] TASCAT 120 was the decision upheld in Walker: a step in a case. Hooper v Property Agents Board [2026] TASCAT 44 used a power in its own Act, not rule 11, and refused the extension. No decision after 20 November 2026 on the reworded s 115 was found (one AustLII search, 31 December 2026). How the error got in: a review on 28 December 2026 read rule 11 and the new s 115 as a general power and treated TASCAT's page as out of date. Neither Walker nor Arkley was read then. The rules read do not show that every application for more time has a fee, so the page says 'may'.",
+   "note": "Corrected on 31 December 2026, in Alpha 0.2.5. From 28 December 2026 (Alpha 0.2.1 onwards) the card said TASCAT can extend any time limit, that its website may still say it can't, and that the law changed on 20 November 2026. That was wrong for the time to start a case, and TASCAT's page ('no general power to extend time for the lodgement of proceedings', text dated 15 July 2026) was right. Read on 31 December 2026: rule 11 in the Rules' current authorised version (21 November 2022): 'The Tribunal may extend or abridge the time in which an action, in relation to any proceedings, may be taken, or must be taken, under these rules, the Act or a relevant Act.' Section 115 before and after 20 November 2026: both versions only let the rules provide for extensions, and both name two things, time for 'doing anything in connection with any proceedings' and time for 'the commencement of proceedings'. The 2026 substitution (Act No. 26 of 2026 s 9) reworded the section and did not change rule 11. Walker v Mondelez Australia Pty Ltd [2026] TASSC 6: the Supreme Court upheld TASCAT's use of rule 11 for a short time limit on a step in a case (a costs objection) and said rule 11 does not engage the commencement of proceedings. Arkley [2026] TASCAT 45: an appeal filed weeks after the time in s 74A(1)(c)(ii) had ended was dismissed as incompetent, with no power to extend. KLT [2026] TASCAT 140, corrected on 31 December 2026 after GPT's reading and Claude's own re-reading of the decision in the library: the form arrived the night before the time limit ended. It came without the fee and without a copy of the decision. The copy came after the limit had ended and a fee waiver was not asked for until later still. The missing copy could have been excused (r 16). The missing fee could not: r 5(1)(d) requires an application to be 'lodged with the fee prescribed', reg 9 of the Tasmanian Civil and Administrative Tribunal Regulations 2021 makes the fee payable 'on lodgement of the application', and the member found no power to allow late payment. So no valid application was made in time, and because no case had started, rule 11 could not help. Claude's first summary called this a late application. That was wrong: what was late was the fee or a waiver. The member's reasoning on the fee is put as 'it would seem' and 'does not appear', by one member. QX v Mondelez [2025] TASCAT 120 was the decision upheld in Walker: a step in a case. Hooper v Property Agents Board [2026] TASCAT 44 used a power in its own Act, not rule 11, and refused the extension. No decision after 20 November 2026 on the reworded s 115 was found (one AustLII search, 31 December 2026). How the error got in: a review on 28 December 2026 read rule 11 and the new s 115 as a general power and treated TASCAT's page as out of date. Neither Walker nor Arkley was read then. The rules read do not show that every application for more time has a fee, so the page says 'may'. Wording settled with Jay on 31 December 2026: the card says TASCAT has 'no general power' to give more time to start a case, which are TASCAT's own words, and keeps the line that some laws give their own power. It does not say that no power exists.",
    "exceptions": [
     {
-     "what": "Not the time to start a case. Rule 11 covers 'an action, in relation to any proceedings', which rests on the first limb of s 115(1) ('doing anything in connection with any proceedings') and not the second ('the commencement of proceedings'): Walker v Mondelez Australia Pty Ltd [2026] TASSC 6 (Shanahan CJ, 6 March 2026), applied in Arkley v Teachers Registration Board [2026] TASCAT 45 (8 April 2026) and KLT v Registrar, Registration to Work with Vulnerable People [2026] TASCAT 140 (28 October 2026).",
-     "page": "They do not cover the time to start a case"
+     "what": "Not the time to start a case. Rule 11 covers 'an action, in relation to any proceedings', which rests on the first limb of s 115(1) ('doing anything in connection with any proceedings') and not the second ('the commencement of proceedings'): Walker v Mondelez Australia Pty Ltd [2026] TASSC 6 (Shanahan CJ, 6 March 2026). Those remarks were obiter. Arkley v Teachers Registration Board [2026] TASCAT 45 (8 April 2026) says so in terms, calls them highly persuasive and follows them. KLT v Registrar, Registration to Work with Vulnerable People [2026] TASCAT 140 (28 October 2026) applies Walker: a case that has not validly started cannot be helped by rule 11.",
+     "page": "TASCAT has no general power to give you more time to start a case"
     },
     {
      "what": "Not where the law for the case covers time limits completely (Kelleher v MAIB [2025] TASCAT 204).",
@@ -11514,7 +11515,7 @@
    ],
    "compared": {
     "on": "2026-12-31",
-    "mark": "b146a96051b9"
+    "mark": "21199ace38f4"
    }
   },
   "tas-tascat-absent-7": {
@@ -11945,11 +11946,12 @@
      ]
     }
    ],
-   "note": "The three stricter ones are nt-ntcat-review-28, nt-ntcat-reopen-28 and nt-ntcat-default-28. The card used to speak only of the internal review, so a person late for anything else could think there was no way back. Read again on 31 December 2026 in the library copy (as in force at 1 August 2025), after the Tasmanian error (tas-tascat-extend), to see whether the Territory has the same gap. For a review of a decision it does not: s 94(6) is in the Act itself and says the Tribunal 'may extend the time allowed for making an application mentioned in subsection (3)', which is the application to start a review. Section 68(1) and r 13 use other words: a time limit 'for doing something in relation to a proceeding'. The card says 'most time limits', not all, and that still fits what was read. Still unresolved, and recorded here because 'moves' is not in doubt for the power itself: whether s 68 and r 13 let NTCAT extend the time to start a case that is not a review of a decision: unresolved. Their words are 'doing something in relation to a proceeding'. In Tasmania, close words in r 11 ('an action, in relation to any proceedings') were held not to reach the start of a case (Walker v Mondelez Australia Pty Ltd [2026] TASSC 6), but that turned on Tasmania's s 115 having a separate limb for commencement, which the Territory's s 68 does not have. No Territory decision either way was read: one web search on 31 December 2026 found none. NTCAT's own application form asks whether an extension of time is needed to make the application, which shows its practice but is not authority. The card's 'most time limits' does not promise this.",
+   "note": "The three stricter ones are nt-ntcat-review-28, nt-ntcat-reopen-28 and nt-ntcat-default-28. The card used to speak only of the internal review, so a person late for anything else could think there was no way back. Read again on 31 December 2026 in the library copy (as in force at 1 August 2025), after the Tasmanian error (tas-tascat-extend), to see whether the Territory has the same gap. For a review of a decision it does not: s 94(6) is in the Act itself and says the Tribunal 'may extend the time allowed for making an application mentioned in subsection (3)', which is the application to start a review. Section 68(1) and r 13 use other words: a time limit 'for doing something in relation to a proceeding'. The card says 'most time limits', not all, and that still fits what was read. A tighter line, approved by Jay on 31 December 2026, names the two things that were read (the time to apply for a review, s 94(6), and most limits in a case under way, s 68 and r 13) and sends other late starters to the law for their case or to legal help. It is not on the page yet: with it the privacy sheet for the Territory fails the print rule that the last sheet be a quarter full, so it waits for a layout fix in its own pull request. Still unresolved, and recorded here because 'moves' is not in doubt for the power itself: whether s 68 and r 13 let NTCAT extend the time to start a case that is not a review of a decision: unresolved. Their words are 'doing something in relation to a proceeding'. In Tasmania, close words in r 11 ('an action, in relation to any proceedings') were held not to reach the start of a case (Walker v Mondelez Australia Pty Ltd [2026] TASSC 6), but that turned on Tasmania's s 115 having a separate limb for commencement, which the Territory's s 68 does not have. No Territory decision either way was read: one web search on 31 December 2026 found none. NTCAT's own application form asks whether an extension of time is needed to make the application, which shows its practice but is not authority. The card's 'most time limits' does not promise this. NTCAT's information sheet IS1.3, 'Extension of time to start NTCAT proceedings' (16 June 2025, read through a page reader on 31 December 2026): NTCAT may not have the power to extend time in every case; it depends on the law for the case; the request is made in the initiating application and cannot be granted before the case starts; NTCAT cannot advise on whether it has the power. That is why the tighter line says 'get legal help' and not 'ask NTCAT', and why 'even after they have passed' is safe for a review application: the request is only ever decided once the late application is filed. The sheet is at https://ntcat.nt.gov.au/sites/default/files/is1.3_extension_of_time_in_ntcat_proceedings.pdf and joins the source list with the tighter line.",
    "compared": {
     "on": "2026-12-31",
-    "mark": "72e74742d6a0"
-   }
+    "mark": "7862d806d688"
+   },
+   "exceptions": null
   },
   "nt-foi-third-party-30": {
    "place": "nt",
@@ -12955,6 +12957,40 @@
    "compared": {
     "on": "2026-12-30",
     "mark": "6c65cc1201e9"
+   }
+  },
+  "tas-tascat-fee-with-form": {
+   "place": "tas",
+   "kind": "remark",
+   "what": "Whether sending the application form in time is enough when a fee applies",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2026-12-31",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "Sending the form alone may not meet your time limit",
+      "If a fee applies, pay it or ask for a waiver when you send the form",
+      "Do this before the time limit ends",
+      "A form without the fee or a waiver may not count as an application",
+      "If you are unsure, contact the registry straight away"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own: a condition on meeting any time limit to apply to TASCAT. Authority: Tasmanian Civil and Administrative Tribunal Rules 2021 (Tas) rr 5(1)(d), 16 and 17, and Tasmanian Civil and Administrative Tribunal Regulations 2021 (Tas) regs 9(1)(b)(i) and 10. Rule 5(1) says an application must be in the approved form, duly completed, lodged in a registry and 'lodged with the fee prescribed in the regulations' (read in the library copy of the Rules, authorised version of 21 November 2022). Regulation 9(1)(b)(i) makes an application fee payable 'on lodgement of the application', and reg 10 lets a registrar reduce, refund or waive a fee for financial hardship (read on 31 December 2026 on the Tasmanian register, authorised version of 26 November 2026; both regulations substituted by S.R. 2025, No. 62). Rule 16 lets the Tribunal or a registrar accept a document that is not duly completed. Nothing read does the same for an unpaid fee, and r 17(1)(b) lets a document be rejected for it. KLT v Registrar, Registration to Work with Vulnerable People [2026] TASCAT 140 (28 October 2026): a form received the night before the limit, with no fee and no waiver request until after it, was not a valid application made in time. The page says 'may not', because the decision is one member's and puts the point as 'it would seem'. It says 'pay it or ask for a waiver when you send the form' and does not promise that asking in time is enough: KLT speaks of paying the fee or obtaining a waiver, and notes that no waiver was even asked for in time. Guardianship applications carry no fee (the next line on the page). Added on GPT's finding of 31 December 2026, passed on by Jay.",
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "3934864a0761"
    }
   }
  },
