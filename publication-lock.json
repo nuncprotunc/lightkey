@@ -155,112 +155,112 @@
   "challenging-foi": {
    "name": "Challenging an FOI Decision",
    "version": "0.1.5",
-   "state": "ahead",
+   "state": "deposited",
    "zenodo": {
-    "version": "0.1.4",
-    "record": "25777450",
-    "published": "2026-12-30",
+    "version": "0.1.5",
+    "record": "25833982",
+    "published": "2026-12-31",
     "files": {
-     "wa.pdf": "f98925257aee798923b1846751e9e1fe",
-     "vic.pdf": "ebb17f37853a47637eec8d433f7062e4",
-     "nt.pdf": "7be04579df10847a27d3f04e491adbdf",
-     "cth.pdf": "edc5ee5bcf414f491b0822c64a9afae3",
-     "qld.pdf": "159b5c9691c39615f3f726a635936216",
-     "sa.pdf": "b19ca6113921a54ddc3dd19559063c80",
-     "act.pdf": "9c2dbe48bf043c2d415f98d276c12c88",
-     "tas.pdf": "230bcea9f847f1fd3f1b5eaddb1337b4",
-     "nsw.pdf": "62bf936205f0e15d3ee23535436eb868",
-     "README.txt": "f09aaede5ae9ceaf3c2c9bde22fe5a22"
+     "nt.pdf": "16e49f8e3324906ea1093b2cb657259b",
+     "cth.pdf": "67a9e712c608fe003754e3c60df82de2",
+     "README.txt": "0cd681bb37b47295a0b73f9773bbb20b",
+     "nsw.pdf": "f9e3bb8692836ba53ad671894ba44777",
+     "vic.pdf": "0c83f3ee14f809cc533ecb6831e2eaf6",
+     "qld.pdf": "2ec494a14b18e3a75523fb4af4a7fc24",
+     "act.pdf": "1c1fc526b4623e2d335407e3cab81b6c",
+     "sa.pdf": "4b3f9b702fb0c53961325a131f9918df",
+     "tas.pdf": "be391c2d00befbc9693fbb015f271039",
+     "wa.pdf": "3d9d5d9c686714030a1085d99455ff83"
     }
    },
    "words": "86f1e5a484efb8b5ff77bf89de7f00dcbb46949cf7e6dc642a04efb32cf7e1dc",
    "files": {
     "print/challenging-an-foi-decision/act.pdf": {
-     "sha256": "46e5c19262dcbbd241e7aeb895a8f894c8ad8e195b527d8568edfb8d7812c148",
-     "md5": "1a8133ada08167a6558dabc8bfc9f8ab",
+     "sha256": "87a2f7ce19d93235731b3863a289a83c8621884282ecddffea19bdb0bd487367",
+     "md5": "1c1fc526b4623e2d335407e3cab81b6c",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/cth.pdf": {
-     "sha256": "e2f46b2dbbe041c9ed9bd72c08903aa15550065c22d4793c08ac4e46208fa9ce",
-     "md5": "67126f012b65f8d699d9a41cb8f56d60",
+     "sha256": "432ad974e2eafe97ceede7e3d811159a3c7edca6d6a1a54901cc1270fc2f83ab",
+     "md5": "67a9e712c608fe003754e3c60df82de2",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-30",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/nsw.pdf": {
-     "sha256": "e01807af96529c88601414ec6359dfcac1abcd145db5ce6e6e414d22f4f8a4d6",
-     "md5": "b344671832042e394db795111b7776cf",
+     "sha256": "e10749cd64003691b90a2ca4df7e923dbe038a8b165fe917972e4a2311ce9594",
+     "md5": "f9e3bb8692836ba53ad671894ba44777",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/nt.pdf": {
-     "sha256": "e3bb1c786151054730f279001bfc23212cb1e14deea74fdf06da835e6250c5e1",
-     "md5": "2f413da516df1cfd4bfb0dc916642da3",
+     "sha256": "8f6623d8d4e359d2effd225ab81cbe2b4a839635210f4ea79f635d0e8d98cbbe",
+     "md5": "16e49f8e3324906ea1093b2cb657259b",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/qld.pdf": {
-     "sha256": "9680f7311bdf4fee7c301f6389e0a3a3b754e135ab22527851f90f231bb7eefd",
-     "md5": "915e9b65bb5e83bdb7031e811e1d061e",
+     "sha256": "60623ff8a53d07cc04006f60e42e8224e61d0b6bfc921b7dd716e394444b6918",
+     "md5": "2ec494a14b18e3a75523fb4af4a7fc24",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/sa.pdf": {
-     "sha256": "998f94674e45666c8cb40ca5229215a28962938dbe6b9bc6c7fc817831b19372",
-     "md5": "44501f56fcbf247cd9fffbd8c598c3fd",
+     "sha256": "16eed0cac755920ecf15fdb91a95e26b2bfb3f0de07f49e47d553032cf797efa",
+     "md5": "4b3f9b702fb0c53961325a131f9918df",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/tas.pdf": {
-     "sha256": "4abb9daa2c052481ff2e29b422526e142da0a1a2f004d122d13f776b82206863",
-     "md5": "113f7ce90f8df1d4de4e3a1e06af97d1",
+     "sha256": "2cd665f0839ffa4cedec1d267f3c2c7b0790ab2c3b10a5e88383174e07b4d37c",
+     "md5": "be391c2d00befbc9693fbb015f271039",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/vic.pdf": {
-     "sha256": "5ef76a6cfc99a5d637e7db14b3d5204c16fecf5c0165fe03c76ff4b1f7662b83",
-     "md5": "178040dc976eb6bf2418a5e02a42d595",
+     "sha256": "a47cab493ae4b1058078cda7d8429245eba62a981d36ef80c95df2549a0b8b4f",
+     "md5": "0c83f3ee14f809cc533ecb6831e2eaf6",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-30",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/challenging-an-foi-decision/wa.pdf": {
-     "sha256": "dda97eb0330443164cb863de9398c94e6b27e23527f66734ea969f9fd2ce1f5d",
-     "md5": "d4386d4ccff3d6d9ba6221327cf01f3f",
+     "sha256": "5e5ceb4c630c89f108efcc72960ae70d4d19ce236e2de6091951f95c30554158",
+     "md5": "3d9d5d9c686714030a1085d99455ff83",
      "pages": 2,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
@@ -269,77 +269,77 @@
   },
   "going-to-tribunal": {
    "name": "Going to a Tribunal",
-   "version": "0.2.4",
-   "state": "ahead",
+   "version": "0.2.5",
+   "state": "deposited",
    "zenodo": {
-    "version": "0.2.3",
-    "record": "25777472",
-    "published": "2026-12-30",
+    "version": "0.2.5",
+    "record": "25833867",
+    "published": "2026-12-31",
     "files": {
-     "act-renting.pdf": "46acc18601e29a3aa90ef4a263b53dff",
-     "nsw-discrimination.pdf": "2f1cfb393fe606df493a6ac8098827e5",
-     "qld-money.pdf": "6400d48878f895f48a03e348fd52fe8f",
-     "nt-discrimination.pdf": "62e129ac24c65759aa2f39f10315f10f",
-     "tas-guardianship.pdf": "43df2388bafdadd5f770fd5b7192ae31",
-     "qld-discrimination.pdf": "d554a56e4432cc1745ebda044978b3eb",
-     "vic-general.pdf": "5e51bece248633f93a7df6c2ebcca6b8",
-     "nsw-money.pdf": "604137060d43280773dbe1cf57cd7014",
-     "nsw-government.pdf": "566949ba9774e4ba711d3745e600069b",
-     "qld-general.pdf": "d10a8290780028f696a6670f9cdaceff",
-     "act-privacy.pdf": "2594ee556fa63e4cf11ee36970144705",
-     "nt-renting.pdf": "8ec62bcf18ec6910c9ba25d626fb842e",
-     "sa-privacy.pdf": "3ff9179e706a6306e11bd9f00a5baac5",
-     "wa-guardianship.pdf": "775407616304dfff8e55792c01f89a6d",
-     "wa-privacy.pdf": "bd46a2dbb5dbbff327839618b823854c",
-     "nt-money.pdf": "b93605a5996e433cf1377be34e08e18b",
-     "tas-privacy.pdf": "5f2134d7db80c73dc375d9a64e8dcfe0",
-     "vic-discrimination.pdf": "8bccd6e03b0f6f429e02b4e50da44645",
-     "nsw-renting.pdf": "05b649a54f9fdeb2565f8117cf50d997",
-     "README.txt": "80843cef82759742871dc823e330528d",
-     "vic-guardianship.pdf": "bd34d7bcab3769bf0f522e3aee36cfd4",
-     "nsw-privacy.pdf": "2938030863229027744b4566cadc7fe2",
-     "vic-renting.pdf": "94010914d131e372aa9a97d76279256d",
-     "tas-renting.pdf": "b696a26cd1c201491d8a0978ac18d9ed",
-     "nt-privacy.pdf": "966ad567ff578dc55e74d3c8b204d58f",
-     "qld-guardianship.pdf": "f8f99e4e49ed047aa097475ad6388c46",
-     "vic-money.pdf": "3520922ea61a0f759f48f1663d3fc053",
-     "sa-money.pdf": "fda95aa3d8cb088a0550333f030ed852",
-     "vic-privacy.pdf": "893055c1f74f310ef99bc79733728c5f",
-     "sa-government.pdf": "da0d77ff6881203626de9feb9f1f4097",
-     "qld-privacy.pdf": "1ebe6df445f0e5ffc8a9a451c618b3ea",
-     "act-general.pdf": "adbb09fa6647afc1a2c4de6dbc3f90f6",
-     "nt-general.pdf": "d687c0a2dee171c21610c8569ad2227b",
-     "act-guardianship.pdf": "ff402fb938d45d44f5d57f10dbe436bb",
-     "act-discrimination.pdf": "185af7ea2e4fd0c2d6db6871c3c63993",
-     "tas-discrimination.pdf": "e62009fe43bf7be594c6e14bdd5c1e1b",
-     "wa-discrimination.pdf": "13174fe74b62b2b1825829b94e763e8b",
-     "vic-government.pdf": "5cfb7fd529f27080e72290c1572ad083",
-     "sa-renting.pdf": "cdffb8e8ab97ed43a7e9834d6355ff1b",
-     "tas-government.pdf": "c72172e0b9b7882eb2093ad94bf64182",
-     "nt-guardianship.pdf": "fd6738fd4c26646a82d11a8afa46084d",
-     "nsw-general.pdf": "46d8fd9f3e4048804bb10dc84bd831fc",
-     "sa-guardianship.pdf": "b8599fd217d3c5d8dd925466df2370fc",
-     "wa-government.pdf": "da53d497ee9c9e3e073684cadd83743e",
-     "nsw-guardianship.pdf": "a46e7dbe98bbff3844c174f5e912b06d",
-     "qld-renting.pdf": "3200108ff3b4cd6fa8ee6e670ee26449",
-     "qld-government.pdf": "297d38b236fcdad9130ffcc7020005d2",
-     "nt-government.pdf": "161830cdd43a25f02f5fb05dbaa61b63",
-     "sa-discrimination.pdf": "a9af25b0947baf71978fdf9ed06ebde1",
-     "act-government.pdf": "0a1512226333f79219d568d10a5d4469",
-     "sa-general.pdf": "2dba41e57f6f4c68bb700c65ceeb60dd",
-     "act-money.pdf": "75e531684694297f2f0365169f11f84b",
-     "tas-general.pdf": "1e17e0ed7a18477467d2c27a22c6f9c8",
-     "tas-money.pdf": "cecbb13a4d93bbb097223778201ce76d",
-     "wa-general.pdf": "b05b2141208cbb90063d0618b35f3099",
-     "wa-renting.pdf": "11520b5c111620d43517c44108b0ad18",
-     "wa-money.pdf": "f3ffd668dac5e3e7e5b0e36e8439246d"
+     "tas-guardianship.pdf": "84368011f25aad372d64fd55f93b9a03",
+     "nsw-discrimination.pdf": "2f2e3d3c2f6efc027d0d1a45dbbee3d4",
+     "nt-renting.pdf": "e9b2446bdce6adf6ef4f6d80ab7c79fb",
+     "tas-general.pdf": "34eebfb07226c04b0251e608e45de9d0",
+     "tas-government.pdf": "022374b4c66edddf3448966138d8710a",
+     "nt-money.pdf": "de802981f84ac0a70b9e4cc1d7154174",
+     "nt-discrimination.pdf": "11c746cfa2255f47f57dd1d7c266dca5",
+     "nt-general.pdf": "4ff26cfb7746cbd49c50deb6780199d0",
+     "act-renting.pdf": "5b13700b1f6c571fe502fc755987d130",
+     "README.txt": "983ef004426acb6a181dc08b07ac1012",
+     "act-privacy.pdf": "fd105b57051ddf6c98f09ed64a0b5d8e",
+     "tas-privacy.pdf": "7a3c776cde59485e8d3bb06e7791e7ba",
+     "nt-privacy.pdf": "1cae6c0e6465285077d515a94ad020ec",
+     "qld-money.pdf": "eccc1a91afea87f335a840ac12e6fafb",
+     "wa-renting.pdf": "9d42e200f30df0a7b092f016c2816b2f",
+     "sa-privacy.pdf": "2f5a90967c23163f75af36ce669fde35",
+     "act-guardianship.pdf": "35228643be0a30796836abef7eec2375",
+     "qld-guardianship.pdf": "43893269082a8647c3233023d12ba331",
+     "nsw-money.pdf": "c5f1986db1198dadf5d528d4a25d533c",
+     "act-discrimination.pdf": "21b613f053a9c6dbe6733323cee14c2e",
+     "act-government.pdf": "8e90fae18e9a399ad648678dfe691cda",
+     "act-general.pdf": "bfab6e0605dd5516e532ad060cbf9654",
+     "act-money.pdf": "c139fb972dea7f8396783eed4931dd04",
+     "sa-discrimination.pdf": "8d240c608e366cdb6c24487ade2a2f8c",
+     "nsw-guardianship.pdf": "329d6212127ff2b8e591c278308ebd14",
+     "nsw-general.pdf": "3552719f3d9fa6864a178bb8d66f7200",
+     "nsw-government.pdf": "f5708c25c441f99718ebdf9f9c3c7c1f",
+     "tas-discrimination.pdf": "79a4fd0d4ba2f2cc478597cd69e6a274",
+     "nsw-privacy.pdf": "66798375a4ce97e1671cdbe3575cac54",
+     "nsw-renting.pdf": "0656d4fa42b6eb90bbb1b26cf19a48de",
+     "nt-guardianship.pdf": "d7b02ad6f683d67210021f81e51ea488",
+     "tas-money.pdf": "b2143ab96d9ec75317859fd33449cde4",
+     "nt-government.pdf": "a42cc57e6dcc492f3da4abf901bc1d32",
+     "qld-general.pdf": "84c9bda6d600dd89aacd33d04c0241b9",
+     "qld-discrimination.pdf": "628feb84870bb135e595d67147d7a6dd",
+     "qld-government.pdf": "c0aa31695fa1a3f6ef609d01d5f0746f",
+     "qld-privacy.pdf": "130061a5b01ff4dea0a739cdb5fa8254",
+     "sa-general.pdf": "970b089ef3f1ae311bd50cc772a01b55",
+     "sa-government.pdf": "956308e7aa1399929426bd11bafafb09",
+     "qld-renting.pdf": "48d84a7b81bd590bf759467d3a999248",
+     "sa-money.pdf": "02181375dac7fe1ca5403cc02a636188",
+     "sa-renting.pdf": "ecebfe0ab515857ab513ea4f1c93ea1f",
+     "sa-guardianship.pdf": "410a3dcc8aee30b1912f71119a34fb4a",
+     "tas-renting.pdf": "b2c8d0c6fce5ad4167dda20ec455c565",
+     "vic-general.pdf": "a6c30de476d163de34a60ef095c3ee33",
+     "wa-general.pdf": "9a0930b135a8c256cb7d0daf0a0b7f50",
+     "wa-government.pdf": "78714fe795c9241cf739df1687a701dc",
+     "vic-discrimination.pdf": "2c9324bcdc287f0bcc1c2458373372eb",
+     "vic-money.pdf": "2361ad0cb5e8584e464aa2d16709bc7c",
+     "vic-government.pdf": "4bb23be1b810109823be47d2e5091a0f",
+     "vic-guardianship.pdf": "a3b21b87c21f25a6d97b5bbcb6914122",
+     "wa-discrimination.pdf": "37de9628b2277476f87c2e0e868cc085",
+     "vic-privacy.pdf": "f3d3b27910c227bf4547905de5dc96c5",
+     "vic-renting.pdf": "961db9b855aa44e4fd627c39a3380429",
+     "wa-guardianship.pdf": "c35ad5f3a34c1fb2d55275bf8620945e",
+     "wa-privacy.pdf": "eeb2a51a0ec065112c33de9383669e98",
+     "wa-money.pdf": "a75c235c1f9da976604f10888f560a78"
     }
    },
-   "words": "e63149a2d51fd695c8619cdc31764a38b625fdda8d8dc8ceb8e42b4425b8582c",
+   "words": "698e7aa77392d8bd5d05b2f1423ef8e61aa81237f2b3c1bae6e4644cb4f99a15",
    "files": {
     "print/going-to-a-tribunal/act-discrimination.pdf": {
-     "sha256": "82dd509e21b623c99e762100b7e5950a1578a9014c07e221dcf93ddb36f8f39d",
-     "md5": "3552925fca43948bdcd703af1a49f200",
+     "sha256": "9d6ece95a45f61e680bd8a65867086018f557be9c3f3f67edc68ba9424931bcc",
+     "md5": "21b613f053a9c6dbe6733323cee14c2e",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -348,8 +348,8 @@
      ]
     },
     "print/going-to-a-tribunal/act-general.pdf": {
-     "sha256": "91a5dda1b4c4c2dc85fec78fb1d3b6f0b513ddda24167484ae58407c785ae06e",
-     "md5": "19df3da686ebf0fa90dba9760ac2021c",
+     "sha256": "525fee6932228bd7cee4eb6a8085086c7df1d6efea29e7c653620754fdd47449",
+     "md5": "bfab6e0605dd5516e532ad060cbf9654",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -358,8 +358,8 @@
      ]
     },
     "print/going-to-a-tribunal/act-government.pdf": {
-     "sha256": "73ca82da91cb19d666a7ab720e2ac8d2b47dba03e26c4c1aa8a927af9d91063e",
-     "md5": "9128062998c0a19464224c5f7b02d632",
+     "sha256": "3b2b5474ddd5b08981e519f4f27bab1e10e4936d497dd66c954f6e76d42f1b71",
+     "md5": "8e90fae18e9a399ad648678dfe691cda",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -368,8 +368,8 @@
      ]
     },
     "print/going-to-a-tribunal/act-guardianship.pdf": {
-     "sha256": "42efb2abf6c20bedfe8784a903cdd70720f6c94827de98b9db44c86058decbbf",
-     "md5": "8f9b17dab02d0da043d2524e0192cac3",
+     "sha256": "805b1d02278888f64a0648270de878c3077408f44ae5d2969f5a5b4b3e7c8318",
+     "md5": "35228643be0a30796836abef7eec2375",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -378,8 +378,8 @@
      ]
     },
     "print/going-to-a-tribunal/act-money.pdf": {
-     "sha256": "15c679131a4b209ce7fed920dd1c7b8491c7baec20c918cc7ab81aaf41a4cbc9",
-     "md5": "9a8f329fab4c363b1b6445bddfd04f5d",
+     "sha256": "2d5593886e284acd5509488aab2e986b7215113ce6983410738d8495ad447cd2",
+     "md5": "c139fb972dea7f8396783eed4931dd04",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -388,8 +388,8 @@
      ]
     },
     "print/going-to-a-tribunal/act-privacy.pdf": {
-     "sha256": "fd34b876bef209ba0961da98e9edbb5fb978af55cad1cb445ebfd0cdd0a62991",
-     "md5": "0bbded8152681a86fd401cba16a92818",
+     "sha256": "d5d374e15e53ec889c4e4e746d8b0625fc816a05cf9516a2a94cfb47fa5ffe4a",
+     "md5": "fd105b57051ddf6c98f09ed64a0b5d8e",
      "pages": 1,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -398,8 +398,8 @@
      ]
     },
     "print/going-to-a-tribunal/act-renting.pdf": {
-     "sha256": "88a17e699fca61050b289fa09ab9039d73ae5166329806c41b3084684b255cc9",
-     "md5": "e279fb674af699ba9bb09c8186b0f6f8",
+     "sha256": "8985c095a3641332a0d19354df2487ad0e9ef8d7e8a07e0007b49a131c55f337",
+     "md5": "5b13700b1f6c571fe502fc755987d130",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -408,8 +408,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-discrimination.pdf": {
-     "sha256": "c23e6cfae2f493ba28785f1c05f7e5f059cbfff789bfdc9fa2d6efbbd39c8b6e",
-     "md5": "6d203c5fd07f8a696a4636529738522f",
+     "sha256": "cbe7edcaa8b1447dd8cb9daeecec95be336c182ff656fc57bf0cbd0d329b5199",
+     "md5": "2f2e3d3c2f6efc027d0d1a45dbbee3d4",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -418,8 +418,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-general.pdf": {
-     "sha256": "1c7a1400e0fcd3e3bd865ed811f04dcf89dbc1455a1f2577ef7433157109388f",
-     "md5": "659135bd8fd4bbf74276f3ec3513e16e",
+     "sha256": "b4ef59d709e1cb8399afb299ad2c27880d403026099a677edb92e87e63a94038",
+     "md5": "3552719f3d9fa6864a178bb8d66f7200",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -428,8 +428,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-government.pdf": {
-     "sha256": "caad97e8438bc8b44bb6d9dff4116a3cd5caff2874ca128ac8d2df7e1886c265",
-     "md5": "e80eff392d5dcc02461b9c993b6cf8d0",
+     "sha256": "759dd3d467c133ce89661fc8265c19247f300515d710ab9296c4f7d9e9a00a5b",
+     "md5": "f5708c25c441f99718ebdf9f9c3c7c1f",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -438,8 +438,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-guardianship.pdf": {
-     "sha256": "05642f115d6d653cf59047ede995dc1ba90bd5f88ff125ed036c3b79b542739a",
-     "md5": "07ab88e68b94d5a16219db62b306dc19",
+     "sha256": "460d77ee7848a5c167c5315de53bd07ea658c6f984f5baaf3a0e98ba8373fb3e",
+     "md5": "329d6212127ff2b8e591c278308ebd14",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -448,8 +448,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-money.pdf": {
-     "sha256": "ee8c71502d36faa9db3b3bab73376f4ff425004a57f4c7aa825a007095ac3ea1",
-     "md5": "8bb48db767f57231d60a0d5565deac74",
+     "sha256": "1bc98193bf03c2a3501fc419ed92e7a5fa1bb35cdb66c994ddfaf179ff1f7abc",
+     "md5": "c5f1986db1198dadf5d528d4a25d533c",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -458,8 +458,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-privacy.pdf": {
-     "sha256": "1fcad5739f6e134c5d543f19061320df369af30aea2062332c6571dd6ad0e7fb",
-     "md5": "08f9e238e63d11d1b93f5ef3c8ed8ac8",
+     "sha256": "26543887298526912d93d6adce261740aa868a54830fcf7d5d88782b0663fac5",
+     "md5": "66798375a4ce97e1671cdbe3575cac54",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -468,8 +468,8 @@
      ]
     },
     "print/going-to-a-tribunal/nsw-renting.pdf": {
-     "sha256": "e6e2f1cf208e0486b173f367e5e77b7e77bdcf504f13cbcdc94b5ea9b7b114c3",
-     "md5": "f923082f48447aba4dba431eb9670f18",
+     "sha256": "5217386bbf7a2998000d87eb7534a851d5fc816a9ac4e1665748f0bd01dfbc81",
+     "md5": "0656d4fa42b6eb90bbb1b26cf19a48de",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -478,8 +478,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-discrimination.pdf": {
-     "sha256": "ec716cb2d4e6d6f5d1c60f36093d4bd149b4490dfa03135a4a92cf547613d419",
-     "md5": "fe5cf72830fb4662441f5c0ddad569ec",
+     "sha256": "5e3adfb11520d46c06cd6df9029a91dd299c564eb58dc3e0f43013db33aa3676",
+     "md5": "11c746cfa2255f47f57dd1d7c266dca5",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -488,8 +488,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-general.pdf": {
-     "sha256": "b33fff752454f1c560933e0086aa0d6cb2058393cf4f311f223120e0814b0700",
-     "md5": "2c417309d25a03499fd9f639ef3943e1",
+     "sha256": "dd47b1c0665f2b1f37220a2e79033499b2194b4098c5e670941b0b6b1e01674e",
+     "md5": "4ff26cfb7746cbd49c50deb6780199d0",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -498,8 +498,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-government.pdf": {
-     "sha256": "ae0c789e6cb686adc9def5da2dd0613803b04aee6fd9322923b5d4c2c907b701",
-     "md5": "740ce0b215d413242d65660fd994daaa",
+     "sha256": "dd552506e0eee62ab4320eba786110c3cab66d87ebdb82a34fdc813c3aad0e61",
+     "md5": "a42cc57e6dcc492f3da4abf901bc1d32",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -508,8 +508,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-guardianship.pdf": {
-     "sha256": "999602d7d38e6a31b13cd666ef3d720465a6409baa3637a5e908d45e7a8a25db",
-     "md5": "77598c0ae0837d83d8676781f3e0f9d1",
+     "sha256": "2378db1b689dec77826c43447a01e7572061cf358a5a375adbeb61915238f12e",
+     "md5": "d7b02ad6f683d67210021f81e51ea488",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -518,8 +518,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-money.pdf": {
-     "sha256": "28727554a9119a1bcc165873833a9a002b097ec89a0a30135be61c03b1984f46",
-     "md5": "2b470a4e8eabb1d57570d28a9548a71e",
+     "sha256": "541c03b709633c9ed8f728a4f2bd9f2631fbcd3d5e9d84f091ca937203746521",
+     "md5": "de802981f84ac0a70b9e4cc1d7154174",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -528,8 +528,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-privacy.pdf": {
-     "sha256": "b4ef7528d8aa2bae31110d946a295c6239206c6917d0bf8448c5e594195ca2b8",
-     "md5": "fff0ebe8a124afe7d57cbede8c92ef44",
+     "sha256": "58c674218969a0d1ecefdb932b385b55b42d707c5e97c5490048f3d1f235f9f2",
+     "md5": "1cae6c0e6465285077d515a94ad020ec",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -538,8 +538,8 @@
      ]
     },
     "print/going-to-a-tribunal/nt-renting.pdf": {
-     "sha256": "7fd8e51a4ac65ecd59effb6b37a35e8e1b4a5fe12a011c807694aaf1c9520222",
-     "md5": "13d4e0c717aa1e590fa58d5dd48b71bd",
+     "sha256": "ebac96b81e79ba24d6e8202db41b8dd27f479929a4def411d8b3b70eae3a5215",
+     "md5": "e9b2446bdce6adf6ef4f6d80ab7c79fb",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -548,8 +548,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-discrimination.pdf": {
-     "sha256": "6a72ed19b4037a650bc7f68c9997c6dd86cc8cb6cd8b100dbc1573548d8f3eb1",
-     "md5": "bd3641e9f21aae0d1cb26c03ba2d95aa",
+     "sha256": "afaa904ffd944ca8724a5c37c855f75405e7b6754410b3917b717af518dddcde",
+     "md5": "628feb84870bb135e595d67147d7a6dd",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -558,8 +558,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-general.pdf": {
-     "sha256": "76186c42d58525323ef6eefcfea827921a2f4e955ba5b51a44e3b64d26827a6a",
-     "md5": "55dc1bf2568fccd9c095891205d24cfe",
+     "sha256": "7dd23fc105eae105d7eb27fc32806656a0714fa6e38dfd9132d924f7cbd9ee41",
+     "md5": "84c9bda6d600dd89aacd33d04c0241b9",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -568,8 +568,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-government.pdf": {
-     "sha256": "ad5890983ca8c3ea4c915591396a9352762d9f987ed51ed58143125829342066",
-     "md5": "972e4ce8588345b70fbca26a88be6f68",
+     "sha256": "da7aba6f74b4f8852f6c7a408666ca2679ee5504582f50ae1068147ebf04d8e1",
+     "md5": "c0aa31695fa1a3f6ef609d01d5f0746f",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -578,8 +578,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-guardianship.pdf": {
-     "sha256": "349e218a5c5532d2d81bb2e7fa92458cc4f3cea57b4107c33c095d1c802a718c",
-     "md5": "ffc4dcb194c04d5158bd417ab720ee60",
+     "sha256": "5ac875a0fa2983be6f638a3ec49f8b719af80f10adc99a7eea2575fcd36e3d12",
+     "md5": "43893269082a8647c3233023d12ba331",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -588,8 +588,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-money.pdf": {
-     "sha256": "4323c105cd59fe7780ddfc0399ebdc2e5a903d010920b55de2c882214de5e253",
-     "md5": "63ee49ac786175ef39cd39d4287dd399",
+     "sha256": "403ab9177b6fad39fa252531a5e43fde59237bd8fae4ba1a32feac6be45de44e",
+     "md5": "eccc1a91afea87f335a840ac12e6fafb",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -598,8 +598,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-privacy.pdf": {
-     "sha256": "1b247d28e52ba765c3ea724f2b0c5bd3242ec8d8bbeeb378fdcc47cad80dd2d2",
-     "md5": "3dfa0b53c05ed76a73b0377dff20c8b3",
+     "sha256": "a4d7adbae5f888297c31cf5f60877f711a2235f7f177580dd3e43950453ea5a4",
+     "md5": "130061a5b01ff4dea0a739cdb5fa8254",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -608,8 +608,8 @@
      ]
     },
     "print/going-to-a-tribunal/qld-renting.pdf": {
-     "sha256": "4a5aed62993dc74a1acb0afe06fe94d2f9e3aff51c7c953d75e357eca79254f2",
-     "md5": "cd654b4b359fe0ceb61aa8bb982e8d2c",
+     "sha256": "7130c3791fb70a68135e67182723bf5d9d5a64532308ce5e632afce7175a868a",
+     "md5": "48d84a7b81bd590bf759467d3a999248",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -618,8 +618,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-discrimination.pdf": {
-     "sha256": "57868c63c302e27a8436ebe9b294acce23e9a08bf1332b286342f41981f50cac",
-     "md5": "81c4ff75273c4bc04ce4e1046cc00949",
+     "sha256": "0fba39ba8d4f86fa7eb2b53fba5b90c2bccaaca6ffc58320e484ec7d25519199",
+     "md5": "8d240c608e366cdb6c24487ade2a2f8c",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -628,8 +628,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-general.pdf": {
-     "sha256": "f06ff11c435d818a5d802e2a94710a66ad1cf745e49d445316832225b6098015",
-     "md5": "f1700b1a62956639ba7710dcc36366b5",
+     "sha256": "f6a4b77bbd231aff126bb0a362ea5ec64ff5189d5ef8ab8180cb4d5f010a1500",
+     "md5": "970b089ef3f1ae311bd50cc772a01b55",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -638,8 +638,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-government.pdf": {
-     "sha256": "1949bce1b9110569f2f0187b928736dfa34aaebad35279c74c9979b0eda5347d",
-     "md5": "cf06c5bc60b1921b34e13dd8fd6e4f5b",
+     "sha256": "aa4f39d0d6dd3305bd1a0b3f45ff1fdb05f0747f1d39467d1c8f9a9323b7456d",
+     "md5": "956308e7aa1399929426bd11bafafb09",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -648,8 +648,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-guardianship.pdf": {
-     "sha256": "5a0dd34f56c53d9b39b51081398e7b726631c173bd8b1fa58646e5fa1efe06de",
-     "md5": "6fa1fe4aae6ade53905acb7e80a82b55",
+     "sha256": "a7a7f7ae97d64a46f649d75829f4f0a8429f21ab84b74f08fdaf21f4fad1e738",
+     "md5": "410a3dcc8aee30b1912f71119a34fb4a",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -658,8 +658,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-money.pdf": {
-     "sha256": "b3b4ad5ee2eeca1906dd19a2d47dc645ba0a3dfcc49f57f18b5a20df4aacdfcf",
-     "md5": "b081c46d552e6104235ee527238e4a63",
+     "sha256": "1a989b2b62391a5255c8fcfe56b952fe6b8dd4b160dc912b58d7a1e2ea2fc24d",
+     "md5": "02181375dac7fe1ca5403cc02a636188",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -668,8 +668,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-privacy.pdf": {
-     "sha256": "79f4253c432a648fcc69063a9c9cc84b89f1377f8139dcda5fe342cee7e45555",
-     "md5": "dc05a2df0a0540d5d76309251099959a",
+     "sha256": "6920266a7b27e3e9a2c72a750eded9399d81d87601b9237c20c705cf90d128d9",
+     "md5": "2f5a90967c23163f75af36ce669fde35",
      "pages": 1,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -678,8 +678,8 @@
      ]
     },
     "print/going-to-a-tribunal/sa-renting.pdf": {
-     "sha256": "f081ec3b780aa1936f69e14df264c397ec117db57152a63df3b53b0f9999223b",
-     "md5": "df03016516519fa5300f9394eff14e30",
+     "sha256": "9c11038f09cd73451fb80f61264e310ca3b78d20d8529d653c1a042b0b77d974",
+     "md5": "ecebfe0ab515857ab513ea4f1c93ea1f",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -688,8 +688,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-discrimination.pdf": {
-     "sha256": "7513f58c739a616543ce658215f2e80ae9e74bb631b083e37b783278b979dce8",
-     "md5": "fd64733bedbcf7f35f77e12a95934492",
+     "sha256": "f856916c4413a7ac865be00e6f48ce9fef05958a172d5b77b44281e733d30ac0",
+     "md5": "79a4fd0d4ba2f2cc478597cd69e6a274",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -698,8 +698,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-general.pdf": {
-     "sha256": "f7c2bcf9beaa46047934f70b5ddadc98684c7d8aa3abfa1d5e0feedfdabeceaa",
-     "md5": "588898bb21112c58bccb5ad5b34ccfe6",
+     "sha256": "30f3b8f9db71a2a505821e70f61aa8145af452a080bffc89890be61c4eecae65",
+     "md5": "34eebfb07226c04b0251e608e45de9d0",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -708,8 +708,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-government.pdf": {
-     "sha256": "48725047c39e07fa33fff7399427be24038332a2ab2da258dd67415bd392526e",
-     "md5": "b6b61daaeb1879c2329719888fc59578",
+     "sha256": "21fbd48a4840a817887a13b29cb6a8ac5c49f11717cf250ca2ef71e89c4bfa6b",
+     "md5": "022374b4c66edddf3448966138d8710a",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -718,8 +718,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-guardianship.pdf": {
-     "sha256": "f7397f451c236d61e1745a34022304bff5fabc1b28b8024fa43179846afe170b",
-     "md5": "f46fa82a9eedce88eed5cfcb460e3c36",
+     "sha256": "1d4d15e4b5b4b04876a39d2171ccb3c8ad1251a8c72afea71fa8946567299374",
+     "md5": "84368011f25aad372d64fd55f93b9a03",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -728,8 +728,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-money.pdf": {
-     "sha256": "582da77c0882ec2c9e99e07b41f98075637aaa580cc836acbc7a0f142c3bd062",
-     "md5": "37e7ba1e98f7c44a217bb3d5edd30c09",
+     "sha256": "8006d08cf6702ad29940ce3d701c8ceb1559cc17f9bfe2cf6c6d09c03b8776df",
+     "md5": "b2143ab96d9ec75317859fd33449cde4",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -738,8 +738,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-privacy.pdf": {
-     "sha256": "02090f2b81d647f88bd612dbcd8f197ce8ab87ea2dcb37ce92fc2be3bba00d8b",
-     "md5": "8dffc232f9478475407300a6a32ae91f",
+     "sha256": "b4a8b5bc29e2d9f2a84944aa92402cf1222d038b5f3caec467eb64cb5f61b01c",
+     "md5": "7a3c776cde59485e8d3bb06e7791e7ba",
      "pages": 1,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -748,8 +748,8 @@
      ]
     },
     "print/going-to-a-tribunal/tas-renting.pdf": {
-     "sha256": "bd56dc056b808f05a8c52de58fd8f5e51b8ead9334f031f48b9b7c7f577ba593",
-     "md5": "9168608ea42c78288ce6034933a50a11",
+     "sha256": "cdff34e6b7cc86d317cd29414ec3624c494cc8b278963e66ee654d0c1eecf76e",
+     "md5": "b2c8d0c6fce5ad4167dda20ec455c565",
      "pages": 1,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -758,8 +758,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-discrimination.pdf": {
-     "sha256": "08ccc9bd27b7c7f1863db9bd24fb1aca55b852d070d6e3b4d41c022d940e24d1",
-     "md5": "265844a074f03efe37a18cecf75f1e53",
+     "sha256": "a7a8037f9bf2d71ff7fcdc6d3d382bd86fe440d9e940ea119612e52e8dfce176",
+     "md5": "2c9324bcdc287f0bcc1c2458373372eb",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -768,8 +768,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-general.pdf": {
-     "sha256": "ea2edc408c5751ff3001caf6f91a4a8dc2a68ad29a338c7278c7cd4b196ff517",
-     "md5": "febf06ec4715df8182e648b65b4a61e0",
+     "sha256": "6936b13f5d7b652ae864af612c0a17c3908f4c8d2a0cc9874a7db24afea31890",
+     "md5": "a6c30de476d163de34a60ef095c3ee33",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -778,8 +778,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-government.pdf": {
-     "sha256": "7df0e8e84a7e466bf34112b4a10bf1d26064187006c8e5f5e89407b87a99078e",
-     "md5": "fb10c3e4f56676d67fb5ed29a59f861f",
+     "sha256": "abaf6724ae6552c38bfecbc5fc246fa8e36f53f0a38ad1ef484cb534472bf665",
+     "md5": "4bb23be1b810109823be47d2e5091a0f",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -788,8 +788,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-guardianship.pdf": {
-     "sha256": "c522f71f301ce850818d4ed98dd228729f87f0e4577fb4471b0067085f4721e1",
-     "md5": "e490e5ca7e32e6cac473a2f641ab1b13",
+     "sha256": "39fd9f9338261ad28c9d69a778818b276f408295c8bdaa0b6c465ed548cb871a",
+     "md5": "a3b21b87c21f25a6d97b5bbcb6914122",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -798,8 +798,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-money.pdf": {
-     "sha256": "e284b0f55da528c4cfc7d6f430afbdf828151ec9212c360e14813c0b62dfcfa9",
-     "md5": "5b63b75c4420492a4f0865ffefcb0138",
+     "sha256": "5c2a4c60ef23efb8851d1a626124fe04d8babd12eb4950503b67a01b7955a752",
+     "md5": "2361ad0cb5e8584e464aa2d16709bc7c",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -808,8 +808,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-privacy.pdf": {
-     "sha256": "d158cc5249a7628a9a5224e71792bf146844594ee468f8944af2e3a13fdc5c02",
-     "md5": "a8da83e5f47805161f964b900643c228",
+     "sha256": "24cf993bb5e359903c48127466fa0e41ec9b7ef9ed49ccc75dc06912d59e24d8",
+     "md5": "f3d3b27910c227bf4547905de5dc96c5",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -818,8 +818,8 @@
      ]
     },
     "print/going-to-a-tribunal/vic-renting.pdf": {
-     "sha256": "e8f424ccc6a9bc8d207a28416f4577b6bb99adecf6e0458ed4f326aa240d0c5d",
-     "md5": "2d675b2d9f30b97c414883bcb4f68699",
+     "sha256": "00f188b71e620a9e2e0ddffc4536cd5a59a8583b8c7e3539192ea60767bca6fc",
+     "md5": "961db9b855aa44e4fd627c39a3380429",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -828,8 +828,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-discrimination.pdf": {
-     "sha256": "9fa7904d47850ef1c28af3890729b1d37f59ca589a977cb6f446745bc39ef68f",
-     "md5": "41372b94db22245624d6f9a7a39aaf0e",
+     "sha256": "37ef9502c6cd178cb89c07df7c4a5886cefa2c89aa0c3879c083103c71b45b65",
+     "md5": "37de9628b2277476f87c2e0e868cc085",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -838,8 +838,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-general.pdf": {
-     "sha256": "a153eb585309c1095c8d645c17126b19a45fc8e8e19b33237083ff092399bf99",
-     "md5": "6e200c3ced02fe8da9bf4cad57cf5771",
+     "sha256": "cddc75964752c96bc7d8face3870a3a8ec02fcb4906edf4beca049ae37b3e785",
+     "md5": "9a0930b135a8c256cb7d0daf0a0b7f50",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -848,8 +848,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-government.pdf": {
-     "sha256": "0c798e35391012f70cd66d748e1fcd780abdbc6bae6ebea60695541ea7fff3bf",
-     "md5": "1e30659b2655a5771be3847fdc4497bf",
+     "sha256": "0c61404c96cbd989d63ce24f38945d6f27b155503b06dad849b0e2af0011d182",
+     "md5": "78714fe795c9241cf739df1687a701dc",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -858,8 +858,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-guardianship.pdf": {
-     "sha256": "2c9e35341a31a2ad14c8e2e98c293960718ab7579910ce3d195372a6302df465",
-     "md5": "3450a99adcdf297ded331b00ddc7fb3b",
+     "sha256": "c90a44a37316b5421108f5b93022ee2e1d76506ec67561f31113461bcf28a97f",
+     "md5": "c35ad5f3a34c1fb2d55275bf8620945e",
      "pages": 2,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -868,8 +868,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-money.pdf": {
-     "sha256": "d6b80749d2416507c297ddc505a992b835a8876d41b1eb45c578ed1039fd98e5",
-     "md5": "08a3a50b2b1dbb179982f3d2c8358d96",
+     "sha256": "6a43155a48bb8bff7c3783096fb13894e0452e9d443efc045d8da6dfdc98eb86",
+     "md5": "a75c235c1f9da976604f10888f560a78",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -878,8 +878,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-privacy.pdf": {
-     "sha256": "8d3ff979177825897a9bbffc7ccb5afc123e5eef6ff8747aac996aff75a0c159",
-     "md5": "79decbcd7a3a60cdc96fd4e697159f2e",
+     "sha256": "655510a97cef543d6bfe7e39fcc286e979e7b7bd88821314ab902a7ae39876d9",
+     "md5": "eeb2a51a0ec065112c33de9383669e98",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -888,8 +888,8 @@
      ]
     },
     "print/going-to-a-tribunal/wa-renting.pdf": {
-     "sha256": "99bf41c55300d800f04d68afad7dbf5a8ea46239c278ccdff55ca148e0681e8a",
-     "md5": "349b0524ea8a5dc71572ecd09c557276",
+     "sha256": "80e2410f68fbf93f863eee68a4a332cda3dd3dc68f8d4431feac8dd35effa5e1",
+     "md5": "9d42e200f30df0a7b092f016c2816b2f",
      "pages": 3,
      "by": "Skia/PDF m159",
      "dated": "2026-12-31",
@@ -902,24 +902,24 @@
   "data-breach": {
    "name": "After a Data Breach",
    "version": "0.1.2",
-   "state": "ahead",
+   "state": "deposited",
    "zenodo": {
-    "version": "0.1.1",
-    "record": "25777324",
-    "published": "2026-12-30",
+    "version": "0.1.2",
+    "record": "25834037",
+    "published": "2026-12-31",
     "files": {
-     "README.txt": "9697274977916af7b08a059f57c738a8",
-     "LightKey_After_a_Data_Breach_Alpha_0.1.1.pdf": "0cc59684002a698f8c341614938245a3"
+     "README.txt": "46c73e364d4f7fed88edd69726b20e5d",
+     "LightKey_After_a_Data_Breach_Alpha_0.1.2.pdf": "1012563ae74b1d8e74de596e56f5e1bd"
     }
    },
    "words": "3a74189f8606c6454037397b78b7ed1aeb05f6a4862314d2f18e5900c82c03e4",
    "files": {
     "print/after-a-data-breach/all.pdf": {
-     "sha256": "06527021bab326337374d49e76354f17d3136e95c76b100f0dd9b8453799a663",
-     "md5": "38e192f0b0be4f6390a02fe28ee94e0c",
+     "sha256": "c33f017dbb083aec95fcf4b0e517357bc137ed9e94ebf7425879109740d95031",
+     "md5": "1012563ae74b1d8e74de596e56f5e1bd",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-30",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
@@ -1044,101 +1044,101 @@
   "money-owed": {
    "name": "Someone Owes You Money or Broke an Agreement",
    "version": "0.1.2",
-   "state": "ahead",
+   "state": "deposited",
    "zenodo": {
-    "version": "0.1.1",
-    "record": "25597455",
-    "published": "2026-12-24",
+    "version": "0.1.2",
+    "record": "25834080",
+    "published": "2026-12-31",
     "files": {
-     "sa.pdf": "d8569c1861aaf16a0900d8551427308d",
-     "qld.pdf": "21db3be1aea05c4968bc0b4df41c1cc4",
-     "wa.pdf": "49e9442fd576a7899a5390e4b2ee4a28",
-     "README.txt": "a329ce898dfa2e42c53599477ba110f1",
-     "nsw.pdf": "0a762040bc7f6bff55c0487a697ad0e0",
-     "nt.pdf": "b68ea2b64576b4566378a33c67d80b94",
-     "act.pdf": "114333f23926ae9c9e17158a5214cc94",
-     "vic.pdf": "38cdff4528ea096b76337378bb45a20d",
-     "tas.pdf": "fe47ebbaad3d15b6a775fa7b0cf6f864"
+     "sa.pdf": "33c6edd951679532d0ba19bed612f16e",
+     "README.txt": "834014b0dbed0e4c127505207c2e3845",
+     "nsw.pdf": "3457a2864ae798c68493979b3ab04851",
+     "vic.pdf": "88900143eb672c3947320b0a065becf7",
+     "tas.pdf": "0d4a3795d95889e16af5bf5f826acde4",
+     "nt.pdf": "9524b61c516de5a6186c88efdae35358",
+     "qld.pdf": "0025a5c7ec78d0d5d15254d1aa9de0b5",
+     "act.pdf": "4ae22aea22da35fb14d18dbd2fc9ee14",
+     "wa.pdf": "8f42b2b25db168454bc4083ffa495634"
     }
    },
    "words": "81ccbcb9ed889ef7713615dba2149a4311edcddbc214a7be0ef8582d58e1aaff",
    "files": {
     "print/someone-owes-you-money/act.pdf": {
-     "sha256": "4f2bfe0c4bddcdd92e57bc59ab42e683df16e12537fcddc3f96031c4ad04eead",
-     "md5": "fe5584c48387f3f0d4a694b68dc32d8f",
+     "sha256": "a5186deb6f6b5d57b3912d550d7e3d24ccef5ad7f6ce45e2a551b184eb768220",
+     "md5": "4ae22aea22da35fb14d18dbd2fc9ee14",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/nsw.pdf": {
-     "sha256": "915d2babf5526ea7032423ac550f99ed06fa7106827efe6255bb07fc20121182",
-     "md5": "71d8ec4ba52ca29791e4ea15a054e10e",
+     "sha256": "4120ddab0f1dc22e93f6d481e46a84ed02b56ad010defc23660090dd22ac3b0c",
+     "md5": "3457a2864ae798c68493979b3ab04851",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-30",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/nt.pdf": {
-     "sha256": "47192c69a5bdbcab163c865c43e632fd298cee06252f8fe7c87318a1fba22468",
-     "md5": "cea70ad4d57ce0b9f7f2ec57e71abc8f",
+     "sha256": "9095835a4087eec32a1505e28562983a5eb345794e133592e8162613d1b614f4",
+     "md5": "9524b61c516de5a6186c88efdae35358",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/qld.pdf": {
-     "sha256": "daba75eee038c72b0a8431dc97fd3d7ac8bd10f03763a9cc5051fe598b6c0205",
-     "md5": "bccc815ce1fa4beda4b8b0bb89b8f838",
+     "sha256": "c87528d8647f2cc37f57a710a409a4c129a0b9478393e0e8c66e1675abe09e65",
+     "md5": "0025a5c7ec78d0d5d15254d1aa9de0b5",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/sa.pdf": {
-     "sha256": "a4b9dbe748d258e87c3a4132f92ccb47490f4ce28c2eac01ef22f5a7fd4a3d73",
-     "md5": "84314f58030a32bb55e22853d57ace7c",
+     "sha256": "3a1f58fbfc7d443ff36471760168a48f72e20ca2380fe4f238b80da4f5416157",
+     "md5": "33c6edd951679532d0ba19bed612f16e",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/tas.pdf": {
-     "sha256": "d8cb46c532aaa492ea7a1864b28c90ce5a11c231c3125cb2f5938b051ac0c85b",
-     "md5": "ae28828d2b0a7d4fe41b57052a36f203",
+     "sha256": "0dcff733919344605505d955e064da7c9c1b2ae48da5fbca576a3c44e284d7a9",
+     "md5": "0d4a3795d95889e16af5bf5f826acde4",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/vic.pdf": {
-     "sha256": "e998b77b2c27e2b711373b93908d40a543351b3691c91ba4b1ad5f6e099815a9",
-     "md5": "75a2c51e5658ab187f9f78676042204c",
+     "sha256": "a5950022b393a1cd611f923ee5c8acfa85b0f7fb9c693920e822b552beb3f52c",
+     "md5": "88900143eb672c3947320b0a065becf7",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
     },
     "print/someone-owes-you-money/wa.pdf": {
-     "sha256": "be2f2f38c33420001495ea198eb2bbc8576c05324034d5a32dbb8ccc782173cc",
-     "md5": "fb99389ab51493c52cd4dddb8eef0690",
+     "sha256": "558dfa939ec8deb5400c87b16a691c56ea0076326ec9c5387a2ca5ae74bdd013",
+     "md5": "8f42b2b25db168454bc4083ffa495634",
      "pages": 3,
-     "by": "Skia/PDF m159",
-     "dated": "2026-12-31",
+     "by": "Skia/PDF m158",
+     "dated": "2026-12-29",
      "machine_fonts": [
       "DejaVuSansMono"
      ]
