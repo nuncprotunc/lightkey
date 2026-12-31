@@ -153,6 +153,10 @@ TESTS=[
  # What GPT's second review of 28 December 2026 slipped past the check, and more of the same kind.
  ("A 19-day limit added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 19 days.'), "the register names 19 days"),
  ("A limit in hours added to a note", add_note('nt-ntcat-review-28','You must also tell the other side within 48 hours.'), "the register names 48 hours"),
+ # 1 January 2027: a period may be in hours ('48 hours' to pay through QCase). It must still be a number with a unit.
+ ("A period in hours with no number", setf('qld-qcase-pay-48-hours','period','a few hours'), "must hold a number with its unit"),
+ ("A period that is not a period", setf('vic-vcat-fee-30-days','period','soon'), "must hold a number with its unit"),
+ ("A period in hours left as words", setf('qld-qcase-pay-48-hours','period','forty-eight hours'), "must hold a number with its unit"),
  ("A limit written in words", add_note('wa-bond-appeal-7','The other side has three days to reply.'), "the register names 3 days"),
  ("A closing time the page does not give", add_note('qld-qcat-reasons-14','The request must arrive by 5:00 pm.'), "the register names 5 pm"),
  ("A second 28 days with a different start, hidden behind the first", add_note('nt-ntcat-review-28','A second paper is due 28 days after permission is given.'), "changed after they were last compared"),

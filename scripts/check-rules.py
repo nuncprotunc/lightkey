@@ -655,7 +655,8 @@ def check(reg, today=None, status=None, conf=None):
                 if m.group(0) not in rules: bad.append(f"{rid}: 'left_out' points to {m.group(0)}, which is not in the register")
         period=norm(r.get('period') or '')
         numbers=[norm(m.group(0)) for m in MENTION.finditer(period)]
-        if period!='none' and not numbers:
+        # A period in hours is a period too ('48 hours' to pay through QCase, added 1 January 2027). It must be in figures, as days are.
+        if period!='none' and not numbers and not re.search(r"\b\d+\s+hours?\b", period):
             bad.append(f"{rid}: period '{r.get('period')}' must hold a number with its unit, an amount, or be 'none'")
         if not r.get('used'): offpage.append(rid)
         for u in r.get('used',[]):

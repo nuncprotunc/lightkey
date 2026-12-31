@@ -315,9 +315,9 @@
   "qld-qcat-rules-2009": {
    "title": "Queensland Civil and Administrative Tribunal Rules 2009 (Qld)",
    "url": null,
-   "version_read": null,
-   "read_on": "2026-12-27",
-   "how": "Rules 19(2)(a) and 45(2)(a)(i) read on the official site. The version was not recorded. On 27 December 2026, rules 19, 45 and 92 read in the version of 1 February 2024 kept in the Open Australian Legal Corpus.",
+   "version_read": "Reprint current from 1 February 2024",
+   "read_on": "2027-01-01",
+   "how": "Rules 19(2)(a) and 45(2)(a)(i) read on the official site. The version was not recorded. On 27 December 2026, rules 19, 45 and 92 read in the version of 1 February 2024 kept in the Open Australian Legal Corpus. On 1 January 2027, rules 3, 7, 17, 18, 24, 27A to 32 read in the register's whole view of the in-force reprint (current from 1 February 2024), fetched by program, which the register's rules for programs allow. Filed in the legislation library.",
    "kind": "rules"
   },
   "qld-ucpr-1999": {
@@ -731,9 +731,9 @@
   "vic-vcat-rules-2018": {
    "title": "Victorian Civil and Administrative Tribunal Rules 2018 (Vic)",
    "url": null,
-   "version_read": "Authorised Version No. 019, in force 1 February 2026",
-   "read_on": "2026-12-30",
-   "how": "Rules 4.24, 4.24A, 4.25, 4.26 to 4.29A, 4.31, 4.32(1) to (6) and 4.34 read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026.",
+   "version_read": "Authorised Version No. 020, in force 1 January 2027",
+   "read_on": "2027-01-01",
+   "how": "Rules 4.24, 4.24A, 4.25, 4.26 to 4.29A, 4.31, 4.32(1) to (6) and 4.34 read page by page in the authorised PDF on the Victorian register, in a browser, on 30 December 2026. On 1 January 2027 Version 020 came into force (S.R. No. 186/2026). Its Word file was compared rule by rule with Version 019 in a browser: only rule 1.07 (the default scale of costs) and the Endnotes differ. Every rule read on 30 December 2026 is unchanged. Rules 3.01 and 4.07 to 4.07A were also read, in the library copy.",
    "kind": "Rules"
   },
   "vic-mc-gcpr-2020": {
@@ -743,6 +743,14 @@
    "read_on": "2026-12-30",
    "how": "Rules 3.02, 8.01 and 8.02 and Form 5A read on 30 December 2026 in AustLII's copy (a stored copy and search extracts). The register's version table was read and shows Version 012 in force from 19 October 2026. The authorised PDF was not read: its host does not allow programs.",
    "kind": "Rules"
+  },
+  "qld-qcase-faq": {
+   "title": "QCAT: Frequently asked questions about QCase",
+   "url": "https://www.qcat.qld.gov.au/qcase/faq",
+   "version_read": "Page dated 30 May 2025",
+   "read_on": "2027-01-01",
+   "how": "Read on 1 January 2027 through the web fetch tool, which returned a stored copy of the page with short quotations. The site refuses programs. Not yet read in a browser: confirm against the live page before release.",
+   "kind": "tribunal web page"
   }
  },
  "rules": {
@@ -12991,6 +12999,305 @@
    "compared": {
     "on": "2026-12-31",
     "mark": "3934864a0761"
+   }
+  },
+  "vic-vcat-fee-30-days": {
+   "place": "vic",
+   "kind": "time limit",
+   "what": "Paying the application fee after applying to VCAT",
+   "who": "you",
+   "force": "must",
+   "period": "30 days",
+   "starts": "After the day on which the application is lodged (VCAT Act s 68(4)).",
+   "moves": "No power to lengthen it was read. It does not run against you while a request to reduce, waive or postpone the fee is undecided (s 68(4)(c)), or once the fee is waived, or reduced and paid (s 68(4)(a), (b)). A postponed fee has its own date for payment (s 68(5)).",
+   "if_late": "VCAT may make an order striking out the proceeding (s 68(4)). It need not. Until the fee is paid, waived, or reduced and paid, VCAT takes no further action on the application (s 68(3)), unless payment has been postponed (s 68(3A)).",
+   "review": null,
+   "law": "vic-vcat-act-1998",
+   "section": "68(1), (3), (3A), (4), (5); 132",
+   "basis": "act",
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "If the fee is not paid within 30 days after you apply, VCAT can strike out your case",
+      "This does not apply while you wait for an answer on fee relief",
+      "If VCAT lets you pay later, pay by the date it gives you"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [
+      "Victoria: if the fee is not paid within 30 days after you apply, VCAT can strike out your case"
+     ]
+    }
+   ],
+   "open": {
+    "review": "Whether a proceeding struck out under s 68(4) or (5) can be brought back, and how. Not read."
+   },
+   "runs_from": "request",
+   "note": "Read on 1 January 2027 in the library copy of the Act, authorised Version 145: ss 67, 68, 71 and 132. Found in the lodgement audit: the guide gave fee relief but not what an unpaid fee does. An application lodged in time stays lodged; the risk is a later strike-out. GPT pointed to s 68(3A) and (5) on postponed fees. Separately, the rule that a document lodged after 4.00 pm counts the next day 'does not apply to an application to commence a proceeding' (VCAT Rules r 4.32(5), (6)), so the guide gives no time of day for applying in Victoria.",
+   "step_type": "other",
+   "left_out": {
+    "4 pm": "A time of day that does not apply to an application that starts a case (VCAT Rules r 4.32(6)), so the page gives none for applying."
+   },
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "8613695817b3"
+   }
+  },
+  "qld-qcase-pay-48-hours": {
+   "place": "qld",
+   "kind": "time limit",
+   "what": "Paying the fee after lodging an application through QCase",
+   "who": "you",
+   "force": "must",
+   "period": "48 hours",
+   "starts": "After lodging in QCase. Weekends, public holidays and registry closure periods are not counted. If a fee waiver is refused, the 48 hours run from being told of the refusal (QCAT's QCase FAQ).",
+   "moves": null,
+   "if_late": "QCase rejects the lodgement (QCAT's QCase FAQ). The Act itself says only that the tribunal must not take any action on an application until the fee is paid (QCAT Act s 38(2)), and that this does not stop it directing that an application be accepted or rejected (s 38(3)).",
+   "review": null,
+   "law": "qld-qcase-faq",
+   "section": "n/a: the tribunal's own page. See QCAT Act s 38 and QCAT Rules rr 31, 32",
+   "basis": "regulator",
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "Pay within 48 hours of lodging, or QCase rejects it",
+      "Weekends, public holidays and days the registry is closed are not counted",
+      "If QCAT refuses a fee waiver, you have 48 hours from when it tells you",
+      "With QCase, a form lodged after 4.30 pm, or on a day the registry is closed, counts as filed the next business day"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [
+      "With QCase, a form lodged after 4.30 pm counts the next business day, and the fee must be paid within 48 hours"
+     ]
+    }
+   ],
+   "open": {
+    "moves": "Whether QCAT can allow longer. Nothing in the QCAT Act or the QCAT Rules sets the 48 hours: it is QCase's own rule. Section 61 lets the tribunal waive a procedural requirement under the Act or the rules.",
+    "review": "Whether a lodgement rejected for late payment keeps its first date when lodged again. Not stated on the page. Under rule 31 a document that was never recorded and stamped was never filed."
+   },
+   "runs_from": "request",
+   "note": "Raised by GPT on 31 December 2026 and passed on by Jay. Rests on QCAT's own page, read only through the web fetch tool's stored copy (page dated 30 May 2025): confirm in a browser before release. The same page says QCase can only be used for minor civil disputes: residential tenancy, consumer and trader, minor debt and fence disputes. QCAT's lodging page (dated 10 August 2026, read the same way) tells people with those cases to use QCase.",
+   "step_type": "other",
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "f8544a57d600"
+   }
+  },
+  "qld-qcat-filed-when-stamped": {
+   "place": "qld",
+   "kind": "remark",
+   "what": "When a form sent to QCAT counts as filed, and which cases use QCase",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "A form is filed when the registry records and stamps it, not when you send it",
+      "Do not wait for your last day",
+      "Renting, consumer, minor debt and fence cases use QCase, QCAT’s online service",
+      "For other cases, lodge your form at the QCAT registry, by post, or at a Magistrates Court outside Brisbane"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own: a condition on meeting any time limit to apply to QCAT. Authority: Queensland Civil and Administrative Tribunal Act 2009 (Qld) s 33(3), an application for review 'must be made, by filing it in the registry' within the period; Queensland Civil and Administrative Tribunal Rules 2009 (Qld) r 31(1), 'A document is filed when the principal registrar records the document and stamps the tribunal's seal on it'; r 24, filing in person, by post, or electronically as a practice direction prescribes; r 32, the principal registrar may refuse to file a document that does not comply. Read on 1 January 2027 in the register's in-force reprint (current from 1 February 2024). A proceeding starts when the principal registrar accepts the application (Act s 36); a rejected application can be referred to the tribunal if the applicant asks in time (s 35(4); r 17), and the tribunal can extend the time to start (s 61). Found in the lodgement audit and by GPT.",
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "ec0dfe848342"
+   }
+  },
+  "sa-sacat-starts-with-fee": {
+   "place": "sa",
+   "kind": "remark",
+   "what": "When an application to SACAT is commenced, and what an unpaid fee does",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "Your case starts when SACAT has your application and your fee",
+      "If you ask for a waiver, it starts when SACAT grants it",
+      "An application that arrives after 5 pm, or on a weekend or public holiday, counts as received the next business day",
+      "Do all of this well before your time limit ends"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own: a condition on meeting any time limit to apply to SACAT. Authority: South Australian Civil and Administrative Tribunal Rules 2014 (SA) r 6, an application 'is commenced on whichever is the later of' the date and time it is received and, if a fee is required, 'the date and time that the fee is received, or the fee is waived or postponed'; if a postponed fee is not received by its date, 'the application is taken not to have been made or lodged'; an application received electronically outside the Tribunal's opening hours is taken to be received on the next business day; r 5A, opening hours are 9:00am to 5:00pm except Saturdays, Sundays and public holidays. South Australian Civil and Administrative Tribunal Regulations 2015 (SA) reg 14(5) stays proceedings until the fee is paid, waived or postponed, unless a Presidential member otherwise determines; reg 14(6), (7) let the Registrar or the Tribunal waive, remit, refund or postpone a fee. Read on 1 January 2027 in SACAT's own consolidation of the Rules, current to 8 November 2018, the copy SACAT's publications page links; later amendments in the Gazette were not searched for, so confirm rule 6 before release. The first pass of the audit, on the Regulations alone, wrongly took an unpaid fee only to pause a case.",
+   "left_out": {
+    "9 am": "The opening time. The line gives only the 5 pm cut-off, which is the one that can cost a reader a day."
+   },
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "545c1003d2e4"
+   }
+  },
+  "act-acat-lodged-and-fee": {
+   "place": "act",
+   "kind": "remark",
+   "what": "When a form sent to ACAT counts as lodged, and what an unpaid fee does",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "A form lodged after 4.30 pm, or on a day the registry is closed, counts as lodged the next day it is open",
+      "If a fee applies, pay it or ask for a waiver when you lodge",
+      "ACAT can reject a form that has neither",
+      "A rejected form counts as never lodged"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own: a condition on meeting any time limit to apply to ACAT. Authority: ACT Civil and Administrative Tribunal Procedures Rules 2024 (ACT) r 14, the date of lodgment for a document lodged on a day the registry is not open, or after 4:30 pm on a day it is open, is 'the next day the registry is open'; r 16(1)(e), the registrar may reject a document where a fee is payable, has not been paid, and a fee request 'has not been made to the tribunal or has been refused'; r 16(2), 'A document that is rejected is taken not to have been lodged'; r 12(2), the registrar may accept a document lodged another way in the interests of justice. ACAT Practice Note 3 of 2024 (13 November 2024) sets limits on lodging by email. Read on 1 January 2027 only through the web fetch tool, which returned stored copies with short quotations: the ACT register refuses programs and refuses the author's browser from overseas. Confirm against the register before release. Raised by GPT.",
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "2bdec270e57e"
+   }
+  },
+  "nsw-ncat-fee-in-full": {
+   "place": "nsw",
+   "kind": "remark",
+   "what": "What an unpaid fee does to an application to NCAT",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "Pay the fee when you apply",
+      "NCAT can reject an application if the fee is not paid in full, and can then dismiss the case",
+      "You can apply again, but your time limit may have ended by then"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own: a condition on meeting any time limit to apply to NCAT. Authority: Civil and Administrative Tribunal Rules 2014 (NSW) r 22(1)(b), the Tribunal or a registrar may reject a document if 'the applicable fee (if any) for the lodgment of the document has not been fully paid'; r 22(2), the Tribunal 'may dismiss any application or appeal that has been commenced by means of a document that is rejected'; r 22(3), that does not prevent the applicant starting again; rr 23(1)(d), 24(1)(d), an application must be accompanied by the applicable fee; r 10(3), a document lodged online is lodged 'as soon as it is received and accepted by a registrar'. Read on 1 January 2027 only through the web fetch tool, which returned a stored copy of the register's current page with short quotations: the register refuses programs. The newest version seen in its table was that of 27 May 2022. Confirm the current consolidation before release. Raised by GPT.",
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "fc1ef2c9081d"
+   }
+  },
+  "wa-sat-accepted-with-fee": {
+   "place": "wa",
+   "kind": "remark",
+   "what": "When a case at SAT starts, and who pays no fee",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "Your case starts when SAT accepts your application",
+      "SAT accepts it once it is filed and the fee is paid",
+      "Pay when you apply",
+      "If you are under 18, you do not pay a fee"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own: a condition on meeting any time limit to apply to SAT. Authority: State Administrative Tribunal Act 2004 (WA) s 42(3), 'A proceeding before the Tribunal commences when the application is accepted by the executive officer'; State Administrative Tribunal Rules 2004 (WA) r 7(1), an application is taken to have been accepted when it is filed and 'the executive officer is satisfied that the prescribed fee has been paid'; r 6A, a document filed through the electronic system is filed at the day and time the system records, and one filed another way after 4.30 pm counts on the next day the office is open; State Administrative Tribunal Regulations 2004 (WA) reg 8(3), a proceeding is stayed until the commencement fee is paid; reg 8(5)(b), no fee for a person who 'has not reached 18 years of age on the day the fee would otherwise be payable' (inserted by SL 2026/97, in operation 1 July 2026); regs 9A to 9C, a reduced fee, not a waiver. Read on 1 January 2027 in the register's PDFs: the Act as at 6 March 2026, the Rules as at 2 October 2026, the Regulations as at 9 December 2026 (version 07-b0-00). Open: whether a review application that 'must be made' within its period (r 9) is made on filing or on acceptance. No decision was read. SAT can extend the time to commence (Act s 92; Rules r 10). GPT pointed to reg 8.",
+   "left_out": {
+    "18 years": "An age, not a time limit. The page says 'under 18'.",
+    "4:30 pm": "Applies only to a form filed outside the online portal, which the page tells readers to use. The portal records its own day and time."
+   },
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "54dbeec731ba"
+   }
+  },
+  "nt-ntcat-fee-with-form": {
+   "place": "nt",
+   "kind": "remark",
+   "what": "What must come with an application to NTCAT",
+   "who": null,
+   "force": "indicative",
+   "period": "none",
+   "starts": null,
+   "moves": null,
+   "if_late": null,
+   "review": null,
+   "law": null,
+   "section": null,
+   "basis": null,
+   "checked": "2027-01-01",
+   "used": [
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "step": 2,
+     "says": [
+      "The fee must come with your Form 1",
+      "NTCAT can reject an application that does not follow the rules",
+      "Send proof from the last month, such as a Centrelink, income or bank statement"
+     ]
+    }
+   ],
+   "note": "Not a time limit of its own. Authority: Northern Territory Civil and Administrative Tribunal Act 2014 (NT) s 94(1), an application must be filed with the Registrar, made in accordance with the Act and rules, and 'accompanied by the fee prescribed by regulation'; s 94(2), a proceeding commences when the application is accepted under s 95; s 95, the Registrar may reject an application that does not comply, and the President can review that; s 94(3), a review application 'must be filed' within its period, so the time limit runs to filing; s 94(6), the Tribunal may extend that time. NTCAT Information Sheet IS10.1 (fee waiver application): Form 8 with 'recent evidence (within the last month)', such as a Centrelink, income or bank statement or a letter from a service provider; the Registrar decides within three business days; if the waiver is refused the fee must be paid in full before the application is processed. Read on 1 January 2027: the Act as in force at 1 August 2025, and the sheet as fetched from NTCAT's site that day. GPT pointed to the evidence requirement.",
+   "left_out": {
+    "3 business days": "How long the Registrar takes to decide a waiver request. It is not a limit on the reader."
+   },
+   "compared": {
+    "on": "2026-12-31",
+    "mark": "4580c5b420f4"
    }
   }
  },
