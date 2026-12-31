@@ -418,7 +418,7 @@
     bottom: -20px; 
     left: 50%; 
     transform: translateX(-50%);
-    font-size: 0.55rem; 
+    font-size: 0.75rem; 
     color: var(--strand-keystone); 
     background: var(--strand-keystone-bg);
     padding: 0.15rem 0.4rem; 
@@ -756,7 +756,7 @@
     .spread h2 { font-size: 1.3rem; }
     .comparison, .cta-grid { grid-template-columns: 1fr; }
     .pw-arrow { flex: 0 0 14px; font-size: 0.7rem; }
-    .pw-tag { font-size: 0.48rem; bottom: -16px; }
+    .pw-tag { font-size: 0.75rem; bottom: -22px; }
     .strand-teal, .strand-copper, .strand-stone, .strand-keystone { padding-left: 1rem; padding-right: 1rem; }
   }
   
@@ -880,6 +880,9 @@
   :root .cta-card h3 { color: var(--teal-ink); }
   :root .timeline-track, :root .scattered-chip, :root .pw-step, :root .eco-icon, :root .pw-tag { border-radius: 2px; }
   :root .timeline-segment, :root .timeline-labels { font-size: 0.8rem; }
+  /* the number sits above its label at every width; with room to spare they used to share one line, the label hanging low beside the number */
+  :root .timeline-segment > :is(div, span) { flex: 0 0 100%; }
+  :root .timeline-segment > div { margin-bottom: 2px !important; }
   /* Narrow screens: the pathway runs down the page, so every step has room for its words */
   @media (max-width: 640px) {
     :root .pathway-row { flex-direction: column; align-items: stretch; max-width: 420px; }
@@ -987,8 +990,8 @@
     <h2><strong>Imagine you made a request to a government agency. Sixty days pass. You hear nothing.</strong></h2>
     <div class="timeline-visual">
       <div class="timeline-track">
-        <div class="timeline-segment seg-legal"><div style="margin-bottom:8px;">30 days</div><span style="font-weight:400;font-size:0.6rem;">legal limit</span></div>
-        <div class="timeline-segment seg-breach"><div style="margin-bottom:8px;">+30 days</div><span style="font-weight:400;font-size:0.6rem;">overdue</span></div>
+        <div class="timeline-segment seg-legal"><div style="margin-bottom:8px;">30 days</div><span style="font-weight:400;font-size:0.75rem;">legal limit</span></div>
+        <div class="timeline-segment seg-breach"><div style="margin-bottom:8px;">+30 days</div><span style="font-weight:400;font-size:0.75rem;">overdue</span></div>
         <div class="timeline-segment seg-invisible">you don't<br>know this</div>
       </div>
       <div class="timeline-labels">

@@ -214,8 +214,8 @@ a:hover { text-decoration-color: var(--copper); }
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 52px;
-  padding: 0 30px;
+  min-height: 50px;
+  padding: 0 28px;
   border: 2px solid var(--copper);
   border-radius: 999px;
   background: transparent;
