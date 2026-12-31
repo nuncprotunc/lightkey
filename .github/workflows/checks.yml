@@ -115,3 +115,5 @@ jobs:
         run: node scripts/test-print-parity.js
       - name: Printing leaves the screen's theme alone, and paper is the same from either theme
         run: node scripts/check-print-theme.js
+      - name: The footer is the same on every page and follows the three sites' shared design
+        run: node scripts/check-footer.js --self-test

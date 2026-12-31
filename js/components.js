@@ -127,7 +127,7 @@ const LK = {
               <a href="/pathways/">Pathways</a>
               <a href="/position/">Position Paper</a>
             </div>
-            <div class="site-footer__col">
+            <div class="site-footer__col site-footer__col--tall">
               <h2>Pathways</h2>
               <a href="/pathways/making-an-foi-request/">Making an FOI Request</a>
               <a href="/pathways/challenging-an-foi-decision/">Challenging an FOI Decision</a>
@@ -154,7 +154,7 @@ const LK = {
         </div>
         <div class="site-footer__bottom">
           <p class="site-footer__copyright">&copy; 2026&ndash;2027 Jay Spudvilas. LightKey is a <a href="https://glasscase.org">GlassCase</a> initiative, built in Australia.</p>
-          <p>Information only, not legal advice. GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">registered trade mark<span class="visually-hidden">: the GlassCase record on IP Australia</span></a> of Jayden Spudvilas-Powell.</p>
+          <p class="site-footer__legal">Information only, not legal advice. GlassCase® is a <a href="https://search.ipaustralia.gov.au/trademarks/search/view/2622499" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">registered trade mark<span class="visually-hidden">: the GlassCase record on IP Australia</span></a> of Jayden Spudvilas-Powell.</p>
         </div>
       </div>
     </footer>
