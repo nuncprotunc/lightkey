@@ -13016,6 +13016,237 @@
     "note": null
    },
    "published": null
+  },
+  "lk-0381": {
+   "title": "Queensland Civil and Administrative Tribunal Rules 2009 (Qld)",
+   "publisher": "Queensland Legislation",
+   "jurisdiction": "qld",
+   "authority": "legislation",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2009-0253",
+   "urls": [
+    {
+     "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2009-0253",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0382": {
+   "title": "Frequently asked questions about QCase",
+   "publisher": "QCAT",
+   "jurisdiction": "qld",
+   "authority": "tribunal guidance",
+   "url": "https://www.qcat.qld.gov.au/qcase/faq",
+   "urls": [
+    {
+     "url": "https://www.qcat.qld.gov.au/qcase/faq",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "apply",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "web fetch (the site refuses programs); to be read in a browser",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0383": {
+   "title": "South Australian Civil and Administrative Tribunal Rules 2014, current to 8 November 2018 (PDF)",
+   "publisher": "SACAT",
+   "jurisdiction": "sa",
+   "authority": "legislation",
+   "url": "https://www.sacat.sa.gov.au/documents/Consolidated-SACAT-Rules-8-November-2018.pdf",
+   "urls": [
+    {
+     "url": "https://www.sacat.sa.gov.au/documents/Consolidated-SACAT-Rules-8-November-2018.pdf",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "the document's own first page",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0384": {
+   "title": "ACT Civil and Administrative Tribunal Procedures Rules 2024 (ACT)",
+   "publisher": "ACT Legislation Register",
+   "jurisdiction": "act",
+   "authority": "legislation",
+   "url": "https://www.legislation.act.gov.au/ni/2024-485/",
+   "urls": [
+    {
+     "url": "https://www.legislation.act.gov.au/ni/2024-485/",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0385": {
+   "title": "Civil and Administrative Tribunal Rules 2014 (NSW), rule 22",
+   "publisher": "NSW Legislation",
+   "jurisdiction": "nsw",
+   "authority": "legislation",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026#sec.22",
+   "urls": [
+    {
+     "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0026#sec.22",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "rule",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0386": {
+   "title": "State Administrative Tribunal Regulations 2004 (WA)",
+   "publisher": "WA Legislation",
+   "jurisdiction": "wa",
+   "authority": "legislation",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s34304.html",
+   "urls": [
+    {
+     "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s34304.html",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "fee",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "Act name",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
+  },
+  "lk-0387": {
+   "title": "Information Sheet: Fee Waiver Application (PDF)",
+   "publisher": "NTCAT",
+   "jurisdiction": "nt",
+   "authority": "tribunal guidance",
+   "url": "https://ntcat.nt.gov.au/sites/default/files/is10.1_making_a_fee_waiver_application_0.pdf",
+   "urls": [
+    {
+     "url": "https://ntcat.nt.gov.au/sites/default/files/is10.1_making_a_fee_waiver_application_0.pdf",
+     "from": "2027-01-01",
+     "until": null,
+     "reason": "first recorded"
+    }
+   ],
+   "pages": [
+    "pathways/going-to-a-tribunal/index.html"
+   ],
+   "rules": [],
+   "role": "fee",
+   "risk": "high",
+   "role_set_by": "Claude, when the source was added for Alpha 0.2.6 (1 January 2027); not yet confirmed by a person",
+   "cohort": "added-2027-01",
+   "first_observed": "2027-01-01",
+   "title_read": "2027-01-01",
+   "title_read_by": "the document's own heading",
+   "substantive": {
+    "status": "unverified",
+    "last_verified": null,
+    "method": null,
+    "note": null
+   },
+   "published": null
   }
  },
  "conflicts": {
