@@ -36,13 +36,6 @@
    with the pinned browser. Those are the copies that go in the repository. */
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { execFileSync } = require('node:child_process');
-let playwright;
-try {
-  playwright = require('playwright');
-} catch {
-  playwright = require(path.join(execFileSync('npm', ['root', '-g'], { encoding: 'utf8' }).trim(), 'playwright'));
-}
 const root = path.resolve(__dirname, '..');
 const origin = 'https://lightkey.test';
 const LIVE = 'https://lightkey.org';   // where a printed link to another LightKey page must lead
@@ -224,7 +217,7 @@ async function measure(ctx, page, choice, shape) {
   const pdfs = process.argv.includes('--pdfs');
   // --out=DIR writes the PDFs under DIR/print instead of this folder's print/
   const out = path.resolve((process.argv.find(a => a.startsWith('--out=')) || '').slice(6) || root);
-  const browser = await playwright.chromium.launch();
+  const browser = await build.launch();
   const lines = [], problems = [], report = [], fresh = new Map(), done = [], made = [];
   const save = async (page, choice, pdf) => {
     const file = path.join(out, 'print', page.path, choice.file + '.pdf');

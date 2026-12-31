@@ -135,11 +135,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install the pinned browser, the one machine font the sheets use, and the tools that read a PDF
+      - name: Install the pinned browser and the tools that read a PDF
         run: |
           npm install -g "playwright@$(python3 -c "import json; print(json.load(open('scripts/pdf-build.json'))['playwright'])")" pdfjs-dist@6.2.108
           playwright install --with-deps chromium
-          sudo apt-get install -y fonts-dejavu-core poppler-utils
+          sudo apt-get install -y poppler-utils
           pip install pymupdf==2.3
       - name: Build every PDF twice, side by side, each from nothing
         run: |

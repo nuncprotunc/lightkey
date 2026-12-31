@@ -1151,7 +1151,6 @@
  "rulings": [],
  "open": [
   "Making a Privacy Complaint Alpha 0.1: its nine PDFs are as deposited on 21 December 2026. The page has been restyled since, so a fresh build has the same words set out differently. The next version picks that up.",
-  "When the Pathway Is the Barrier 1.2.1: seven arrows in the PDFs come from a font on the machine that built them, because the site's fonts have no arrows. The next version has to draw them another way before GitHub can build it.",
-  "The web address and DOI at the top of each printed sheet are set in the building machine's fixed-width font (DejaVu Sans Mono), which GitHub installs for the build. Shipping that font with the site would end the dependence."
+  "When the Pathway Is the Barrier 1.2.1: seven arrows in the published PDFs come from a font on the machine that built them. A build now draws them from the build's own font (scripts/pdf-fonts), so the next version's arrows will look a little different unless the page draws them another way."
  ]
 }
