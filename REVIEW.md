@@ -39,6 +39,41 @@ The third review found nine mistakes. Four of them were conditions that we had r
 
 Read the whole rule, too: "2 days" was in the rule, and so was "whichever is the later".
 
+## 2a. What starts the clock
+
+On 29 December 2026 seven time limits were found live with the right number of days and the wrong start. The register had each start right, as a note. The check compared the number with the page and never the start.
+
+So every time limit now says in `runs_from` what starts it, in the law's own terms: the decision being made, the date written on the notice, notice being given, notice being received, the reasons, and so on. `check-rules.py` reads what each line on a page counts from and fails if it is a different event. Do this when a time limit is added or changed:
+
+- **Read the verb in the section.** "Given", "received", "notified", "informed", "the date of the notice" and "the decision" are different days. Write the one the law uses. If it uses a word that is neither given nor received ("informed"), write `notice`.
+- **Check every place the limit is stated**: the step, the summary in step 1, the cards, the other guide that names the next step, and the printed sheets. A summary is where the federal 30 days for someone objecting went missing.
+- **A shorter limit for some people goes beside the main one** every time. Record it with `instead_of`.
+- **Every step that gives a limit must get its start.** The unit is a page and a step, because that is where a reader acts. On 29 December a start in step 7 let step 4 pass with none, on a different route. Ask of each step: where does the reader get the day to count from?
+  - In the next sentence, or in the page's shared text: record those words in `start_said`. The check finds them beside that step's limit.
+  - Another step of the same page gives it, for the same deadline on the same route: `Step N:` with the start words of step N in quotes. The check finds those words in step N, so a step on a different route cannot stand in.
+  - The line names what sets the time off ("If OVIC asks you for a response"): `Named:` with the words in quotes. They must begin with If, When, Once, After, For or By, and the check finds them in the line.
+  - Another guide gives it and this page repeats the number: `Elsewhere:` with the guide's name. The check makes sure that guide gives the start for this rule.
+  - The page does not say, and a reader is unlikely to be late (an agency's time after your own request): `Assumed:` with the reason. This is your reasoning. It is counted as **not told to the reader**, and it is never the answer for a deadline the reader must meet.
+  - The law's start cannot be found in an authoritative source: `Unresolved:`, and say so in the pull request.
+- **Each time to act needs its own start.** Where one step gives two limits ("Ombudsman SA within 30 days... Or SACAT within 30 days..."), each sentence needs its start. The check fails a "within" or "you have" limit that has none while its neighbour has one.
+- **Record the words the check cannot read, in `start_must`.** "QCAT accepts", "took effect", "if that is later", "only some of the documents". They are a second record of the legal fact. Changing the page and its recorded words together still fails unless `start_must` is changed too, which should only happen after reading the law.
+- **Read the whole subsection, and the next one.** The federal internal review time has a longer alternative in paragraph (b) of the subsection whose paragraph (a) was on the page. South Australia's s 39(3) has two starts, and s 40(3) a third.
+- **When a register refuses to be read, look for the section elsewhere before saying it cannot be read**: a regulator that extracts the section, the drafting office's guide, a copy already held. Record which it was. Guidance that leaves a point open leaves the rule open.
+- **Sent, received, accepted and served are different days.** QCAT's 90 days to give a claim run from QCAT accepting the application, not from filing it. Read the section before you write the start.
+- **Never mark a rule as compared to make the check pass.** The mark only says nothing changed since someone looked. On 28 December it was made while six lines were wrong.
+- **If the law watch says a law changed**, the rules that cite it stop counting as verified. Read the section again, or record in `currency.json` that the change does not touch the page.
+
+`python3 scripts/test-deadline-integrity.py` makes each of these mistakes on purpose. Add a test for any new kind.
+
+**Which day is the last day.** `counting` in `rules.json` records how each place counts a period: whether the first day is left out, and whether a last day on a weekend or holiday moves. Each entry says which law was read, which version and where. Three things to remember:
+
+- **A weekend does not always move the last day.** Tasmania's Act lists Sunday and holidays, not Saturday.
+- **A court's rules can replace the interpretation Act.** The NSW court rules do, and they leave out closed days for periods of 5 days or less.
+- **A short period can be counted differently.** In Tasmania a Sunday or holiday is not counted at all in a time of 6 days or less.
+- **A place whose law was not read has no rule.** Do not fill it in from the other states. Victoria is recorded from OVIC's extract of the section. The ACT is recorded from the drafting office's guide, which leaves day 1 open, so no ACT date is worked out.
+
+`python3 scripts/test-counting.py` works out last days from these rules and compares them with dates worked out by hand. It is a test for the register. It is not a calculator, and no page uses it.
+
 ## 3. The reader
 
 Read the page as each of these people. Choose one place and one kind of case, and see only what they would see.

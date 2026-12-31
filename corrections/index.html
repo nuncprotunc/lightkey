@@ -279,7 +279,7 @@
   <h1 id="corr-title">Corrections</h1>
   <div class="page-head__side">
     <p class="page-head__lede">When we get something wrong, we fix it and say so here.</p>
-    <p class="legal-updated" data-updated="self">Last updated: 30 December 2026</p>
+    <p class="legal-updated" data-updated="self">Last updated: 31 December 2026</p>
   <span id="new-tab-note" hidden>Opens in a new tab.</span>
   </div>
 </header>
@@ -295,6 +295,64 @@
       <p>The newest is first. Each pathway shows the rules as they are now.</p>
 
       <ol class="corr-log">
+        <li id="2026-12-31-time-limits">
+          <p class="corr-log__date">31 December 2026</p>
+          <div>
+            <p><b>Challenging an FOI decision, Going to a tribunal, Someone owes you money and After a data breach</b>. We checked what starts every time limit against the words on the page. 10 lines were wrong. Nine counted from the wrong day. Six of those counted from the decision, where the time runs from when you are given notice of it, which can be later. If you thought you were too late, check again. The other line gave 60 days to some people who have 30. We fixed them in Challenging an FOI Decision Alpha 0.1.5, Going to a Tribunal Alpha 0.2.4 and Someone Owes You Money Alpha 0.1.2. Other lines gave a time limit and did not say what starts it, or left out a rule that changes the count. We completed them in the same versions, and in After a Data Breach Alpha 0.1.2.</p>
+            <details class="src-more"><summary><span><span class="src-more__show">Show</span><span class="src-more__hide">Hide</span> all the changes</span></summary>
+            <p><b>Challenging an FOI Decision</b></p>
+            <ul class="corr-list">
+          <li>Federal government, step 1: it gave 60 days to go to the OAIC. If you are objecting to a release, you have 30. Step 4 was right.</li>
+          <li>Federal government, step 4: it counted the time to go to the OAIC from the decision, not from when you are given notice of it.</li>
+          <li>Federal government, step 7: it counted the 28 days to go to the ART from the OAIC&rsquo;s decision, not from when you are given written notice of it or the reasons for it.</li>
+          <li>Victoria, step 7: it counted the 60 days to go to VCAT from OVIC&rsquo;s decision, not from the day you are given written notice of it.</li>
+          <li>Western Australia, step 4: it counted the time to complain to the Information Commissioner from the decision, not from when you are given written notice of it.</li>
+          <li>South Australia, step 7: it counted the 30 days to go to SACAT from Ombudsman SA&rsquo;s decision, not from when you are given notice of it.</li>
+          <li>Northern Territory, step 4: it counted the 90 days to complain to the Information Commissioner from the decision, not from when you are told the outcome.</li>
+          <li>Victoria, steps 1 and 4: it counted the 28 days to go to OVIC from receiving the decision. The Act counts from the day you are given written notice of it.</li>
+            </ul>
+            <p><b>Going to a Tribunal</b></p>
+            <ul class="corr-list">
+          <li>New South Wales, privacy: one line counted the 28 days to go to NCAT from the result, not from being told it. Step 2 was right.</li>
+            </ul>
+            <p><b>Someone Owes You Money or Broke an Agreement</b></p>
+            <ul class="corr-list">
+          <li>New South Wales, step 8: it counted the other side&rsquo;s 28 days from when they get the claim, not from when they are given it.</li>
+            </ul>
+            <p><b>Lines that did not say what starts the time</b></p>
+            <ul class="corr-list">
+          <li>Challenging an FOI Decision, step 3: the time to ask for an internal review now counts from the day you are given notice of the decision. This is for the federal government, New South Wales, Western Australia, South Australia, Tasmania and the Northern Territory.</li>
+          <li>Challenging an FOI Decision, New South Wales, step 4: the 40 working days to go to the Information Commissioner or NCAT now count from the day you are given notice of the decision.</li>
+          <li>Going to a Tribunal, Tasmania, step 7: the 2-day limit to appeal a consent decision about a termination of pregnancy now counts from the day the decision is made.</li>
+          <li>Challenging an FOI Decision, South Australia, step 4: the 30 days to go to Ombudsman SA now count from when you are given notice of the internal review decision. The 30 days to go to SACAT now count from when you are given notice of the decision.</li>
+          <li>Challenging an FOI Decision, Tasmania, steps 3 and 4: the 15 working days now count from when you asked for the internal review.</li>
+          <li>Someone Owes You Money, Queensland, step 8: the 90 days to give a minor debt claim to the other side now count from when QCAT accepts it, and the line says to do it as soon as you can.</li>
+            </ul>
+            <ul class="corr-list">
+          <li>Someone Owes You Money, step 9: the lines on how long you have to enforce a judgment or order now say what the time runs from. This is for Queensland, Western Australia, Tasmania and the ACT, and for registering an NCAT order in New South Wales.</li>
+            </ul>
+            <ul class="corr-list">
+          <li>Challenging an FOI Decision, New South Wales, step 3: the line now says what the time runs from when the agency did not decide in time.</li>
+          <li>Challenging an FOI Decision, Northern Territory, steps 4 and 7: the time to complain as someone objecting to a release now counts from when you receive the notice. The time to appeal to the Supreme Court now counts from when the decision is made.</li>
+            </ul>
+            <p><b>Rules we had left out</b></p>
+            <ul class="corr-list">
+          <li>Challenging an FOI Decision, federal government, step 3: you must ask in writing. For some decisions that give access to documents, you may have longer than 30 days. The line now says which decisions these are. For those, your deadline is the later of two dates: 15 days after the access was given, or the agency said it was given, and the end of your 30 days or any extra time the agency allowed.</li>
+          <li>Challenging an FOI Decision, Victoria, step 7: if you are late applying to VCAT, you can ask VCAT for more time. VCAT can say no.</li>
+          <li>Going to a Tribunal, Victoria, step 7: if you missed the hearing and the 14 days to ask VCAT to reopen the order have passed, you can ask VCAT for more time. VCAT can say no.</li>
+          <li>Going to a Tribunal, step 2, and Someone Owes You Money, step 7, New South Wales: the $100,000 limit on consumer claims at NCAT does not apply to a claim about a new vehicle used substantially for private purposes.</li>
+          <li>Going to a Tribunal, Tasmania, step 7: the 2-day limit to appeal a consent decision about a termination of pregnancy now comes before the 30-day limit, with advice to get legal help straight away.</li>
+          <li>After a Data Breach, step 4: a credit ban starts when you ask for it and ends 21 days after the day your request is made. Ask to extend it before it ends.</li>
+          <li>Challenging an FOI Decision, New South Wales, step 1: a notice the agency posts to the address you gave it counts as given on the day it was posted, not the day it arrives.</li>
+            </ul>
+            <p><b>Wording brought into line with the Act</b></p>
+            <ul class="corr-list">
+          <li>Going to a Tribunal, Victoria, guardianship rehearing: we said urgent and interim orders cannot be reheard. The Act&rsquo;s rule is about an urgent order appointing a guardian or administrator. The line now uses the Act&rsquo;s words. It also says an order made at a rehearing cannot be reheard.</li>
+            </ul>
+            <p><a href="https://github.com/nuncprotunc/lightkey/pull/201" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Opens in a new tab.">Every change on GitHub, with the law behind it</a>.</p>
+            </details>
+          </div>
+        </li>
         <li id="2026-12-30">
           <p class="corr-log__date">30 December 2026</p>
           <div>
@@ -303,7 +361,7 @@
             <p><b>This page</b>. On 29 December we changed the summary of the 28 December entry to say what the 39 corrections were: 15 mistakes and 24 things left out. We did not record that change then. No guide changed.</p>
           </div>
         </li>
-        <li id="2026-12-28">
+                        <li id="2026-12-28">
           <p class="corr-log__date">28 December 2026</p>
           <div>
             <p><b>Going to a tribunal, Making an FOI request and Challenging an FOI decision</b>. We checked these three guides against the law again. We found 15 mistakes and 24 things we had left out, and fixed them all, in Alpha 0.2.1, Alpha 0.2.5 and Alpha 0.1.4. Some could cost you a deadline or an appeal. If you used an older copy, check your deadline again.</p>

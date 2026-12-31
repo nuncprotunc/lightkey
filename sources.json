@@ -10414,17 +10414,23 @@
    "published": null
   },
   "lk-0301": {
-   "title": "Phone a lawyer",
+   "title": "Contact us",
    "publisher": "Tasmania Legal Aid",
    "jurisdiction": "tas",
    "authority": "government guidance",
-   "url": "https://www.legalaid.tas.gov.au/?p=25099",
+   "url": "https://www.legalaid.tas.gov.au/contact-us/",
    "urls": [
     {
      "url": "https://www.legalaid.tas.gov.au/?p=25099",
      "from": "2026-12-24",
-     "until": null,
+     "until": "2026-12-31",
      "reason": "first recorded"
+    },
+    {
+     "url": "https://www.legalaid.tas.gov.au/contact-us/",
+     "from": "2026-12-31",
+     "until": null,
+     "reason": "The old address answered 'Page not found' from 29 December 2026. Replaced with Tasmania Legal Aid's Contact us page, which gives the same phone line (1300 366 611)."
     }
    ],
    "pages": [
@@ -10436,7 +10442,7 @@
    "role_set_by": "a person (Claude, 24 December 2026), from what LightKey relies on it for",
    "cohort": "2026-12-24",
    "first_observed": "2026-12-24",
-   "title_read": "2026-12-24",
+   "title_read": "2026-12-31",
    "title_read_by": "automated fetch",
    "substantive": {
     "status": "unverified",
