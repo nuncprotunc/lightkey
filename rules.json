@@ -2393,8 +2393,8 @@
    "note": "Read in the Act. The request and the ban are free (s 20K(6)). From After a Data Breach Alpha 0.1.2 the page says when the ban starts and to ask to extend it before it ends; the glossary already did.",
    "checked": "2026-12-20",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "eeecaaa46b2e"
+    "on": "2026-12-31",
+    "mark": "b8e12da35c60"
    },
    "runs_from": "request"
   },
