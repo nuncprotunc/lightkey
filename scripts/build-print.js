@@ -64,17 +64,17 @@ const TOPICS = ['general', 'renting', 'money', 'guardianship', 'government', 'di
 const JX = ['cth', ...STATES];
 const PAGES = [
   { path: 'going-to-a-tribunal', short: 'trb', scope: 'main.trb', rows: true,
-    choices: STATES.flatMap(s => TOPICS.map(c => ({ file: `${s}-${c}`, pick: [`#st-${s}`, `#c-${c}`], css: `:has(#st-${s}:checked):has(#c-${c}:checked)` }))) },
+    choices: STATES.flatMap(s => TOPICS.map(c => ({ file: `${s}-${c}`, state: s, pick: [`#st-${s}`, `#c-${c}`], css: `:has(#st-${s}:checked):has(#c-${c}:checked)` }))) },
   { path: 'making-an-foi-request', short: 'foi', scope: 'main.jx:not(.rv)',
-    choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
+    choices: JX.map(j => ({ file: j, state: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
   // Making a Privacy Complaint and Someone Owes You Money share the review pathway's layout (main.rv.jx), so each scope names its own page
   { path: 'challenging-an-foi-decision', short: 'rv', scope: 'main.rv.jx:not(.pc):not(.mo)',
-    choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
+    choices: JX.map(j => ({ file: j, state: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
   { path: 'making-a-privacy-complaint', short: 'pc', scope: 'main.pc',
-    choices: JX.map(j => ({ file: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
+    choices: JX.map(j => ({ file: j, state: j, pick: [`#jx-${j}`], css: `:has(#jx-${j}:checked)` })) },
   // Someone Owes You Money has the eight states and territories and no federal choice
   { path: 'someone-owes-you-money', short: 'mo', scope: 'main.mo',
-    choices: STATES.map(s => ({ file: s, pick: [`#jx-${s}`], css: `:has(#jx-${s}:checked)` })) },
+    choices: STATES.map(s => ({ file: s, state: s, pick: [`#jx-${s}`], css: `:has(#jx-${s}:checked)` })) },
   // After a Data Breach has no state to choose, so it has one PDF: all.pdf
   { path: 'after-a-data-breach', short: 'bd', scope: 'main.bd',
     choices: [{ file: 'all', pick: [], css: '' }] },
@@ -85,7 +85,10 @@ const count = pdf => (pdf.toString('latin1').match(/\/Type\s*\/Page(?![s\w])/g) 
 
 async function open(ctx, page, choice) {
   const p = await ctx.newPage();
-  await p.goto(`${origin}/pathways/${page.path}/`);
+  // The state is in the address from the start, as it is for a reader who has chosen it. The page
+  // only adds ?s= when the choice changes, so the state it opens on by itself (Victoria) used to go
+  // without, and its links to its own sections opened on whatever state the reader used last.
+  await p.goto(`${origin}/pathways/${page.path}/` + (choice.state ? `?s=${choice.state}` : ''));
   for (const id of choice.pick) await p.locator(id).check({ force: true });
   // The page is served here from a made-up address, so a link to another LightKey page would be
   // printed pointing at it. Point each one at the live site (rule 13 in scripts/print-rules.js).
