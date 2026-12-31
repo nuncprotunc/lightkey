@@ -1976,7 +1976,9 @@
    "pages": [
     "pathways/going-to-a-tribunal/index.html"
    ],
-   "rules": [],
+   "rules": [
+    "tas-tascat-extend"
+   ],
    "role": "apply",
    "risk": "high",
    "role_set_by": "keywords",
@@ -13108,16 +13110,17 @@
    "sources": {
     "lk-0059": "'no general power to extend time for the lodgement of proceedings' (page text dated 15 July 2026)",
     "lk-0370": "the Tribunal may extend the time in which an action may or must be taken under the rules, the Act or a relevant Act (r 11)",
-    "lk-0100": "section 115, as replaced from 20 November 2026 by Act No. 26 of 2026 s 9: TASCAT may extend a time limit, even after it has passed"
+    "lk-0100": "section 115, before and after 20 November 2026: the rules may provide for extensions, for steps in proceedings and for the commencement of proceedings. The section gives TASCAT no power by itself."
    },
    "found": "2026-12-28",
    "found_by": "Claude, checking every official page our guides send people to for a deadline",
-   "status": "open",
-   "lightkey_follows": "The Act and the rules. LightKey used to follow TASCAT's page, and said the same wrong thing until this was found.",
-   "law": "Tasmanian Civil and Administrative Tribunal Act 2020 (Tas) s 115; TASCAT Rules 2021 (Tas) rr 5(4), 11. TASCAT used rule 11 in QX v Mondelez [2025] TASCAT 120 and Hooper v Property Agents Board [2026] TASCAT 44. The limit: where another law covers the subject completely (Kelleher v MAIB [2025] TASCAT 204).",
-   "likely_explanation": "Partly established: the page is older than the new section 115. It does not explain rule 11, which dates from 2021.",
-   "who_it_could_hurt": "The most serious one. A person who is a day late could read it and give up a case they still have.",
-   "contacted": false
+   "status": "resolved",
+   "lightkey_follows": "TASCAT's page (lk-0059) for the time to start a case, and rule 11 (lk-0370) for a step in a case that has started. From 28 to 31 December 2026 LightKey said the page was out of date. LightKey was wrong and the page was right.",
+   "law": "TASCAT Rules 2021 (Tas) r 11, read with TASCAT Act 2020 (Tas) s 115: Walker v Mondelez Australia Pty Ltd [2026] TASSC 6; Arkley v Teachers Registration Board [2026] TASCAT 45; KLT v Registrar, Registration to Work with Vulnerable People [2026] TASCAT 140. All read on 31 December 2026.",
+   "likely_explanation": "There was no conflict between the official sources. Rule 11 covers steps in a case; the page is about starting one. Claude read the rule as wider than the Supreme Court has held it to be.",
+   "who_it_could_hurt": "A person who is late to apply could have read LightKey between 28 and 31 December 2026 and waited, thinking TASCAT could give more time. It cannot, unless the law for their case gives its own power.",
+   "contacted": false,
+   "resolved": "2026-12-31"
   },
   "sc-0007": {
    "proposition": "When NTCAT can give more time for an internal review, or to reopen a case",
