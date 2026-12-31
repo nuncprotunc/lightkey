@@ -25,16 +25,17 @@
    Run after changing a pathway's text:  node scripts/build-print.js
    Check without writing anything:       node scripts/build-print.js --check
    Rebuild only some choices:            node scripts/build-print.js --only=vic-renting
-   It takes several minutes and does not contact LightKey or any other site. */
+   Print the PDFs and nothing else:      node scripts/build-print.js --pdfs --out=built
+   It takes several minutes and does not contact LightKey or any other site.
+
+   The same pages always give the same PDF, byte for byte (scripts/pdf-build.js says how):
+   each PDF is printed in a new, empty browser profile, with the state in the page's address
+   from the start, and its two dates are the day its version came out. --pdfs prints each PDF
+   with the stylesheet as written, checks it against the rules and the sheets the stylesheet
+   plans for it, and writes it under --out (print/ in a folder of that name). GitHub runs it
+   with the pinned browser. Those are the copies that go in the repository. */
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { execFileSync } = require('node:child_process');
-let playwright;
-try {
-  playwright = require('playwright');
-} catch {
-  playwright = require(path.join(execFileSync('npm', ['root', '-g'], { encoding: 'utf8' }).trim(), 'playwright'));
-}
 const root = path.resolve(__dirname, '..');
 const origin = 'https://lightkey.test';
 const LIVE = 'https://lightkey.org';   // where a printed link to another LightKey page must lead
@@ -42,6 +43,7 @@ const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/ja
 const sheet = path.join(root, 'css/pathway-print.css');
 const START = '/* print-scale:start */', END = '/* print-scale:end */';
 const rules = require('./print-rules.js');
+const build = require('./pdf-build.js');
 
 const SMALLEST = 8;        // no text on paper below 8pt
 const MAX_ONE = 1.25, MAX_MORE = 1.6, SAFETY = 0.02;
@@ -80,8 +82,21 @@ const PAGES = [
     choices: [{ file: 'all', pick: [], css: '' }] },
 ];
 
-const norm = pdf => pdf.toString('latin1').replace(/\/(CreationDate|ModDate)\s*\(D:[^)]*\)/g, '').replace(/\/ID\s*\[\s*<[0-9A-Fa-f]*>\s*<[0-9A-Fa-f]*>\s*\]/g, '');
 const count = pdf => (pdf.toString('latin1').match(/\/Type\s*\/Page(?![s\w])/g) || []).length;
+
+// A browser profile with nothing in it, that can read this folder and nothing else
+async function profile(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await ctx.route('**/*', async route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== origin) return route.abort();
+    const file = path.join(root, url.pathname, url.pathname.endsWith('/') ? 'index.html' : '');
+    try { await route.fulfill({ body: await fs.readFile(file), contentType: types[path.extname(file)] || 'application/octet-stream' }); }
+    catch { await route.fulfill({ status: 404, body: '' }); }
+  });
+  await ctx.addInitScript(() => localStorage.setItem('analytics_consent', 'declined:2026-12-03'));
+  return ctx;
+}
 
 async function open(ctx, page, choice) {
   const p = await ctx.newPage();
@@ -99,6 +114,31 @@ async function open(ctx, page, choice) {
   }, LIVE);
   await p.emulateMedia({ media: 'print' });
   return p;
+}
+
+// The PDF the site serves for one choice: portrait A4, tagged, from the dark theme (paper is the same
+// from either). A new profile each time, so no PDF depends on the one printed before it
+async function printPdf(browser, page, choice) {
+  const ctx = await profile(browser);
+  try {
+    const p = await open(ctx, page, choice);
+    await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
+    await p.addStyleTag({ content: '@page { size: A4 portrait !important; margin: 12.7mm !important; }' });
+    const f = await rules.facts(p);
+    const pdf = await p.pdf({ preferCSSPageSize: true, printBackground: true, tagged: true, outline: true });
+    return { f, pdf: build.stamp(pdf, build.versionDay(`pathways/${page.path}/index.html`)) };
+  } finally { await ctx.close(); }
+}
+
+// What the stylesheet plans for a choice's portrait PDF: how many sheets, its running head, page numbers
+function planned(css, page, choice) {
+  const name = `lk-${page.short}-${choice.file}`;
+  const at = new RegExp(`^@page ${name} \\{.*?@top-left \\{ content: "((?:[^"\\\\]|\\\\.)*)"; \\}(.*)$`, 'm').exec(css);
+  const scale = css.split('\n').find(l => l.startsWith(`:root:has(${page.scope})${choice.css} { --lk-k-wide`));
+  const said = /, (\w+) sheets? portrait/.exec(scale || '');
+  const sheets = said ? ['one', 'two', 'three', 'four'].indexOf(said[1]) + 1 : 0;
+  if (!at || !sheets) throw new Error(`css/pathway-print.css has no plan for ${page.path} ${choice.file}: run node scripts/build-print.js`);
+  return { sheets, head: at[1].replace(/\\(.)/g, '$1'), numbered: at[2].includes('@bottom-right') };
 }
 
 const setScale = (p, k) => p.evaluate(k => {
@@ -174,17 +214,42 @@ async function measure(ctx, page, choice, shape) {
   const check = process.argv.includes('--check');
   // --only=vic-renting rebuilds just the matching choices
   const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
-  const browser = await playwright.chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
-  await ctx.route('**/*', async route => {
-    const url = new URL(route.request().url());
-    if (url.origin !== origin) return route.abort();
-    const file = path.join(root, url.pathname, url.pathname.endsWith('/') ? 'index.html' : '');
-    try { await route.fulfill({ body: await fs.readFile(file), contentType: types[path.extname(file)] || 'application/octet-stream' }); }
-    catch { await route.fulfill({ status: 404, body: '' }); }
-  });
-  await ctx.addInitScript(() => localStorage.setItem('analytics_consent', 'declined:2026-12-03'));
-  const lines = [], problems = [], report = [], fresh = new Map(), done = [];
+  const pdfs = process.argv.includes('--pdfs');
+  // --out=DIR writes the PDFs under DIR/print instead of this folder's print/
+  const out = path.resolve((process.argv.find(a => a.startsWith('--out=')) || '').slice(6) || root);
+  const browser = await build.launch();
+  const lines = [], problems = [], report = [], fresh = new Map(), done = [], made = [];
+  const save = async (page, choice, pdf) => {
+    const file = path.join(out, 'print', page.path, choice.file + '.pdf');
+    await fs.mkdir(path.dirname(file), { recursive: true });
+    // Leave a PDF alone if it would be the same file, so unchanged pathways are not recommitted
+    if (!pdf.equals(await fs.readFile(file).catch(() => Buffer.alloc(0)))) await fs.writeFile(file, pdf);
+    made.push(file);
+  };
+  if (pdfs) {
+    // The PDFs and nothing else: printed with the stylesheet as written, checked, and written out
+    try {
+      const css = await fs.readFile(sheet, 'utf8');
+      for (const page of PAGES) {
+        for (const choice of page.choices) {
+          if (only && !`${page.path}/${choice.file}`.includes(only)) continue;
+          const plan = planned(css, page, choice);
+          const { f, pdf } = await printPdf(browser, page, choice);
+          const result = await rules.check(pdf, f, { sheets: plan.sheets, smallest: SMALLEST, head: plan.head, numbered: plan.numbered, tagged: true });
+          for (const problem of result.problems) problems.push(`${page.path} ${choice.file} (the PDF): ${problem}`);
+          await save(page, choice, pdf);
+        }
+      }
+    } finally { await browser.close(); }
+    const by = [...new Set(await Promise.all(made.map(async f => build.producer(await fs.readFile(f)))))];
+    console.log(`${made.length} PDFs printed under ${out === root ? 'print' : path.join(out, 'print')}, by ${by.join(', ') || 'no browser'}.`);
+    if (by.some(b => b !== build.PIN.producer)) console.log(`Not the pinned browser (${build.PIN.producer}): these are for checking only. GitHub builds the copies that go in the repository.`);
+    contrast(made, problems);
+    if (problems.length) { console.error(`${problems.length} problems:\n` + problems.join('\n')); process.exitCode = 1; }
+    else console.log('Every PDF passes the rules.');
+    return;
+  }
+  const ctx = await profile(browser);
   try {
     // 1. Measure every choice
     for (const page of PAGES) {
@@ -249,23 +314,18 @@ async function measure(ctx, page, choice, shape) {
         { label: 'Safari PDF', sheets: narrow.n, pdf: true },
       ];
       for (const print of prints) {
-        const p = await open(ctx, page, choice);
-        await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-        if (print.pdf) await p.addStyleTag({ content: '@page { size: A4 portrait !important; margin: 12.7mm !important; }' });
-        const f = await rules.facts(p);
-        const pdf = await p.pdf(print.pdf
-          ? { preferCSSPageSize: true, printBackground: true, tagged: true, outline: true }
-          : { format: print.format, preferCSSPageSize: true, printBackground: true });
-        await p.close();
+        let f, pdf;
+        if (print.pdf) ({ f, pdf } = await printPdf(browser, page, choice));
+        else {
+          const p = await open(ctx, page, choice);
+          await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
+          f = await rules.facts(p);
+          pdf = await p.pdf({ format: print.format, preferCSSPageSize: true, printBackground: true });
+          await p.close();
+        }
         const result = await rules.check(pdf, f, { sheets: print.sheets, smallest: SMALLEST, head: narrow.head, numbered, tagged: !!print.pdf });
         for (const problem of result.problems) problems.push(`${page.path} ${choice.file} (${print.label}): ${problem}`);
-        if (print.pdf && !check) {
-          const out = path.join(root, 'print', page.path, choice.file + '.pdf');
-          await fs.mkdir(path.dirname(out), { recursive: true });
-          // Leave a PDF alone if only its dates would change, so unchanged pathways are not recommitted
-          const same = norm(pdf) === norm(await fs.readFile(out).catch(() => Buffer.alloc(0)));
-          if (!same) await fs.writeFile(out, pdf);
-        }
+        if (print.pdf && !check) await save(page, choice, pdf);
       }
     }
   } finally {
@@ -274,10 +334,18 @@ async function measure(ctx, page, choice, shape) {
 
   // 4. Measure the contrast of the text in the finished PDFs, from the PDFs themselves
   //    (rule 12). A check that cannot run is a problem too, not a pass.
+  contrast(done.map(({ page, choice }) => path.join(out, 'print', page.path, choice.file + '.pdf')), problems);
+
+  const tally = i => [1, 2, 3, 4].map(n => `${report.filter(r => r[i] === n).length} on ${n}`).join(', ');
+  console.log(`${report.length} pathways and choices. Sheets in landscape: ${tally(3)}. In portrait: ${tally(5)}. As Chrome prints them: ${tally(7)}.`);
+  console.log(`Smallest text on paper: ${Math.min(...report.map(r => r[6]))}pt. ${report.length * 3} prints checked against scripts/print-rules.js.`);
+  if (problems.length) { console.error(`${problems.length} problems:\n` + problems.join('\n')); process.exitCode = 1; }
+  else console.log(check ? 'Print scales are up to date and every print passes the rules.' : 'Wrote the print scales and the PDFs. Every print passes the rules.');
+})().catch(error => { console.error(error); process.exitCode = 1; });
+
+function contrast(files, problems) {
   {
     const { spawnSync } = require('node:child_process');
-    const files = [];
-    for (const { page, choice } of done) files.push(path.join(root, 'print', page.path, choice.file + '.pdf'));
     const run = spawnSync('python3', [path.join(__dirname, 'pdf-contrast.py'), ...files], { encoding: 'utf8', maxBuffer: 1 << 26 });
     const said = (run.stdout || '').split('\n');
     if (run.error || (run.status !== 0 && !said.some(l => l.startsWith('FAIL')))) {
@@ -292,10 +360,4 @@ async function measure(ctx, page, choice, shape) {
       console.log(said.filter(l => /^\d+ files/.test(l)).join('') || 'Contrast measured in the PDFs.');
     }
   }
-
-  const tally = i => [1, 2, 3, 4].map(n => `${report.filter(r => r[i] === n).length} on ${n}`).join(', ');
-  console.log(`${report.length} pathways and choices. Sheets in landscape: ${tally(3)}. In portrait: ${tally(5)}. As Chrome prints them: ${tally(7)}.`);
-  console.log(`Smallest text on paper: ${Math.min(...report.map(r => r[6]))}pt. ${report.length * 3} prints checked against scripts/print-rules.js.`);
-  if (problems.length) { console.error(`${problems.length} problems:\n` + problems.join('\n')); process.exitCode = 1; }
-  else console.log(check ? 'Print scales are up to date and every print passes the rules.' : 'Wrote the print scales and the PDFs. Every print passes the rules.');
-})().catch(error => { console.error(error); process.exitCode = 1; });
+}
