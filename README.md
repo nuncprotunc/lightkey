@@ -12,7 +12,7 @@ LightKey breaks legal processes into colour-coded steps you can follow. Built fo
   - After a Data Breach, Alpha 0.1.2
   - Making a Privacy Complaint, Alpha 0.1
   - Someone Owes You Money or Broke an Agreement, Alpha 0.1.2
-  - Going to a Tribunal, Alpha 0.2.4
+  - Going to a Tribunal, Alpha 0.2.5
 - `/position/` — The position paper, with its light and dark PDFs
 - `/print/` — Printable PDFs of each pathway, one per choice (built by `scripts/build-print.js`)
 - `/legal/` — Use, Privacy & Legal
@@ -59,4 +59,4 @@ Spudvilas-Powell, J. (2026). *Making a privacy complaint: A LightKey legal pathw
 
 Spudvilas-Powell, J. (2026). *Someone owes you money or broke an agreement: A LightKey legal pathway* (Alpha 0.1.2). Zenodo. https://doi.org/10.5281/zenodo.25593893
 
-Spudvilas-Powell, J. (2026). *Going to a tribunal: A LightKey legal pathway* (Alpha 0.2.4). Zenodo. https://doi.org/10.5281/zenodo.24929564
+Spudvilas-Powell, J. (2026). *Going to a tribunal: A LightKey legal pathway* (Alpha 0.2.5). Zenodo. https://doi.org/10.5281/zenodo.24929564

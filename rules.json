@@ -1046,14 +1046,14 @@
      ]
     }
    ],
-   "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page. From 30 December 2026 the page says a referral is generally needed, not that VCAT hears only what a regulator sends, and that an interim order can be sought from VCAT directly before referral. Health Records Act 2001 (Vic) ss 54, 73 and 74 were read for this. For the Privacy and Data Protection Act 2014 (Vic), s 72 (VCAT may make interim orders before hearing) and s 75 (complaints referred by the Minister) were seen in the Act’s table of provisions only; GPT’s audit of 30 December 2026 read both current Acts.",
+   "note": "Read in the authorised Act. The right to require referral arises in three cases, each with 60 days from the notice: complaint declined (s 62), conciliation not reasonably possible (s 66), conciliation failed (s 71). OVIC lists the same three on its step 3 page. From 30 December 2026 the page says a referral is generally needed, not that VCAT hears only what a regulator sends, and that an interim order can be sought from VCAT directly before referral. Health Records Act 2001 (Vic) ss 54, 73 and 74 were read for this. Read on 31 December 2026 in the authorised Version 034 (in force 30 September 2026): ss 62, 66, 71, 72 and 75. Section 72(2): an interim order can be sought 'at any time before the complaint is referred to VCAT'. Section 75 sets VCAT's own time to start hearing a complaint the Minister referred. Health Records Act 2001 (Vic) ss 51, 57, 63, 64 and 65 were read the same day in Version 050 (in force 1 May 2026) and agree with the entries for that Act.",
    "evidence": {
-    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v State Revenue Office [2008] VCAT 2652 (Macnamara DP) was read on AustLII on 31 December 2026. A taxpayer asked the Commissioner for a referral after the time in Taxation Administration Act 1997 s 106 had ended. VCAT held it had no power under s 126 to extend that time: the Commissioner's referral is what starts the proceeding (s 48(b)), the Act's steps are a complete code, and under s 159 the enabling Act prevails over s 126. It followed Di Dio Nominees Pty Ltd v Commissioner of State Revenue [2004] VCAT 1824 (not read). It is a tax case decided by one member, so it does not decide the point for the privacy or health records Acts, but those Acts use the same shape: a notice to the Commissioner within a fixed time, then the Commissioner refers. No privacy or health records decision was found either way by web search. AustLII was searched once on 31 December 2026 for VCAT or Supreme Court decisions under either Act that mention s 126, Baranov or Di Dio together with the time limit: none found. One search is not a full search."
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "fb0094e8236b"
+    "on": "2026-12-31",
+    "mark": "646809144b30"
    },
    "runs_from": "received"
   },
@@ -3561,11 +3561,11 @@
      ]
     }
    ],
-   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence is practice, not law. Since Alpha 0.2.4 it says 'such as a government school's student and staff records', which is as far as its two sources go: Department of Education pages about government schools (sources lk-0224 and lk-0225). Alpha 0.2.3 said 'school and staff records'. Read in the authorised versions on 30 December 2026: Privacy and Data Protection Act 2014 (Vic), Version 034, s 14(1), (2); Freedom of Information Act 1982 (Vic), Version 115, ss 13, 39. IPP 6 was read on 30 December 2026 through OVIC's guideline 'IPP 6 – Access and Correction' (version 2019.B, amended 30 June 2026), not in the Act: IPP 6 only applies where the FOI Act does not, and where it applies an organisation must respond as soon as practicable and within the time IPP 6.8 sets, counted from receiving the request. Schedule 1 itself is still unread in the authorised version.",
+   "note": "A statement of which law applies, not a duty on anyone. OVIC, IPP 6: Access and Correction (version 2019.B, 14 November 2019; paragraph [6.59] amended 30 June 2026) [6.3]: 'The FOI Act is the primary mechanism for access to and correction of information held by Victorian government agencies. IPP 6 only applies where the FOI Act does not.' [6.4]: documents held by departments, councils and prescribed authorities are subject to the FOI Act, so Information Privacy Principle 6 does not apply to them. The principle applies to bodies outside the FOI Act, such as some contracted service providers. Neither Act was read on 24 December 2026. The page's second Victorian sentence is practice, not law. Since Alpha 0.2.4 it says 'such as a government school's student and staff records', which is as far as its two sources go: Department of Education pages about government schools (sources lk-0224 and lk-0225). Alpha 0.2.3 said 'school and staff records'. Read in the authorised versions on 30 December 2026: Privacy and Data Protection Act 2014 (Vic), Version 034, s 14(1), (2); Freedom of Information Act 1982 (Vic), Version 115, ss 13, 39. IPP 6 was read on 30 December 2026 through OVIC's guideline 'IPP 6 – Access and Correction' (version 2019.B, amended 30 June 2026), not in the Act: IPP 6 only applies where the FOI Act does not, and where it applies an organisation must respond as soon as practicable and within the time IPP 6.8 sets, counted from receiving the request. Schedule 1 itself is still unread in the authorised version. Information Privacy Principle 6 was read in the Act itself on 31 December 2026 (Schedule 1, Version 034): IPP 6.1 to 6.8. IPP 6.8 requires access, correction or reasons as soon as practicable, with an outer limit counted from receiving the request, as the guideline says.",
    "checked": "2026-12-30",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "e44b496aca86"
+    "on": "2026-12-31",
+    "mark": "5b2dbd83cad9"
    }
   },
   "nsw-informal-release": {
@@ -3591,12 +3591,12 @@
      ]
     }
    ],
-   "note": "IPC, Fact sheet: Informal release of information (updated September 2020): 'The GIPA Act does not provide a time frame for dealing with informal requests for information.' 'The right to a formal review does not exist in relation to informal release.' 'Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.' Section 8 was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 8 authorises informal release and that an agency cannot be made to disclose information, or to consider an informal request, under it, read in a 2025 consolidation. That is a second reader's report, not a reading of the current version. Alpha 0.2.4 changed 'no time limit and can't be reviewed' to 'no set time limit and no formal review', which is what the fact sheet says. Read on the NSW register on 30 December 2026 (current version for 28 October 2026 to date): s 8(1) to (5). An agency is authorised to release information on an informal request, cannot be required to disclose it that way, and cannot be required to consider the request.",
+   "note": "IPC, Fact sheet: Informal release of information (updated September 2020): 'The GIPA Act does not provide a time frame for dealing with informal requests for information.' 'The right to a formal review does not exist in relation to informal release.' 'Agencies retain the discretion to require a formal access application to be lodged in appropriate circumstances.' Section 8 was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 8 authorises informal release and that an agency cannot be made to disclose information, or to consider an informal request, under it, read in a 2025 consolidation. That is a second reader's report, not a reading of the current version. Alpha 0.2.4 changed 'no time limit and can't be reviewed' to 'no set time limit and no formal review', which is what the fact sheet says. Read on the NSW register on 30 December 2026 (current version for 28 October 2026 to date): s 8(1) to (5). An agency is authorised to release information on an informal request, cannot be required to disclose it that way, and cannot be required to consider the request. Section 8 was read by Claude on the NSW register on 31 December 2026 (version current from 28 October 2026): s 8(1) to (6). Section 8(3): an agency 'cannot be required to disclose government information pursuant to an informal request and cannot be required to consider an informal request'.",
    "checked": "2026-12-30",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "cf92035836ff"
+    "on": "2026-12-31",
+    "mark": "3f23f67301bc"
    }
   },
   "nsw-own-information-privacy-act": {
@@ -3629,12 +3629,12 @@
      "step": 3
     }
    ],
-   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet. Health records: the Health Records and Information Privacy Act 2002 (NSW). IPC, Fact sheet: Accessing your health information in NSW (updated June 2023), says asking under that Act 'may be free or there may be a charge' (read 28 December 2026). Section 73(1) of the Act lets an organisation charge for a copy, for a chance to inspect and for an amendment. Read in the version of 27 May 2024. Read on the NSW register on 30 December 2026 (current version for 30 September 2026 to date): ss 14, 66B. Section 14 says the agency must give access 'without excessive delay or expense'. It does not say free. The only fee section, s 66B, covers health information and prescribed matters. The page's 'free' rests on the Information and Privacy Commission's fact sheets, which say access under this Act is free of charge however long it takes. The page was left as it is.",
+   "note": "IPC, Fact sheet: How to access your personal information from government agencies (February 2019): 'If you apply for your personal information under the PPIP Act, it is free of charge.' 'The government agency must provide access to your personal information without excessive delay.' 'However, specific processing times are not set by the PPIP Act.' The fact sheet cites s 14. The section was not read by Claude: the NSW register refused the page reader on 24 December 2026. GPT's review, passed on by Jay that day, reports that s 14 requires access 'without excessive delay or expense', read in a 2025 consolidation. Those words do not say 'free': the page's 'It's free' rests on the IPC's fact sheet. Health records: the Health Records and Information Privacy Act 2002 (NSW). IPC, Fact sheet: Accessing your health information in NSW (updated June 2023), says asking under that Act 'may be free or there may be a charge' (read 28 December 2026). Section 73(1) of the Act lets an organisation charge for a copy, for a chance to inspect and for an amendment. Read in the version of 27 May 2024. Read on the NSW register on 30 December 2026 (current version for 30 September 2026 to date): ss 14, 66B. Section 14 says the agency must give access 'without excessive delay or expense'. It does not say free. The only fee section, s 66B, covers health information and prescribed matters. The page's 'free' rests on the Information and Privacy Commission's fact sheets, which say access under this Act is free of charge however long it takes. The page was left as it is. Section 14 was read by Claude on the NSW register on 31 December 2026 (version current from 30 September 2026): access 'without excessive delay or expense'.",
    "checked": "2026-12-30",
    "step_type": "other",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "6d8a1b2f4570"
+    "on": "2026-12-31",
+    "mark": "5cdd3aa92df6"
    }
   },
   "qld-single-right-of-access": {
@@ -4286,10 +4286,10 @@
      "topic": "money"
     }
    ],
-   "note": "Read in the authorised version on 30 December 2026 (Magistrates' Court Act 1989 (Vic), Version 240, in force 30 September 2026): s 3(1) defines the jurisdictional limit in a civil proceeding as $100,000, and s 100(1)(a) gives jurisdiction where the amount claimed is within it. The court can hear any amount with the parties' written consent (s 100(1)(c)).",
+   "note": "Read in the authorised version on 30 December 2026 (Magistrates' Court Act 1989 (Vic), Version 240, in force 30 September 2026): s 3(1) defines the jurisdictional limit in a civil proceeding as $100,000, and s 100(1)(a) gives jurisdiction where the amount claimed is within it. The court can hear any amount with the parties' written consent (s 100(1)(c)). Version 241 (in force 31 December 2026) was compared with Version 240 paragraph by paragraph on 31 December 2026: the only change is to s 25(3)(b) (a child charged with an indictable offence), made by the Justice Legislation Amendment (Adult Crime, Adult Time) Act 2026 s 18. Sections 3(1), 100 and 101 are word for word the same.",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "b25837c1fc99"
+    "on": "2026-12-31",
+    "mark": "e8691a20897c"
    }
   },
   "vic-vcat-private-loan": {
@@ -4377,10 +4377,10 @@
      ]
     }
    ],
-   "note": "Read on 30 December 2026 in AustLII's copy of the Rules, which its notes page gives as Version No. 012: rr 3.02, 8.01 and 8.02, and the 21 days in Form 5A. Rule 8.01(a) puts it as 'not less than 21 days after service' for a complaint served in Victoria. The authorised PDF on the Victorian register (Version 012, in force 19 October 2026) was not read: the register's file host does not allow programs. Until this reading the entry rested on the court's page.",
+   "note": "Read on 30 December 2026 in AustLII's copy of the Rules, which its notes page gives as Version No. 012: rr 3.02, 8.01 and 8.02, and the 21 days in Form 5A. Rule 8.01(a) puts it as 'not less than 21 days after service' for a complaint served in Victoria. Read again on 31 December 2026 in the register's own Word file of the authorised Version 012 (in force 19 October 2026), in a browser: rr 3.02, 5.02, 8.01, 8.02 and 21.01(1), and Form 5A ('within 21 days of the day you were served'). They say what AustLII's copy said. Until this reading the entry rested on the court's page. Version 241 (in force 31 December 2026) was compared with Version 240 paragraph by paragraph on 31 December 2026: the only change is to s 25(3)(b) (a child charged with an indictable offence), made by the Justice Legislation Amendment (Adult Crime, Adult Time) Act 2026 s 18. Sections 3(1), 100 and 101 are word for word the same.",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "4efc51b40bad"
+    "on": "2026-12-31",
+    "mark": "09ac06904e9c"
    },
    "runs_from": "given",
    "start_unstated": {
@@ -4654,13 +4654,13 @@
    "force": "must",
    "period": "28 days",
    "starts": "From when the claim is served.",
-   "moves": null,
+   "moves": "Yes: the court may extend any time the rules fix, before or after it ends, even if the application is made after it ends (r 1.12).",
    "if_late": "You can apply for a default judgment.",
    "review": "n/a: a step in a case, not a decision",
    "law": "nsw-local-court-2007",
-   "section": "n/a: read on the NSW Courts page; the rule was not read",
-   "basis": "regulator",
-   "checked": "2026-12-24",
+   "section": "Uniform Civil Procedure Rules 2005 (NSW) rr 14.3(1), 1.12, 1.5 and sch 1",
+   "basis": "act",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/someone-owes-you-money/index.html",
@@ -4678,14 +4678,13 @@
      ]
     }
    ],
-   "open": {
-    "moves": "Whether the court can allow a late defence: the rule was not read."
-   },
+   "open": null,
    "compared": {
-    "on": "2026-12-29",
-    "mark": "b080024f885e"
+    "on": "2026-12-31",
+    "mark": "0e9df8b20dcd"
    },
-   "runs_from": "given"
+   "runs_from": "given",
+   "note": " Read on 31 December 2026 on the NSW register, in the version current from 13 March 2026: r 14.3(1) ('28 days after service on the defendant of the statement of claim or such other time as the court directs'), r 1.12, r 1.5 and schedule 1. Schedule 1 applies the rules to the Local Court in both divisions; its list of rules left out for the Local Court was read to the end and does not include r 14.3 or r 1.12."
   },
   "nsw-ncat-30000": {
    "place": "nsw",
@@ -8236,9 +8235,9 @@
      ]
     }
    ],
-   "note": "Read in the authorised version (Version 010, in force 15 April 2026) on 30 December 2026: ss 150 to 153. Until then it rested on VCAT's page and form, Victoria Legal Aid, and GPT's reading. The page had said 'Urgent and interim orders' cannot be reheard. Those were the tribunal page's words. The Act's exclusion is 'an urgent order appointing a guardian or an administrator' (s 150(1)), and from Alpha 0.2.4 the page uses the Act's words. Section 36, under which urgent orders are made, was not read; the Fitzroy Legal Service Law Handbook says an urgent order is made for a short fixed time and can be renewed once.",
+   "note": "Read in the authorised version (Version 010, in force 15 April 2026) on 30 December 2026: ss 150 to 153. Until then it rested on VCAT's page and form, Victoria Legal Aid, and GPT's reading. The page had said 'Urgent and interim orders' cannot be reheard. Those were the tribunal page's words. The Act's exclusion is 'an urgent order appointing a guardian or an administrator' (s 150(1)), and from Alpha 0.2.4 the page uses the Act's words. Section 36 was read on 31 December 2026 in Version 010: an urgent order lasts for the short period fixed in it and may be renewed once (s 36(3)).",
    "open": {
-    "moves": "Whether VCAT can take a late application: unresolved. Section 152(1) says 'must'. VCAT Act s 126(1) lets VCAT extend a time limit an enabling enactment fixes for the commencement of a proceeding, and the guardianship clauses of schedule 1 were seen by their headings only. No VCAT statement or decision on a late rehearing application was found. The page says nothing about lateness here.",
+    "moves": "Whether VCAT can take a late application: unresolved. Section 152(1) says 'must'. Read on 31 December 2026: VCAT Act s 126 in full (Version 145), VCAT Rules 2018 r 4.25 (Version 019: every enabling enactment is a 'relevant enactment' for s 126(2)) and the whole of schedule 1 Part 9 (cll 31 to 38), which says nothing about time and does not mention s 126. Silence is not a power: Baranov v State Revenue Office [2008] VCAT 2652 shows s 126 gives way where the enabling Act is a complete code. Whether a rehearing application is 'the commencement of a proceeding' or 'an act in a proceeding' was not decided in anything read. One AustLII search on 31 December 2026 found no decision on a late rehearing application under the 2019 Act. The page says nothing about lateness here.",
     "if_late": "What happens to a late application: ss 150 to 153 do not say."
    },
    "exceptions": [
@@ -8272,8 +8271,8 @@
     }
    },
    "compared": {
-    "on": "2026-12-30",
-    "mark": "f2b3c3859987"
+    "on": "2026-12-31",
+    "mark": "ab2706a11cf9"
    },
    "runs_from": [
     "decision",
@@ -9050,7 +9049,7 @@
    "answers_from": "tribunal",
    "compared": {
     "on": "2026-12-31",
-    "mark": "9059a096c9ac"
+    "mark": "aa0e343b6449"
    },
    "runs_from": [
     "decision",
@@ -9106,10 +9105,10 @@
    },
    "compared": {
     "on": "2026-12-31",
-    "mark": "098a23ce1e4d"
+    "mark": "80c40b310941"
    },
    "runs_from": "decision",
-   "note": "Section 137 read on 31 December 2026 in the register's current text (authorised version dated 26 November 2026): subsections (1) to (4) are as the copy of 1 September 2024 had them. From Alpha 0.2.4 the 2-day line comes before the line for tas-tascat-appeal-30 and tells the reader to get legal help straight away, and the 'Missed a time limit?' card says not to count on more time for it. The page does not say the court can allow more time for it, or that asking for reasons restarts it: s 137(2)(b) and (4) are not shown to reach subsection (3). Whether the Supreme Court Rules 2000 could be used to enlarge the 2 days was not settled: subsection (3) applies 'despite subsection (1)', the provision that brings the rules in. No decision on the point was read. No last day is worked out. The outside reviewer reports that Supreme Court Rules 2000 r 50 and Acts Interpretation Act 1931 s 29 treat a Saturday in the period differently, and which governs is not settled; Claude has not read r 50."
+   "note": "Section 137 read on 31 December 2026 in the register's current text (authorised version dated 26 November 2026): subsections (1) to (4) are as the copy of 1 September 2024 had them. From Alpha 0.2.4 the 2-day line comes before the line for tas-tascat-appeal-30 and tells the reader to get legal help straight away, and the 'Missed a time limit?' card says not to count on more time for it. The page does not say the court can allow more time for it, or that asking for reasons restarts it: s 137(2)(b) and (4) are not shown to reach subsection (3). Whether the Supreme Court Rules 2000 could be used to enlarge the 2 days was not settled: subsection (3) applies 'despite subsection (1)', the provision that brings the rules in. No decision on the point was read. No last day is worked out. The outside reviewer reports that Supreme Court Rules 2000 r 50 and Acts Interpretation Act 1931 s 29 treat a Saturday in the period differently, and which governs is not settled; Claude has not read r 50. Read on 31 December 2026 in the Supreme Court Rules 2000 (Tas) held in the legislation library: r 52(1) lets the Court extend a period 'allowed or limited by these rules or by any order of the Court or a judge', and r 706 sets the Rules' own period for appeals from tribunals. The 2 days is set by the Act, so on its words r 52 does not reach it. No decision on the point was read."
   },
   "act-acat-25000": {
    "place": "act",
@@ -11473,24 +11472,41 @@
    "force": "can",
    "period": "none",
    "starts": "n/a",
-   "moves": "Yes: this entry is the power to give more time itself. Its section sets out the power and its limits.",
+   "moves": "Yes for a step in a case that has started: this entry is that power. No for the time to start a case: rule 11 does not reach it.",
    "if_late": "n/a",
    "review": "n/a",
    "law": "tas-tascat-2020",
-   "section": "115; TASCAT Rules 2021 rr 5(4), 11",
+   "section": "TASCAT Rules 2021 r 11; Act s 115 (the power to make the rule); r 5(4)",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
      "says": [],
      "part": [
-      "TASCAT can extend a time limit, even after it has passed, unless the law for your case rules that out. Say why you are late. A fee may apply, and you can ask TASCAT to waive it"
+      "Do not count on more time",
+      "TASCAT’s rules let it extend a time limit for a step in a case that has already started, even after the limit has passed, unless the law for your case rules that out",
+      "They do not cover the time to start a case",
+      "Some laws give their own power to extend that time",
+      "For a step in a case under way, say why you are late"
+     ]
+    },
+    {
+     "page": "pathways/going-to-a-tribunal/index.html",
+     "place": "all",
+     "says": [],
+     "part": [
+      "Tasmania, missed a time limit: the card said TASCAT can extend any time limit, and that its website may still say it can’t",
+      "TASCAT’s rules let it extend the time for a step in a case that has already started"
      ]
     }
    ],
-   "note": "The guide used to say TASCAT has 'no general power' to extend the time to apply. That came from TASCAT's own page, which still says so (page dated 15 July 2026): see the source conflict sc-0006. It was not right even then: rule 11 has let TASCAT extend time since 2021, and it was used in QX v Mondelez [2025] TASCAT 120 and Hooper v Property Agents Board [2026] TASCAT 44. Section 115 was replaced from 20 November 2026 (Act No. 26 of 2026 s 9) to say so in the Act. The limit: where another law covers the subject completely, as in Kelleher v MAIB [2025] TASCAT 204. Neither review had this until 28 December 2026. Claude had trusted the page over the Act. The rules read do not show that every application for more time has a fee, so the page says “may”.",
+   "note": "Corrected on 31 December 2026, in Alpha 0.2.5. From 28 December 2026 (Alpha 0.2.1 onwards) the card said TASCAT can extend any time limit, that its website may still say it can't, and that the law changed on 20 November 2026. That was wrong for the time to start a case, and TASCAT's page ('no general power to extend time for the lodgement of proceedings', text dated 15 July 2026) was right. Read on 31 December 2026: rule 11 in the Rules' current authorised version (21 November 2022): 'The Tribunal may extend or abridge the time in which an action, in relation to any proceedings, may be taken, or must be taken, under these rules, the Act or a relevant Act.' Section 115 before and after 20 November 2026: both versions only let the rules provide for extensions, and both name two things, time for 'doing anything in connection with any proceedings' and time for 'the commencement of proceedings'. The 2026 substitution (Act No. 26 of 2026 s 9) reworded the section and did not change rule 11. Walker v Mondelez Australia Pty Ltd [2026] TASSC 6: the Supreme Court upheld TASCAT's use of rule 11 for a short time limit on a step in a case (a costs objection) and said rule 11 does not engage the commencement of proceedings. Arkley [2026] TASCAT 45: an appeal filed weeks after the time in s 74A(1)(c)(ii) had ended was dismissed as incompetent, with no power to extend. KLT [2026] TASCAT 140: an application lodged just outside its time was dismissed for the same reason, though the member thought an extension might otherwise have been fair. QX v Mondelez [2025] TASCAT 120 was the decision upheld in Walker: a step in a case. Hooper v Property Agents Board [2026] TASCAT 44 used a power in its own Act, not rule 11, and refused the extension. No decision after 20 November 2026 on the reworded s 115 was found (one AustLII search, 31 December 2026). How the error got in: a review on 28 December 2026 read rule 11 and the new s 115 as a general power and treated TASCAT's page as out of date. Neither Walker nor Arkley was read then. The rules read do not show that every application for more time has a fee, so the page says 'may'.",
    "exceptions": [
+    {
+     "what": "Not the time to start a case. Rule 11 covers 'an action, in relation to any proceedings', which rests on the first limb of s 115(1) ('doing anything in connection with any proceedings') and not the second ('the commencement of proceedings'): Walker v Mondelez Australia Pty Ltd [2026] TASSC 6 (Shanahan CJ, 6 March 2026), applied in Arkley v Teachers Registration Board [2026] TASCAT 45 (8 April 2026) and KLT v Registrar, Registration to Work with Vulnerable People [2026] TASCAT 140 (28 October 2026).",
+     "page": "They do not cover the time to start a case"
+    },
     {
      "what": "Not where the law for the case covers time limits completely (Kelleher v MAIB [2025] TASCAT 204).",
      "page": "unless the law for your case rules that out"
@@ -11498,7 +11514,7 @@
    ],
    "compared": {
     "on": "2026-12-31",
-    "mark": "c9d5d7d1b7c6"
+    "mark": "b146a96051b9"
    }
   },
   "tas-tascat-absent-7": {
@@ -11917,9 +11933,9 @@
    "if_late": "n/a",
    "review": "n/a",
    "law": "nt-ntcat-act-2014",
-   "section": "68; NTCAT Rules r 13",
+   "section": "68; 94(6); NTCAT Rules r 13",
    "basis": "act",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -11929,10 +11945,10 @@
      ]
     }
    ],
-   "note": "The three stricter ones are nt-ntcat-review-28, nt-ntcat-reopen-28 and nt-ntcat-default-28. The card used to speak only of the internal review, so a person late for anything else could think there was no way back.",
+   "note": "The three stricter ones are nt-ntcat-review-28, nt-ntcat-reopen-28 and nt-ntcat-default-28. The card used to speak only of the internal review, so a person late for anything else could think there was no way back. Read again on 31 December 2026 in the library copy (as in force at 1 August 2025), after the Tasmanian error (tas-tascat-extend), to see whether the Territory has the same gap. For a review of a decision it does not: s 94(6) is in the Act itself and says the Tribunal 'may extend the time allowed for making an application mentioned in subsection (3)', which is the application to start a review. Section 68(1) and r 13 use other words: a time limit 'for doing something in relation to a proceeding'. The card says 'most time limits', not all, and that still fits what was read. Still unresolved, and recorded here because 'moves' is not in doubt for the power itself: whether s 68 and r 13 let NTCAT extend the time to start a case that is not a review of a decision: unresolved. Their words are 'doing something in relation to a proceeding'. In Tasmania, close words in r 11 ('an action, in relation to any proceedings') were held not to reach the start of a case (Walker v Mondelez Australia Pty Ltd [2026] TASSC 6), but that turned on Tasmania's s 115 having a separate limb for commencement, which the Territory's s 68 does not have. No Territory decision either way was read: one web search on 31 December 2026 found none. NTCAT's own application form asks whether an extension of time is needed to make the application, which shows its practice but is not authority. The card's 'most time limits' does not promise this.",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "cd6b96ecce04"
+    "on": "2026-12-31",
+    "mark": "72e74742d6a0"
    }
   },
   "nt-foi-third-party-30": {
@@ -12519,15 +12535,15 @@
    ],
    "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v State Revenue Office [2008] VCAT 2652 (Macnamara DP) was read on AustLII on 31 December 2026. A taxpayer asked the Commissioner for a referral after the time in Taxation Administration Act 1997 s 106 had ended. VCAT held it had no power under s 126 to extend that time: the Commissioner's referral is what starts the proceeding (s 48(b)), the Act's steps are a complete code, and under s 159 the enabling Act prevails over s 126. It followed Di Dio Nominees Pty Ltd v Commissioner of State Revenue [2004] VCAT 1824 (not read). It is a tax case decided by one member, so it does not decide the point for the privacy or health records Acts, but those Acts use the same shape: a notice to the Commissioner within a fixed time, then the Commissioner refers. No privacy or health records decision was found either way by web search. AustLII was searched once on 31 December 2026 for VCAT or Supreme Court decisions under either Act that mention s 126, Baranov or Di Dio together with the time limit: none found. One search is not a full search."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "ede68f0b3ab4"
+    "on": "2026-12-31",
+    "mark": "a8ce3a8f6abc"
    },
    "runs_from": "received"
   },
@@ -12559,15 +12575,15 @@
    ],
    "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Section 57(1) is worded to follow any s 56(4) notice. Its heading points to the case where conciliation or a ruling is inappropriate (s 56(1)(c)). The page states only that case. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v State Revenue Office [2008] VCAT 2652 (Macnamara DP) was read on AustLII on 31 December 2026. A taxpayer asked the Commissioner for a referral after the time in Taxation Administration Act 1997 s 106 had ended. VCAT held it had no power under s 126 to extend that time: the Commissioner's referral is what starts the proceeding (s 48(b)), the Act's steps are a complete code, and under s 159 the enabling Act prevails over s 126. It followed Di Dio Nominees Pty Ltd v Commissioner of State Revenue [2004] VCAT 1824 (not read). It is a tax case decided by one member, so it does not decide the point for the privacy or health records Acts, but those Acts use the same shape: a notice to the Commissioner within a fixed time, then the Commissioner refers. No privacy or health records decision was found either way by web search. AustLII was searched once on 31 December 2026 for VCAT or Supreme Court decisions under either Act that mention s 126, Baranov or Di Dio together with the time limit: none found. One search is not a full search."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "0a73e9a377a0"
+    "on": "2026-12-31",
+    "mark": "81256c491210"
    },
    "runs_from": "received"
   },
@@ -12601,15 +12617,15 @@
    ],
    "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v State Revenue Office [2008] VCAT 2652 (Macnamara DP) was read on AustLII on 31 December 2026. A taxpayer asked the Commissioner for a referral after the time in Taxation Administration Act 1997 s 106 had ended. VCAT held it had no power under s 126 to extend that time: the Commissioner's referral is what starts the proceeding (s 48(b)), the Act's steps are a complete code, and under s 159 the enabling Act prevails over s 126. It followed Di Dio Nominees Pty Ltd v Commissioner of State Revenue [2004] VCAT 1824 (not read). It is a tax case decided by one member, so it does not decide the point for the privacy or health records Acts, but those Acts use the same shape: a notice to the Commissioner within a fixed time, then the Commissioner refers. No privacy or health records decision was found either way by web search. AustLII was searched once on 31 December 2026 for VCAT or Supreme Court decisions under either Act that mention s 126, Baranov or Di Dio together with the time limit: none found. One search is not a full search."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read."
    },
    "step_type": "other",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "49802d4fe124"
+    "on": "2026-12-31",
+    "mark": "aca7d27a081c"
    },
    "runs_from": "received"
   },
@@ -12640,7 +12656,7 @@
    ],
    "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Commissioner has no power to extend the 60 days. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v State Revenue Office [2008] VCAT 2652 (Macnamara DP) was read on AustLII on 31 December 2026. A taxpayer asked the Commissioner for a referral after the time in Taxation Administration Act 1997 s 106 had ended. VCAT held it had no power under s 126 to extend that time: the Commissioner's referral is what starts the proceeding (s 48(b)), the Act's steps are a complete code, and under s 159 the enabling Act prevails over s 126. It followed Di Dio Nominees Pty Ltd v Commissioner of State Revenue [2004] VCAT 1824 (not read). It is a tax case decided by one member, so it does not decide the point for the privacy or health records Acts, but those Acts use the same shape: a notice to the Commissioner within a fixed time, then the Commissioner refers. No privacy or health records decision was found either way by web search. AustLII was searched once on 31 December 2026 for VCAT or Supreme Court decisions under either Act that mention s 126, Baranov or Di Dio together with the time limit: none found. One search is not a full search."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
@@ -12651,8 +12667,8 @@
     "14 days": "The Commissioner's time to serve notice of its ruling (s 64(2)), not a deadline for the reader. The reader's 60 days run from receiving that notice."
    },
    "compared": {
-    "on": "2026-12-30",
-    "mark": "4d570855f2a5"
+    "on": "2026-12-31",
+    "mark": "fe8897c9c5a5"
    },
    "runs_from": "received"
   },
@@ -12692,7 +12708,7 @@
    ],
    "note": "Replaces vic-hcc-vcat-60 (30 December 2026), which gave one 60-day rule for the whole Act from VCAT's page and hid the 30-day limit in s 65(2). Each notice has its own rule. GPT's audit of 30 December 2026 found this limit missing from the page and its PDF. Day 1 is the day after the notice is received: a period reckoned from or after a day does not include it (Interpretation of Legislation Act 1984 (Vic) s 44, recorded from OVIC's extract of the section; GPT's audit of 30 December 2026 read it in the authorised version). A complaint can also reach VCAT on the Minister's referral (ss 54, 74(1)(b)), and a party or the Commissioner can ask VCAT for an interim order before referral (s 73). The page describes the complainant's own route and does not say VCAT hears only what the Commissioner sends. On 30 December 2026 ss 51, 52, 57, 58, 63, 64, 65 and 66(1) were read again in the register's own file of authorised Version 050, and agree.",
    "other_law": {
-    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Information Commissioner has no power to extend the matching period under its Act. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v Commissioner of State Revenue [2008] VCAT 2652 decided an extension question under Taxation Administration Act 1997 s 106 for the Commissioner; its text was not read (AustLII would not load on 30 December 2026). No privacy or health records decision was found either way by web search. AustLII's own database was not searched."
+    "moves": "Whether a late notice can be accepted: unresolved, and the page tells the reader to treat the time as final. Neither Act gives a power to extend. VCAT Act 1998 s 126(1) lets VCAT extend a time limit fixed by an enabling enactment 'for the commencement of a proceeding' (authorised Version 145, read 30 December 2026). This notice is given to the Commissioner, not to VCAT, and it is the Commissioner's referral that brings the complaint to VCAT, so the period is not plainly such a limit. Schedule 1 does not mention s 126 for either Act (Part 16AA and cll 11F to 11K read): that silence is not a power. OVIC says the Information Commissioner has no power to extend the matching period under its Act. In the closest parallel, a request to the Commissioner of State Revenue to refer a tax or first home owner grant matter, VCAT's own pages say VCAT cannot extend the time for the request, and the State Revenue Office says the Commissioner, VCAT and the Supreme Court cannot. Baranov v State Revenue Office [2008] VCAT 2652 (Macnamara DP) was read on AustLII on 31 December 2026. A taxpayer asked the Commissioner for a referral after the time in Taxation Administration Act 1997 s 106 had ended. VCAT held it had no power under s 126 to extend that time: the Commissioner's referral is what starts the proceeding (s 48(b)), the Act's steps are a complete code, and under s 159 the enabling Act prevails over s 126. It followed Di Dio Nominees Pty Ltd v Commissioner of State Revenue [2004] VCAT 1824 (not read). It is a tax case decided by one member, so it does not decide the point for the privacy or health records Acts, but those Acts use the same shape: a notice to the Commissioner within a fixed time, then the Commissioner refers. No privacy or health records decision was found either way by web search. AustLII was searched once on 31 December 2026 for VCAT or Supreme Court decisions under either Act that mention s 126, Baranov or Di Dio together with the time limit: none found. One search is not a full search."
    },
    "open": {
     "review": "Whether a refusal to refer, or a dismissal, can be reviewed: not read.",
@@ -12703,8 +12719,8 @@
     "7 days": "The respondent's time to report and the Commissioner's time to tell the complainant (s 64(7), (8)), not deadlines for the reader. The reader's 30 days run from receiving the Commissioner's notice."
    },
    "compared": {
-    "on": "2026-12-30",
-    "mark": "1e9766a2d9b0"
+    "on": "2026-12-31",
+    "mark": "ad2bf01f12e2"
    },
    "runs_from": "received"
   },
@@ -12752,7 +12768,7 @@
    "law": "nsw-cat-act-2013",
    "section": "41",
    "basis": "act",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -12762,10 +12778,10 @@
      ]
     }
    ],
-   "note": "Section 41 read in a copy of the Act dated 1 July 2024, kept in the legislation library. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Section 41 was read in a copy dated 1 July 2024. The consolidation in force now has not been read, because the NSW register turns programs away. To be read in a browser and saved to the library.",
+   "note": "Section 41 read in a copy of the Act dated 1 July 2024, kept in the legislation library. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Section 41 was read in a copy dated 1 July 2024. Section 41 was read on the NSW register on 31 December 2026, in the version current from 30 July 2026: the words are the same, and the section has no history note.",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "04eca8dd69ff"
+    "on": "2026-12-31",
+    "mark": "0b420b227458"
    }
   },
   "qld-qcat-extend": {
@@ -12782,7 +12798,7 @@
    "law": "qld-qcat-act-2009",
    "section": "61",
    "basis": "act",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "used": [
     {
      "page": "pathways/going-to-a-tribunal/index.html",
@@ -12792,10 +12808,10 @@
      ]
     }
    ],
-   "note": "Section 61 read in a copy of the Act dated 19 September 2024, kept in the legislation library. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Section 61 was read in a copy dated 19 September 2024. The consolidation in force now has not been read, because the Queensland register turns programs away. To be read in a browser and saved to the library.",
+   "note": "Section 61 read in a copy of the Act dated 19 September 2024, kept in the legislation library. Recorded on 31 December 2026: these words were on the page with no entry behind them, because a sentence about more time has no number in it. Section 61 was read in a copy dated 19 September 2024. Section 61 was read on the Queensland register on 31 December 2026, in the reprint current from 22 October 2026, by Claude: subsections (1) to (5) are as recorded. The reprint is now in the legislation library.",
    "compared": {
-    "on": "2026-12-30",
-    "mark": "1628991d9eba"
+    "on": "2026-12-31",
+    "mark": "4c3174073347"
    },
    "reviewer": {
     "who": "GPT, the outside reviewer",
