@@ -8,5 +8,10 @@
   "page": "corrections/index.html",
   "date": "28 December 2026",
   "reason": "One line in this entry was itself wrong: 'Tasmania: it said TASCAT has no general power to give you more time. It does, even after a time limit has passed.' On 31 December 2026 a dated correction was added after that line, pointing to the new entry for that day. The original words are untouched."
+ },
+ {
+  "page": "legal/index.html",
+  "date": "1 January 2027",
+  "reason": "The entry about an AI tool sorting email was shortened on 1 January 2027, the day it was published. It had said how many emails were sent to the published address in that time and that the tool had put no label on one. That detail was not needed and was taken out. What the entry says happened did not change."
  }
 ]
