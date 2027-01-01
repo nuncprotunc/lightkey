@@ -13,6 +13,8 @@
 :is(.rv-hero, .trb-hero) { padding-top: 44px; }
 /* Making an FOI Request: its hero and notice are their own page-width blocks */
 .foi-hero { max-width: var(--max); margin: 0 auto; padding: 44px var(--gutter) 0; }
+/* On screen a guide starts 40px under the header, like every other page here and the tool pages on GlassCase (it was 44px). Paper keeps its own measures. */
+@media screen { :is(.rv-hero, .trb-hero, .foi-hero) { padding-top: 40px; } }
 .foi-scope { max-width: var(--max); margin: 24px auto 0; padding: 0 var(--gutter); }
 :is(.rv-status, .trb-status, .foi-status) { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--copper); }
 :is(.rv-hero, .trb-hero, .foi-hero) h1 {
