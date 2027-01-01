@@ -174,7 +174,7 @@ function compare(a, b, sayA, sayB) {
     // --- 2. paper, by the stylesheets alone: the dark theme against the light one ---------------
     const except = PAPER_EXCEPT[p];
     if (!except) {
-      const paper = {};
+      const paper = {}, unsettled = [];
       for (const theme of ['dark', 'light']) {
         const c2 = await browser.newContext({ viewport: { width: 1123, height: 794 }, reducedMotion: 'reduce', colorScheme: theme });
         await c2.addInitScript(([k, t]) => {
@@ -190,9 +190,19 @@ function compare(a, b, sayA, sayB) {
         await pg.waitForTimeout(400);
         await pg.emulateMedia({ media: 'print' });
         await pg.waitForTimeout(250);
-        /* Read the colours until two readings in a row agree. One reading after a fixed wait sometimes
-           caught a page before its print styles had settled, and the check failed on a different page
-           each run. A page whose paper really depends on the theme still fails: its colours settle, differently. */
+        /* Why one reading after a fixed wait was not enough. For readers who ask for less motion, the
+           stylesheet gives every colour change a 0.01ms transition. Switching this page to print starts
+           one, and it finishes only when the browser next draws a frame. A busy machine does not always
+           draw one within the wait, so a reading could still hold the screen colours, on a different
+           page each run. Real printing starts no transitions, so this was the check's fault, not the page's.
+           So: have the browser draw two frames, let any change in progress finish, then read until two
+           readings in a row agree. A page whose paper really depends on the theme still fails, because
+           its colours settle and differ. A page whose colours never settle fails too. */
+        await pg.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
+        await pg.evaluate(() => Promise.race([
+          Promise.all(document.getAnimations().map(a => a.finished.catch(() => {}))),
+          new Promise(done => setTimeout(done, 3000)),
+        ]));
         let reading = null, settled = null;
         for (let i = 0; i < 20 && settled === null; i++) {
           const next = await pg.evaluate(`(${colours.toString()})()`);
@@ -200,9 +210,11 @@ function compare(a, b, sayA, sayB) {
           reading = next;
           if (settled === null) await pg.waitForTimeout(150);
         }
+        if (settled === null) unsettled.push(theme);
         paper[theme] = settled || reading;
         await c2.close();
       }
+      if (unsettled.length) faults.push({ when: 'on paper', what: [`the colours never settled ${unsettled.map(t => 'from the ' + t + ' theme').join(' or ')}: 20 readings, no two in a row the same`] });
       const d = compare(paper.dark, paper.light, 'from the dark theme', 'from the light theme');
       if (d.length) faults.push({ when: 'on paper', what: d });
     }
