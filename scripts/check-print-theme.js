@@ -190,7 +190,17 @@ function compare(a, b, sayA, sayB) {
         await pg.waitForTimeout(400);
         await pg.emulateMedia({ media: 'print' });
         await pg.waitForTimeout(250);
-        paper[theme] = await pg.evaluate(`(${colours.toString()})()`);
+        /* Read the colours until two readings in a row agree. One reading after a fixed wait sometimes
+           caught a page before its print styles had settled, and the check failed on a different page
+           each run. A page whose paper really depends on the theme still fails: its colours settle, differently. */
+        let reading = null, settled = null;
+        for (let i = 0; i < 20 && settled === null; i++) {
+          const next = await pg.evaluate(`(${colours.toString()})()`);
+          if (reading !== null && JSON.stringify(next) === JSON.stringify(reading)) settled = next;
+          reading = next;
+          if (settled === null) await pg.waitForTimeout(150);
+        }
+        paper[theme] = settled || reading;
         await c2.close();
       }
       const d = compare(paper.dark, paper.light, 'from the dark theme', 'from the light theme');
