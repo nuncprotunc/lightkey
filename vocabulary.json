@@ -380,6 +380,10 @@
   "garnishee": {
    "class": "B",
    "entry": "g-garnishee-order"
+  },
+  "organise": {
+   "class": "E",
+   "why": "British spelling of an everyday word"
   }
  },
  "names": [
