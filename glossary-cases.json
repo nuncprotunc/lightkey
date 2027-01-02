@@ -1,0 +1,298 @@
+{
+ "about": "What a reader might type into the glossary search, and the entry that must come first. Kept by hand and apart from vocabulary.json, which supplies the search words: a test built only from that file cannot notice a word it lacks. Read by scripts/page-text.js and reported by scripts/check-vocabulary.py. q is typed into the real search box. first is the id that must lead. also lists ids that must show too. page is one page that uses the words (phrase, if the words on the page differ from q); the check fails if the page stops using them. variant marks a form no page uses. none means the search must find nothing. Started on 2 January 2027 from an outside review's 86 searches.",
+ "cases": [
+  {
+   "q": "filing",
+   "first": "g-filing",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "filed",
+   "first": "g-filing",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "waived",
+   "first": "g-fee-waiver",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "serve",
+   "first": "g-service-of-documents",
+   "also": [
+    "g-server"
+   ],
+   "page": "/pathways/going-to-a-tribunal/",
+   "why": "the guide means giving documents to the other side, not a computer"
+  },
+  {
+   "q": "served",
+   "first": "g-service-of-documents",
+   "also": [
+    "g-server"
+   ],
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "orders",
+   "first": "g-orders",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "Orders",
+   "first": "g-orders",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "appeals",
+   "first": "g-appeal",
+   "page": "/"
+  },
+  {
+   "q": "decision",
+   "first": "g-decision",
+   "page": "/"
+  },
+  {
+   "q": "hearing",
+   "first": "g-hearing",
+   "page": "/"
+  },
+  {
+   "q": "question of law",
+   "first": "g-question-of-law",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "Act",
+   "first": "g-act",
+   "also": [
+    "g-act-territory"
+   ],
+   "page": "/",
+   "why": "capitals tell Act from ACT"
+  },
+  {
+   "q": "ACT",
+   "first": "g-act-territory",
+   "also": [
+    "g-act"
+   ],
+   "page": "/"
+  },
+  {
+   "q": "act",
+   "also": [
+    "g-act",
+    "g-act-territory"
+   ],
+   "variant": true
+  },
+  {
+   "q": "a stay",
+   "first": "g-stay",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "a stay.",
+   "first": "g-stay",
+   "page": "/pathways/going-to-a-tribunal/",
+   "phrase": "a stay"
+  },
+  {
+   "q": "financial hardship",
+   "first": "g-hardship",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "written reasons",
+   "first": "g-statement-of-reasons",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "review rights",
+   "first": "g-review-rights",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "time limit",
+   "first": "g-time-limit",
+   "page": "/pathways/"
+  },
+  {
+   "q": "time limits",
+   "first": "g-time-limit",
+   "page": "/"
+  },
+  {
+   "q": "deadlines",
+   "first": "g-time-limit",
+   "page": "/position/"
+  },
+  {
+   "q": "deadline",
+   "first": "g-time-limit",
+   "page": "/"
+  },
+  {
+   "q": "filing fee",
+   "first": "g-filing-fee",
+   "page": "/pathways/someone-owes-you-money/"
+  },
+  {
+   "q": "notice of appeal",
+   "first": "g-notice-of-appeal",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "internal review.",
+   "first": "g-internal-review",
+   "page": "/pathways/going-to-a-tribunal/",
+   "phrase": "internal review"
+  },
+  {
+   "q": "FOI request",
+   "first": "g-foi-request",
+   "page": "/"
+  },
+  {
+   "q": "FOI requests",
+   "first": "g-foi-request",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "freedom of information request",
+   "first": "g-foi-request",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "request",
+   "first": "g-foi-request",
+   "also": [
+    "g-request"
+   ],
+   "page": "/",
+   "why": "most readers here mean an FOI request, not a web request"
+  },
+  {
+   "q": "redacted",
+   "first": "g-redaction",
+   "variant": true
+  },
+  {
+   "q": "redacting",
+   "first": "g-redaction",
+   "variant": true
+  },
+  {
+   "q": "redactions",
+   "first": "g-redaction",
+   "page": "/position/"
+  },
+  {
+   "q": "sealed copy",
+   "first": "g-sealed-copy",
+   "page": "/pathways/someone-owes-you-money/"
+  },
+  {
+   "q": "certified copy",
+   "first": "g-certified-copy",
+   "page": "/pathways/someone-owes-you-money/"
+  },
+  {
+   "q": "certified money order",
+   "first": "g-certified-copy",
+   "page": "/pathways/someone-owes-you-money/"
+  },
+  {
+   "q": "valid request",
+   "first": "g-valid-application",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "working days",
+   "first": "g-working-days",
+   "page": "/pathways/making-an-foi-request/"
+  },
+  {
+   "q": "calendar days",
+   "first": "g-business-days",
+   "variant": true
+  },
+  {
+   "q": "reviewer",
+   "first": "g-external-review",
+   "page": "/pathways/challenging-an-foi-decision/"
+  },
+  {
+   "q": "IP",
+   "first": "g-ip-address",
+   "page": "/legal/"
+  },
+  {
+   "q": "correction",
+   "first": "g-amendment",
+   "also": [
+    "g-correction"
+   ],
+   "page": "/pathways/making-an-foi-request/",
+   "why": "the guide tells a reader with a wrong record to ask for a correction; a website-only answer is wrong here"
+  },
+  {
+   "q": "Correction (website)",
+   "first": "g-correction",
+   "variant": true
+  },
+  {
+   "q": "consent",
+   "first": "g-consent-guardianship",
+   "also": [
+    "g-consent-cookies"
+   ],
+   "page": "/pathways/going-to-a-tribunal/",
+   "why": "the guide means consent to treatment in a guardianship case; a cookies-only answer is wrong here"
+  },
+  {
+   "q": "a fee waiver",
+   "first": "g-fee-waiver",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "legal costs",
+   "first": "g-costs",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "amendment",
+   "first": "g-amendment",
+   "variant": true
+  },
+  {
+   "q": "Cookie",
+   "first": "g-cookie",
+   "also": [
+    "g-consent-cookies"
+   ],
+   "page": "/legal/"
+  },
+  {
+   "q": "CC BY 4.0",
+   "first": "g-cc-by-4-0",
+   "page": "/legal/"
+  },
+  {
+   "q": "VCAT",
+   "first": "g-vcat",
+   "page": "/pathways/going-to-a-tribunal/"
+  },
+  {
+   "q": "“internal review”",
+   "first": "g-internal-review",
+   "variant": true
+  },
+  {
+   "q": "qqzzxx",
+   "none": true
+  }
+ ]
+}
