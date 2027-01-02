@@ -97,7 +97,15 @@ Read every reason in `left_out`, and every exception, as if someone else had wri
 
 **Then read the glossary.** For every line that changed, look up its legal words there. Does each meaning still fit how the page now uses the word? Does a new phrase have no entry? The word check finds new single words only. After the 28 December 2026 release, "internal review" was still explained as asking an agency about an FOI request, although the tribunal guide used it for tribunals reviewing their own decisions. "Limitation order" and "warrant of possession" had no entry at all.
 
+**Then type the word into the glossary search.** A definition a reader cannot find is not a mechanism. Take each legal word as the page writes it (served, waived, appeals, a binding decision) and type it into the search box. Does the entry come up, and is it the right one? On 2 January 2027 an outside review typed 132 words the three sites use and 34 found nothing. "Serve" brought up Server. The word check had passed them all, because it tested that an entry exists. If a page uses a different word for a term, or an everyday word in a legal sense (leave, file, serve, bench), send it to the entry in `vocabulary.json` and run `python3 scripts/glossary-add.py --sync`.
+
+**Before retiring an entry, ask whether the idea has gone or only its name.** "Cross-site tracking" left the privacy notice when the sentence became "track you across sites". The idea was still there. Keep the entry and make the plain words find it.
+
 ## 6. The checks
+
+- **Does the check show the thing exists, or that a reader can reach it?** Test the way in, in a real browser, with the reader's own words.
+- **What does the check read?** A note such as "no page uses this word" is only about the pages the check covers. GlassCase's word check reads two pages. Two words it called unused were on other pages. Search the whole site before acting on a note.
+- **Look at the page at phone width and ask what the reader scrolls past twice.** The legal page listed its section headings twice, one list under the other, at every width under 1000px. Nothing was wrong at desktop width, where the lists sit side by side.
 
 - Think of three mistakes the check was not built for, and try them. Put them in its test file, caught or not. A check tried only on old mistakes shows only that those cannot come back.
 - **Can the registered words stay on the page while the reader gets the opposite instruction, or cannot see them?** Test the sentence around them, and each printed version they matter to. The third review put "Do not" in front of a recorded line, and then hid one. Both passed.
