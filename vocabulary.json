@@ -752,6 +752,10 @@
   "corrected": {
    "class": "B",
    "entry": "g-correction"
+  },
+  "certified money order": {
+   "class": "B",
+   "entry": "g-certified-copy"
   }
  },
  "senses": {
