@@ -101,10 +101,6 @@
    "class": "E",
    "why": "everyday word (guidelines)"
   },
-  "homepage": {
-   "class": "E",
-   "why": "home + page"
-  },
   "hotline": {
    "class": "E",
    "why": "everyday word for a phone help line"
@@ -173,10 +169,6 @@
    "class": "E",
    "why": "mis + matches"
   },
-  "misuse": {
-   "class": "E",
-   "why": "mis + use"
-  },
   "navigable": {
    "class": "E",
    "why": "able to be navigated; position paper wording, published"
@@ -236,14 +228,6 @@
   "redetermine": {
    "class": "E",
    "why": "re + determine: decide again; the tribunal's own name for the application"
-  },
-  "refine": {
-   "class": "E",
-   "why": "everyday word: improve"
-  },
-  "renamed": {
-   "class": "E",
-   "why": "re + named"
   },
   "renter": {
    "class": "E",
@@ -459,10 +443,6 @@
    "class": "B",
    "entry": "g-automated-decision"
   },
-  "self-hosted": {
-   "class": "B",
-   "entry": "g-self-hosted"
-  },
   "servers": {
    "class": "B",
    "entry": "g-server"
@@ -593,14 +573,6 @@
     "repositories"
    ]
   },
-  "aggregate reports": {
-   "class": "A",
-   "near": "add everyone’s visits together"
-  },
-  "re-identify": {
-   "class": "A",
-   "near": "work out who a visitor is"
-  },
   "de-identify": {
    "class": "A",
    "near": "remove the details that show it is about you"
@@ -653,10 +625,6 @@
   "cognitive load": {
    "class": "B",
    "entry": "g-cognitive-load"
-  },
-  "different property": {
-   "class": "A",
-   "near": "each separate collection of data"
   },
   "informal release": {
    "class": "B",
@@ -722,6 +690,68 @@
   "default decision": {
    "class": "B",
    "entry": "g-default-decision"
+  },
+  "track you across sites": {
+   "class": "B",
+   "entry": "g-cross-site-tracking"
+  },
+  "serve": {
+   "class": "B",
+   "entry": [
+    "g-service-of-documents",
+    "g-server"
+   ],
+   "also": [
+    "served",
+    "serves",
+    "serving"
+   ]
+  },
+  "administrator": {
+   "class": "B",
+   "entry": "g-administration-order",
+   "also": [
+    "administrators"
+   ]
+  },
+  "guardian": {
+   "class": "B",
+   "entry": "g-guardianship",
+   "also": [
+    "guardians"
+   ]
+  },
+  "consult": {
+   "class": "B",
+   "entry": "g-consultation",
+   "also": [
+    "consults",
+    "consulting"
+   ]
+  },
+  "exempt": {
+   "class": "B",
+   "entry": "g-exemption-foi"
+  },
+  "referred": {
+   "class": "B",
+   "entry": "g-referral"
+  },
+  "extend": {
+   "class": "B",
+   "entry": "g-extension-of-time",
+   "also": [
+    "extended",
+    "extends"
+   ]
+  },
+  "enforcement": {
+   "class": "B",
+   "entry": "g-enforce-an-order"
+  },
+  "corrected": {
+   "class": "B",
+   "entry": "g-correction"
   }
  },
  "senses": {
