@@ -749,13 +749,84 @@
    "class": "B",
    "entry": "g-enforce-an-order"
   },
-  "corrected": {
-   "class": "B",
-   "entry": "g-correction"
-  },
   "certified money order": {
    "class": "B",
    "entry": "g-certified-copy"
+  },
+  "request": {
+   "class": "B",
+   "entry": [
+    "g-foi-request",
+    "g-request"
+   ],
+   "also": [
+    "requests"
+   ]
+  },
+  "freedom of information request": {
+   "class": "B",
+   "entry": "g-foi-request",
+   "also": [
+    "freedom of information requests"
+   ]
+  },
+  "correction": {
+   "class": "B",
+   "entry": [
+    "g-amendment",
+    "g-correction"
+   ],
+   "also": [
+    "corrections",
+    "correct",
+    "corrects",
+    "correcting",
+    "corrected"
+   ]
+  },
+  "consent": {
+   "class": "B",
+   "entry": [
+    "g-consent-guardianship",
+    "g-consent-cookies"
+   ],
+   "also": [
+    "consents",
+    "consented"
+   ]
+  },
+  "deadline": {
+   "class": "B",
+   "entry": "g-time-limit",
+   "also": [
+    "deadlines"
+   ]
+  },
+  "written reasons": {
+   "class": "B",
+   "entry": "g-statement-of-reasons"
+  },
+  "financial hardship": {
+   "class": "B",
+   "entry": "g-hardship"
+  },
+  "legal costs": {
+   "class": "B",
+   "entry": "g-costs"
+  },
+  "redacted": {
+   "class": "B",
+   "entry": "g-redaction",
+   "also": [
+    "redacting"
+   ]
+  },
+  "calendar days": {
+   "class": "B",
+   "entry": "g-business-days",
+   "also": [
+    "calendar day"
+   ]
   }
  },
  "senses": {
